@@ -1,0 +1,2854 @@
+{
+  "schema": "digital-twin/device-drive-contract@1",
+  "generatedFrom": "data/manifest.json",
+  "generatedAt": "2026-11-12T14:14:25.826484+00:00",
+  "conventions": {
+    "units": "metre",
+    "upAxis": "Y",
+    "rotationOrder": "YXZ",
+    "instanceTransformsAuthoritative": true,
+    "note": "Exported GLB already contains instance transforms; NEVER re-apply manifest position/rotation.",
+    "materials": [
+      "MeshStandardMaterial",
+      "MeshPhysicalMaterial"
+    ],
+    "instancing": "EXT_mesh_gpu_instancing",
+    "jointApplication": "prismatic -> set link node local position along joint.axis clamped to [min,max]; revolute -> rotate link node about joint.axis within [min,max]",
+    "restPoses": "source/poses.json  (per-instance id -> {links:{linkName:{position,quaternion,scale}}})"
+  },
+  "deviceCount": 23,
+  "devices": [
+    {
+      "key": "0963e5134965df4a8055",
+      "packageId": "dt.agv",
+      "kind": "catalog",
+      "file": "models/catalog/dt-agv-0963e5134965df4a8055.glb",
+      "triangles": 54342,
+      "bounds": {
+        "min": [
+          -0.6750845313072206,
+          0.00024746358394622803,
+          -0.6295761466026308
+        ],
+        "max": [
+          2.082512378692627,
+          2.7965877056121826,
+          0.6295784711837767
+        ]
+      },
+      "joints": [
+        {
+          "name": "lift",
+          "link": "carriage",
+          "type": "prismatic",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": 0,
+          "max": 8
+        },
+        {
+          "name": "piston",
+          "link": "piston",
+          "type": "prismatic",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": 0,
+          "max": 4,
+          "cosmetic": true
+        },
+        {
+          "name": "wheelLF",
+          "link": "wheelLF",
+          "type": "revolute",
+          "axis": [
+            -1,
+            0,
+            0
+          ],
+          "min": -3.141592653589793,
+          "max": 3.141592653589793,
+          "cosmetic": true
+        },
+        {
+          "name": "wheelLR",
+          "link": "wheelLR",
+          "type": "revolute",
+          "axis": [
+            -1,
+            0,
+            0
+          ],
+          "min": -3.141592653589793,
+          "max": 3.141592653589793,
+          "cosmetic": true
+        },
+        {
+          "name": "wheelRF",
+          "link": "wheelRF",
+          "type": "revolute",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "min": -3.141592653589793,
+          "max": 3.141592653589793,
+          "cosmetic": true
+        },
+        {
+          "name": "wheelRR",
+          "link": "wheelRR",
+          "type": "revolute",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "min": -3.141592653589793,
+          "max": 3.141592653589793,
+          "cosmetic": true
+        }
+      ],
+      "inScene": {
+        "instanceCount": 0,
+        "instances": []
+      },
+      "packageVariantKeys": [
+        "cc45c80861e641647924",
+        "edca006f622c28fe2f8c"
+      ]
+    },
+    {
+      "key": "d7ddf09cddbb002ce3ba",
+      "packageId": "dt.blade-stop",
+      "kind": "catalog",
+      "file": "models/catalog/dt-blade-stop-d7ddf09cddbb002ce3ba.glb",
+      "triangles": 1042,
+      "bounds": {
+        "min": [
+          -0.046620000153779984,
+          -0.5295000076293945,
+          -0.7620000243186951
+        ],
+        "max": [
+          0.1333799958229065,
+          -0.05144000053405762,
+          0.7620000243186951
+        ]
+      },
+      "joints": [
+        {
+          "name": "raise",
+          "link": "bladeRoot",
+          "type": "prismatic",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": 0,
+          "max": 0.62
+        }
+      ],
+      "inScene": {
+        "instanceCount": 0,
+        "instances": []
+      },
+      "packageVariantKeys": [
+        "d71d726a66db2fdd044c"
+      ]
+    },
+    {
+      "key": "d9ee7daf47a4b9bbb0e2",
+      "packageId": "dt.chain-transfer",
+      "kind": "catalog",
+      "file": "models/catalog/dt-chain-transfer-d9ee7daf47a4b9bbb0e2.glb",
+      "triangles": 5500,
+      "bounds": {
+        "min": [
+          -0.7173793315887451,
+          -0.362199991941452,
+          -1.0010000467300415
+        ],
+        "max": [
+          0.7173793315887451,
+          -0.00010900000052060932,
+          1.0010000467300415
+        ]
+      },
+      "joints": [
+        {
+          "name": "lift",
+          "link": "chainBank",
+          "type": "prismatic",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": 0,
+          "max": 0.095
+        }
+      ],
+      "inScene": {
+        "instanceCount": 0,
+        "instances": []
+      },
+      "packageVariantKeys": [
+        "b4c1dc61719ed6af3025",
+        "ccd2096db64b2040c0dd"
+      ]
+    },
+    {
+      "key": "c643b93d3de039fb8de5",
+      "packageId": "dt.diverter",
+      "kind": "catalog",
+      "file": "models/catalog/dt-diverter-c643b93d3de039fb8de5.glb",
+      "triangles": 4184,
+      "bounds": {
+        "min": [
+          -0.33000001311302185,
+          -0.3847000002861023,
+          -1.103
+        ],
+        "max": [
+          0.36399999260902405,
+          0.6600000262260437,
+          0.24899999797344208
+        ]
+      },
+      "joints": [
+        {
+          "name": "ext3",
+          "link": "partEnd",
+          "type": "prismatic",
+          "axis": [
+            0,
+            0,
+            -1
+          ],
+          "min": 0,
+          "max": 1.5
+        }
+      ],
+      "inScene": {
+        "instanceCount": 0,
+        "instances": []
+      },
+      "packageVariantKeys": [
+        "a4edc01b8c59b005fbb4"
+      ]
+    },
+    {
+      "key": "7a78de9d7181aa3347da",
+      "packageId": "dt.flex-conveyor",
+      "kind": "catalog",
+      "file": "models/catalog/dt-flex-conveyor-7a78de9d7181aa3347da.glb",
+      "triangles": 16860,
+      "bounds": {
+        "min": [
+          -0.07500000298023224,
+          -0.800000011920929,
+          -0.4099999964237213
+        ],
+        "max": [
+          8.074999988079071,
+          0,
+          0.4099999964237213
+        ]
+      },
+      "joints": [
+        {
+          "name": "h0",
+          "link": "s0",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h1",
+          "link": "s1",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h2",
+          "link": "s2",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h3",
+          "link": "s3",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h4",
+          "link": "s4",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h5",
+          "link": "s5",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h6",
+          "link": "s6",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h7",
+          "link": "s7",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h8",
+          "link": "s8",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h9",
+          "link": "s9",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h10",
+          "link": "s10",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h11",
+          "link": "s11",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h12",
+          "link": "s12",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h13",
+          "link": "s13",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h14",
+          "link": "s14",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h15",
+          "link": "s15",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        }
+      ],
+      "inScene": {
+        "instanceCount": 0,
+        "instances": []
+      },
+      "packageVariantKeys": [
+        "14bde856ca0f7f2daa2b"
+      ]
+    },
+    {
+      "key": "5f89618745f303c29d58",
+      "packageId": "dt.gantry",
+      "kind": "catalog",
+      "file": "models/catalog/dt-gantry-5f89618745f303c29d58.glb",
+      "triangles": 15024,
+      "bounds": {
+        "min": [
+          -2.2000000029802322,
+          -7.450580596923828e-09,
+          -1.2000000036981908
+        ],
+        "max": [
+          2.200000003698191,
+          1.9698099507696236,
+          1.2000000036212528
+        ]
+      },
+      "joints": [
+        {
+          "name": "x",
+          "link": "xCarriage",
+          "type": "prismatic",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "min": -10,
+          "max": 10,
+          "minParam": {
+            "param": "frameLength",
+            "scale": -0.5,
+            "add": 0.06,
+            "max": 0
+          },
+          "maxParam": {
+            "param": "frameLength",
+            "scale": 0.5,
+            "add": -0.06,
+            "min": 0
+          },
+          "servo": {
+            "maxVelocity": 10,
+            "maxAccel": 50
+          }
+        },
+        {
+          "name": "y",
+          "link": "yCarriage",
+          "type": "prismatic",
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "min": -5,
+          "max": 5,
+          "minParam": {
+            "param": "frameWidth",
+            "scale": -0.5,
+            "add": 0.06,
+            "max": 0
+          },
+          "maxParam": {
+            "param": "frameWidth",
+            "scale": 0.5,
+            "add": -0.06,
+            "min": 0
+          },
+          "servo": {
+            "maxVelocity": 10,
+            "maxAccel": 50
+          }
+        },
+        {
+          "name": "z",
+          "link": "lift",
+          "type": "prismatic",
+          "axis": [
+            0,
+            -1,
+            0
+          ],
+          "min": 0,
+          "max": 10,
+          "maxParam": {
+            "param": "frameHeight",
+            "add": -0.225,
+            "min": 0
+          },
+          "servo": {
+            "maxVelocity": 10,
+            "maxAccel": 50
+          }
+        }
+      ],
+      "inScene": {
+        "instanceCount": 0,
+        "instances": []
+      },
+      "packageVariantKeys": []
+    },
+    {
+      "key": "823544925c63c215dc75",
+      "packageId": "dt.pallet-dispenser",
+      "kind": "catalog",
+      "file": "models/catalog/dt-pallet-dispenser-823544925c63c215dc75.glb",
+      "triangles": 6284,
+      "bounds": {
+        "min": [
+          -1.25,
+          -1,
+          -0.8299999833106995
+        ],
+        "max": [
+          1.25,
+          2.109999895095825,
+          0.9150000214576721
+        ]
+      },
+      "joints": [
+        {
+          "name": "lift",
+          "link": "carriage",
+          "type": "prismatic",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -0.26,
+          "max": 0.01
+        },
+        {
+          "name": "forkW",
+          "link": "forkW",
+          "type": "prismatic",
+          "axis": [
+            -1,
+            0,
+            0
+          ],
+          "min": 0,
+          "max": 0.24
+        },
+        {
+          "name": "forkE",
+          "link": "forkE",
+          "type": "prismatic",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "min": 0,
+          "max": 0.24
+        }
+      ],
+      "inScene": {
+        "instanceCount": 0,
+        "instances": []
+      },
+      "packageVariantKeys": [
+        "332133f04629894ba96d"
+      ]
+    },
+    {
+      "key": "1697af78e0b24bd85142",
+      "packageId": "dt.safety-gate",
+      "kind": "catalog",
+      "file": "models/catalog/dt-safety-gate-1697af78e0b24bd85142.glb",
+      "triangles": 1806,
+      "bounds": {
+        "min": [
+          -0.5600000023841858,
+          0,
+          -0.07899951189756393
+        ],
+        "max": [
+          0.5600000023841858,
+          2.0299999713897705,
+          0.07899951189756393
+        ]
+      },
+      "joints": [
+        {
+          "name": "swing",
+          "link": "hinge",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -3.15,
+          "max": 3.15
+        }
+      ],
+      "inScene": {
+        "instanceCount": 0,
+        "instances": []
+      },
+      "packageVariantKeys": [
+        "5e32c92a7767a4410c4f"
+      ]
+    },
+    {
+      "key": "6ac94195d79d05163d52",
+      "packageId": "dt.six-axis-robot",
+      "kind": "catalog",
+      "file": "models/catalog/dt-six-axis-robot-6ac94195d79d05163d52.glb",
+      "triangles": 58442,
+      "bounds": {
+        "min": [
+          -1.0463700464386956,
+          0.007246893830597401,
+          -0.41064442118036854
+        ],
+        "max": [
+          0.6863130768329482,
+          2.649819812434688,
+          0.38524739964150323
+        ]
+      },
+      "joints": [
+        {
+          "name": "j1",
+          "link": "basePivot",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -3.14159265,
+          "max": 3.14159265
+        },
+        {
+          "name": "j2",
+          "link": "upperArm",
+          "type": "revolute",
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "min": -2.35619449,
+          "max": 2.35619449
+        },
+        {
+          "name": "j3",
+          "link": "forearm",
+          "type": "revolute",
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "min": -2.7925268,
+          "max": 2.7925268
+        },
+        {
+          "name": "j4",
+          "link": "wristRot",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -3.14159265,
+          "max": 3.14159265
+        },
+        {
+          "name": "j5",
+          "link": "wristPitch",
+          "type": "revolute",
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "min": -2.0943951,
+          "max": 2.0943951
+        },
+        {
+          "name": "j6",
+          "link": "tool",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -6.28318531,
+          "max": 6.28318531
+        }
+      ],
+      "inScene": {
+        "instanceCount": 0,
+        "instances": []
+      },
+      "packageVariantKeys": [
+        "7cb1e3ae84ac090a57d9"
+      ]
+    },
+    {
+      "key": "9fd2879107abe9c5e5a1",
+      "packageId": "dt.stretch-wrapper",
+      "kind": "catalog",
+      "file": "models/catalog/dt-stretch-wrapper-9fd2879107abe9c5e5a1.glb",
+      "triangles": 3104,
+      "bounds": {
+        "min": [
+          -0.4740000069141388,
+          -1,
+          -0.5699999928474426
+        ],
+        "max": [
+          2.0220000743865967,
+          2.180000066757202,
+          0.2680000066757202
+        ]
+      },
+      "joints": [
+        {
+          "name": "arm",
+          "link": "arm",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -0.01,
+          "max": 6.3
+        },
+        {
+          "name": "lift",
+          "link": "carriage",
+          "type": "prismatic",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": 0,
+          "max": 1.5
+        }
+      ],
+      "inScene": {
+        "instanceCount": 0,
+        "instances": []
+      },
+      "packageVariantKeys": [
+        "4dbb10cee1cc44b3b4d5"
+      ]
+    },
+    {
+      "key": "56e4aba5541b07689e71",
+      "packageId": "dt.turntable-conveyor",
+      "kind": "catalog",
+      "file": "models/catalog/dt-turntable-conveyor-56e4aba5541b07689e71.glb",
+      "triangles": 12956,
+      "bounds": {
+        "min": [
+          -1.147364694687011,
+          -0.96,
+          -1.1518717042423685
+        ],
+        "max": [
+          1.15300000179559,
+          1.19209286886246e-09,
+          1.1518717042423685
+        ]
+      },
+      "joints": [
+        {
+          "name": "rotate",
+          "link": "deck",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -3.141592653589793,
+          "max": 3.141592653589793,
+          "rest": {
+            "param": "deckAngleDeg",
+            "scale": 0.017453292519943295
+          }
+        }
+      ],
+      "inScene": {
+        "instanceCount": 0,
+        "instances": []
+      },
+      "packageVariantKeys": [
+        "6b7a8c64639dcb0a15bc"
+      ]
+    },
+    {
+      "key": "14bde856ca0f7f2daa2b",
+      "packageId": "dt.flex-conveyor",
+      "kind": "variants",
+      "file": "models/variants/dt-flex-conveyor-14bde856ca0f7f2daa2b.glb",
+      "triangles": 19420,
+      "bounds": {
+        "min": [
+          -0.07500000298023224,
+          -1,
+          -0.36000001430511475
+        ],
+        "max": [
+          16.81650729179382,
+          0.04500000178813934,
+          0.36000001430511475
+        ]
+      },
+      "joints": [
+        {
+          "name": "h0",
+          "link": "s0",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h1",
+          "link": "s1",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h2",
+          "link": "s2",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h3",
+          "link": "s3",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h4",
+          "link": "s4",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h5",
+          "link": "s5",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h6",
+          "link": "s6",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h7",
+          "link": "s7",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h8",
+          "link": "s8",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h9",
+          "link": "s9",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h10",
+          "link": "s10",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h11",
+          "link": "s11",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h12",
+          "link": "s12",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h13",
+          "link": "s13",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h14",
+          "link": "s14",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h15",
+          "link": "s15",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        }
+      ],
+      "inScene": {
+        "instanceCount": 1,
+        "instances": [
+          {
+            "id": "pt_2",
+            "name": "Trailer flex",
+            "modelKey": "14bde856ca0f7f2daa2b",
+            "position": [
+              -19,
+              1,
+              0.038999999999999924
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "rotationOrder": "YXZ",
+            "params": {
+              "points": [
+                [
+                  5.576666666666667,
+                  0
+                ],
+                [
+                  11.153333333333334,
+                  0
+                ],
+                [
+                  16.73,
+                  0
+                ]
+              ],
+              "length": 16.73,
+              "infeedBrakes": false,
+              "dischargeBrakes": false,
+              "width": 0.5,
+              "sideGuides": false,
+              "standHeight": 1,
+              "fpmUnits": false,
+              "speedFpm": 197,
+              "speed": 1,
+              "speedTag": "",
+              "speedFpmTag": "",
+              "runTag": "FlexRun",
+              "accumulate": true,
+              "releaseTag": "SpawnRun",
+              "meterGap": 2,
+              "fullTag": "FlexFull",
+              "showBeam": false
+            }
+          }
+        ]
+      },
+      "packageVariantKeys": [
+        "14bde856ca0f7f2daa2b"
+      ]
+    },
+    {
+      "key": "a4edc01b8c59b005fbb4",
+      "packageId": "dt.diverter",
+      "kind": "variants",
+      "file": "models/variants/dt-diverter-a4edc01b8c59b005fbb4.glb",
+      "triangles": 4184,
+      "bounds": {
+        "min": [
+          -0.33000001311302185,
+          -0.800000011920929,
+          -1.103
+        ],
+        "max": [
+          0.36399999260902405,
+          0.6600000262260437,
+          0.14900000393390656
+        ]
+      },
+      "joints": [
+        {
+          "name": "ext3",
+          "link": "partEnd",
+          "type": "prismatic",
+          "axis": [
+            0,
+            0,
+            -1
+          ],
+          "min": 0,
+          "max": 1.5
+        }
+      ],
+      "inScene": {
+        "instanceCount": 1,
+        "instances": [
+          {
+            "id": "pt_145",
+            "name": "Turning plow",
+            "modelKey": "a4edc01b8c59b005fbb4",
+            "position": [
+              0.775,
+              0.8,
+              1.875
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "rotationOrder": "YXZ",
+            "params": {
+              "diverted": false,
+              "divertTime": 0.12,
+              "divertDistance": 0.65,
+              "standHeight": 0.8,
+              "tag": "Turn"
+            }
+          }
+        ]
+      },
+      "packageVariantKeys": [
+        "a4edc01b8c59b005fbb4"
+      ]
+    },
+    {
+      "key": "d71d726a66db2fdd044c",
+      "packageId": "dt.blade-stop",
+      "kind": "variants",
+      "file": "models/variants/dt-blade-stop-d71d726a66db2fdd044c.glb",
+      "triangles": 1042,
+      "bounds": {
+        "min": [
+          -0.046620000153779984,
+          -0.5295000076293945,
+          -0.7860000133514404
+        ],
+        "max": [
+          0.1333799958229065,
+          -0.05144000053405762,
+          0.7860000133514404
+        ]
+      },
+      "joints": [
+        {
+          "name": "raise",
+          "link": "bladeRoot",
+          "type": "prismatic",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": 0,
+          "max": 0.62
+        }
+      ],
+      "inScene": {
+        "instanceCount": 1,
+        "instances": [
+          {
+            "id": "pt_150",
+            "name": "Row stop",
+            "modelKey": "d71d726a66db2fdd044c",
+            "position": [
+              4.3125,
+              1,
+              0.038999999999999924
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "rotationOrder": "YXZ",
+            "params": {
+              "width": 1.5719999999999998,
+              "active": true,
+              "raiseHeight": 0.15,
+              "airPressureHeight": 0.07,
+              "tag": ""
+            }
+          }
+        ]
+      },
+      "packageVariantKeys": [
+        "d71d726a66db2fdd044c"
+      ]
+    },
+    {
+      "key": "b4c1dc61719ed6af3025",
+      "packageId": "dt.chain-transfer",
+      "kind": "variants",
+      "file": "models/variants/dt-chain-transfer-b4c1dc61719ed6af3025.glb",
+      "triangles": 8800,
+      "bounds": {
+        "min": [
+          -0.5823792815208435,
+          -0.362199991941452,
+          -0.8019999861717224
+        ],
+        "max": [
+          0.5823792815208435,
+          -0.00010900000052060932,
+          0.8019999861717224
+        ]
+      },
+      "joints": [
+        {
+          "name": "lift",
+          "link": "chainBank",
+          "type": "prismatic",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": 0,
+          "max": 0.095
+        }
+      ],
+      "inScene": {
+        "instanceCount": 1,
+        "instances": [
+          {
+            "id": "pt_151",
+            "name": "Layer former",
+            "modelKey": "b4c1dc61719ed6af3025",
+            "position": [
+              3.7125,
+              0.97,
+              0.038999999999999924
+            ],
+            "rotation": [
+              0,
+              3.141592653589793,
+              0
+            ],
+            "rotationOrder": "YXZ",
+            "params": {
+              "chains": 8,
+              "distance": 0.15,
+              "laneLength": 1.6019999999999999,
+              "fpmUnits": false,
+              "speedFpm": 394,
+              "speed": 1,
+              "raised": false,
+              "raiseTime": 0.15,
+              "speedTag": "ShiftSpeed",
+              "speedFpmTag": "",
+              "popupTag": "Shift"
+            }
+          }
+        ]
+      },
+      "packageVariantKeys": [
+        "b4c1dc61719ed6af3025",
+        "ccd2096db64b2040c0dd"
+      ]
+    },
+    {
+      "key": "7cb1e3ae84ac090a57d9",
+      "packageId": "dt.six-axis-robot",
+      "kind": "variants",
+      "file": "models/variants/dt-six-axis-robot-7cb1e3ae84ac090a57d9.glb",
+      "triangles": 51214,
+      "bounds": {
+        "min": [
+          -1.690215652489079,
+          0.01231971951201558,
+          -0.713613086504787
+        ],
+        "max": [
+          2.108517964681034,
+          3.517153135388001,
+          0.6428869451246954
+        ]
+      },
+      "joints": [
+        {
+          "name": "j1",
+          "link": "basePivot",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -3.14159265,
+          "max": 3.14159265
+        },
+        {
+          "name": "j2",
+          "link": "upperArm",
+          "type": "revolute",
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "min": -2.35619449,
+          "max": 2.35619449
+        },
+        {
+          "name": "j3",
+          "link": "forearm",
+          "type": "revolute",
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "min": -2.7925268,
+          "max": 2.7925268
+        },
+        {
+          "name": "j4",
+          "link": "wristRot",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -3.14159265,
+          "max": 3.14159265
+        },
+        {
+          "name": "j5",
+          "link": "wristPitch",
+          "type": "revolute",
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "min": -2.0943951,
+          "max": 2.0943951
+        },
+        {
+          "name": "j6",
+          "link": "tool",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -6.28318531,
+          "max": 6.28318531
+        }
+      ],
+      "inScene": {
+        "instanceCount": 1,
+        "instances": [
+          {
+            "id": "pt_160",
+            "name": "Palletizer",
+            "modelKey": "7cb1e3ae84ac090a57d9",
+            "position": [
+              5.9,
+              0.7,
+              -1
+            ],
+            "rotation": [
+              0,
+              3.141592653589793,
+              0
+            ],
+            "rotationOrder": "YXZ",
+            "params": {
+              "speed": 120,
+              "accel": 720,
+              "scale": 1.7,
+              "toolSizeX": 0.7058823529411765,
+              "toolSizeZ": 0.5882352941176471,
+              "cupPitchX": 0.2,
+              "cupPitchZ": 0.2,
+              "cupMarginX": 0.05,
+              "cupMarginZ": 0.05,
+              "cupsEnabled": true,
+              "commandTag": "ArmCmd",
+              "executeTag": "ArmExec",
+              "doneTag": "ArmIdle",
+              "enableTag": "ArmEnable",
+              "gripperTag": "",
+              "in1Tag": "",
+              "in2Tag": "",
+              "in3Tag": "",
+              "in4Tag": "",
+              "out1Tag": "",
+              "out2Tag": "",
+              "out3Tag": "",
+              "out4Tag": "",
+              "waypoints": [
+                [
+                  -0.527,
+                  -24.644,
+                  -89.81,
+                  0,
+                  -65.546,
+                  -0.527
+                ],
+                [
+                  31.373,
+                  -51.018,
+                  -43.032,
+                  0,
+                  -85.95,
+                  31.373
+                ],
+                [
+                  31.373,
+                  -57.346,
+                  -51.132,
+                  0,
+                  -71.522,
+                  31.373
+                ],
+                [
+                  -29.065,
+                  -47.616,
+                  -30.183,
+                  0,
+                  -102.201,
+                  -29.065
+                ],
+                [
+                  -29.065,
+                  -53.711,
+                  -54.291,
+                  0,
+                  -71.998,
+                  -29.065
+                ],
+                [
+                  -29.065,
+                  -49.792,
+                  -50.028,
+                  0,
+                  -80.18,
+                  -29.065
+                ],
+                [
+                  -29.065,
+                  -47.47,
+                  -42.987,
+                  0,
+                  -89.543,
+                  -29.065
+                ]
+              ],
+              "waypointNames": "Home\nAbove pick\nPick\nAbove pallet\nCourse 1\nCourse 2\nCourse 3",
+              "blendWaypoints": [],
+              "blendDeg": 12,
+              "jobs": [
+                [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  0,
+                  1,
+                  2,
+                  0
+                ],
+                [
+                  0,
+                  2,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  3,
+                  0.4,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  3,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  4,
+                  0
+                ],
+                [
+                  1,
+                  2,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  3,
+                  0.4,
+                  0
+                ],
+                [
+                  1,
+                  1,
+                  3,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  2,
+                  1,
+                  3,
+                  1
+                ],
+                [
+                  2,
+                  1,
+                  5,
+                  0
+                ],
+                [
+                  2,
+                  2,
+                  0,
+                  0
+                ],
+                [
+                  2,
+                  3,
+                  0.4,
+                  0
+                ],
+                [
+                  2,
+                  1,
+                  3,
+                  1
+                ],
+                [
+                  2,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  3,
+                  1,
+                  3,
+                  1
+                ],
+                [
+                  3,
+                  1,
+                  6,
+                  0
+                ],
+                [
+                  3,
+                  2,
+                  0,
+                  0
+                ],
+                [
+                  3,
+                  3,
+                  0.4,
+                  0
+                ],
+                [
+                  3,
+                  1,
+                  3,
+                  1
+                ],
+                [
+                  3,
+                  1,
+                  0,
+                  0
+                ]
+              ],
+              "jobNames": "Pick layer\nPlace course 1\nPlace course 2\nPlace course 3",
+              "pose": [
+                [
+                  -0.527,
+                  -24.644,
+                  -89.81,
+                  0,
+                  -65.546,
+                  -0.527
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      "packageVariantKeys": [
+        "7cb1e3ae84ac090a57d9"
+      ]
+    },
+    {
+      "key": "ccd2096db64b2040c0dd",
+      "packageId": "dt.chain-transfer",
+      "kind": "variants",
+      "file": "models/variants/dt-chain-transfer-ccd2096db64b2040c0dd.glb",
+      "triangles": 7700,
+      "bounds": {
+        "min": [
+          -0.5073792934417725,
+          -0.362199991941452,
+          -0.6759999990463257
+        ],
+        "max": [
+          0.5073792934417725,
+          -0.00010900000052060932,
+          0.6759999990463257
+        ]
+      },
+      "joints": [
+        {
+          "name": "lift",
+          "link": "chainBank",
+          "type": "prismatic",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": 0,
+          "max": 0.095
+        }
+      ],
+      "inScene": {
+        "instanceCount": 1,
+        "instances": [
+          {
+            "id": "pt_179",
+            "name": "Pallet transfer",
+            "modelKey": "ccd2096db64b2040c0dd",
+            "position": [
+              3.6995,
+              0.97,
+              -2.2125
+            ],
+            "rotation": [
+              0,
+              -1.5707963267948966,
+              0
+            ],
+            "rotationOrder": "YXZ",
+            "params": {
+              "chains": 7,
+              "distance": 0.15,
+              "laneLength": 1.35,
+              "fpmUnits": false,
+              "speedFpm": 394,
+              "speed": 0.6,
+              "raised": false,
+              "raiseTime": 0.15,
+              "speedTag": "PalletXfer",
+              "speedFpmTag": "",
+              "popupTag": "PalletLift"
+            }
+          }
+        ]
+      },
+      "packageVariantKeys": [
+        "b4c1dc61719ed6af3025",
+        "ccd2096db64b2040c0dd"
+      ]
+    },
+    {
+      "key": "5e32c92a7767a4410c4f",
+      "packageId": "dt.safety-gate",
+      "kind": "variants",
+      "file": "models/variants/dt-safety-gate-5e32c92a7767a4410c4f.glb",
+      "triangles": 1818,
+      "bounds": {
+        "min": [
+          -0.6100000143051147,
+          0,
+          -0.07899951189756393
+        ],
+        "max": [
+          0.6100000143051147,
+          2.0299999713897705,
+          0.07899951189756393
+        ]
+      },
+      "joints": [
+        {
+          "name": "swing",
+          "link": "hinge",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -3.15,
+          "max": 3.15
+        }
+      ],
+      "inScene": {
+        "instanceCount": 1,
+        "instances": [
+          {
+            "id": "pt_192",
+            "name": "Cell gate",
+            "modelKey": "5e32c92a7767a4410c4f",
+            "position": [
+              5.25,
+              0,
+              1.35
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "rotationOrder": "YXZ",
+            "params": {
+              "length": 1.1,
+              "open": false,
+              "openAngle": -110,
+              "openSpeed": 180,
+              "normallyClosed": true,
+              "postColor": "#f2bd0f",
+              "meshColor": "#0d0d0d",
+              "handleColor": "#c91717",
+              "omitPostStart": false,
+              "omitPostEnd": false,
+              "tag": "Guard"
+            }
+          }
+        ]
+      },
+      "packageVariantKeys": [
+        "5e32c92a7767a4410c4f"
+      ]
+    },
+    {
+      "key": "332133f04629894ba96d",
+      "packageId": "dt.pallet-dispenser",
+      "kind": "variants",
+      "file": "models/variants/dt-pallet-dispenser-332133f04629894ba96d.glb",
+      "triangles": 6284,
+      "bounds": {
+        "min": [
+          -1.25,
+          -1.065000057220459,
+          -0.8299999833106995
+        ],
+        "max": [
+          1.25,
+          2.109999895095825,
+          0.9150000214576721
+        ]
+      },
+      "joints": [
+        {
+          "name": "lift",
+          "link": "carriage",
+          "type": "prismatic",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -0.26,
+          "max": 0.01
+        },
+        {
+          "name": "forkW",
+          "link": "forkW",
+          "type": "prismatic",
+          "axis": [
+            -1,
+            0,
+            0
+          ],
+          "min": 0,
+          "max": 0.24
+        },
+        {
+          "name": "forkE",
+          "link": "forkE",
+          "type": "prismatic",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "min": 0,
+          "max": 0.24
+        }
+      ],
+      "inScene": {
+        "instanceCount": 1,
+        "instances": [
+          {
+            "id": "pt_206",
+            "name": "Pallet dispenser",
+            "modelKey": "332133f04629894ba96d",
+            "position": [
+              -0.6719802072592478,
+              1.065,
+              -2.2
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "rotationOrder": "YXZ",
+            "params": {
+              "capacity": 10,
+              "stock": 0,
+              "autoFeed": false,
+              "autoRefill": false,
+              "liftSpeed": 0.15,
+              "forkTime": 0.6,
+              "standHeight": 1.065,
+              "frameColor": "#24507a",
+              "guardColor": "#f2bd0f",
+              "palletSize": "1219x1016",
+              "palletColor": "#ffffff",
+              "mass": 25,
+              "dispenseTag": "PalletDispense",
+              "enableTag": "CycleEnable",
+              "busyTag": "DispBusy",
+              "bayTag": "PalletReady",
+              "countTag": "",
+              "levelTag": "MagLevel"
+            }
+          }
+        ]
+      },
+      "packageVariantKeys": [
+        "332133f04629894ba96d"
+      ]
+    },
+    {
+      "key": "4dbb10cee1cc44b3b4d5",
+      "packageId": "dt.stretch-wrapper",
+      "kind": "variants",
+      "file": "models/variants/dt-stretch-wrapper-4dbb10cee1cc44b3b4d5.glb",
+      "triangles": 3104,
+      "bounds": {
+        "min": [
+          -0.4740000069141388,
+          -1,
+          -0.5699999928474426
+        ],
+        "max": [
+          2.0220000743865967,
+          2.180000066757202,
+          0.2680000066757202
+        ]
+      },
+      "joints": [
+        {
+          "name": "arm",
+          "link": "arm",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -0.01,
+          "max": 6.3
+        },
+        {
+          "name": "lift",
+          "link": "carriage",
+          "type": "prismatic",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": 0,
+          "max": 1.5
+        }
+      ],
+      "inScene": {
+        "instanceCount": 1,
+        "instances": [
+          {
+            "id": "pt_208",
+            "name": "Stretch wrapper",
+            "modelKey": "4dbb10cee1cc44b3b4d5",
+            "position": [
+              3.6995,
+              1,
+              -4.9
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "rotationOrder": "YXZ",
+            "params": {
+              "rpm": 18,
+              "overlap": 60,
+              "liftSpeed": 0.15,
+              "baseTurns": 1.5,
+              "topTurns": 1.5,
+              "autoWrap": true,
+              "standHeight": 1,
+              "frameColor": "#24507a",
+              "armColor": "#f2bd0f",
+              "showBeam": false,
+              "startTag": "WrapStart",
+              "enableTag": "CycleEnable",
+              "busyTag": "",
+              "doneTag": "WrapDone",
+              "inPositionTag": "WrapInPos"
+            }
+          }
+        ]
+      },
+      "packageVariantKeys": [
+        "4dbb10cee1cc44b3b4d5"
+      ]
+    },
+    {
+      "key": "6b7a8c64639dcb0a15bc",
+      "packageId": "dt.turntable-conveyor",
+      "kind": "variants",
+      "file": "models/variants/dt-turntable-conveyor-6b7a8c64639dcb0a15bc.glb",
+      "triangles": 12928,
+      "bounds": {
+        "min": [
+          -1.2100000428035855,
+          -1.01,
+          -1.20445772983867
+        ],
+        "max": [
+          1.2100000428035855,
+          1.19209286886246e-09,
+          1.20445772983867
+        ]
+      },
+      "joints": [
+        {
+          "name": "rotate",
+          "link": "deck",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -3.141592653589793,
+          "max": 3.141592653589793,
+          "rest": {
+            "param": "deckAngleDeg",
+            "scale": 0.017453292519943295
+          }
+        }
+      ],
+      "inScene": {
+        "instanceCount": 1,
+        "instances": [
+          {
+            "id": "pt_209",
+            "name": "Outfeed turntable",
+            "modelKey": "6b7a8c64639dcb0a15bc",
+            "position": [
+              3.6995,
+              1,
+              -8.75
+            ],
+            "rotation": [
+              0,
+              1.5707963267948966,
+              0
+            ],
+            "rotationOrder": "YXZ",
+            "params": {
+              "width": 1.6,
+              "standHeight": 1,
+              "fpmUnits": false,
+              "speedFpm": 197,
+              "speed": 0.4,
+              "deckAngleDeg": 0,
+              "rotationSpeedDeg": 60,
+              "angleTag": "TurnCmd",
+              "speedTag": "TurnRun",
+              "speedFpmTag": "",
+              "doneTag": "TurnDone",
+              "enableTag": "CycleEnable"
+            }
+          }
+        ]
+      },
+      "packageVariantKeys": [
+        "6b7a8c64639dcb0a15bc"
+      ]
+    },
+    {
+      "key": "cc45c80861e641647924",
+      "packageId": "dt.agv",
+      "kind": "variants",
+      "file": "models/variants/dt-agv-cc45c80861e641647924.glb",
+      "triangles": 54342,
+      "bounds": {
+        "min": [
+          -0.6750845313072206,
+          0.00024746358394622803,
+          -0.6295761466026308
+        ],
+        "max": [
+          2.082512378692627,
+          2.7965877056121826,
+          0.6295784711837767
+        ]
+      },
+      "joints": [
+        {
+          "name": "lift",
+          "link": "carriage",
+          "type": "prismatic",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": 0,
+          "max": 8
+        },
+        {
+          "name": "piston",
+          "link": "piston",
+          "type": "prismatic",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": 0,
+          "max": 4,
+          "cosmetic": true
+        },
+        {
+          "name": "wheelLF",
+          "link": "wheelLF",
+          "type": "revolute",
+          "axis": [
+            -1,
+            0,
+            0
+          ],
+          "min": -3.141592653589793,
+          "max": 3.141592653589793,
+          "cosmetic": true
+        },
+        {
+          "name": "wheelLR",
+          "link": "wheelLR",
+          "type": "revolute",
+          "axis": [
+            -1,
+            0,
+            0
+          ],
+          "min": -3.141592653589793,
+          "max": 3.141592653589793,
+          "cosmetic": true
+        },
+        {
+          "name": "wheelRF",
+          "link": "wheelRF",
+          "type": "revolute",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "min": -3.141592653589793,
+          "max": 3.141592653589793,
+          "cosmetic": true
+        },
+        {
+          "name": "wheelRR",
+          "link": "wheelRR",
+          "type": "revolute",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "min": -3.141592653589793,
+          "max": 3.141592653589793,
+          "cosmetic": true
+        }
+      ],
+      "inScene": {
+        "instanceCount": 1,
+        "instances": [
+          {
+            "id": "pt_216",
+            "name": "Rack truck",
+            "modelKey": "cc45c80861e641647924",
+            "position": [
+              24.513960414518493,
+              0,
+              -11.568019792740753
+            ],
+            "rotation": [
+              0,
+              3.141592653589793,
+              0
+            ],
+            "rotationOrder": "YXZ",
+            "params": {
+              "driveSpeed": 1,
+              "turnSpeed": 90,
+              "liftSpeed": 1.2,
+              "maxLiftHeight": 3.5,
+              "forkSpread": 0.73,
+              "reverseRange": 3.5,
+              "commandTag": "RackCmd",
+              "executeTag": "RackExec",
+              "doneTag": "RackIdle",
+              "forkTag": "RackFork",
+              "waypoints": [
+                [
+                  24.513960414518493,
+                  -11.568019792740753,
+                  180,
+                  0
+                ],
+                [
+                  10.6095,
+                  -8.75,
+                  180,
+                  0
+                ],
+                [
+                  10.6095,
+                  -8.75,
+                  180,
+                  1.01875
+                ],
+                [
+                  7.5595,
+                  -8.75,
+                  180,
+                  1.01875
+                ],
+                [
+                  7.5595,
+                  -8.75,
+                  180,
+                  1.0905
+                ],
+                [
+                  10.6095,
+                  -8.75,
+                  180,
+                  1.0905
+                ],
+                [
+                  10.621980207259249,
+                  -11.568019792740753,
+                  -90,
+                  0
+                ],
+                [
+                  10.621980207259249,
+                  -11.568019792740753,
+                  0,
+                  1.0905
+                ],
+                [
+                  14.027293747851829,
+                  -11.568019792740753,
+                  90,
+                  1.7005000000000001
+                ],
+                [
+                  14.027293747851829,
+                  -13.23,
+                  90,
+                  1.7005000000000001
+                ],
+                [
+                  14.027293747851829,
+                  -13.23,
+                  90,
+                  1.6605
+                ],
+                [
+                  14.027293747851829,
+                  -11.568019792740753,
+                  90,
+                  1.6470000000000002
+                ],
+                [
+                  14.027293747851829,
+                  -11.568019792740753,
+                  90,
+                  3.3005000000000004
+                ],
+                [
+                  14.027293747851829,
+                  -13.23,
+                  90,
+                  3.3005000000000004
+                ],
+                [
+                  14.027293747851829,
+                  -13.23,
+                  90,
+                  3.2605000000000004
+                ],
+                [
+                  14.027293747851829,
+                  -11.568019792740753,
+                  90,
+                  3.247
+                ],
+                [
+                  15.340627081185161,
+                  -11.568019792740753,
+                  90,
+                  1.7005000000000001
+                ],
+                [
+                  15.340627081185161,
+                  -13.23,
+                  90,
+                  1.7005000000000001
+                ],
+                [
+                  15.340627081185161,
+                  -13.23,
+                  90,
+                  1.6605
+                ],
+                [
+                  15.340627081185161,
+                  -11.568019792740753,
+                  90,
+                  1.6470000000000002
+                ],
+                [
+                  15.340627081185161,
+                  -11.568019792740753,
+                  90,
+                  3.3005000000000004
+                ],
+                [
+                  15.340627081185161,
+                  -13.23,
+                  90,
+                  3.3005000000000004
+                ],
+                [
+                  15.340627081185161,
+                  -13.23,
+                  90,
+                  3.2605000000000004
+                ],
+                [
+                  15.340627081185161,
+                  -11.568019792740753,
+                  90,
+                  3.247
+                ],
+                [
+                  16.82729374785183,
+                  -11.568019792740753,
+                  90,
+                  1.7005000000000001
+                ],
+                [
+                  16.82729374785183,
+                  -13.23,
+                  90,
+                  1.7005000000000001
+                ],
+                [
+                  16.82729374785183,
+                  -13.23,
+                  90,
+                  1.6605
+                ],
+                [
+                  16.82729374785183,
+                  -11.568019792740753,
+                  90,
+                  1.6470000000000002
+                ],
+                [
+                  16.82729374785183,
+                  -11.568019792740753,
+                  90,
+                  3.3005000000000004
+                ],
+                [
+                  16.82729374785183,
+                  -13.23,
+                  90,
+                  3.3005000000000004
+                ],
+                [
+                  16.82729374785183,
+                  -13.23,
+                  90,
+                  3.2605000000000004
+                ],
+                [
+                  16.82729374785183,
+                  -11.568019792740753,
+                  90,
+                  3.247
+                ],
+                [
+                  18.140627081185162,
+                  -11.568019792740753,
+                  90,
+                  1.7005000000000001
+                ],
+                [
+                  18.140627081185162,
+                  -13.23,
+                  90,
+                  1.7005000000000001
+                ],
+                [
+                  18.140627081185162,
+                  -13.23,
+                  90,
+                  1.6605
+                ],
+                [
+                  18.140627081185162,
+                  -11.568019792740753,
+                  90,
+                  1.6470000000000002
+                ],
+                [
+                  18.140627081185162,
+                  -11.568019792740753,
+                  90,
+                  3.3005000000000004
+                ],
+                [
+                  18.140627081185162,
+                  -13.23,
+                  90,
+                  3.3005000000000004
+                ],
+                [
+                  18.140627081185162,
+                  -13.23,
+                  90,
+                  3.2605000000000004
+                ],
+                [
+                  18.140627081185162,
+                  -11.568019792740753,
+                  90,
+                  3.247
+                ],
+                [
+                  19.62729374785183,
+                  -11.568019792740753,
+                  90,
+                  1.7005000000000001
+                ],
+                [
+                  19.62729374785183,
+                  -13.23,
+                  90,
+                  1.7005000000000001
+                ],
+                [
+                  19.62729374785183,
+                  -13.23,
+                  90,
+                  1.6605
+                ],
+                [
+                  19.62729374785183,
+                  -11.568019792740753,
+                  90,
+                  1.6470000000000002
+                ],
+                [
+                  19.62729374785183,
+                  -11.568019792740753,
+                  90,
+                  3.3005000000000004
+                ],
+                [
+                  19.62729374785183,
+                  -13.23,
+                  90,
+                  3.3005000000000004
+                ],
+                [
+                  19.62729374785183,
+                  -13.23,
+                  90,
+                  3.2605000000000004
+                ],
+                [
+                  19.62729374785183,
+                  -11.568019792740753,
+                  90,
+                  3.247
+                ],
+                [
+                  20.940627081185163,
+                  -11.568019792740753,
+                  90,
+                  1.7005000000000001
+                ],
+                [
+                  20.940627081185163,
+                  -13.23,
+                  90,
+                  1.7005000000000001
+                ],
+                [
+                  20.940627081185163,
+                  -13.23,
+                  90,
+                  1.6605
+                ],
+                [
+                  20.940627081185163,
+                  -11.568019792740753,
+                  90,
+                  1.6470000000000002
+                ],
+                [
+                  20.940627081185163,
+                  -11.568019792740753,
+                  90,
+                  3.3005000000000004
+                ],
+                [
+                  20.940627081185163,
+                  -13.23,
+                  90,
+                  3.3005000000000004
+                ],
+                [
+                  20.940627081185163,
+                  -13.23,
+                  90,
+                  3.2605000000000004
+                ],
+                [
+                  20.940627081185163,
+                  -11.568019792740753,
+                  90,
+                  3.247
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      "packageVariantKeys": [
+        "cc45c80861e641647924",
+        "edca006f622c28fe2f8c"
+      ]
+    },
+    {
+      "key": "edca006f622c28fe2f8c",
+      "packageId": "dt.agv",
+      "kind": "variants",
+      "file": "models/variants/dt-agv-edca006f622c28fe2f8c.glb",
+      "triangles": 54342,
+      "bounds": {
+        "min": [
+          -0.6750845313072206,
+          0.00024746358394622803,
+          -0.6295761466026308
+        ],
+        "max": [
+          2.082512378692627,
+          2.7965877056121826,
+          0.6295784711837767
+        ]
+      },
+      "joints": [
+        {
+          "name": "lift",
+          "link": "carriage",
+          "type": "prismatic",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": 0,
+          "max": 8
+        },
+        {
+          "name": "piston",
+          "link": "piston",
+          "type": "prismatic",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": 0,
+          "max": 4,
+          "cosmetic": true
+        },
+        {
+          "name": "wheelLF",
+          "link": "wheelLF",
+          "type": "revolute",
+          "axis": [
+            -1,
+            0,
+            0
+          ],
+          "min": -3.141592653589793,
+          "max": 3.141592653589793,
+          "cosmetic": true
+        },
+        {
+          "name": "wheelLR",
+          "link": "wheelLR",
+          "type": "revolute",
+          "axis": [
+            -1,
+            0,
+            0
+          ],
+          "min": -3.141592653589793,
+          "max": 3.141592653589793,
+          "cosmetic": true
+        },
+        {
+          "name": "wheelRF",
+          "link": "wheelRF",
+          "type": "revolute",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "min": -3.141592653589793,
+          "max": 3.141592653589793,
+          "cosmetic": true
+        },
+        {
+          "name": "wheelRR",
+          "link": "wheelRR",
+          "type": "revolute",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "min": -3.141592653589793,
+          "max": 3.141592653589793,
+          "cosmetic": true
+        }
+      ],
+      "inScene": {
+        "instanceCount": 1,
+        "instances": [
+          {
+            "id": "pt_217",
+            "name": "Supply truck",
+            "modelKey": "edca006f622c28fe2f8c",
+            "position": [
+              -0.6719802072592478,
+              0,
+              -5.651980207259248
+            ],
+            "rotation": [
+              0,
+              -1.5707963267948966,
+              0
+            ],
+            "rotationOrder": "YXZ",
+            "params": {
+              "driveSpeed": 1,
+              "turnSpeed": 90,
+              "liftSpeed": 1.2,
+              "maxLiftHeight": 3.5,
+              "forkSpread": 0.73,
+              "reverseRange": 3.5,
+              "commandTag": "SupplyCmd",
+              "executeTag": "SupplyExec",
+              "doneTag": "SupplyIdle",
+              "forkTag": "SupplyFork",
+              "waypoints": [
+                [
+                  -0.6719802072592478,
+                  -5.651980207259248,
+                  -90,
+                  0
+                ],
+                [
+                  -0.6719802072592478,
+                  -5.651980207259248,
+                  90,
+                  0
+                ],
+                [
+                  -0.6719802072592478,
+                  -5.651980207259248,
+                  90,
+                  0.018750000000000003
+                ],
+                [
+                  -0.6719802072592479,
+                  -7.3339604145184945,
+                  90,
+                  0.018750000000000003
+                ],
+                [
+                  -0.6719802072592479,
+                  -7.3339604145184945,
+                  90,
+                  0.0905
+                ],
+                [
+                  -0.6719802072592478,
+                  -5.651980207259248,
+                  90,
+                  0.0905
+                ],
+                [
+                  -0.6719802072592478,
+                  -5.651980207259248,
+                  90,
+                  0
+                ],
+                [
+                  -0.6719802072592478,
+                  -5.651980207259248,
+                  90,
+                  0.018750000000000003
+                ],
+                [
+                  -0.6719802072592479,
+                  -8.733960414518496,
+                  90,
+                  0.018750000000000003
+                ],
+                [
+                  -0.6719802072592479,
+                  -8.733960414518496,
+                  90,
+                  0.0905
+                ],
+                [
+                  -0.6719802072592478,
+                  -5.651980207259248,
+                  90,
+                  0.0905
+                ],
+                [
+                  -0.6719802072592478,
+                  -5.651980207259248,
+                  -90,
+                  1.1655
+                ],
+                [
+                  -0.6719802072592479,
+                  -3.6500000000000004,
+                  -90,
+                  1.1655
+                ],
+                [
+                  -0.6719802072592479,
+                  -3.6500000000000004,
+                  -90,
+                  1.1055
+                ],
+                [
+                  -0.6719802072592478,
+                  -5.651980207259248,
+                  -90,
+                  1.092
+                ],
+                [
+                  -0.6719802072592478,
+                  -5.651980207259248,
+                  -90,
+                  1.1655
+                ],
+                [
+                  -0.6719802072592479,
+                  -3.6500000000000004,
+                  -90,
+                  1.1655
+                ],
+                [
+                  -0.6719802072592479,
+                  -3.6500000000000004,
+                  -90,
+                  1.1055
+                ],
+                [
+                  -0.6719802072592478,
+                  -5.651980207259248,
+                  -90,
+                  1.092
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      "packageVariantKeys": [
+        "cc45c80861e641647924",
+        "edca006f622c28fe2f8c"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,522 @@
+{
+  "schema": "digital-twin/state-persistence-acceptance@1",
+  "at": "2026-11-22T19:14:31.783Z",
+  "ok": true,
+  "scope": "offline-loopback",
+  "note": "环回下的进程重启留存验证：真起停 serve 七轮，确认/租约/坏文件/坏盘各一条腿。Windows 的 kill 走 TerminateProcess，退出前的 flush 钩子不在覆盖范围内（那条路径服务现场 Linux 服务管理器）；本门证的是防抖落盘已在重启前把确认与租约写进盘。真实现场账号体系、共享盘与网络文件系统的 rename 语义、双实例并发写同一份状态不在本门覆盖范围内。",
+  "stateFile": "C:\\Users\\32765\\AppData\\Local\\Temp\\twin-state-S9FLgP\\state\\runtime.json",
+  "legs": [
+    4197,
+    4198,
+    4199,
+    4200,
+    4201,
+    4202,
+    4203
+  ],
+  "checks": [
+    {
+      "name": "state.disabled-switch",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "state.file-shape",
+      "ok": true,
+      "detail": {
+        "keys": [
+          "schema",
+          "savedAt",
+          "leaseMs",
+          "control",
+          "acks"
+        ],
+        "acks": 1
+      }
+    },
+    {
+      "name": "state.dir-created",
+      "ok": true,
+      "detail": [
+        "runtime.json"
+      ]
+    },
+    {
+      "name": "state.unchanged-payload-not-rewritten",
+      "ok": true,
+      "detail": {
+        "first": 1795374858675,
+        "same": 1795374858675
+      }
+    },
+    {
+      "name": "state.changed-payload-rewritten",
+      "ok": true,
+      "detail": {
+        "savedAt": 1795374858835,
+        "control": null
+      }
+    },
+    {
+      "name": "state.write-failure-soft",
+      "ok": true,
+      "detail": {
+        "threw": null,
+        "writeErrors": 1
+      }
+    },
+    {
+      "name": "state.read-tolerates-missing-and-bad",
+      "ok": true,
+      "detail": {
+        "missing": null,
+        "unreadable": "读不到（EISDIR），按无状态启动",
+        "unparsable": "不是合法 JSON（Unexpected token '这', \"这不是 JSON\" is not valid JSON），按无状态启动",
+        "otherVersion": "schema 或时间戳对不上（运行包换过版本？），按无状态启动"
+      }
+    },
+    {
+      "name": "state.restore-validates-per-item",
+      "ok": true,
+      "detail": {
+        "accepted": 1,
+        "carried": [
+          {
+            "id": "world:stepError",
+            "owner": "值班员甲",
+            "at": 111,
+            "clock": 3.5,
+            "note": "夜班已看过"
+          }
+        ]
+      }
+    },
+    {
+      "name": "state.ack-applied-with-original-signature",
+      "ok": true,
+      "detail": {
+        "owner": "值班员甲",
+        "at": 111,
+        "clock": 3.5,
+        "note": "夜班已看过",
+        "restored": true
+      }
+    },
+    {
+      "name": "state.restore-noted-in-ledger-audit",
+      "ok": true,
+      "detail": [
+        {
+          "at": 1795374858843,
+          "clock": 9,
+          "id": "world:stepError",
+          "code": "RUNTIME_STEP_ERROR",
+          "action": "ack",
+          "owner": "值班员甲",
+          "note": "重启前已由 值班员甲 确认（条件仍在现）· 恢复于仿真 9.0 s"
+        },
+        {
+          "at": 1795374858843,
+          "clock": 9,
+          "id": "world:stepError",
+          "code": "RUNTIME_STEP_ERROR",
+          "action": "raise",
+          "owner": "",
+          "note": "接回来"
+        }
+      ]
+    },
+    {
+      "name": "state.openacks-after-apply-still-lists-it",
+      "ok": true,
+      "detail": [
+        {
+          "id": "world:stepError",
+          "owner": "值班员甲",
+          "at": 111,
+          "clock": 3.5,
+          "note": "夜班已看过"
+        }
+      ]
+    },
+    {
+      "name": "state.ghost-ack-not-fabricated",
+      "ok": true,
+      "detail": {
+        "pending": 1,
+        "applied": 0,
+        "dropped": 0,
+        "stillWaiting": 1,
+        "closed": false,
+        "at": 1795374858843
+      }
+    },
+    {
+      "name": "state.window-closed-means-new-event",
+      "ok": true,
+      "detail": {
+        "row": "active",
+        "stats": {
+          "pending": 1,
+          "applied": 0,
+          "dropped": 1,
+          "stillWaiting": 0,
+          "closed": true,
+          "at": 1795374858944
+        }
+      }
+    },
+    {
+      "name": "state.health-block-present",
+      "ok": true,
+      "detail": {
+        "enabled": true,
+        "file": "C:\\Users\\32765\\AppData\\Local\\Temp\\twin-state-S9FLgP\\state\\runtime.json",
+        "writeErrors": 0,
+        "lastSavedAt": null,
+        "restoredFrom": null,
+        "restoreError": null,
+        "corruptFile": null,
+        "acksQueued": 0,
+        "ackRestoreWindowMs": 15000,
+        "leaseRestored": false,
+        "restoreStats": null
+      }
+    },
+    {
+      "name": "state.alarm-raised-and-unacked",
+      "ok": true,
+      "detail": {
+        "step": 200,
+        "code": "OK",
+        "row": "active",
+        "counts": {
+          "critical": 1,
+          "warning": 0,
+          "info": 0,
+          "unacked": 1,
+          "acked": 0,
+          "cleared": 0
+        }
+      }
+    },
+    {
+      "name": "state.ack-accepted",
+      "ok": true,
+      "detail": {
+        "status": 200,
+        "code": "OK"
+      }
+    },
+    {
+      "name": "state.lease-claimed",
+      "ok": true,
+      "detail": {
+        "status": 200,
+        "control": {
+          "clientId": "gate-state",
+          "claimedAt": 1795374859597,
+          "lastSeenAt": 1795374859631,
+          "leaseMs": 120000,
+          "expiresInMs": 120000
+        }
+      }
+    },
+    {
+      "name": "state.file-carries-ack-and-lease",
+      "ok": true,
+      "detail": {
+        "schema": "digital-twin/runtime-state@1",
+        "savedAt": 1795374859944,
+        "leaseMs": 120000,
+        "control": {
+          "clientId": "gate-state",
+          "claimedAt": 1795374859597,
+          "lastSeenAt": 1795374859631
+        },
+        "acks": [
+          {
+            "id": "world:stepError",
+            "owner": "值班员甲",
+            "at": 1795374859616,
+            "clock": 0,
+            "note": "夜班已看过"
+          }
+        ]
+      }
+    },
+    {
+      "name": "state.saved-at-reflected-in-health",
+      "ok": true,
+      "detail": {
+        "health": 1795374859944,
+        "file": 1795374859944,
+        "litter": []
+      }
+    },
+    {
+      "name": "state.restart-reads-back",
+      "ok": true,
+      "detail": {
+        "enabled": true,
+        "file": "C:\\Users\\32765\\AppData\\Local\\Temp\\twin-state-S9FLgP\\state\\runtime.json",
+        "writeErrors": 0,
+        "lastSavedAt": null,
+        "restoredFrom": {
+          "savedAt": 1795374859944,
+          "leaseMs": 120000
+        },
+        "restoreError": null,
+        "corruptFile": null,
+        "acksQueued": 1,
+        "ackRestoreWindowMs": 20000,
+        "leaseRestored": true,
+        "restoreStats": {
+          "pending": 1,
+          "applied": 0,
+          "dropped": 0,
+          "stillWaiting": 1,
+          "closed": false,
+          "at": 1795374861648
+        }
+      }
+    },
+    {
+      "name": "state.restored-lease-still-gates",
+      "ok": true,
+      "detail": {
+        "control": {
+          "clientId": "gate-state",
+          "claimedAt": 1795374859597,
+          "lastSeenAt": 1795374859631,
+          "leaseMs": 120000,
+          "expiresInMs": 117983
+        },
+        "status": 409,
+        "code": "CONTROL_BUSY"
+      }
+    },
+    {
+      "name": "state.no-phantom-row-before-condition",
+      "ok": true,
+      "detail": {
+        "counts": {
+          "critical": 0,
+          "warning": 0,
+          "info": 0,
+          "unacked": 0,
+          "acked": 0,
+          "cleared": 0
+        },
+        "stats": {
+          "pending": 1,
+          "applied": 0,
+          "dropped": 0,
+          "stillWaiting": 1,
+          "closed": false,
+          "at": 1795374861675
+        }
+      }
+    },
+    {
+      "name": "state.ack-survives-restart",
+      "ok": true,
+      "detail": {
+        "row": {
+          "owner": "值班员甲",
+          "at": 1795374859616,
+          "clock": 0,
+          "note": "夜班已看过",
+          "restored": true
+        },
+        "saved": {
+          "id": "world:stepError",
+          "owner": "值班员甲",
+          "at": 1795374859616,
+          "clock": 0,
+          "note": "夜班已看过"
+        }
+      }
+    },
+    {
+      "name": "state.restored-ack-honest-audit",
+      "ok": true,
+      "detail": [
+        "ack:重启前已由 值班员甲 确认（条件仍在现）· 恢复于仿真 0.0 s",
+        "raise:Error: DT_DRILL: 测试在运行时边界注入的步进异常 @ 第 30 "
+      ]
+    },
+    {
+      "name": "state.restore-stats-account",
+      "ok": true,
+      "detail": {
+        "pending": 1,
+        "applied": 1,
+        "dropped": 0,
+        "stillWaiting": 0,
+        "closed": true,
+        "at": 1795374861707
+      }
+    },
+    {
+      "name": "state.restart-keeps-file-consistent",
+      "ok": true,
+      "detail": {
+        "schema": "digital-twin/runtime-state@1",
+        "savedAt": 1795374859944,
+        "leaseMs": 120000,
+        "control": {
+          "clientId": "gate-state",
+          "claimedAt": 1795374859597,
+          "lastSeenAt": 1795374859631
+        },
+        "acks": [
+          {
+            "id": "world:stepError",
+            "owner": "值班员甲",
+            "at": 1795374859616,
+            "clock": 0,
+            "note": "夜班已看过"
+          }
+        ]
+      }
+    },
+    {
+      "name": "state.expired-lease-not-restored",
+      "ok": true,
+      "detail": {
+        "leaseRestored": false,
+        "control": null
+      }
+    },
+    {
+      "name": "state.line-usable-after-expiry",
+      "ok": true,
+      "detail": {
+        "status": 200,
+        "code": "OK"
+      }
+    },
+    {
+      "name": "state.ghost-ack-dropped-not-fabricated",
+      "ok": true,
+      "detail": {
+        "stats": {
+          "pending": 1,
+          "applied": 0,
+          "dropped": 1,
+          "stillWaiting": 0,
+          "closed": true,
+          "at": 1795374863251
+        },
+        "acked": []
+      }
+    },
+    {
+      "name": "state.corrupt-file-declared-not-denied",
+      "ok": true,
+      "detail": {
+        "enabled": true,
+        "file": "C:\\Users\\32765\\AppData\\Local\\Temp\\twin-state-S9FLgP\\state\\runtime.json",
+        "writeErrors": 0,
+        "lastSavedAt": null,
+        "restoredFrom": null,
+        "restoreError": "不是合法 JSON（Unexpected token '这', \"这不是 JSON：上\"... is not valid JSON），按无状态启动",
+        "corruptFile": "C:\\Users\\32765\\AppData\\Local\\Temp\\twin-state-S9FLgP\\state\\runtime.json.corrupt-2026-11-22T19-14-24-529Z",
+        "acksQueued": 0,
+        "ackRestoreWindowMs": 10000,
+        "leaseRestored": false,
+        "restoreStats": null
+      }
+    },
+    {
+      "name": "state.corrupt-original-preserved",
+      "ok": true,
+      "detail": {
+        "corruptFile": "C:\\Users\\32765\\AppData\\Local\\Temp\\twin-state-S9FLgP\\state\\runtime.json.corrupt-2026-11-22T19-14-24-529Z"
+      }
+    },
+    {
+      "name": "state.corrupt-file-does-not-block-writes",
+      "ok": true,
+      "detail": {
+        "status": 200,
+        "saved": {
+          "clientId": "gate-recover",
+          "claimedAt": 1795374864820,
+          "lastSeenAt": 1795374864820
+        },
+        "writeErrors": 0
+      }
+    },
+    {
+      "name": "state.other-version-starts-clean",
+      "ok": true,
+      "detail": {
+        "enabled": true,
+        "file": "C:\\Users\\32765\\AppData\\Local\\Temp\\twin-state-S9FLgP\\state\\runtime.json",
+        "writeErrors": 0,
+        "lastSavedAt": null,
+        "restoredFrom": null,
+        "restoreError": "schema 或时间戳对不上（运行包换过版本？），按无状态启动",
+        "corruptFile": "C:\\Users\\32765\\AppData\\Local\\Temp\\twin-state-S9FLgP\\state\\runtime.json.corrupt-2026-11-22T19-14-26-562Z",
+        "acksQueued": 0,
+        "ackRestoreWindowMs": 10000,
+        "leaseRestored": false,
+        "restoreStats": null
+      }
+    },
+    {
+      "name": "state.no-state-disables-only-persistence",
+      "ok": true,
+      "detail": {
+        "block": {
+          "enabled": false,
+          "file": null,
+          "writeErrors": 0,
+          "lastSavedAt": null,
+          "restoredFrom": null,
+          "restoreError": null,
+          "corruptFile": null,
+          "acksQueued": 0,
+          "ackRestoreWindowMs": 30000,
+          "leaseRestored": false,
+          "restoreStats": null
+        },
+        "claim": 200,
+        "untouchedExists": false
+      }
+    },
+    {
+      "name": "state.no-state-says-so-in-health",
+      "ok": true,
+      "detail": "[state] 运行状态=关闭（--no-state：重启后控制权与确认全部归零） · 重启接手=未启用"
+    },
+    {
+      "name": "state.broken-disk-keeps-control-alive",
+      "ok": true,
+      "detail": {
+        "claim": 200,
+        "block": {
+          "enabled": true,
+          "file": "C:\\Users\\32765\\AppData\\Local\\Temp\\twin-state-S9FLgP\\blocker2\\nested\\runtime.json",
+          "writeErrors": 1,
+          "lastSavedAt": null,
+          "restoredFrom": null,
+          "restoreError": null,
+          "corruptFile": null,
+          "acksQueued": 0,
+          "ackRestoreWindowMs": 15000,
+          "leaseRestored": false,
+          "restoreStats": null
+        }
+      }
+    },
+    {
+      "name": "state.broken-disk-reported-on-console",
+      "ok": true,
+      "detail": "[state] 写入失败，控制面继续运行但状态不再落盘（磁盘满或权限？）：ENOTDIR: not a directory, mkdir 'C:\\Users\\32765\\AppData\\Local\\Temp\\twin-state-S9FLgP\\blocker2'"
+    }
+  ],
+  "failures": []
+}

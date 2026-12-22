@@ -1,0 +1,12 @@
+{
+  "schema": "digital-twin/dt-copy-equivalence@1",
+  "checkedAt": "2026-11-18T20:22:39.490Z",
+  "fileCount": 1384,
+  "differences": [
+    {
+      "file": "src/render/drive-effects.ts",
+      "source": null,
+      "v12copy": "ce92085a24b1e0b03cb2de5f3f3380c46e91b803e8e9ad4eb1d8ea03c8653513"
+    }
+  ]
+}

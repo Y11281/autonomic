@@ -1,0 +1,61 @@
+{
+ "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\stairs.npz",
+ "title": "检修钢梯 (stairs)",
+ "sheet": "A3",
+ "scale": "1:40",
+ "units": "mm",
+ "model_space": "1:1 (真实尺寸可直接量取)",
+ "model_size_mm": [
+  3888.0,
+  1248.0,
+  3049.0
+ ],
+ "parts": 48,
+ "tris": 2852,
+ "crease_deg": 26.0,
+ "occlusion_cell_m": 0.010799999711000256,
+ "views": {
+  "front": {
+   "visible": 188,
+   "hidden": 585,
+   "arcs": 0
+  },
+  "top": {
+   "visible": 577,
+   "hidden": 1110,
+   "arcs": 0
+  },
+  "left": {
+   "visible": 247,
+   "hidden": 778,
+   "arcs": 0
+  }
+ },
+ "dimensions_mm": {
+  "front_width": 3888.0,
+  "front_height": 3049.0,
+  "top_width": 3888.0,
+  "top_depth": 1248.0,
+  "left_depth": 1248.0,
+  "front_chain": [
+   563.0,
+   560.0,
+   560.0,
+   560.0,
+   560.0,
+   1065.0
+  ],
+  "left_chain": [
+   356.0,
+   356.0,
+   344.5,
+   367.5,
+   356.0,
+   338.98,
+   386.43,
+   346.36
+  ],
+  "radii": []
+ },
+ "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\stairs.dxf"
+}

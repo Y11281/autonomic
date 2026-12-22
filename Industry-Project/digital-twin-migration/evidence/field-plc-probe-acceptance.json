@@ -1,0 +1,968 @@
+{
+  "schema": "digital-twin/field-plc-probe-acceptance@1",
+  "at": "2026-11-23T01:06:41.535Z",
+  "ok": true,
+  "scope": "offline-loopback",
+  "counterparty": "in-process Modbus TCP slave (127.0.0.1) — 模拟器，不是现场 PLC",
+  "slaveCounters": {
+    "connections": 9,
+    "fc": {
+      "1": 11,
+      "2": 9,
+      "3": 55,
+      "5": 1,
+      "6": 5,
+      "16": 1
+    },
+    "writes": 5
+  },
+  "note": "环回从站按 PDU 计数，用来证明只读趟零写入与写请求只发生在点名后。现场侧仍未验证：真实 PLC 的端点/地址/数据类型未提供（data/field-addresses.json 缺席，探针对此如实返回 exit 3 与 blockedBy=field-addresses-missing）；OPC UA 只跑了「连不上要如实报」这条腿，真机 nodeId 与语义未经确认；寄存器含义需与操作工一起看一次真实变化，读通本身不构成语义验证。写回同值对现场是一次真实写，本门只在模拟器上演练。",
+  "checks": [
+    {
+      "name": "probe.missing-table-blocked",
+      "ok": true,
+      "detail": {
+        "code": 3,
+        "blockedBy": "field-addresses-missing"
+      }
+    },
+    {
+      "name": "probe.missing-table-never-connects",
+      "ok": true,
+      "detail": {
+        "connections": 0
+      }
+    },
+    {
+      "name": "probe.empty-table-blocked",
+      "ok": true,
+      "detail": {
+        "code": 3,
+        "blockedBy": "field-addresses-empty"
+      }
+    },
+    {
+      "name": "probe.empty-table-never-connects",
+      "ok": true,
+      "detail": {
+        "connections": 0
+      }
+    },
+    {
+      "name": "probe.invalid-config-refuses",
+      "ok": true,
+      "detail": {
+        "code": 2,
+        "aborted": "config-invalid",
+        "problems": [
+          "b-guess: modbus 地址格式：hr:0 / coil:0 / 40001 …",
+          "b-noTag: id 需为小写 slug"
+        ]
+      }
+    },
+    {
+      "name": "probe.invalid-config-names-each-problem",
+      "ok": true,
+      "detail": [
+        "b-guess: modbus 地址格式：hr:0 / coil:0 / 40001 …",
+        "b-noTag: id 需为小写 slug"
+      ]
+    },
+    {
+      "name": "probe.invalid-config-never-connects",
+      "ok": true,
+      "detail": {
+        "connections": 0
+      }
+    },
+    {
+      "name": "probe.readonly-exit-clean",
+      "ok": true,
+      "detail": {
+        "code": 0,
+        "totals": {
+          "bindings": 6,
+          "reachable": 6,
+          "partial": 0,
+          "unreachable": 0,
+          "readErrors": 0,
+          "writeVerified": 0,
+          "writeRefused": 0,
+          "writeNotAttempted": 0
+        }
+      }
+    },
+    {
+      "name": "probe.readonly-scope-sha",
+      "ok": true,
+      "detail": {
+        "file": "C:\\Users\\32765\\AppData\\Local\\Temp\\twin-plc-0lQVBm\\good.json",
+        "exists": true,
+        "sha256": "8a5e81655121bf2f",
+        "bindings": 6,
+        "writeThrough": false
+      }
+    },
+    {
+      "name": "probe.readonly-reaches-live-points",
+      "ok": true,
+      "detail": {
+        "bindings": 6,
+        "reachable": 6,
+        "partial": 0,
+        "unreachable": 0,
+        "readErrors": 0,
+        "writeVerified": 0,
+        "writeRefused": 0,
+        "writeNotAttempted": 0
+      }
+    },
+    {
+      "name": "probe.readonly-int16",
+      "ok": true,
+      "detail": {
+        "ok": 3,
+        "errors": 0,
+        "minMs": 0,
+        "maxMs": 3,
+        "medianMs": 1,
+        "lastValue": 1234,
+        "distinctValues": 1,
+        "changing": false,
+        "lastError": null
+      }
+    },
+    {
+      "name": "probe.readonly-float32",
+      "ok": true,
+      "detail": {
+        "ok": 3,
+        "errors": 0,
+        "minMs": 0,
+        "maxMs": 1,
+        "medianMs": 0,
+        "lastValue": 2.5,
+        "distinctValues": 1,
+        "changing": false,
+        "lastError": null
+      }
+    },
+    {
+      "name": "probe.readonly-int32-negative",
+      "ok": true,
+      "detail": {
+        "ok": 3,
+        "errors": 0,
+        "minMs": 0,
+        "maxMs": 0,
+        "medianMs": 0,
+        "lastValue": -70000,
+        "distinctValues": 1,
+        "changing": false,
+        "lastError": null
+      }
+    },
+    {
+      "name": "probe.readonly-coil-bool",
+      "ok": true,
+      "detail": {
+        "ok": 3,
+        "errors": 0,
+        "minMs": 0,
+        "maxMs": 0,
+        "medianMs": 0,
+        "lastValue": true,
+        "distinctValues": 1,
+        "changing": false,
+        "lastError": null
+      }
+    },
+    {
+      "name": "probe.readonly-discrete-false",
+      "ok": true,
+      "detail": {
+        "ok": 3,
+        "errors": 0,
+        "minMs": 0,
+        "maxMs": 0,
+        "medianMs": 0,
+        "lastValue": false,
+        "distinctValues": 1,
+        "changing": false,
+        "lastError": null
+      }
+    },
+    {
+      "name": "probe.readonly-scale-offset-applied",
+      "ok": true,
+      "detail": {
+        "ok": 3,
+        "errors": 0,
+        "minMs": 0,
+        "maxMs": 0,
+        "medianMs": 0,
+        "lastValue": 5,
+        "distinctValues": 1,
+        "changing": false,
+        "lastError": null
+      }
+    },
+    {
+      "name": "probe.readonly-static-not-flagged-changing",
+      "ok": true,
+      "detail": {
+        "ok": 3,
+        "errors": 0,
+        "minMs": 0,
+        "maxMs": 3,
+        "medianMs": 1,
+        "lastValue": 1234,
+        "distinctValues": 1,
+        "changing": false,
+        "lastError": null
+      }
+    },
+    {
+      "name": "probe.readonly-latency-recorded",
+      "ok": true,
+      "detail": {
+        "ok": 3,
+        "errors": 0,
+        "minMs": 0,
+        "maxMs": 3,
+        "medianMs": 1,
+        "lastValue": 1234,
+        "distinctValues": 1,
+        "changing": false,
+        "lastError": null
+      }
+    },
+    {
+      "name": "probe.readonly-zero-write-pdus",
+      "ok": true,
+      "detail": {
+        "writes": []
+      }
+    },
+    {
+      "name": "probe.readonly-read-fc-only",
+      "ok": true,
+      "detail": {
+        "fc": {
+          "1": 3,
+          "2": 3,
+          "3": 12
+        }
+      }
+    },
+    {
+      "name": "probe.readonly-config-untouched",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "probe.readonly-verified-unchanged",
+      "ok": true,
+      "detail": [
+        [
+          "g-int16",
+          false,
+          false
+        ],
+        [
+          "g-uint16",
+          false,
+          false
+        ],
+        [
+          "g-float",
+          false,
+          false
+        ],
+        [
+          "g-int32",
+          false,
+          false
+        ],
+        [
+          "g-coil",
+          false,
+          false
+        ],
+        [
+          "g-di",
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "name": "probe.readonly-roundtrip-not-attempted",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "probe.readonly-warns-legacy-read-verified",
+      "ok": true,
+      "detail": [
+        "这些只读点表上写着 verified=true（g-di）：只读地址没有写路径可验，本轮不予确认，请现场重核后清除标记。",
+        "端点 127.0.0.1:4211 在本机回环：往返成功也只证明适配器路径，不算现场证据（verifiedBy 会被记成 loopback-sim）。",
+        "本轮只读：没有任何绑定因本次运行取得读→写→读证据，地址表里的 verified 一律保持原值。"
+      ]
+    },
+    {
+      "name": "probe.readonly-evidence-schema",
+      "ok": true,
+      "detail": {
+        "schema": "digital-twin/field-plc-probe@1",
+        "mode": "read-only"
+      }
+    },
+    {
+      "name": "probe.readonly-blocked-note-carried",
+      "ok": true,
+      "detail": "读通只证明：该地址在网络上应答、且按 dataType/wordOrder 解得出数。不证明这个寄存器在工艺上就是那个含"
+    },
+    {
+      "name": "probe.dead-address-unreachable",
+      "ok": true,
+      "detail": {
+        "code": 1,
+        "row": {
+          "id": "f-oob",
+          "tag": "Ghost",
+          "protocol": "modbus-tcp",
+          "endpoint": "127.0.0.1:4211",
+          "address": "hr:500",
+          "dataType": "int16",
+          "wordOrder": "be",
+          "scale": 1,
+          "offset": 0,
+          "direction": "read",
+          "verifiedBefore": false,
+          "verifiedByBefore": null,
+          "reads": [
+            {
+              "ok": false,
+              "error": "Modbus 异常 非法数据地址",
+              "latencyMs": 2
+            },
+            {
+              "ok": false,
+              "error": "Modbus 异常 非法数据地址",
+              "latencyMs": 0
+            },
+            {
+              "ok": false,
+              "error": "Modbus 异常 非法数据地址",
+              "latencyMs": 1
+            }
+          ],
+          "summary": {
+            "ok": 0,
+            "errors": 3,
+            "minMs": null,
+            "maxMs": null,
+            "medianMs": null,
+            "lastValue": null,
+            "distinctValues": 0,
+            "changing": false,
+            "lastError": "Modbus 异常 非法数据地址"
+          },
+          "roundtrip": null,
+          "verifiedAfter": false,
+          "verdict": "unreachable"
+        }
+      }
+    },
+    {
+      "name": "probe.dead-address-reports-exception",
+      "ok": true,
+      "detail": {
+        "ok": 0,
+        "errors": 3,
+        "minMs": null,
+        "maxMs": null,
+        "medianMs": null,
+        "lastValue": null,
+        "distinctValues": 0,
+        "changing": false,
+        "lastError": "Modbus 异常 非法数据地址"
+      }
+    },
+    {
+      "name": "probe.dead-address-no-invented-value",
+      "ok": true,
+      "detail": {
+        "ok": 0,
+        "errors": 3,
+        "minMs": null,
+        "maxMs": null,
+        "medianMs": null,
+        "lastValue": null,
+        "distinctValues": 0,
+        "changing": false,
+        "lastError": "Modbus 异常 非法数据地址"
+      }
+    },
+    {
+      "name": "probe.only-filter-limits-scope",
+      "ok": true,
+      "detail": [
+        "f-oob"
+      ]
+    },
+    {
+      "name": "probe.roundtrip-mismatch-not-verified",
+      "ok": true,
+      "detail": {
+        "attempted": true,
+        "ok": false,
+        "message": "写回读不一致: 3 → 4",
+        "latencyMs": null,
+        "verifiedBy": null
+      }
+    },
+    {
+      "name": "probe.roundtrip-mismatch-message",
+      "ok": true,
+      "detail": {
+        "attempted": true,
+        "ok": false,
+        "message": "写回读不一致: 3 → 4",
+        "latencyMs": null,
+        "verifiedBy": null
+      }
+    },
+    {
+      "name": "probe.roundtrip-mismatch-exits-nonzero",
+      "ok": true,
+      "detail": {
+        "code": 1,
+        "totals": {
+          "bindings": 1,
+          "reachable": 1,
+          "partial": 0,
+          "unreachable": 0,
+          "readErrors": 0,
+          "writeVerified": 0,
+          "writeRefused": 1,
+          "writeNotAttempted": 0
+        }
+      }
+    },
+    {
+      "name": "probe.roundtrip-actually-wrote",
+      "ok": true,
+      "detail": {
+        "writes": [
+          {
+            "fc": 6,
+            "addr": 7,
+            "value": 3
+          }
+        ]
+      }
+    },
+    {
+      "name": "probe.roundtrip-requires-write-ids",
+      "ok": true,
+      "detail": {
+        "code": 2,
+        "aborted": "roundtrip-without-write-ids"
+      }
+    },
+    {
+      "name": "probe.roundtrip-refused-zero-writes",
+      "ok": true,
+      "detail": {
+        "writes": []
+      }
+    },
+    {
+      "name": "probe.roundtrip-refused-names-points",
+      "ok": true,
+      "detail": "[probe] --roundtrip 必须同时给 --write-ids（点名到绑定，全放要显式写 all）。本轮一个写请求都不发。\n"
+    },
+    {
+      "name": "probe.named-roundtrip-ok",
+      "ok": true,
+      "detail": {
+        "attempted": true,
+        "ok": true,
+        "message": "read-write-read 往返成功（回环模拟器，不算现场证据）",
+        "latencyMs": 1,
+        "verifiedBy": "loopback-sim"
+      }
+    },
+    {
+      "name": "probe.named-loopback-cannot-claim-field",
+      "ok": true,
+      "detail": {
+        "attempted": true,
+        "ok": true,
+        "message": "read-write-read 往返成功（回环模拟器，不算现场证据）",
+        "latencyMs": 1,
+        "verifiedBy": "loopback-sim"
+      }
+    },
+    {
+      "name": "probe.named-only-one-write-pdu",
+      "ok": true,
+      "detail": {
+        "writes": [
+          {
+            "fc": 6,
+            "addr": 0,
+            "value": 1234
+          }
+        ]
+      }
+    },
+    {
+      "name": "probe.named-others-not-attempted",
+      "ok": true,
+      "detail": [
+        [
+          "g-int16",
+          true
+        ],
+        [
+          "g-uint16",
+          false
+        ],
+        [
+          "g-float",
+          false
+        ],
+        [
+          "g-int32",
+          false
+        ],
+        [
+          "g-coil",
+          false
+        ],
+        [
+          "g-di",
+          false
+        ]
+      ]
+    },
+    {
+      "name": "probe.named-skips-read-points",
+      "ok": true,
+      "detail": [
+        [
+          "g-int16",
+          {
+            "attempted": true,
+            "ok": true,
+            "message": "read-write-read 往返成功（回环模拟器，不算现场证据）",
+            "latencyMs": 1,
+            "verifiedBy": "loopback-sim"
+          }
+        ],
+        [
+          "g-uint16",
+          {
+            "attempted": false,
+            "reason": "只读点无写路径"
+          }
+        ],
+        [
+          "g-float",
+          {
+            "attempted": false,
+            "reason": "未被 --write-ids 点名"
+          }
+        ],
+        [
+          "g-int32",
+          {
+            "attempted": false,
+            "reason": "只读点无写路径"
+          }
+        ],
+        [
+          "g-coil",
+          {
+            "attempted": false,
+            "reason": "未被 --write-ids 点名"
+          }
+        ],
+        [
+          "g-di",
+          {
+            "attempted": false,
+            "reason": "只读点无写路径"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "probe.named-config-untouched-without-apply",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "probe.named-totals",
+      "ok": true,
+      "detail": {
+        "bindings": 6,
+        "reachable": 6,
+        "partial": 0,
+        "unreachable": 0,
+        "readErrors": 0,
+        "writeVerified": 1,
+        "writeRefused": 0,
+        "writeNotAttempted": 5
+      }
+    },
+    {
+      "name": "probe.apply-writes-each-named-point",
+      "ok": true,
+      "detail": {
+        "writes": [
+          6,
+          16,
+          5
+        ]
+      }
+    },
+    {
+      "name": "probe.apply-persists-this-run-verified",
+      "ok": true,
+      "detail": [
+        [
+          "g-int16",
+          true,
+          "loopback-sim"
+        ],
+        [
+          "g-uint16",
+          false,
+          null
+        ],
+        [
+          "g-float",
+          true,
+          "loopback-sim"
+        ],
+        [
+          "g-int32",
+          false,
+          null
+        ],
+        [
+          "g-coil",
+          true,
+          "loopback-sim"
+        ],
+        [
+          "g-di",
+          true,
+          "field"
+        ]
+      ]
+    },
+    {
+      "name": "probe.apply-new-marks-never-claim-field",
+      "ok": true,
+      "detail": [
+        "g-int16",
+        "g-float",
+        "g-coil"
+      ]
+    },
+    {
+      "name": "probe.apply-leaves-legacy-mark-untouched",
+      "ok": true,
+      "detail": {
+        "id": "g-di",
+        "tag": "EStopOk",
+        "protocol": "modbus-tcp",
+        "endpoint": "127.0.0.1:4211",
+        "address": "di:0",
+        "dataType": "bool",
+        "direction": "read",
+        "wordOrder": "be",
+        "verified": true,
+        "verifiedBy": "field"
+      }
+    },
+    {
+      "name": "probe.apply-legacy-mark-flagged-not-endorsed",
+      "ok": true,
+      "detail": {
+        "notEndorsed": [
+          "g-di"
+        ],
+        "gaps": [
+          "g-uint16(reachable · 未做往返)",
+          "g-int32(reachable · 未做往返)",
+          "g-di(表上写着 verified=true · 只读点无写路径可验 · 本探针不予背书)"
+        ]
+      }
+    },
+    {
+      "name": "probe.apply-read-points-stay-unverified",
+      "ok": true,
+      "detail": [
+        [
+          "g-int16",
+          "rw",
+          true
+        ],
+        [
+          "g-uint16",
+          "read",
+          false
+        ],
+        [
+          "g-float",
+          "rw",
+          true
+        ],
+        [
+          "g-int32",
+          "read",
+          false
+        ],
+        [
+          "g-coil",
+          "rw",
+          true
+        ],
+        [
+          "g-di",
+          "read",
+          true
+        ]
+      ]
+    },
+    {
+      "name": "probe.apply-backs-up-original",
+      "ok": true,
+      "detail": {
+        "backups": [
+          "good.json.bak-2026-11-23T01-06-37-791Z"
+        ]
+      }
+    },
+    {
+      "name": "probe.apply-backup-matches-preapply",
+      "ok": true,
+      "detail": {
+        "backup": "good.json.bak-2026-11-23T01-06-37-791Z"
+      }
+    },
+    {
+      "name": "probe.apply-recorded-in-evidence",
+      "ok": true,
+      "detail": {
+        "file": "C:\\Users\\32765\\AppData\\Local\\Temp\\twin-plc-0lQVBm\\good.json",
+        "backup": "C:\\Users\\32765\\AppData\\Local\\Temp\\twin-plc-0lQVBm\\good.json.bak-2026-11-23T01-06-37-791Z",
+        "writeVerified": 3
+      }
+    },
+    {
+      "name": "probe.unknown-write-id-refuses",
+      "ok": true,
+      "detail": {
+        "code": 2,
+        "stderr": "[probe] 拒绝连接现场：--write-ids 里有不存在的绑定：g-typo\n现场 PLC 只读探针（默认零写入）\n  --config <文件>     地址表，默认 ${TWIN_FIELD_ADDRESSES:-data/fi"
+      }
+    },
+    {
+      "name": "probe.unknown-only-id-refuses",
+      "ok": true,
+      "detail": {
+        "code": 2
+      }
+    },
+    {
+      "name": "probe.dead-plc-timeout-unreachable",
+      "ok": true,
+      "detail": {
+        "code": 1,
+        "row": {
+          "id": "t-hr",
+          "tag": "DeckRun",
+          "protocol": "modbus-tcp",
+          "endpoint": "127.0.0.1:4212",
+          "address": "hr:0",
+          "dataType": "int16",
+          "wordOrder": "be",
+          "scale": 1,
+          "offset": 0,
+          "direction": "read",
+          "verifiedBefore": false,
+          "verifiedByBefore": null,
+          "reads": [
+            {
+              "ok": false,
+              "error": "Modbus 请求超时 fc=3",
+              "latencyMs": 405
+            },
+            {
+              "ok": false,
+              "error": "Modbus 连接关闭",
+              "latencyMs": 0
+            },
+            {
+              "ok": false,
+              "error": "Modbus 请求超时 fc=3",
+              "latencyMs": 403
+            }
+          ],
+          "summary": {
+            "ok": 0,
+            "errors": 3,
+            "minMs": null,
+            "maxMs": null,
+            "medianMs": null,
+            "lastValue": null,
+            "distinctValues": 0,
+            "changing": false,
+            "lastError": "Modbus 请求超时 fc=3"
+          },
+          "roundtrip": null,
+          "verifiedAfter": false,
+          "verdict": "unreachable"
+        }
+      }
+    },
+    {
+      "name": "probe.dead-plc-timeout-says-timeout",
+      "ok": true,
+      "detail": {
+        "ok": 0,
+        "errors": 3,
+        "minMs": null,
+        "maxMs": null,
+        "medianMs": null,
+        "lastValue": null,
+        "distinctValues": 0,
+        "changing": false,
+        "lastError": "Modbus 请求超时 fc=3"
+      }
+    },
+    {
+      "name": "probe.ua-evidence-exists",
+      "ok": true,
+      "detail": {
+        "ev": true
+      }
+    },
+    {
+      "name": "probe.ua-secret-redacted",
+      "ok": true,
+      "detail": {
+        "inEvidence": false
+      }
+    },
+    {
+      "name": "probe.ua-mask-shown",
+      "ok": true,
+      "detail": "opc.tcp://***@127.0.0.1:4213/UA/Twin"
+    },
+    {
+      "name": "probe.ua-unreachable-not-crash",
+      "ok": true,
+      "detail": {
+        "verdict": "unreachable",
+        "code": 1,
+        "err": "The connection cannot be established with server opc.tcp://***@127.0.0.1:4213/UA/Twin .\nPlease check that the server is up and running or your network configuration.\nErr = (connect ECONNREFUSED 127.0.0.1:4213)"
+      }
+    },
+    {
+      "name": "gateway.writable-verifies-after-rwr",
+      "ok": true,
+      "detail": {
+        "ok": true,
+        "message": "read-write-read 往返成功（回环模拟器，不算现场证据）",
+        "status": {
+          "id": "x-rw",
+          "ok": true,
+          "lastRaw": 1234,
+          "lastValue": 1234,
+          "latencyMs": 1,
+          "updatedAt": "2026-11-23T01:06:41.531Z",
+          "verified": true,
+          "verifiedBy": "loopback-sim"
+        },
+        "latencyMs": 1
+      }
+    },
+    {
+      "name": "gateway.loopback-clamps-field-claim",
+      "ok": true,
+      "detail": {
+        "id": "x-rw",
+        "ok": true,
+        "lastRaw": 1234,
+        "lastValue": 1234,
+        "latencyMs": 1,
+        "updatedAt": "2026-11-23T01:06:41.531Z",
+        "verified": true,
+        "verifiedBy": "loopback-sim"
+      }
+    },
+    {
+      "name": "gateway.read-point-does-not-verify",
+      "ok": true,
+      "detail": {
+        "ok": true,
+        "message": "只读点：读通且解码正常，写路径无从校验 · verified 不置位",
+        "status": {
+          "id": "x-read",
+          "ok": true,
+          "lastRaw": 8,
+          "lastValue": 8,
+          "latencyMs": 1,
+          "updatedAt": "2026-11-23T01:06:41.534Z",
+          "verified": false
+        },
+        "latencyMs": 1
+      }
+    },
+    {
+      "name": "gateway.mismatch-refuses-verify",
+      "ok": true,
+      "detail": {
+        "ok": false,
+        "message": "写回读不一致: 5 → 6",
+        "status": {
+          "id": "x-volatile",
+          "ok": false,
+          "error": "写回读不一致: 5 → 6",
+          "updatedAt": "2026-11-23T01:06:41.534Z",
+          "verified": false
+        }
+      }
+    },
+    {
+      "name": "gateway.persisted-flags-consistent",
+      "ok": true,
+      "detail": [
+        [
+          "x-rw",
+          true,
+          "loopback-sim"
+        ],
+        [
+          "x-read",
+          false,
+          null
+        ],
+        [
+          "x-volatile",
+          false,
+          null
+        ]
+      ]
+    }
+  ],
+  "failures": []
+}

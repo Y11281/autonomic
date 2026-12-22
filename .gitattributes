@@ -1,0 +1,11 @@
+# 交付快照根属性：不做任何行尾归一化
+#
+# 为什么必需：本机系统级 core.autocrlf=true（Git for Windows 安装默认），
+# 新克隆时会把文本文件的 LF 改写成 CRLF，导致内容与交付基线不一致
+# （实测 DEPLOY.md 6218 B → 6355 B）。attributes 优先级高于 core.autocrlf，
+# 用 * -text 关闭全部行尾转换，保证任意机器克隆后逐字节一致。
+#
+# 注意：本仓库不使用 Git LFS。二进制资产以普通 blob 存储，
+# 以兼容未提供 LFS 服务的代码托管平台。
+
+* -text

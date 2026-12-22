@@ -1,0 +1,4135 @@
+{
+  "target": 2,
+  "matchedTarget": 2.017,
+  "deviceLinkCount": 97,
+  "missingLinks": [],
+  "nonVisualReferenceCount": 75,
+  "unpairedTwinLinks": [
+    "pt_160:gripper",
+    "pt_206:low",
+    "pt_206:pos",
+    "pt_206:ready",
+    "pt_208:eye",
+    "pt_208:inPos",
+    "pt_209:mAdapter",
+    "pt_209:mBearing",
+    "pt_209:mBearingBoltLB",
+    "pt_209:mBearingBoltLT",
+    "pt_209:mBearingBoltRB",
+    "pt_209:mBearingBoltRT",
+    "pt_209:mBody",
+    "pt_209:mCollar",
+    "pt_209:mCowl",
+    "pt_209:mEndBell",
+    "pt_209:mFin120",
+    "pt_209:mFin145",
+    "pt_209:mFin215",
+    "pt_209:mFin240",
+    "pt_209:mFin270",
+    "pt_209:mFin300",
+    "pt_209:mFin325",
+    "pt_209:mFin35",
+    "pt_209:mFin60",
+    "pt_209:mGearbox",
+    "pt_209:mGland",
+    "pt_209:mHousing",
+    "pt_209:mRimE",
+    "pt_209:mRimN",
+    "pt_209:mRimS",
+    "pt_209:mRimW",
+    "pt_209:mShaft",
+    "pt_209:mTermLid",
+    "pt_209:mTerminal",
+    "pt_216:gripper",
+    "pt_217:gripper",
+    "pt_2:e0",
+    "pt_2:e1",
+    "pt_2:e10",
+    "pt_2:e11",
+    "pt_2:e12",
+    "pt_2:e13",
+    "pt_2:e14",
+    "pt_2:e15",
+    "pt_2:e2",
+    "pt_2:e3",
+    "pt_2:e4",
+    "pt_2:e5",
+    "pt_2:e6",
+    "pt_2:e7",
+    "pt_2:e8",
+    "pt_2:e9"
+  ],
+  "deviceMaxDelta": 0.00009999999999976694,
+  "orientationCompared": 0,
+  "deviceMaxAngleDelta": 0,
+  "linkCmp": [
+    {
+      "key": "pt_145:partEnd",
+      "oip": [
+        0.775,
+        1.247,
+        1.022
+      ],
+      "twin": [
+        0.775,
+        1.247,
+        1.022
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_145:pusher",
+      "oip": [
+        0.775,
+        0.8,
+        1.875
+      ],
+      "twin": [
+        0.775,
+        0.8,
+        1.875
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_150:bladeRoot",
+      "oip": [
+        4.3125,
+        1.2,
+        0.039
+      ],
+      "twin": [
+        4.3125,
+        1.2,
+        0.039
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_151:chainBank",
+      "oip": [
+        3.7125,
+        0.97,
+        0.039
+      ],
+      "twin": [
+        3.7125,
+        0.97,
+        0.039
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_160:base",
+      "oip": [
+        5.9,
+        0.7,
+        -1
+      ],
+      "twin": [
+        5.9,
+        0.7,
+        -1
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0.7071068,
+        0,
+        0.7071068
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_160:basePivot",
+      "oip": [
+        5.9,
+        0.7,
+        -1
+      ],
+      "twin": [
+        5.9,
+        0.7,
+        -1
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0.9999894,
+        0,
+        0.0045989
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_160:elbow",
+      "oip": [
+        6.1721,
+        3.6786,
+        -0.9817
+      ],
+      "twin": [
+        6.1721,
+        3.6786,
+        -0.9817
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        -0.2134033,
+        0.9769534,
+        -0.0009814,
+        0.004493
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_160:eoat",
+      "oip": [
+        4.4,
+        2.3163,
+        -1
+      ],
+      "twin": [
+        4.4,
+        2.3163,
+        -1
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_160:forearm",
+      "oip": [
+        6.1859,
+        3.7198,
+        -0.8166
+      ],
+      "twin": [
+        6.1859,
+        3.7198,
+        -0.8166
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0.8408129,
+        -0.5413063,
+        0.0038669,
+        -0.0024895
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_160:hyd1",
+      "oip": [
+        5.3598,
+        1.636,
+        -0.6174
+      ],
+      "twin": [
+        5.3598,
+        1.636,
+        -0.6174
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0.0331462,
+        0.7017334,
+        -0.032718,
+        0.7109156
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_160:hyd2",
+      "oip": [
+        6.8241,
+        1.4992,
+        -0.5983
+      ],
+      "twin": [
+        6.8241,
+        1.4992,
+        -0.5983
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        -0.0320675,
+        -0.7109453,
+        -0.0337883,
+        0.7017028
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_160:hydBaseAnchor",
+      "oip": [
+        5.3598,
+        1.636,
+        -0.6174
+      ],
+      "twin": [
+        5.3598,
+        1.636,
+        -0.6174
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0.0331462,
+        0.7017334,
+        -0.032718,
+        0.7109156
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_160:hydRodAnchor",
+      "oip": [
+        6.8241,
+        1.4992,
+        -0.5983
+      ],
+      "twin": [
+        6.8241,
+        1.4992,
+        -0.5983
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        -0.0320675,
+        -0.7109453,
+        -0.0337883,
+        0.7017028
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_160:linkage1",
+      "oip": [
+        5.9,
+        1.091,
+        -1
+      ],
+      "twin": [
+        5.9,
+        1.091,
+        -1
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0.7038474,
+        0,
+        0.7103513
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_160:linkage2",
+      "oip": [
+        7.1351,
+        1.6398,
+        -0.9845
+      ],
+      "twin": [
+        7.1351,
+        1.6398,
+        -0.9845
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0.5979155,
+        -0.3800193,
+        -0.5924411,
+        -0.3835308
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_160:linkage3",
+      "oip": [
+        6.1859,
+        3.7198,
+        -0.8166
+      ],
+      "twin": [
+        6.1859,
+        3.7198,
+        -0.8166
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0.6942378,
+        0.1490646,
+        -0.6878814,
+        0.150442
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_160:linkage4",
+      "oip": [
+        4.9125,
+        2.9279,
+        -0.9953
+      ],
+      "twin": [
+        4.9125,
+        2.9279,
+        -0.9953
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0.6942378,
+        0.1490646,
+        -0.6878814,
+        0.150442
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_160:linkage5",
+      "oip": [
+        4.4,
+        2.6948,
+        -1
+      ],
+      "twin": [
+        4.4,
+        2.6948,
+        -1
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        -0.5022941,
+        0.4976953,
+        0.4976953,
+        0.5022942
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_160:shoulder",
+      "oip": [
+        5.9,
+        2.23,
+        -1
+      ],
+      "twin": [
+        5.9,
+        2.23,
+        -1
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0.9999894,
+        0,
+        0.0045989
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_160:tool",
+      "oip": [
+        4.4,
+        2.3316,
+        -1
+      ],
+      "twin": [
+        4.4,
+        2.3316,
+        -1
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_160:toolSuction",
+      "oip": [
+        4.4,
+        2.2882,
+        -1
+      ],
+      "twin": [
+        4.4,
+        2.2882,
+        -1
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        -0.7071068,
+        0,
+        0,
+        0.7071068
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_160:upperArm",
+      "oip": [
+        7.1351,
+        1.6398,
+        -0.9845
+      ],
+      "twin": [
+        7.1351,
+        1.6398,
+        -0.9845
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        -0.2134033,
+        0.9769534,
+        -0.0009814,
+        0.004493
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_160:wristPitch",
+      "oip": [
+        4.4,
+        2.6948,
+        -1
+      ],
+      "twin": [
+        4.4,
+        2.6948,
+        -1
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0.9999894,
+        0,
+        0.0045989,
+        0
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_160:wristRot",
+      "oip": [
+        4.9125,
+        2.9279,
+        -0.9953
+      ],
+      "twin": [
+        4.9125,
+        2.9279,
+        -0.9953
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0.8408129,
+        -0.5413063,
+        0.0038669,
+        -0.0024895
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_179:chainBank",
+      "oip": [
+        3.6995,
+        0.97,
+        -2.2125
+      ],
+      "twin": [
+        3.6995,
+        0.97,
+        -2.2125
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        -0.7071068,
+        0,
+        0.7071068
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_192:hinge",
+      "oip": [
+        4.7,
+        0,
+        1.35
+      ],
+      "twin": [
+        4.7,
+        0,
+        1.35
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_206:carriage",
+      "oip": [
+        -0.672,
+        1.077,
+        -2.2
+      ],
+      "twin": [
+        -0.672,
+        1.077,
+        -2.2
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_206:forkE",
+      "oip": [
+        -0.5889,
+        1.077,
+        -2.2
+      ],
+      "twin": [
+        -0.5889,
+        1.077,
+        -2.2
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_206:forkW",
+      "oip": [
+        -0.755,
+        1.077,
+        -2.2
+      ],
+      "twin": [
+        -0.755,
+        1.077,
+        -2.2
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_208:arm",
+      "oip": [
+        3.6995,
+        2.66,
+        -4.9
+      ],
+      "twin": [
+        3.6995,
+        2.66,
+        -4.9
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_208:beacon",
+      "oip": [
+        5.3995,
+        3,
+        -4.9
+      ],
+      "twin": [
+        5.3995,
+        3,
+        -4.9
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_208:carriage",
+      "oip": [
+        4.9195,
+        1.03,
+        -4.9
+      ],
+      "twin": [
+        4.9195,
+        1.03,
+        -4.9
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_209:baseBeamA",
+      "oip": [
+        3.6995,
+        0.44,
+        -8.75
+      ],
+      "twin": [
+        3.6995,
+        0.44,
+        -8.75
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0.9238795,
+        0,
+        0.3826834
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_209:baseBeamB",
+      "oip": [
+        3.6995,
+        0.44,
+        -8.75
+      ],
+      "twin": [
+        3.6995,
+        0.44,
+        -8.75
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0.3826834,
+        0,
+        0.9238795
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_209:deck",
+      "oip": [
+        3.6995,
+        0.878,
+        -8.75
+      ],
+      "twin": [
+        3.6995,
+        0.878,
+        -8.75
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0.7071068,
+        0,
+        0.7071068
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_209:drum",
+      "oip": [
+        3.6995,
+        0.714,
+        -8.75
+      ],
+      "twin": [
+        3.6995,
+        0.714,
+        -8.75
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0.7071068,
+        0,
+        0.7071068
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_209:foot0",
+      "oip": [
+        4.1379,
+        0,
+        -9.1884
+      ],
+      "twin": [
+        4.1379,
+        0,
+        -9.1884
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0.7071068,
+        0,
+        0.7071068
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_209:foot1",
+      "oip": [
+        4.1379,
+        0,
+        -8.3116
+      ],
+      "twin": [
+        4.1379,
+        0,
+        -8.3116
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0.7071068,
+        0,
+        0.7071068
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_209:foot2",
+      "oip": [
+        3.2611,
+        0,
+        -8.3116
+      ],
+      "twin": [
+        3.2611,
+        0,
+        -8.3116
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0.7071068,
+        0,
+        0.7071068
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_209:foot3",
+      "oip": [
+        3.2611,
+        0,
+        -9.1884
+      ],
+      "twin": [
+        3.2611,
+        0,
+        -9.1884
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0.7071068,
+        0,
+        0.7071068
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_209:leg0",
+      "oip": [
+        4.1379,
+        0.45,
+        -9.1884
+      ],
+      "twin": [
+        4.1379,
+        0.45,
+        -9.1884
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0.7071068,
+        0,
+        0.7071068
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_209:leg1",
+      "oip": [
+        4.1379,
+        0.45,
+        -8.3116
+      ],
+      "twin": [
+        4.1379,
+        0.45,
+        -8.3116
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0.7071068,
+        0,
+        0.7071068
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_209:leg2",
+      "oip": [
+        3.2611,
+        0.45,
+        -8.3116
+      ],
+      "twin": [
+        3.2611,
+        0.45,
+        -8.3116
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0.7071068,
+        0,
+        0.7071068
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_209:leg3",
+      "oip": [
+        3.2611,
+        0.45,
+        -9.1884
+      ],
+      "twin": [
+        3.2611,
+        0.45,
+        -9.1884
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0.7071068,
+        0,
+        0.7071068
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_209:mGrille",
+      "oip": [
+        4.5995,
+        0.939,
+        -9.0185
+      ],
+      "twin": [
+        4.5995,
+        0.939,
+        -9.0185
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_209:mNameplate",
+      "oip": [
+        4.5995,
+        0.985,
+        -8.89
+      ],
+      "twin": [
+        4.5995,
+        0.985,
+        -8.89
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0.7071068,
+        0,
+        0.7071068
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_209:mPocket",
+      "oip": [
+        4.6175,
+        0.929,
+        -8.8575
+      ],
+      "twin": [
+        4.6175,
+        0.929,
+        -8.8575
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0.7071068,
+        0,
+        0.7071068
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_209:motorPivot",
+      "oip": [
+        4.5995,
+        0.968,
+        -8.75
+      ],
+      "twin": [
+        4.5995,
+        0.968,
+        -8.75
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0.7071068,
+        0,
+        0.7071068
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_209:roller",
+      "oip": [
+        3.6995,
+        1,
+        -8.75
+      ],
+      "twin": [
+        3.6995,
+        1,
+        -8.75
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0.7071068,
+        0,
+        0.7071068
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_209:slewArm",
+      "oip": [
+        3.6995,
+        0.44,
+        -9.0205
+      ],
+      "twin": [
+        3.6995,
+        0.44,
+        -9.0205
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0.7071068,
+        0,
+        0.7071068
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_209:slewCowl",
+      "oip": [
+        3.6995,
+        0.225,
+        -9.291
+      ],
+      "twin": [
+        3.6995,
+        0.225,
+        -9.291
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0.7071068,
+        0,
+        0.7071068
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_209:slewGearbox",
+      "oip": [
+        3.6995,
+        0.44,
+        -9.291
+      ],
+      "twin": [
+        3.6995,
+        0.44,
+        -9.291
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0.7071068,
+        0,
+        0.7071068
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_209:slewGrille",
+      "oip": [
+        3.6995,
+        0.2035,
+        -9.291
+      ],
+      "twin": [
+        3.6995,
+        0.2035,
+        -9.291
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0.7071068,
+        0,
+        0.7071068
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_209:slewMotor",
+      "oip": [
+        3.6995,
+        0.325,
+        -9.291
+      ],
+      "twin": [
+        3.6995,
+        0.325,
+        -9.291
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0.7071068,
+        0,
+        0.7071068
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_209:slewPinion",
+      "oip": [
+        3.6995,
+        0.4875,
+        -9.291
+      ],
+      "twin": [
+        3.6995,
+        0.4875,
+        -9.291
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0.7071068,
+        0,
+        0.7071068
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_209:slewRing",
+      "oip": [
+        3.6995,
+        0.4875,
+        -8.75
+      ],
+      "twin": [
+        3.6995,
+        0.4875,
+        -8.75
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0.7071068,
+        0,
+        0.7071068
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_209:slewRingWeb",
+      "oip": [
+        3.6995,
+        0.4875,
+        -8.75
+      ],
+      "twin": [
+        3.6995,
+        0.4875,
+        -8.75
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0.7071068,
+        0,
+        0.7071068
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_216:beacon",
+      "oip": [
+        24.964,
+        2.38,
+        -11.568
+      ],
+      "twin": [
+        24.964,
+        2.38,
+        -11.568
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_216:bladeL",
+      "oip": [
+        24.514,
+        0,
+        -11.568
+      ],
+      "twin": [
+        24.514,
+        0,
+        -11.568
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0.7071068,
+        0,
+        0.7071068
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_216:bladeR",
+      "oip": [
+        24.514,
+        0,
+        -11.568
+      ],
+      "twin": [
+        24.514,
+        0,
+        -11.568
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0.7071068,
+        0,
+        0.7071068
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_216:body",
+      "oip": [
+        24.514,
+        0,
+        -11.568
+      ],
+      "twin": [
+        24.514,
+        0,
+        -11.568
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0.7071068,
+        0,
+        0.7071068
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_216:carriage",
+      "oip": [
+        23.764,
+        0.1,
+        -11.568
+      ],
+      "twin": [
+        23.764,
+        0.1,
+        -11.568
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_216:forks",
+      "oip": [
+        24.514,
+        0,
+        -11.568
+      ],
+      "twin": [
+        24.514,
+        0,
+        -11.568
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0.7071068,
+        0,
+        0.7071068
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_216:mast",
+      "oip": [
+        24.514,
+        0,
+        -11.568
+      ],
+      "twin": [
+        24.514,
+        0,
+        -11.568
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0.7071068,
+        0,
+        0.7071068
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_216:piston",
+      "oip": [
+        24.514,
+        0,
+        -11.568
+      ],
+      "twin": [
+        24.514,
+        0,
+        -11.568
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0.7071068,
+        0,
+        0.7071068
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_216:wheelLF",
+      "oip": [
+        24.799,
+        0.125,
+        -11.978
+      ],
+      "twin": [
+        24.799,
+        0.125,
+        -11.978
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0.7071068,
+        0,
+        0.7071068
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_216:wheelLR",
+      "oip": [
+        23.889,
+        0.125,
+        -12.043
+      ],
+      "twin": [
+        23.889,
+        0.125,
+        -12.043
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0.7071068,
+        0,
+        0.7071068
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_216:wheelRF",
+      "oip": [
+        24.799,
+        0.125,
+        -11.158
+      ],
+      "twin": [
+        24.799,
+        0.125,
+        -11.158
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0.7071068,
+        0,
+        0.7071068,
+        0
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_216:wheelRR",
+      "oip": [
+        23.889,
+        0.125,
+        -11.093
+      ],
+      "twin": [
+        23.889,
+        0.125,
+        -11.093
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0.7071068,
+        0,
+        0.7071068,
+        0
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_217:beacon",
+      "oip": [
+        -0.672,
+        2.38,
+        -6.102
+      ],
+      "twin": [
+        -0.672,
+        2.38,
+        -6.102
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        -0.7071068,
+        0,
+        0.7071068
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_217:bladeL",
+      "oip": [
+        -0.672,
+        0,
+        -5.652
+      ],
+      "twin": [
+        -0.672,
+        0,
+        -5.652
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_217:bladeR",
+      "oip": [
+        -0.672,
+        0,
+        -5.652
+      ],
+      "twin": [
+        -0.672,
+        0,
+        -5.652
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_217:body",
+      "oip": [
+        -0.672,
+        0,
+        -5.652
+      ],
+      "twin": [
+        -0.672,
+        0,
+        -5.652
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_217:carriage",
+      "oip": [
+        -0.672,
+        0.1,
+        -4.902
+      ],
+      "twin": [
+        -0.672,
+        0.1,
+        -4.902
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        -0.7071068,
+        0,
+        0.7071068
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_217:forks",
+      "oip": [
+        -0.672,
+        0,
+        -5.652
+      ],
+      "twin": [
+        -0.672,
+        0,
+        -5.652
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_217:mast",
+      "oip": [
+        -0.672,
+        0,
+        -5.652
+      ],
+      "twin": [
+        -0.672,
+        0,
+        -5.652
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_217:piston",
+      "oip": [
+        -0.672,
+        0,
+        -5.652
+      ],
+      "twin": [
+        -0.672,
+        0,
+        -5.652
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_217:wheelLF",
+      "oip": [
+        -1.082,
+        0.125,
+        -5.937
+      ],
+      "twin": [
+        -1.082,
+        0.125,
+        -5.937
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_217:wheelLR",
+      "oip": [
+        -1.147,
+        0.125,
+        -5.027
+      ],
+      "twin": [
+        -1.147,
+        0.125,
+        -5.027
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_217:wheelRF",
+      "oip": [
+        -0.262,
+        0.125,
+        -5.937
+      ],
+      "twin": [
+        -0.262,
+        0.125,
+        -5.937
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_217:wheelRR",
+      "oip": [
+        -0.197,
+        0.125,
+        -5.027
+      ],
+      "twin": [
+        -0.197,
+        0.125,
+        -5.027
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_2:s0",
+      "oip": [
+        -19,
+        1,
+        0.039
+      ],
+      "twin": [
+        -19,
+        1,
+        0.039
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_2:s1",
+      "oip": [
+        -17.9544,
+        1,
+        0.039
+      ],
+      "twin": [
+        -17.9544,
+        1,
+        0.039
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_2:s10",
+      "oip": [
+        -8.5438,
+        1,
+        0.039
+      ],
+      "twin": [
+        -8.5437,
+        1,
+        0.039
+      ],
+      "d": 0.00009999999999976694,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_2:s11",
+      "oip": [
+        -7.4981,
+        1,
+        0.039
+      ],
+      "twin": [
+        -7.4981,
+        1,
+        0.039
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_2:s12",
+      "oip": [
+        -6.4525,
+        1,
+        0.039
+      ],
+      "twin": [
+        -6.4525,
+        1,
+        0.039
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_2:s13",
+      "oip": [
+        -5.4069,
+        1,
+        0.039
+      ],
+      "twin": [
+        -5.4069,
+        1,
+        0.039
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_2:s14",
+      "oip": [
+        -4.3613,
+        1,
+        0.039
+      ],
+      "twin": [
+        -4.3613,
+        1,
+        0.039
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_2:s15",
+      "oip": [
+        -3.3156,
+        1,
+        0.039
+      ],
+      "twin": [
+        -3.3156,
+        1,
+        0.039
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_2:s2",
+      "oip": [
+        -16.9087,
+        1,
+        0.039
+      ],
+      "twin": [
+        -16.9087,
+        1,
+        0.039
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_2:s3",
+      "oip": [
+        -15.8631,
+        1,
+        0.039
+      ],
+      "twin": [
+        -15.8631,
+        1,
+        0.039
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_2:s4",
+      "oip": [
+        -14.8175,
+        1,
+        0.039
+      ],
+      "twin": [
+        -14.8175,
+        1,
+        0.039
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_2:s5",
+      "oip": [
+        -13.7719,
+        1,
+        0.039
+      ],
+      "twin": [
+        -13.7719,
+        1,
+        0.039
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_2:s6",
+      "oip": [
+        -12.7263,
+        1,
+        0.039
+      ],
+      "twin": [
+        -12.7262,
+        1,
+        0.039
+      ],
+      "d": 0.00009999999999976694,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_2:s7",
+      "oip": [
+        -11.6806,
+        1,
+        0.039
+      ],
+      "twin": [
+        -11.6806,
+        1,
+        0.039
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_2:s8",
+      "oip": [
+        -10.635,
+        1,
+        0.039
+      ],
+      "twin": [
+        -10.635,
+        1,
+        0.039
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "angle": null
+    },
+    {
+      "key": "pt_2:s9",
+      "oip": [
+        -9.5894,
+        1,
+        0.039
+      ],
+      "twin": [
+        -9.5894,
+        1,
+        0.039
+      ],
+      "d": 0,
+      "oipQuaternion": null,
+      "twinQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "angle": null
+    }
+  ],
+  "agvCmp": {
+    "pt_216": {
+      "oip": [
+        24.514,
+        0,
+        -11.568
+      ],
+      "twin": {
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "child": [
+          24.514,
+          0,
+          -11.568
+        ],
+        "rootLocal": [
+          0,
+          0,
+          0
+        ],
+        "rootYaw": 0,
+        "childYaw": 3.141592653589793,
+        "matrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "matrixWorld": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "childMatrix": [
+          -1,
+          0,
+          -1.2246467991473532e-16,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1.2246467991473532e-16,
+          0,
+          -1,
+          0,
+          24.513960414518493,
+          0,
+          -11.568019792740753,
+          1
+        ],
+        "childMatrixWorld": [
+          -1,
+          0,
+          -1.2246467991473532e-16,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1.2246467991473532e-16,
+          0,
+          -1,
+          0,
+          24.513960414518493,
+          0,
+          -11.568019792740753,
+          1
+        ],
+        "worldRootYaw": 0,
+        "worldChildYaw": -3.141593
+      },
+      "d": 0
+    },
+    "pt_217": {
+      "oip": [
+        -0.672,
+        0,
+        -5.652
+      ],
+      "twin": {
+        "root": [
+          0,
+          0,
+          0
+        ],
+        "child": [
+          -0.672,
+          0,
+          -5.652
+        ],
+        "rootLocal": [
+          0,
+          0,
+          0
+        ],
+        "rootYaw": 0,
+        "childYaw": -1.5707963267948966,
+        "matrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "matrixWorld": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "childMatrix": [
+          2.220446049250313e-16,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          -1,
+          0,
+          2.220446049250313e-16,
+          0,
+          -0.6719802072592478,
+          0,
+          -5.651980207259248,
+          1
+        ],
+        "childMatrixWorld": [
+          2.220446049250313e-16,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          -1,
+          0,
+          2.220446049250313e-16,
+          0,
+          -0.6719802072592478,
+          0,
+          -5.651980207259248,
+          1
+        ],
+        "worldRootYaw": 0,
+        "worldChildYaw": 1.570796
+      },
+      "d": 0
+    }
+  },
+  "agvMaxDelta": 0,
+  "rigProbe": {
+    "initialized": true,
+    "gaps": [
+      "conveyorSpeeds: 本场景无 finish:roller mesh link / belt 拷贝（与 引擎 同，运动走 values）",
+      "displays: 导出 GLB 不含 textFrom 标签网格（全场景 rig.json 无 textFrom link）",
+      "copySpeeds: 帧无该通道（无 posable conveying array）",
+      "beamHits: barcode-scanner / stretch-wrapper 的指示已由 lamps 通道承担，无独立传感面靶（冗余不重复驱动）"
+    ],
+    "counts": {
+      "lamps": 37,
+      "banks": 2,
+      "spins": 7,
+      "scrolls": 2,
+      "beams": 32,
+      "squashes": 1,
+      "basePoses": 1
+    },
+    "parts": {
+      "pt_1": {
+        "lamps": [],
+        "banks": [],
+        "spins": [
+          {
+            "key": "speed",
+            "radius": 0.024,
+            "repeat": 17.68088389482362,
+            "angle": 0,
+            "offset": 0
+          }
+        ],
+        "scrolls": [],
+        "beams": [],
+        "squashes": [],
+        "basePose": null
+      },
+      "pt_2": {
+        "lamps": [],
+        "banks": [],
+        "spins": [],
+        "scrolls": [],
+        "beams": [
+          {
+            "name": "e0",
+            "emissive": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "name": "e1",
+            "emissive": [
+              0.444,
+              0.2365,
+              0.001
+            ]
+          },
+          {
+            "name": "e2",
+            "emissive": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "name": "e3",
+            "emissive": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "name": "e4",
+            "emissive": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "name": "e5",
+            "emissive": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "name": "e6",
+            "emissive": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "name": "e7",
+            "emissive": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "name": "e8",
+            "emissive": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "name": "e9",
+            "emissive": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "name": "e10",
+            "emissive": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "name": "e11",
+            "emissive": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "name": "e12",
+            "emissive": [
+              0.444,
+              0.2365,
+              0.001
+            ]
+          },
+          {
+            "name": "e13",
+            "emissive": [
+              0.444,
+              0.2365,
+              0.001
+            ]
+          },
+          {
+            "name": "e14",
+            "emissive": [
+              0.444,
+              0.2365,
+              0.001
+            ]
+          },
+          {
+            "name": "e15",
+            "emissive": [
+              0.444,
+              0.2365,
+              0.001
+            ]
+          }
+        ],
+        "squashes": [],
+        "basePose": null
+      },
+      "pt_143": {
+        "lamps": [
+          {
+            "name": "scan",
+            "on": false,
+            "color": [
+              0.18,
+              0.18,
+              0.18
+            ],
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "ei": 0,
+            "opacity": 1
+          },
+          {
+            "name": "read",
+            "on": false,
+            "color": [
+              0.18,
+              0.18,
+              0.18
+            ],
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "ei": 0,
+            "opacity": 1
+          }
+        ],
+        "banks": [],
+        "spins": [],
+        "scrolls": [],
+        "beams": [],
+        "squashes": [],
+        "basePose": null
+      },
+      "pt_144": {
+        "lamps": [
+          {
+            "name": "led",
+            "on": false,
+            "color": [
+              0.02315,
+              0.02624,
+              0.03071
+            ],
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "ei": 0,
+            "opacity": 1
+          }
+        ],
+        "banks": [],
+        "spins": [],
+        "scrolls": [],
+        "beams": [
+          {
+            "name": "lens",
+            "emissive": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "squashes": [],
+        "basePose": null
+      },
+      "pt_145": {
+        "lamps": [
+          {
+            "name": "red",
+            "on": false,
+            "color": [
+              0.29182,
+              0.11443,
+              0.11192
+            ],
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "ei": 0,
+            "opacity": 1
+          },
+          {
+            "name": "green",
+            "on": true,
+            "color": [
+              0,
+              1,
+              0.28235
+            ],
+            "emissive": [
+              0,
+              1,
+              0.28235
+            ],
+            "ei": 1,
+            "opacity": 1
+          }
+        ],
+        "banks": [],
+        "spins": [],
+        "scrolls": [],
+        "beams": [],
+        "squashes": [],
+        "basePose": null
+      },
+      "pt_149": {
+        "lamps": [],
+        "banks": [],
+        "spins": [
+          {
+            "key": "speed",
+            "radius": 0.024,
+            "repeat": 17.68088389482362,
+            "angle": 0,
+            "offset": 0
+          }
+        ],
+        "scrolls": [],
+        "beams": [],
+        "squashes": [],
+        "basePose": null
+      },
+      "pt_151": {
+        "lamps": [],
+        "banks": [],
+        "spins": [],
+        "scrolls": [
+          {
+            "key": "speed",
+            "tiles": 16,
+            "offset": 0
+          }
+        ],
+        "beams": [],
+        "squashes": [],
+        "basePose": null
+      },
+      "pt_152": {
+        "lamps": [
+          {
+            "name": "led",
+            "on": false,
+            "color": [
+              0.02315,
+              0.02624,
+              0.03071
+            ],
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "ei": 0,
+            "opacity": 1
+          }
+        ],
+        "banks": [],
+        "spins": [],
+        "scrolls": [],
+        "beams": [
+          {
+            "name": "lens",
+            "emissive": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "squashes": [],
+        "basePose": null
+      },
+      "pt_153": {
+        "lamps": [
+          {
+            "name": "led",
+            "on": false,
+            "color": [
+              0.02315,
+              0.02624,
+              0.03071
+            ],
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "ei": 0,
+            "opacity": 1
+          }
+        ],
+        "banks": [],
+        "spins": [],
+        "scrolls": [],
+        "beams": [
+          {
+            "name": "lens",
+            "emissive": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "squashes": [],
+        "basePose": null
+      },
+      "pt_156": {
+        "lamps": [
+          {
+            "name": "cap",
+            "on": true,
+            "color": [
+              0.007,
+              0.4508,
+              0.0048
+            ],
+            "emissive": [
+              0.007,
+              0.4508,
+              0.0048
+            ],
+            "ei": 1,
+            "opacity": 1
+          }
+        ],
+        "banks": [],
+        "spins": [],
+        "scrolls": [],
+        "beams": [],
+        "squashes": [],
+        "basePose": null
+      },
+      "pt_157": {
+        "lamps": [
+          {
+            "name": "cap",
+            "on": false,
+            "color": [
+              0.0103,
+              0.0103,
+              0.0103
+            ],
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "ei": 0,
+            "opacity": 1
+          }
+        ],
+        "banks": [],
+        "spins": [],
+        "scrolls": [],
+        "beams": [],
+        "squashes": [],
+        "basePose": null
+      },
+      "pt_158": {
+        "lamps": [
+          {
+            "name": "cap",
+            "on": false,
+            "color": [
+              0.448,
+              0.0072,
+              0.0049
+            ],
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "ei": 0,
+            "opacity": 1
+          }
+        ],
+        "banks": [],
+        "spins": [],
+        "scrolls": [],
+        "beams": [],
+        "squashes": [],
+        "basePose": null
+      },
+      "pt_159": {
+        "lamps": [],
+        "banks": [
+          {
+            "slots": [
+              {
+                "name": "seg1",
+                "on": true,
+                "color": [
+                  0.02315,
+                  0.33716,
+                  0.04231
+                ],
+                "glow": [
+                  0.02315,
+                  0.33716,
+                  0.04231,
+                  0.9216
+                ]
+              },
+              {
+                "name": "seg2",
+                "on": false,
+                "color": [
+                  0.1381,
+                  0.0864,
+                  0.0189
+                ],
+                "glow": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              },
+              {
+                "name": "seg3",
+                "on": false,
+                "color": [
+                  0.1079,
+                  0.0181,
+                  0.0212
+                ],
+                "glow": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              },
+              {
+                "name": "seg4",
+                "on": false,
+                "color": [
+                  0.0167,
+                  0.033,
+                  0.1124
+                ],
+                "glow": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              },
+              {
+                "name": "seg5",
+                "on": false,
+                "color": [
+                  0.1267,
+                  0.1281,
+                  0.1312
+                ],
+                "glow": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              },
+              {
+                "name": "seg6",
+                "on": false,
+                "color": [
+                  0.017,
+                  0.0624,
+                  0.0242
+                ],
+                "glow": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              },
+              {
+                "name": "seg7",
+                "on": false,
+                "color": [
+                  0.1381,
+                  0.0864,
+                  0.0189
+                ],
+                "glow": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              },
+              {
+                "name": "seg8",
+                "on": false,
+                "color": [
+                  0.1079,
+                  0.0181,
+                  0.0212
+                ],
+                "glow": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "spins": [],
+        "scrolls": [],
+        "beams": [],
+        "squashes": [],
+        "basePose": null
+      },
+      "pt_160": {
+        "lamps": [
+          {
+            "name": "vacuumLamp",
+            "on": false,
+            "color": [
+              0.03,
+              0.06,
+              0.03
+            ],
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "ei": 0,
+            "opacity": 1
+          }
+        ],
+        "banks": [],
+        "spins": [],
+        "scrolls": [],
+        "beams": [],
+        "squashes": [
+          {
+            "signal": "vacuumLamp",
+            "cur": 0,
+            "scaleY": 1,
+            "posY": 0,
+            "anchorY": -0.0532,
+            "baseY": 0,
+            "baseScaleY": 1,
+            "frac": 0.15
+          }
+        ],
+        "basePose": null
+      },
+      "pt_162": {
+        "lamps": [],
+        "banks": [],
+        "spins": [
+          {
+            "key": "speed",
+            "radius": 0.024,
+            "repeat": 17.68088389482362,
+            "angle": 0,
+            "offset": 0
+          }
+        ],
+        "scrolls": [],
+        "beams": [],
+        "squashes": [],
+        "basePose": null
+      },
+      "pt_179": {
+        "lamps": [],
+        "banks": [],
+        "spins": [],
+        "scrolls": [
+          {
+            "key": "speed",
+            "tiles": 16,
+            "offset": 0
+          }
+        ],
+        "beams": [],
+        "squashes": [],
+        "basePose": null
+      },
+      "pt_181": {
+        "lamps": [
+          {
+            "name": "led",
+            "on": false,
+            "color": [
+              0.02315,
+              0.02624,
+              0.03071
+            ],
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "ei": 0,
+            "opacity": 1
+          }
+        ],
+        "banks": [],
+        "spins": [],
+        "scrolls": [],
+        "beams": [
+          {
+            "name": "lens",
+            "emissive": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "squashes": [],
+        "basePose": null
+      },
+      "pt_193": {
+        "lamps": [
+          {
+            "name": "ossd",
+            "on": true,
+            "color": [
+              0.1,
+              1,
+              0.2
+            ],
+            "emissive": [
+              0.1,
+              1,
+              0.2
+            ],
+            "ei": 1,
+            "opacity": 1
+          },
+          {
+            "name": "stop",
+            "on": false,
+            "color": [
+              0.18,
+              0.18,
+              0.18
+            ],
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "ei": 0,
+            "opacity": 1
+          },
+          {
+            "name": "muting",
+            "on": false,
+            "color": [
+              0.18,
+              0.18,
+              0.18
+            ],
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "ei": 0,
+            "opacity": 1
+          }
+        ],
+        "banks": [],
+        "spins": [],
+        "scrolls": [],
+        "beams": [
+          {
+            "name": "windows",
+            "emissive": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "squashes": [],
+        "basePose": null
+      },
+      "pt_194": {
+        "lamps": [
+          {
+            "name": "led",
+            "on": false,
+            "color": [
+              0.02315,
+              0.02624,
+              0.03071
+            ],
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "ei": 0,
+            "opacity": 1
+          }
+        ],
+        "banks": [],
+        "spins": [],
+        "scrolls": [],
+        "beams": [
+          {
+            "name": "lens",
+            "emissive": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "squashes": [],
+        "basePose": null
+      },
+      "pt_195": {
+        "lamps": [
+          {
+            "name": "led",
+            "on": false,
+            "color": [
+              0.02315,
+              0.02624,
+              0.03071
+            ],
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "ei": 0,
+            "opacity": 1
+          }
+        ],
+        "banks": [],
+        "spins": [],
+        "scrolls": [],
+        "beams": [
+          {
+            "name": "lens",
+            "emissive": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "squashes": [],
+        "basePose": null
+      },
+      "pt_196": {
+        "lamps": [
+          {
+            "name": "ossd",
+            "on": true,
+            "color": [
+              0.1,
+              1,
+              0.2
+            ],
+            "emissive": [
+              0.1,
+              1,
+              0.2
+            ],
+            "ei": 1,
+            "opacity": 1
+          },
+          {
+            "name": "stop",
+            "on": false,
+            "color": [
+              0.18,
+              0.18,
+              0.18
+            ],
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "ei": 0,
+            "opacity": 1
+          },
+          {
+            "name": "muting",
+            "on": false,
+            "color": [
+              0.18,
+              0.18,
+              0.18
+            ],
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "ei": 0,
+            "opacity": 1
+          }
+        ],
+        "banks": [],
+        "spins": [],
+        "scrolls": [],
+        "beams": [
+          {
+            "name": "windows",
+            "emissive": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "squashes": [],
+        "basePose": null
+      },
+      "pt_197": {
+        "lamps": [
+          {
+            "name": "led",
+            "on": false,
+            "color": [
+              0.02315,
+              0.02624,
+              0.03071
+            ],
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "ei": 0,
+            "opacity": 1
+          }
+        ],
+        "banks": [],
+        "spins": [],
+        "scrolls": [],
+        "beams": [
+          {
+            "name": "lens",
+            "emissive": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "squashes": [],
+        "basePose": null
+      },
+      "pt_198": {
+        "lamps": [
+          {
+            "name": "led",
+            "on": false,
+            "color": [
+              0.02315,
+              0.02624,
+              0.03071
+            ],
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "ei": 0,
+            "opacity": 1
+          }
+        ],
+        "banks": [],
+        "spins": [],
+        "scrolls": [],
+        "beams": [
+          {
+            "name": "lens",
+            "emissive": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "squashes": [],
+        "basePose": null
+      },
+      "pt_199": {
+        "lamps": [
+          {
+            "name": "ossd",
+            "on": true,
+            "color": [
+              0.1,
+              1,
+              0.2
+            ],
+            "emissive": [
+              0.1,
+              1,
+              0.2
+            ],
+            "ei": 1,
+            "opacity": 1
+          },
+          {
+            "name": "stop",
+            "on": false,
+            "color": [
+              0.18,
+              0.18,
+              0.18
+            ],
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "ei": 0,
+            "opacity": 1
+          },
+          {
+            "name": "muting",
+            "on": false,
+            "color": [
+              0.18,
+              0.18,
+              0.18
+            ],
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "ei": 0,
+            "opacity": 1
+          }
+        ],
+        "banks": [],
+        "spins": [],
+        "scrolls": [],
+        "beams": [
+          {
+            "name": "windows",
+            "emissive": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "squashes": [],
+        "basePose": null
+      },
+      "pt_200": {
+        "lamps": [
+          {
+            "name": "led",
+            "on": false,
+            "color": [
+              0.02315,
+              0.02624,
+              0.03071
+            ],
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "ei": 0,
+            "opacity": 1
+          }
+        ],
+        "banks": [],
+        "spins": [],
+        "scrolls": [],
+        "beams": [
+          {
+            "name": "lens",
+            "emissive": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "squashes": [],
+        "basePose": null
+      },
+      "pt_201": {
+        "lamps": [
+          {
+            "name": "led",
+            "on": false,
+            "color": [
+              0.02315,
+              0.02624,
+              0.03071
+            ],
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "ei": 0,
+            "opacity": 1
+          }
+        ],
+        "banks": [],
+        "spins": [],
+        "scrolls": [],
+        "beams": [
+          {
+            "name": "lens",
+            "emissive": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "squashes": [],
+        "basePose": null
+      },
+      "pt_205": {
+        "lamps": [],
+        "banks": [],
+        "spins": [
+          {
+            "key": "speed",
+            "radius": 0.024,
+            "repeat": 17.68088389482362,
+            "angle": 0,
+            "offset": 0
+          }
+        ],
+        "scrolls": [],
+        "beams": [],
+        "squashes": [],
+        "basePose": null
+      },
+      "pt_206": {
+        "lamps": [],
+        "banks": [
+          {
+            "slots": [
+              {
+                "name": "ready",
+                "on": false,
+                "color": [
+                  0.0048,
+                  0.0423,
+                  0.0086
+                ],
+                "glow": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              },
+              {
+                "name": "low",
+                "on": true,
+                "color": [
+                  0.8879,
+                  0.3613,
+                  0.0048
+                ],
+                "glow": [
+                  0.8879,
+                  0.3613,
+                  0.0048,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        "spins": [],
+        "scrolls": [],
+        "beams": [],
+        "squashes": [],
+        "basePose": null
+      },
+      "pt_207": {
+        "lamps": [],
+        "banks": [],
+        "spins": [
+          {
+            "key": "speed",
+            "radius": 0.024,
+            "repeat": 17.68088389482362,
+            "angle": 0,
+            "offset": 0
+          }
+        ],
+        "scrolls": [],
+        "beams": [],
+        "squashes": [],
+        "basePose": null
+      },
+      "pt_208": {
+        "lamps": [
+          {
+            "name": "beacon",
+            "on": false,
+            "color": [
+              0.08,
+              0.035,
+              0.002
+            ],
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "ei": 0,
+            "opacity": 1
+          }
+        ],
+        "banks": [],
+        "spins": [],
+        "scrolls": [],
+        "beams": [],
+        "squashes": [],
+        "basePose": null
+      },
+      "pt_209": {
+        "lamps": [],
+        "banks": [],
+        "spins": [
+          {
+            "key": "rollerSpeed",
+            "radius": 0.04,
+            "repeat": 17.68088389482362,
+            "angle": 0,
+            "offset": 0
+          }
+        ],
+        "scrolls": [],
+        "beams": [],
+        "squashes": [],
+        "basePose": null
+      },
+      "pt_210": {
+        "lamps": [],
+        "banks": [],
+        "spins": [
+          {
+            "key": "speed",
+            "radius": 0.024,
+            "repeat": 17.68088389482362,
+            "angle": 0,
+            "offset": 0
+          }
+        ],
+        "scrolls": [],
+        "beams": [],
+        "squashes": [],
+        "basePose": null
+      },
+      "pt_211": {
+        "lamps": [
+          {
+            "name": "led",
+            "on": false,
+            "color": [
+              0.02315,
+              0.02624,
+              0.03071
+            ],
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "ei": 0,
+            "opacity": 1
+          }
+        ],
+        "banks": [],
+        "spins": [],
+        "scrolls": [],
+        "beams": [
+          {
+            "name": "lens",
+            "emissive": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "squashes": [],
+        "basePose": null
+      },
+      "pt_214": {
+        "lamps": [
+          {
+            "name": "led",
+            "on": false,
+            "color": [
+              0.02315,
+              0.02624,
+              0.03071
+            ],
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "ei": 0,
+            "opacity": 1
+          }
+        ],
+        "banks": [],
+        "spins": [],
+        "scrolls": [],
+        "beams": [
+          {
+            "name": "lens",
+            "emissive": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "squashes": [],
+        "basePose": null
+      },
+      "pt_215": {
+        "lamps": [
+          {
+            "name": "led",
+            "on": true,
+            "color": [
+              1,
+              0.35,
+              0
+            ],
+            "emissive": [
+              1,
+              0.35,
+              0
+            ],
+            "ei": 1,
+            "opacity": 1
+          }
+        ],
+        "banks": [],
+        "spins": [],
+        "scrolls": [],
+        "beams": [
+          {
+            "name": "lens",
+            "emissive": [
+              0.4,
+              0.14,
+              0
+            ]
+          }
+        ],
+        "squashes": [],
+        "basePose": null
+      },
+      "pt_216": {
+        "lamps": [
+          {
+            "name": "beacon",
+            "on": false,
+            "color": [
+              0.25,
+              0.12,
+              0.02
+            ],
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "ei": 0,
+            "opacity": 1
+          }
+        ],
+        "banks": [],
+        "spins": [],
+        "scrolls": [],
+        "beams": [],
+        "squashes": [],
+        "basePose": {
+          "pos": [
+            24.513960414518493,
+            0,
+            -11.568019792740753
+          ],
+          "yaw": 3.141592653589793
+        }
+      },
+      "pt_217": {
+        "lamps": [
+          {
+            "name": "beacon",
+            "on": false,
+            "color": [
+              0.25,
+              0.12,
+              0.02
+            ],
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "ei": 0,
+            "opacity": 1
+          }
+        ],
+        "banks": [],
+        "spins": [],
+        "scrolls": [],
+        "beams": [],
+        "squashes": [],
+        "basePose": {
+          "pos": [
+            -0.6719802072592478,
+            0,
+            -5.651980207259248
+          ],
+          "yaw": -1.5707963267948966
+        }
+      },
+      "pt_319": {
+        "lamps": [
+          {
+            "name": "cap",
+            "on": false,
+            "color": [
+              0.448,
+              0.0072,
+              0.0049
+            ],
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "ei": 0,
+            "opacity": 1
+          }
+        ],
+        "banks": [],
+        "spins": [],
+        "scrolls": [],
+        "beams": [],
+        "squashes": [],
+        "basePose": null
+      },
+      "pt_320": {
+        "lamps": [
+          {
+            "name": "cap",
+            "on": false,
+            "color": [
+              0.448,
+              0.0072,
+              0.0049
+            ],
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "ei": 0,
+            "opacity": 1
+          }
+        ],
+        "banks": [],
+        "spins": [],
+        "scrolls": [],
+        "beams": [],
+        "squashes": [],
+        "basePose": null
+      },
+      "pt_321": {
+        "lamps": [
+          {
+            "name": "cap",
+            "on": false,
+            "color": [
+              0.448,
+              0.0072,
+              0.0049
+            ],
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "ei": 0,
+            "opacity": 1
+          }
+        ],
+        "banks": [],
+        "spins": [],
+        "scrolls": [],
+        "beams": [],
+        "squashes": [],
+        "basePose": null
+      },
+      "pt_322": {
+        "lamps": [
+          {
+            "name": "cap",
+            "on": false,
+            "color": [
+              0.448,
+              0.0072,
+              0.0049
+            ],
+            "emissive": [
+              0,
+              0,
+              0
+            ],
+            "ei": 0,
+            "opacity": 1
+          }
+        ],
+        "banks": [],
+        "spins": [],
+        "scrolls": [],
+        "beams": [],
+        "squashes": [],
+        "basePose": null
+      }
+    }
+  },
+  "liveVerify": {
+    "total": 150,
+    "consistent": 150,
+    "inconsistent": []
+  },
+  "twinAgv": {
+    "pt_216": {
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "child": [
+        24.514,
+        0,
+        -11.568
+      ],
+      "rootLocal": [
+        0,
+        0,
+        0
+      ],
+      "rootYaw": 0,
+      "childYaw": 3.141592653589793,
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "matrixWorld": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "childMatrix": [
+        -1,
+        0,
+        -1.2246467991473532e-16,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1.2246467991473532e-16,
+        0,
+        -1,
+        0,
+        24.513960414518493,
+        0,
+        -11.568019792740753,
+        1
+      ],
+      "childMatrixWorld": [
+        -1,
+        0,
+        -1.2246467991473532e-16,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1.2246467991473532e-16,
+        0,
+        -1,
+        0,
+        24.513960414518493,
+        0,
+        -11.568019792740753,
+        1
+      ],
+      "worldRootYaw": 0,
+      "worldChildYaw": -3.141593
+    },
+    "pt_217": {
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "child": [
+        -0.672,
+        0,
+        -5.652
+      ],
+      "rootLocal": [
+        0,
+        0,
+        0
+      ],
+      "rootYaw": 0,
+      "childYaw": -1.5707963267948966,
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "matrixWorld": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "childMatrix": [
+        2.220446049250313e-16,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -1,
+        0,
+        2.220446049250313e-16,
+        0,
+        -0.6719802072592478,
+        0,
+        -5.651980207259248,
+        1
+      ],
+      "childMatrixWorld": [
+        2.220446049250313e-16,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -1,
+        0,
+        2.220446049250313e-16,
+        0,
+        -0.6719802072592478,
+        0,
+        -5.651980207259248,
+        1
+      ],
+      "worldRootYaw": 0,
+      "worldChildYaw": 1.570796
+    }
+  }
+}

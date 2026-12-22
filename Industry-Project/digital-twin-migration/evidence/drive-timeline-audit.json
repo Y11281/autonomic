@@ -1,0 +1,131 @@
+{
+  "schema": "digital-twin/drive-timeline-audit@1",
+  "auditedAt": "2026-11-19T04:12:59+08:00",
+  "status": "pass",
+  "authority": {
+    "copyEquivalence": {
+      "fileCount": 1384,
+      "sharedFileMismatches": 0,
+      "extraV12Files": ["src/render/drive-effects.ts"],
+      "evidence": "evidence/gate1-copy-equivalence.json"
+    },
+    "wholeCell": {
+      "acceptancePassed": 12,
+      "acceptanceTotal": 12,
+      "scans": 5399,
+      "sharedVariables": 153,
+      "mismatches": 0,
+      "evidence": "evidence/gate1-whole-cell.log"
+    },
+    "fullStory": {
+      "durationSeconds": 1400,
+      "scans": 83999,
+      "acceptanceOk": true,
+      "phaseEvents": 2425,
+      "deviceEvents": 120956,
+      "evidence": "evidence/dt-story-timeline.json"
+    },
+    "browserObservation": {
+      "consoleErrors": 0,
+      "evidence": "evidence/gate1-observe-round4-corrected.log"
+    }
+  },
+  "cargo": {
+    "firstFrameT": 0.016667,
+    "initialTotal": 1053,
+    "initialBoxes": 964,
+    "initialPallets": 89,
+    "initialProcessMoved": 38,
+    "initialProcessMovedBoxes": 20,
+    "initialProcessMovedPallets": 18,
+    "initialNoProcessMovement": 1015,
+    "laterBoxes": 211,
+    "laterPallets": 0,
+    "finalTotal": 1264,
+    "lastLaterFirstSeenT": 1050.266667,
+    "lastDeviceEventT": 1059.066667,
+    "groups": {
+      "flexQueueBoxes": 5,
+      "trailerStaticBoxes": 134,
+      "initialFullPallet": 1,
+      "initialFullPalletBoxes": 15,
+      "activeSupplyPallets": 16,
+      "initialDispenserPallet": 1,
+      "rackStaticBoxes": 810,
+      "rackStaticPallets": 55,
+      "staticReturnPallets": 16
+    },
+    "processMovementThresholdM": 0.05,
+    "oneCentimetreSettlingNote": "39 initial entities exceeded 1 cm; trailer box id=120 moved only about 0.01007 m and is not counted as process transport."
+  },
+  "cycles": {
+    "robotLayerPicks": 39,
+    "casesPerLayer": 5,
+    "coursesPerPallet": 3,
+    "casesPerCompletedPallet": 15,
+    "newCompletedPallets": 13,
+    "outfeedRequestsIncludingInitial": 14,
+    "rackTrips": 12,
+    "supplyTrips": 2,
+    "palletsPerSupplyTrip": 8,
+    "lastOutfeedStep": 100,
+    "finalNote": "The last OutStep request waits at 100; it is not a completed outfeed."
+  },
+  "correctedClaims": [
+    {
+      "topic": "initial and later cargo counts",
+      "before": "1054 initial + 210 new = 1264",
+      "after": "1053 initial + 211 new = 1264",
+      "evidence": "cargo.countEvents and cargo.entities"
+    },
+    {
+      "topic": "initial cargo behavior",
+      "before": "All initial cargo is permanently stationary.",
+      "after": "38 initial entities have process movement; only the classified static stock is stationary.",
+      "evidence": "cargo.entities[*].firstMoveT/maxDisplacement/rackT"
+    },
+    {
+      "topic": "rack stock",
+      "before": "793 boxes plus unspecified pallets",
+      "after": "810 boxes plus 55 pallets in the rack analysis region, with no process movement",
+      "evidence": "cargo.entities grouped by stable id and initial position"
+    },
+    {
+      "topic": "layer and pallet arithmetic",
+      "before": "Two layer-rows and approximately 17 cases per pallet",
+      "after": "Two rows form one 5-case layer; three courses form a 15-case pallet",
+      "evidence": "demoScenes.ts LAYER_PATTERN/PALLET_STACK_PATTERN/COURSES"
+    },
+    {
+      "topic": "initial PLC signals",
+      "before": "palletFull and PalletReady are both true initially",
+      "after": "palletFull=true; PalletReady is false on the first frame and becomes true at about 1.12 s",
+      "evidence": "demoScenes.ts and phaseEvents.PalletReady"
+    },
+    {
+      "topic": "putaway completion",
+      "before": "x>12.5 is treated as putaway completion",
+      "after": "x>12.5 is only rack-region arrival; Truck.Step=30 is the putaway command stage",
+      "evidence": "cargo.entities.rackT and Main.Truck.Step events"
+    },
+    {
+      "topic": "browser milestone semantics",
+      "before": "42 s wrapping, 58 s fork lift, 92 s deposit",
+      "after": "36 s active wrapping, 80 s Step=20 lift, 94 s Step=30 deposit; 58/92 are approach states",
+      "evidence": "evidence/gate1-observe-round4-corrected.log"
+    },
+    {
+      "topic": "story end",
+      "before": "Everything stops immediately after the last spawn at about 1050 s",
+      "after": "Last later box first appears at 1050.266667 s and the last device channel change is 1059.066667 s",
+      "evidence": "cargo.countEvents and deviceEvents"
+    }
+  ],
+  "timeline": "DRIVE_TIMELINE.md",
+  "remainingImplementationGates": [
+    "Independent production runtime without 引擎 editor/demo or Vite SSR",
+    "All-package and full-trajectory parity",
+    "Per-device world-transform and putaway-stage comparison",
+    "Separate 引擎 finite-story verification from viewer loop reset"
+  ]
+}

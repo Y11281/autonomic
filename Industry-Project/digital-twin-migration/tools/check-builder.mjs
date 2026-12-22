@@ -1,0 +1,1 @@
+return await page.evaluate(()=>({text:document.body.innerText,output:window.migration?{models:window.migration.output.models.map(m=>({file:m.file,meshes:m.meshes,bytes:m.bytes})),failures:window.migration.output.failures,differences:window.migration.output.differences}:null}));

@@ -1,0 +1,1362 @@
+{
+  "schema": "digital-twin/release-integrity-check@1",
+  "checkedAt": "2026-11-22T17:31:40.989Z",
+  "changes": [
+    {
+      "side": "project",
+      "file": "data/manifest.json",
+      "before": {
+        "sha256": "5433cda05395a4be05d426ab0d8343e359b609453776e2aa2d83900ae142ad00",
+        "bytes": 502486
+      },
+      "after": {
+        "sha256": "1b4ac697244ae2b658c349b6e91404d5c9196e269ec470113d1b3dcee36b5788",
+        "bytes": 502484
+      }
+    },
+    {
+      "side": "project",
+      "file": "docs/NEXT_DELIVERY_PLAN.md",
+      "before": {
+        "sha256": "aa094c346bc48beccc3070a494440b128ef2638b758e2f3c877ef299896c096d",
+        "bytes": 42213
+      },
+      "after": {
+        "sha256": "269adaf59181d47bbeadd37579cac03b991507f1e28165f65d67e2524a234d77",
+        "bytes": 54304
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/catalog/dt-agv-0963e5134965df4a8055.glb",
+      "before": {
+        "sha256": "7cd0e4491d41ca7297c47a270011bdde57badca354ded4ca45e802c8cecff937",
+        "bytes": 2763228
+      },
+      "after": {
+        "sha256": "64c102d033eea3f70579b3256a08e57b76128e4252d9dd78e8fdf5720fd82c4b",
+        "bytes": 2380000
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/catalog/dt-barcode-scanner-87f3ff6917579391c6d3.glb",
+      "before": {
+        "sha256": "74d595af76648bca6819cb0187694f8ce02d580a7a812bd1b3ccbb56e08742d4",
+        "bytes": 85340
+      },
+      "after": {
+        "sha256": "a7b8c81d194072734be11bc7680d4bb3e99401aa94a1856101559d843c27f1d9",
+        "bytes": 84932
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/catalog/dt-belt-conveyor-b66f4932af8fb41c2dbc.glb",
+      "before": {
+        "sha256": "d6f509e0d01c817de81012f2acab3ac504c9dc9f2ae4df66591ad155dffb89f4",
+        "bytes": 1519384
+      },
+      "after": {
+        "sha256": "506d820636270e24368e9215e177045454cd348938a20892a8e051de860f5f26",
+        "bytes": 1519156
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/catalog/dt-bollards-c5d56162e8bf520cf57d.glb",
+      "before": {
+        "sha256": "9698e7ced319c19e1f59a63badf55c655f368cd3c872f3b06af1beb80c9f4e6b",
+        "bytes": 10300
+      },
+      "after": {
+        "sha256": "751f22e94a757fa0ae9b4d8bb8319501921c24f77094d5b751868636aaf39ed8",
+        "bytes": 10104
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/catalog/dt-box-545c84dabe8f7834c8a1.glb",
+      "before": {
+        "sha256": "2b07dd86de4ee786f8c56ee5cc3e7ef532c73e3bfdf534d21fa7e330eb1e934a",
+        "bytes": 1321324
+      },
+      "after": {
+        "sha256": "cea42a662ca3211ff07a7bfd04bbc53b21b2530f97cea7af892abd04d8f3de9a",
+        "bytes": 1321196
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/catalog/dt-diverter-c643b93d3de039fb8de5.glb",
+      "before": {
+        "sha256": "c656460644f44ef4d4459795ab84a54301b4bc7c4f6eb9f11d5d4fa2891ab0da",
+        "bytes": 402556
+      },
+      "after": {
+        "sha256": "2ed0a63466556468d6e40cbf17d8a2f7722c37b4cc07ed0689afcf7cebe3e7d0",
+        "bytes": 400176
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/catalog/dt-flex-conveyor-7a78de9d7181aa3347da.glb",
+      "before": {
+        "sha256": "75005efed4896996e257e82ac670fe5102e76287e0e5dfa74bef4d7d51752ea1",
+        "bytes": 1035388
+      },
+      "after": {
+        "sha256": "dcbf7ba554148032fc6e578383748687ed8732da2f9c12c2bf87c4d5a3161aeb",
+        "bytes": 235832
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/catalog/dt-gantry-5f89618745f303c29d58.glb",
+      "before": {
+        "sha256": "34b6f7d844877ee95ad3835043ae6fe5d252d1897852f86485dce7c7fbcf48cb",
+        "bytes": 3169164
+      },
+      "after": {
+        "sha256": "db00fc47ae7d231f54a0b4e0f60f973ef05b00905b3c0328b4dc774503574148",
+        "bytes": 3159064
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/catalog/dt-light-curtain-9dde338fdd1bc62a2b7d.glb",
+      "before": {
+        "sha256": "4ccdd6a7f6a114dc0fb9066a541928a74b6f3f349b1431bb9e7cf01f36922af6",
+        "bytes": 22284
+      },
+      "after": {
+        "sha256": "6e81f32779eb4abb86ffd54a76deaa8bd5130678025a7a83a7b9f6c32776d578",
+        "bytes": 18896
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/catalog/dt-pallet-95652e1ee14b45b698bf.glb",
+      "before": {
+        "sha256": "768247e8511a930e02e24cf6d23921fadc190664da98352d29da54fb9b6ea264",
+        "bytes": 1634904
+      },
+      "after": {
+        "sha256": "c15314cd695865c72e953ce2cffd7f545ba1415ddcc7ef2ca92fb8b637dbe8e3",
+        "bytes": 1634776
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/catalog/dt-pallet-dispenser-823544925c63c215dc75.glb",
+      "before": {
+        "sha256": "6366a2a5c70d72fe7a12c19efb24cdc62a7bc895f23fd2af7474504d9cc5de21",
+        "bytes": 412892
+      },
+      "after": {
+        "sha256": "37846e6dff0678a6fc64cce5b347f1357d81b8c0359811b049e118bca5d40797",
+        "bytes": 411544
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/catalog/dt-platform-9923e64653c157cf93ad.glb",
+      "before": {
+        "sha256": "669bf5ae1d02aa37e5a1050720f036c1deef8fb1af72912effb567f68cbe06a6",
+        "bytes": 753992
+      },
+      "after": {
+        "sha256": "6140a6d09d016a0af8b562bb57370d2963acbf936eae60c420c5c0dfaac04a32",
+        "bytes": 750872
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/catalog/dt-rack-48282fd0cef0ed0348e3.glb",
+      "before": {
+        "sha256": "e1b9ca2904bebcc4f79d9f62f399add81c459f8e8d78402ace60eb055ec76f4f",
+        "bytes": 1240884
+      },
+      "after": {
+        "sha256": "948315b53fc6efb5b1f295b293cf1fb067f202cc08e53ef5464a3bdc364f1002",
+        "bytes": 1240620
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/catalog/dt-six-axis-robot-6ac94195d79d05163d52.glb",
+      "before": {
+        "sha256": "51f6b3a59b3a3b685e460a127e908ae345c83435b331dd289df5dd2afb10f418",
+        "bytes": 6055516
+      },
+      "after": {
+        "sha256": "f081a3599fdeb10612e10d870d16124ffaf5b8dadc4eb5425b3f86e0d5353b43",
+        "bytes": 6055452
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/catalog/dt-spur-conveyor-3ec16b4f414ac8f0545f.glb",
+      "before": {
+        "sha256": "b73009eb9141e56dd5f861517356dc1947939a879b7a3b79ccb0430c8d607da5",
+        "bytes": 1579068
+      },
+      "after": {
+        "sha256": "61a4c5788bf727e7869e9b85217c52fd26c0aa5b3da0ebebf58f8ddeb66b7968",
+        "bytes": 1575960
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/catalog/dt-spur-roller-conveyor-cd8b8e6e2e84c878d30a.glb",
+      "before": {
+        "sha256": "f4217bb9c8a181b003655ce22610190c6e83408e72a7e79dc46268990354c0aa",
+        "bytes": 61504
+      },
+      "after": {
+        "sha256": "98baa0d87e6b81831f5af0671544ecffe854d4224644f2dc8023197f98c62d50",
+        "bytes": 58444
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/catalog/dt-stack-light-49744e1270373c8a5f77.glb",
+      "before": {
+        "sha256": "26a1bee5900cf65855868d54a6c1240a10b9dd7de824c788ee12adbfb45ec222",
+        "bytes": 19228
+      },
+      "after": {
+        "sha256": "173914689a8d8e32c5d0e5c999207a85576e29cf0425aeed0d1b1be6832f7f17",
+        "bytes": 15372
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/catalog/dt-stairs-a9d9d5eb77ea0b52171a.glb",
+      "before": {
+        "sha256": "6ffe6739c0d0bac539632a485163d534ff98fd939b3f097a0ec9eb454cc5fce0",
+        "bytes": 440744
+      },
+      "after": {
+        "sha256": "513423cdef389286e9765bcc6ce5252a2d3e25874bcd67e594ef8ba8fa8089ab",
+        "bytes": 440272
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/catalog/dt-stretch-wrapper-9fd2879107abe9c5e5a1.glb",
+      "before": {
+        "sha256": "a12024bdb5d776ef63caabd1b76069bb6d7144fc88c0c9fb384ce374aea6a06b",
+        "bytes": 203536
+      },
+      "after": {
+        "sha256": "69511cb1855aa35696675c02186ea838ed5a245789cb357d85c86d00da751a2a",
+        "bytes": 203152
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/catalog/dt-turntable-conveyor-56e4aba5541b07689e71.glb",
+      "before": {
+        "sha256": "b129eefe966db8285691bb8cd53c29ba575196f8cbdbd1644e8ad8dc8d005035",
+        "bytes": 72696
+      },
+      "after": {
+        "sha256": "63a0bd57e1988b3d662e08c52268f460248686292479be2e60c39aa0a64d4e1b",
+        "bytes": 72368
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/catalog/dt-unit-load-15de3640caed1f0171ce.glb",
+      "before": {
+        "sha256": "e53fc6e8134945e5176954ba574fef7e7bbe9e2c614e63da6bbff0c627b03726",
+        "bytes": 5075800
+      },
+      "after": {
+        "sha256": "188c9720ab2986cde0fe83f99dd89480267cafd0537c2145310cf3139e247d00",
+        "bytes": 2962964
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/samples/building-9869dba3fae2c6f56c5b.glb",
+      "before": {
+        "sha256": "9e07c1fca7e043767b0dcb1c0edede88a74a53b588aef37e014965dbb4854657",
+        "bytes": 44357700
+      },
+      "after": {
+        "sha256": "e605853efe9193dc4bb7de0e9c4df2a05c6e6fa68ee119d558b970cc86128489",
+        "bytes": 44141332
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/samples/dt-six-axis-robot-7cb1e3ae84ac090a57d9.glb",
+      "before": {
+        "sha256": "14f2a7b82c66ccb676b2681860af93d1dbc3929ce6f7c0d656ba764f6fe6c9c2",
+        "bytes": 6055360
+      },
+      "after": {
+        "sha256": "2c78dc57756cfbb0f5a2884ce7cdc2e2acda578cfce58eafe18a2a8ae25b41f8",
+        "bytes": 6055296
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/samples/dt-unit-load-40f60d51a751ad6bcb55.glb",
+      "before": {
+        "sha256": "9681d2b8c3594ace2585c2ba0f6e8998e6a23bbb7c351cc531a0805f9ef8fd62",
+        "bytes": 5076076
+      },
+      "after": {
+        "sha256": "3489d62c0676c7ffbaa2f6371c66fe84f564aecfaf8e453a4e32aa2211319a7c",
+        "bytes": 2963240
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/building-9869dba3fae2c6f56c5b.glb",
+      "before": {
+        "sha256": "514f3b1a42accef236ac91cf26fcf0186e590ca8cc6849331ea55375742615ae",
+        "bytes": 44357700
+      },
+      "after": {
+        "sha256": "1892eba2842b9000f74f7607c9668e91e622b43bb64136a0449d49e8945d9b36",
+        "bytes": 44141332
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-agv-cc45c80861e641647924.glb",
+      "before": {
+        "sha256": "b3d9acb63fe93492017dc982e17fef19f28ee681ead05b7e00e66abb091320e7",
+        "bytes": 2763460
+      },
+      "after": {
+        "sha256": "6971281af00946e2fe7a859f887c23c458898e811ae497551e2f771982de6c7d",
+        "bytes": 2380232
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-agv-edca006f622c28fe2f8c.glb",
+      "before": {
+        "sha256": "6e94ba4aecf4b335ba5937932e58e3bd1aad3f465c36dfc218a331050918887f",
+        "bytes": 2763448
+      },
+      "after": {
+        "sha256": "50864bccf69540f12e1c7a1e4216476599a18d4f1f3eadf493cb27573289e155",
+        "bytes": 2380224
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-barcode-scanner-8e089e89011de981d95c.glb",
+      "before": {
+        "sha256": "2063e148b04e696c383b4c7b79a6440c0368d666620d4d7702cc3f5edb53cac5",
+        "bytes": 85500
+      },
+      "after": {
+        "sha256": "75c3cd53616304c0fac90f3175cf8df642886f470c91302b7abe395c01fa1f6f",
+        "bytes": 85092
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-bollards-755eaafd8b40dae5aa62.glb",
+      "before": {
+        "sha256": "54b56ff4b03933264cd0870304796340642ceaf9bc0e598c945bafb08ef810c8",
+        "bytes": 9744
+      },
+      "after": {
+        "sha256": "154e4d59e24bcb80630a1f88a272387c1eb083989fc01026c2c7d2befffb3efb",
+        "bytes": 9632
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-chain-transfer-b4c1dc61719ed6af3025.glb",
+      "before": {
+        "sha256": "aef577f9dde4819fded790e840b1da3133fb063bd5ad00a976a56fe283b4bb3f",
+        "bytes": 6500664
+      },
+      "after": {
+        "sha256": "5259b2fc78890e0a4e3365d84351fed916dd5bcaa17e77b0455f5023009bd9dd",
+        "bytes": 5997916
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-diverter-a4edc01b8c59b005fbb4.glb",
+      "before": {
+        "sha256": "32c05488724b3e8f00c97216264da40ac61537eb0ed841c32651d967be438c0b",
+        "bytes": 402640
+      },
+      "after": {
+        "sha256": "53e1c281f73042e1d6aad579f87744a74593ed536f1e5630c3ef0773ada8116c",
+        "bytes": 400260
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-flex-conveyor-14bde856ca0f7f2daa2b.glb",
+      "before": {
+        "sha256": "df673ecd360622a50e2ea125a11d5b0208c071171d59f7b3ef06921485b1f9bb",
+        "bytes": 1247180
+      },
+      "after": {
+        "sha256": "0620ef4b20b36c9bd7511d43b0845f93a8b25fbe9cbc2cd93a10f9341e8dab07",
+        "bytes": 270176
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-floor-marking-3e34405291e2fcbdcf9a.glb",
+      "before": {
+        "sha256": "eb230ad101edfe570ed0a8143a718535007a4b309d980e0404ebee4bd59c2046",
+        "bytes": 3720
+      },
+      "after": {
+        "sha256": "2e60974d6e77a5531f0914c82f3adde6fcc50d575d7a92aa9f68a3abe60f3aae",
+        "bytes": 3536
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-floor-marking-b9263aa94f9a05d30769.glb",
+      "before": {
+        "sha256": "d75d0a0ad9677e1f622c690b7253bd9d21aa057795f92ca121cbe31acd1afa06",
+        "bytes": 4168
+      },
+      "after": {
+        "sha256": "64b99cd8bf3e6fc49056a5c5b85c51c59cfc1c6442695434954f996bf2b9a52c",
+        "bytes": 3888
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-light-curtain-0ed717436418a574f36d.glb",
+      "before": {
+        "sha256": "5283f9117d0ca462a501dbebe3a3f72ade4676f2f0de6c3b3bba37c05350fa60",
+        "bytes": 22392
+      },
+      "after": {
+        "sha256": "f1ed5a0f463450bdc0ca44ade1e55d306e746b26a58690c02dadf17f62bbff1c",
+        "bytes": 19004
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-light-curtain-5f7275213d9040304439.glb",
+      "before": {
+        "sha256": "1362e7d8c14c005a25cd0ec73651c5c8e39347ec0dd089cbba62d551e18ca7b0",
+        "bytes": 22504
+      },
+      "after": {
+        "sha256": "95786dd60c5de5614543fb9f2d806ec56a5f8b05160b97556a7dc265a35eb1e4",
+        "bytes": 19116
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-light-curtain-606991f084185638f2e9.glb",
+      "before": {
+        "sha256": "9996417c209e7452b20b8e87a6a2e43ba755d6f75311a3794796dc6316bd212c",
+        "bytes": 22340
+      },
+      "after": {
+        "sha256": "fe51cb50f596bde1de19c5e394c24c3b2cc0d753dc8ce6d416690cae8bb81aa0",
+        "bytes": 18952
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-pallet-dispenser-332133f04629894ba96d.glb",
+      "before": {
+        "sha256": "6802905a2b36bc77ec1ee95808fa5d7896486998ba1aae3c804617a201ab5707",
+        "bytes": 413032
+      },
+      "after": {
+        "sha256": "fcf18a0570cb4679d9120836a42f49f4cef486aa68694313afd2474486c98379",
+        "bytes": 411688
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-platform-b7935c6ddb4f43ee6c76.glb",
+      "before": {
+        "sha256": "2760e4990275e66f04ae132741fd9023c533ff0085809e186daf660ee9b1f0e4",
+        "bytes": 911424
+      },
+      "after": {
+        "sha256": "dd6a83a2894a5fd5826883603faae9ed0735333d0b4652e79eca809ddcf5d704",
+        "bytes": 908208
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-rack-ad2e0bb2f76897c80084.glb",
+      "before": {
+        "sha256": "57a0620b196c1aa02de1761d71675c5d8e2ea5362e2fc31fd41ab2bbb4bbf951",
+        "bytes": 1793520
+      },
+      "after": {
+        "sha256": "c42e26905c7edb1e7312a686bf2df17527376ae7184f2d63de26044ff99878ce",
+        "bytes": 1780712
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-rack-e0c2c8b6b43f0965de42.glb",
+      "before": {
+        "sha256": "54f9724b1170489ed39a5b63d4b6e43528e6a34669a2552ad47540f45d0549f2",
+        "bytes": 1794060
+      },
+      "after": {
+        "sha256": "4bc648cd53842ebd79097e8222580769eaf8cd60b9031d06a155759c9613f857",
+        "bytes": 1780980
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-rack-fbd5cbe69170d5f2f7d3.glb",
+      "before": {
+        "sha256": "d12ce59e93656fdb9b63c7f4b669cd0876e4d1b2d813e3b4241765c566c636c8",
+        "bytes": 1791004
+      },
+      "after": {
+        "sha256": "feb5b6478a0cbbb227e5ea073970e932c24f49363223475d68707ea2fdca388a",
+        "bytes": 1779456
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-six-axis-robot-7cb1e3ae84ac090a57d9.glb",
+      "before": {
+        "sha256": "14f2a7b82c66ccb676b2681860af93d1dbc3929ce6f7c0d656ba764f6fe6c9c2",
+        "bytes": 6055360
+      },
+      "after": {
+        "sha256": "2c78dc57756cfbb0f5a2884ce7cdc2e2acda578cfce58eafe18a2a8ae25b41f8",
+        "bytes": 6055296
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-stack-light-1206a43d1c4e59086f08.glb",
+      "before": {
+        "sha256": "60c41096796dbb146cb01a70c08062cf98790a00b702d1161841c6bd23f3ab7e",
+        "bytes": 19300
+      },
+      "after": {
+        "sha256": "6c2ed8368614d115ee82530e0fad6d6e97756b1a2aabbe1db984df4f8a42b63a",
+        "bytes": 15444
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-stairs-acf6cd6ee6e94f774397.glb",
+      "before": {
+        "sha256": "fa6b77bce99c6b800d1b634b36e8281fa57c7b699ad7c27da73a1d8ac02d26b1",
+        "bytes": 480384
+      },
+      "after": {
+        "sha256": "d0104331b99a9a01e3c08381c9ed9bb8e745ae67885c51c81123378545bd6c54",
+        "bytes": 479748
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-stretch-wrapper-4dbb10cee1cc44b3b4d5.glb",
+      "before": {
+        "sha256": "72e8dc802b876c600777cf8e95a34b91698f750905c58a3a6bbbe035b11c9390",
+        "bytes": 203600
+      },
+      "after": {
+        "sha256": "7b20a879c4d52260926fc76644ed69a46298f5081959d0af7c3a90054c1cb71e",
+        "bytes": 203216
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-turntable-conveyor-6b7a8c64639dcb0a15bc.glb",
+      "before": {
+        "sha256": "f56984aafb3cf29007acdee7a8ee55432ffb33e6e081b4a4315f9e5157fa74f6",
+        "bytes": 72748
+      },
+      "after": {
+        "sha256": "45c189c4eea10631c733dc18d0ff1851c394bc2181702b277a53d5fa3f488fd1",
+        "bytes": 72420
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-00a03dd3f2c92fd40ddf.glb",
+      "before": {
+        "sha256": "6d8fe94d22fcce379af341323e8ef9cf18db0fb64a797d32a37177d322cb1bc1",
+        "bytes": 5076440
+      },
+      "after": {
+        "sha256": "339a015c6b385e714bf3569aa956b2ffb492c297bebc49e3df9c2ce675545dbb",
+        "bytes": 2963604
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-0195f40a36928de9cd2e.glb",
+      "before": {
+        "sha256": "f61a1c1abf1312b4c046b14767c2ac77f48dd307c1992c6d6e186c24c828c129",
+        "bytes": 5076452
+      },
+      "after": {
+        "sha256": "7844245f8edfddf7081c38d850c16d716e832fc4a76f9bccb8f2859bb490fd59",
+        "bytes": 2963616
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-020d19a732d56c4acae3.glb",
+      "before": {
+        "sha256": "a7becf56a4e3139c4ad795d8cf9b1bff5b525418b8fe323838f561878ee98bcd",
+        "bytes": 5076068
+      },
+      "after": {
+        "sha256": "2844758c2869704ebb9f35e53c321a909fe506bbb0ce3888e9fb85036228ecb4",
+        "bytes": 2963228
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-06020d3d696d67fb6acc.glb",
+      "before": {
+        "sha256": "4c4d896d889ce3248c8f6478aef74070ea5ba1e1a7cc80d90b8d249af1f0bddf",
+        "bytes": 5075996
+      },
+      "after": {
+        "sha256": "d0e96f08ba7bc81851f02726b0fee3c8a29f133bbbe5ae5b5c5f17aca142f554",
+        "bytes": 2963160
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-0d5fcfe4ea1347798ae7.glb",
+      "before": {
+        "sha256": "aa7c2f7e4b6002a2e8879cb2b703be2857f0ad270af5fe353eb7ff021611ba1d",
+        "bytes": 5075912
+      },
+      "after": {
+        "sha256": "02890c1eb759e27c024a31f8c716307b93e20ff1ba5e174bbc0d13d62fdaeaa3",
+        "bytes": 2963076
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-1493e234055083052a53.glb",
+      "before": {
+        "sha256": "506737c3307cabf30d477ff3de88c09e5f9cf217a267a3b3946b36224cc7de7d",
+        "bytes": 5076060
+      },
+      "after": {
+        "sha256": "3317a10f483c300efe6840c8a5b552fa6d5fda6be079abadc08957a431439b34",
+        "bytes": 2963228
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-18c6282e2a43529d8774.glb",
+      "before": {
+        "sha256": "c1196cc43bd5c48c796df3f6afbedc44925bce76762512df63aef7e4ee2b12b1",
+        "bytes": 5076028
+      },
+      "after": {
+        "sha256": "f8622c7fae85f6c61a23d10c5737dd1f492ac964fb04c90fa34e36c33909428a",
+        "bytes": 2963188
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-19734b4fdcc5eea938fd.glb",
+      "before": {
+        "sha256": "91ef82e9b5bb16a4000419cba970dc05c01d8bf5eb3a3300b252d3c2395ba2dc",
+        "bytes": 5075912
+      },
+      "after": {
+        "sha256": "04f88aaeb8a78f6168a46f7a414044c7d00196507d90dc63f22525df672bf515",
+        "bytes": 2963076
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-20a98b3d669b7b9a0657.glb",
+      "before": {
+        "sha256": "3b647ae8130952ad7163fd8b313e8b11ccbbec84de2f084b03fee31c02128259",
+        "bytes": 5076228
+      },
+      "after": {
+        "sha256": "29b5c04f58ec3be20b2313f27e67f872cd2562e8b023cab237ed0d83c26f3d5a",
+        "bytes": 2963392
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-275cd966ff8ddbcc7f33.glb",
+      "before": {
+        "sha256": "f14b66290b9d3fede10a1fa673980ceb4771b070e164f01a424ec508f64150e5",
+        "bytes": 5076344
+      },
+      "after": {
+        "sha256": "05482099c6976e6e11498fa37175b45ba73982087d3b7161c75981a8ddc18754",
+        "bytes": 2963508
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-2cb2a500353db82239be.glb",
+      "before": {
+        "sha256": "be73850eca5a0cc4366cfca7a6c1424044f8fa8ebe80823a3abba4bba09a8fe6",
+        "bytes": 5076004
+      },
+      "after": {
+        "sha256": "832ad9f5acbba6a5dcf31364d7ca6b65bb6f925985795deac5de3cc489654cec",
+        "bytes": 2963168
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-3f26a9946be1fe2c06e5.glb",
+      "before": {
+        "sha256": "a3c69be4eb00ad06823e4b50625d85cc5378eeae4317eba42b421c3c4dd56af6",
+        "bytes": 5076032
+      },
+      "after": {
+        "sha256": "7482a445e35a5f1fb649c1e92c68886e3158f4aba6fef7c3e608aa9eb295a017",
+        "bytes": 2963196
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-40f60d51a751ad6bcb55.glb",
+      "before": {
+        "sha256": "36a77b9f9da85d445c28f03c73204a243cd285aff22114bcf83a97840285d596",
+        "bytes": 5076076
+      },
+      "after": {
+        "sha256": "3489d62c0676c7ffbaa2f6371c66fe84f564aecfaf8e453a4e32aa2211319a7c",
+        "bytes": 2963240
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-4b76f6a9c2fdf63e4c80.glb",
+      "before": {
+        "sha256": "043dbf3d4223e69fe9820a798e8a6c0c9b79b11a00cfa1ada65dc99b070a0e8b",
+        "bytes": 5076436
+      },
+      "after": {
+        "sha256": "ead04a8f31a95d0638a6b5370df3b6c4c451c583dd1ff9998ce29ce62d22db7d",
+        "bytes": 2963600
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-4b865eb1d0bf059c3164.glb",
+      "before": {
+        "sha256": "f320f52f4781c5af39318fefc864f44aaac3070f076c8edba7a9675b63cebee9",
+        "bytes": 5075912
+      },
+      "after": {
+        "sha256": "cdfb4e503067feb99b41fad0c8c3a99dbf2b29c46959d0a6638922ae465067bb",
+        "bytes": 2963076
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-4d5bc45204427d78f979.glb",
+      "before": {
+        "sha256": "fff170eb8ccb2cddc315777e302976b811f72c6c5856c2f96ad4f87607e64a87",
+        "bytes": 5076240
+      },
+      "after": {
+        "sha256": "f75438862edd1a3dd3bd16ae801da81fb1da8f4d5a6a1ebae1aac5907e668be3",
+        "bytes": 2963404
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-57d4de9ccadae5462e8e.glb",
+      "before": {
+        "sha256": "d10b29d80370b46eb7dc9aa5b4e88f1cf47ebedd320e9d1deb62e28b4c4e7e37",
+        "bytes": 5076072
+      },
+      "after": {
+        "sha256": "8602ff7e1be0fcde8ef43dcda1db78f84c32a59527882b8100bb6af3adeb563d",
+        "bytes": 2963236
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-5f8904704c79ac6fd2c6.glb",
+      "before": {
+        "sha256": "ba1d80977c5bcfe65eede9dd4daad37440a558f25fcd14ce4ae96c619e053d17",
+        "bytes": 5076348
+      },
+      "after": {
+        "sha256": "634a94f0f25776f37121e6e8d2bd625e941b27433f1b3c9cb0c64624d54c4639",
+        "bytes": 2963508
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-6a577201cd97f22e11d6.glb",
+      "before": {
+        "sha256": "720123d67d436512514d02d156353b1281f519e4bc5701b41904167751f55fc4",
+        "bytes": 5076432
+      },
+      "after": {
+        "sha256": "b814e89f03098525937c980e09c9d69b5ad87e4cc09b121bbfa34dcca3ae18a7",
+        "bytes": 2963596
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-6e3b468eb6f9debef4d1.glb",
+      "before": {
+        "sha256": "198b8d93e7704a82c4c626ffa91cbdf84bc87405337d26d7e635746388dcd3dd",
+        "bytes": 5076016
+      },
+      "after": {
+        "sha256": "7624beb05d5f5759331eb14989dc4afdbdce9e18a534e11b8bc6466731d2cfb2",
+        "bytes": 2963180
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-74ffc0c751f9aeec91cb.glb",
+      "before": {
+        "sha256": "34e192cb38445b13a6652168f85ebc294ce5b2ea82012c07a085e0053715c46c",
+        "bytes": 5076492
+      },
+      "after": {
+        "sha256": "c3fae06915d2e1ecaeef49e07da9fb80a42e4eb7ce9f1bdc18f84d9caccd7eaa",
+        "bytes": 2963656
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-7a39f012054c01cb2fff.glb",
+      "before": {
+        "sha256": "d77818b0dbb0c7254a0b18042ea176c0704dfde8862e35dab2b054d9fa7930cd",
+        "bytes": 5076072
+      },
+      "after": {
+        "sha256": "c85bf3a703676273386b55de23a5fe94b0aff5dd9e93360b23dc38443ebca86a",
+        "bytes": 2963232
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-7beb6d01ede78cf7d085.glb",
+      "before": {
+        "sha256": "be3a78f077fd511efa3d72970bac8673df16dbd65484022c1772089be22ade98",
+        "bytes": 5076408
+      },
+      "after": {
+        "sha256": "41ded611f50fcb4f804c355ee4989740091e36b1508da5e8df6a080a773e7a22",
+        "bytes": 2963568
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-7d3d8643b262129b4a2d.glb",
+      "before": {
+        "sha256": "4a636c55b08e9d3514ce98fa7157dc5e3590ec8afd8473a42d34d1d59dd72eba",
+        "bytes": 5076016
+      },
+      "after": {
+        "sha256": "910c302a30a00c667f7c3098b37b3c09bee75e8a1e25d350abaf7ff130bebaa6",
+        "bytes": 2963180
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-7ea01946f3d1a808d9c2.glb",
+      "before": {
+        "sha256": "22131b63fc90b7d1ff734c5db8cb676ff753f32e3fd513d4471d7b0537328fb8",
+        "bytes": 5076060
+      },
+      "after": {
+        "sha256": "06814130aba8cdd396226316e4bbc191bcc9f6a1614f733961a68c1cb8b20de4",
+        "bytes": 2963220
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-8200f0728d2ff5b1b4ac.glb",
+      "before": {
+        "sha256": "8f2ef7bfad5906f1e0e3ddd100ee6facd43c136637ea120fbdbbab110e82568b",
+        "bytes": 5076516
+      },
+      "after": {
+        "sha256": "92f8c9615abd01d4a84364c8b73a28c5c868bab7e03e51c51f5892ad8109abe0",
+        "bytes": 2963680
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-84d7f4ad900e1a636eff.glb",
+      "before": {
+        "sha256": "c6e3e379158874b68571520f46aa131c2dabcb322e3f5d2517e40a311f3ecdf3",
+        "bytes": 5076348
+      },
+      "after": {
+        "sha256": "6f06c157774061de0486e41cd0a16daa01c282f8fa196cd8d8851d262a81c57e",
+        "bytes": 2963512
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-8611b2b566cd8a7bc7ef.glb",
+      "before": {
+        "sha256": "15a37f59947d275c0a21ac538178bfc65dc5051cd3cf6335604d3b52f1bf6065",
+        "bytes": 5076436
+      },
+      "after": {
+        "sha256": "34f20f1465b76e4fc38d0bea736842f31905af3ec8ee592fef958c05eddeacb6",
+        "bytes": 2963600
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-8c560c21f8ea48de4193.glb",
+      "before": {
+        "sha256": "683cc6923d28af75f583641432d267b56564ee13b9bc67538874e3d40ff7ad6d",
+        "bytes": 4319256
+      },
+      "after": {
+        "sha256": "b1b062afacb0e14b35871347cc7cef8407291bde98c5a26171cb684cf0b41af7",
+        "bytes": 2960892
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-9424a6718f3ca323120e.glb",
+      "before": {
+        "sha256": "2b754e83dbe1720e94aa408add893331da27e5267efebe37a3697732e623b8be",
+        "bytes": 5075996
+      },
+      "after": {
+        "sha256": "777a2c98ab30cbc5c21ce61c8fa720ed8b07e643e8e63f23e7b8915529fac0f0",
+        "bytes": 2963160
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-9ee7a6ec70e6c94a141c.glb",
+      "before": {
+        "sha256": "ae343a098383b11b02cdd3176ad4b9db0540fb5235c3501546acafeb78596859",
+        "bytes": 5076068
+      },
+      "after": {
+        "sha256": "1f28a16bd3726468929b427751334d69160012d2eea573c011d3b1045b3b066d",
+        "bytes": 2963232
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-9eea42b9eb24c6c7c3cd.glb",
+      "before": {
+        "sha256": "4892a2513d59f8d5a09c23357dc6c0042c4573be930f667b80cb87b668992def",
+        "bytes": 5076072
+      },
+      "after": {
+        "sha256": "854b9b175ecc4af4747a18888ecd75af09ad99398a5eba3e63858dfddfea3835",
+        "bytes": 2963236
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-a0c11d137e01dbef098d.glb",
+      "before": {
+        "sha256": "9056d5725a55e630282713dad1c53ebb3c55069d2aebb7d93f65ae158bbd952f",
+        "bytes": 5076408
+      },
+      "after": {
+        "sha256": "431ff9c3f7c1b0a6a361c16d23ca7bcbb7d567273aacc692dff05a719064735d",
+        "bytes": 2963572
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-aaf22255ef09ad501485.glb",
+      "before": {
+        "sha256": "d9d1488a975d5cef148f40626706c6a55b4f2c79dccdaf5c5675b4852c08fe7e",
+        "bytes": 5076452
+      },
+      "after": {
+        "sha256": "63e388565486405b44d360cda3a73e5e21af40c2691d39d5e523d5770e7ee050",
+        "bytes": 2963612
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-b23b6a23bfe118dad40c.glb",
+      "before": {
+        "sha256": "62e1d878e62d92919beafb9ec157456c8d301da3c843fdd8f93079d3798994be",
+        "bytes": 5076064
+      },
+      "after": {
+        "sha256": "d9216088e7b4e8299a20f739e7c4c0ddac0b2453d64c14d70d01ad258061c924",
+        "bytes": 2963224
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-b7c837a9c4c37910bbb8.glb",
+      "before": {
+        "sha256": "949f89b37cfd7e29a3743b9cab008dbb6d5e24050725235fc59c843fcb9c76dc",
+        "bytes": 5076064
+      },
+      "after": {
+        "sha256": "1b774cc76083b8d59d0f0e1478f2ec33ba11e88d09afc2ec73b7a8487ba2e568",
+        "bytes": 2963228
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-b916cf170755ce5c25da.glb",
+      "before": {
+        "sha256": "6c0d4fb4a34e8b37812777a3ed637eac1202fe6ed3b74091bc701b7d471b6df5",
+        "bytes": 5076072
+      },
+      "after": {
+        "sha256": "9972620aa3358cc9bda0d4510a894e08d90c815fdd26775b42ecb90f7af671cb",
+        "bytes": 2963232
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-bb011afa6313b85017bd.glb",
+      "before": {
+        "sha256": "4cb6e48575dc3f3e40d2b71fc113631b0e6eaa4fdc928e7c0ea68e95c28c7604",
+        "bytes": 5076000
+      },
+      "after": {
+        "sha256": "650c3fd72ce7f64ef9210e2d9007dff8171a84d08ab260c7192d564fda7b68e8",
+        "bytes": 2963160
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-be68f24a3cf143b0dc84.glb",
+      "before": {
+        "sha256": "0e3e43ddf0ceff4601c189ac65064e5dc77f82b16d157e9d3962e68c1503b9f7",
+        "bytes": 5076068
+      },
+      "after": {
+        "sha256": "753f327c47fbaaf603632ea020d5d0555b0ff063eb088ae12d9e64bd54b8be9b",
+        "bytes": 2963232
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-c24b874720771293ed98.glb",
+      "before": {
+        "sha256": "220ee9d9e4843f550b140ce74f9469215ccbc8d6f95b34ccd99c52669045759f",
+        "bytes": 5076168
+      },
+      "after": {
+        "sha256": "2ee2b3ffd3cf3f7db1b26687d2158816cb835b086f6bc14db35dae1695f099f4",
+        "bytes": 2963332
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-c8a49d421d1d3c641f63.glb",
+      "before": {
+        "sha256": "189f4a66b17b85451691dede3320eb66f12179b8e79f9ce90409b1aeac0b393d",
+        "bytes": 5076228
+      },
+      "after": {
+        "sha256": "53c3827be15e610181f02695909c906c6bd1aecf73bc1adb61ebf67373b338df",
+        "bytes": 2963388
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-cbd9d84986d5769f51ab.glb",
+      "before": {
+        "sha256": "795526aa6d9fe569921109a433c1819edeb0e5174be6a69547380e19592c3c5f",
+        "bytes": 5076500
+      },
+      "after": {
+        "sha256": "3808de0b55bfb25200bd7b04863ce88f8dc3289ff575da4abbd6721063c80e87",
+        "bytes": 2963664
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-cea7374b52db812cb6a2.glb",
+      "before": {
+        "sha256": "956c15abff9ef792cd6b68b82abf6054c9628a1ab4c574cdd22198c5f7bb68c3",
+        "bytes": 5076028
+      },
+      "after": {
+        "sha256": "3fde33187bca39991570e0036937ca2decce8061bafed4a6f482a982cc8f0e88",
+        "bytes": 2963188
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-d38d04a3fbbebc161d61.glb",
+      "before": {
+        "sha256": "447bd6504a3a515d0eeff5ca14217bff30c6f266cb79fd4840797a5871888ce3",
+        "bytes": 4318952
+      },
+      "after": {
+        "sha256": "41968c5ff75788de0a0c4b7da6cd66d5334cd8e1bfe967e316efb36900a9549d",
+        "bytes": 2960592
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-d507c1e264cbede16e19.glb",
+      "before": {
+        "sha256": "65f324564c31a81fe25488fc128ab20d812a1c27cd3829dfce5f8f84c8059c9e",
+        "bytes": 5076080
+      },
+      "after": {
+        "sha256": "d31cb4319af22561b3e4354289bbc6d8d94577a112bbcc08e729d8d6d861190f",
+        "bytes": 2963240
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-d545cec77ab43e6b304c.glb",
+      "before": {
+        "sha256": "03148963ecdc206940579cab97a341d0e7cc5364e5b634d8e1497cc448f5080e",
+        "bytes": 5076008
+      },
+      "after": {
+        "sha256": "3828bff03c3febdcf43c4149b795cca82a854bf46332d0b83ef2108ff8ac04db",
+        "bytes": 2963172
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-dda4ee4b99915850d53f.glb",
+      "before": {
+        "sha256": "dda9a5e472bbc134afb8a93bd6b92ba66b12865d588a781d95655d3dfe94f6f8",
+        "bytes": 5076028
+      },
+      "after": {
+        "sha256": "c7cfd123985b3d9f703aa9444cd39a3e069c5fd3aab4b099e507069a059b5710",
+        "bytes": 2963188
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-e180b3568252979b3715.glb",
+      "before": {
+        "sha256": "51214d22395a8d29d6e08d7ffc0a6eeb0a6880a1b14f274c8d008791a90a22a9",
+        "bytes": 5076084
+      },
+      "after": {
+        "sha256": "7a8ea9ba70fccd56d8bbb55ff0e913b3fa6f18434a947ff7d96d0efb8aa6dddd",
+        "bytes": 2963244
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-e66acda13daccdf1e113.glb",
+      "before": {
+        "sha256": "b3633d44b7bab86b0595258e4438c13d5278aa651c0ea53576568ed3b2255ce1",
+        "bytes": 5076404
+      },
+      "after": {
+        "sha256": "310740bd381b9570c2ed40f4790619c35b80b4093693811ed0b81306dd252961",
+        "bytes": 2963568
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-ecf6514c15abee8b4614.glb",
+      "before": {
+        "sha256": "d0b91fd22a6c0cca501dbb03e7d3ba49cddd9f86eb35ea4fcff174447043fc2c",
+        "bytes": 5076516
+      },
+      "after": {
+        "sha256": "5d08effcbac03871b3c0424fb2b7fea670d89e815cfa0dda1f4e03737a8f0932",
+        "bytes": 2963676
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-ed0a414ef5dfdffcbc52.glb",
+      "before": {
+        "sha256": "4d0206661b4089fe930ca5f4195d05f01dd08b31a4450885a487506d3312ced2",
+        "bytes": 5075996
+      },
+      "after": {
+        "sha256": "c8672afacaf7fc7a2ee96f73a62553414caa9ab9158b234e266efbe893c355d4",
+        "bytes": 2963156
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-ed19632a63629fa09422.glb",
+      "before": {
+        "sha256": "9a4fca6618876a5f6dec4210dc8708c93b66beb14c2e16cceda4cec1a38a4ad1",
+        "bytes": 4319192
+      },
+      "after": {
+        "sha256": "e002dccd121239ad375a3ba670f60f0164e642ba6a779c97fc311392ff12e164",
+        "bytes": 2960828
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-efc2c7f3c605466442db.glb",
+      "before": {
+        "sha256": "e6c14832c89de72596854cc34250f7204cd91710289321e55d5a806abfdc9f7b",
+        "bytes": 5076004
+      },
+      "after": {
+        "sha256": "8a7c658e1e2d43bba31b2379892524c3100db06c4cbef030410de9042662ac5e",
+        "bytes": 2963168
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-f1dcc608929347871d03.glb",
+      "before": {
+        "sha256": "e3ef327f4c46deb260400d5292e264a05c0cfc274a5665f283545e028ad5cfe7",
+        "bytes": 5076180
+      },
+      "after": {
+        "sha256": "de63c3763f7f1b93cd363d92c63805b543cfeecd24805926dec93f8bb6893230",
+        "bytes": 2963344
+      }
+    },
+    {
+      "side": "project",
+      "file": "models/variants/dt-unit-load-fe9e3f66d2a3e934db42.glb",
+      "before": {
+        "sha256": "1e370cc4f2130aa1fea7e42f7a229e2e0fd703fc631f4247195b0ba1b2e4af56",
+        "bytes": 5076440
+      },
+      "after": {
+        "sha256": "ea5c20a79ee1092f366f0f929fda9fd9b03c9a3902f6deec2b3384df9f693e6a",
+        "bytes": 2963600
+      }
+    },
+    {
+      "side": "project",
+      "file": "tools/actions/parity-rig.js",
+      "before": {
+        "sha256": "f23fad3dc96a7c21e8149d29c989f9885ddbe8157c9f0cbfd9279c7cde5e18e1",
+        "bytes": 1772644
+      },
+      "after": {
+        "sha256": "757601cce1ff90a69712264a4a26e7b88750b62d9e6264a836d32b382d9eb54c",
+        "bytes": 1773198
+      }
+    },
+    {
+      "side": "project",
+      "file": "tools/deliver-release.mjs",
+      "before": {
+        "sha256": "ef2580808ed421fc7d7223088206784ed1d59f12979d27a4c4d68518f57d77ad",
+        "bytes": 8319
+      },
+      "after": {
+        "sha256": "4ac66f41b5f262785aec166461755c9221b01d279779f444053954eb4bd1ce5a",
+        "bytes": 10559
+      }
+    },
+    {
+      "side": "project",
+      "file": "tools/verify-glb-dedup.mjs",
+      "before": {
+        "sha256": "8636e731cbd36a0eca84b1c08fe03728706c7fa795438ceb3181a52173f52943",
+        "bytes": 3657
+      },
+      "after": {
+        "sha256": "90e4cdac3dee63db8a8d3c72f5b429240e47e20c66d23ad985d8645ebdcbc427",
+        "bytes": 3952
+      }
+    },
+    {
+      "side": "project",
+      "file": "tools/verify-industrial-browser.mjs",
+      "before": {
+        "sha256": "781fc71f9be193c565dae57df3570d751915967f263ddf0383938f9c9ac40a05",
+        "bytes": 17271
+      },
+      "after": {
+        "sha256": "d50601a8a376b938e45ea36f0d1eec23afc1aaf9b9c4d114f60c874c512c5047",
+        "bytes": 19872
+      }
+    },
+    {
+      "side": "project",
+      "file": "tools/verify-industrial-interactions.mjs",
+      "before": {
+        "sha256": "a662fc1073c5b052944335d7a79707106dc533322d84f149f4db44465f2d5210",
+        "bytes": 8297
+      },
+      "after": {
+        "sha256": "3cef4d5fc486b6b59890ef8063bd18de6da2d4c5aacf6f935c824ad4ffe7e2a9",
+        "bytes": 9301
+      }
+    },
+    {
+      "side": "project",
+      "file": "viewer/src/dashboard.ts",
+      "before": {
+        "sha256": "c89be82501a1719b529202a65c2d16760dbecc47feb846af5f76f268d9ab596c",
+        "bytes": 23466
+      },
+      "after": {
+        "sha256": "9b29fb429efe49a1ed3a4db6c8de5b93ab6202fdf8704a28cd74bdc3a2a01674",
+        "bytes": 23669
+      }
+    },
+    {
+      "side": "project",
+      "file": "tools/build-packages.mjs",
+      "before": null,
+      "after": {
+        "sha256": "14481037ee552c308e635869acc525dfbdf024c72651baa8551ed2774406d0ab",
+        "bytes": 13842
+      }
+    },
+    {
+      "side": "project",
+      "file": "tools/dedup-glb-batch.mjs",
+      "before": null,
+      "after": {
+        "sha256": "81099732ce587a74243209def76e5fe5ae84880111853aa8a81552f82e10e9d7",
+        "bytes": 4423
+      }
+    },
+    {
+      "side": "project",
+      "file": "tools/verify-glb-dedup-coverage.mjs",
+      "before": null,
+      "after": {
+        "sha256": "528ba3fb2c67c362f0fc6363930761176f1cf5ecbe880aeb00a5c0d6fba6fab2",
+        "bytes": 4357
+      }
+    },
+    {
+      "side": "project",
+      "file": "tools/verify-package-run.mjs",
+      "before": null,
+      "after": {
+        "sha256": "22592e99de846f76879599635247130ccbb38ab7b967e21d645849b54df6f430",
+        "bytes": 11997
+      }
+    }
+  ]
+}

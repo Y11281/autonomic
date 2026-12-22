@@ -1,0 +1,123 @@
+{
+  "schema": "digital-twin/protocol-loopback@1",
+  "createdAt": "2026-11-14T20:07:36.021Z",
+  "label": "回环模拟器核验（modbus-sim / opcua-sim），非现场 PLC；现场地址未提供，交付地址表为空",
+  "sims": [
+    "[modbus-sim] 回环从站 127.0.0.1:5020（模拟器，非现场 PLC） holding=6 coils=1",
+    "[opcua-sim] 回环服务器 opc.tcp://127.0.0.1:48400/UA/LoopbackSim（模拟器，非现场 PLC） tags=3"
+  ],
+  "seedTags": {
+    "Shift": false,
+    "DeckRun": 0,
+    "Cases": 8
+  },
+  "tests": [
+    {
+      "id": "mb-shift",
+      "protocol": "modbus-tcp",
+      "address": "coil:0",
+      "dataType": "bool",
+      "ok": true,
+      "message": "read-write-read 往返成功",
+      "latencyMs": 2,
+      "verified": true
+    },
+    {
+      "id": "mb-deckrun",
+      "protocol": "modbus-tcp",
+      "address": "hr:0",
+      "dataType": "int16",
+      "ok": true,
+      "message": "read-write-read 往返成功",
+      "latencyMs": 2,
+      "verified": true
+    },
+    {
+      "id": "mb-cases",
+      "protocol": "modbus-tcp",
+      "address": "hr:1",
+      "dataType": "uint16",
+      "ok": true,
+      "message": "read 往返成功",
+      "latencyMs": 0,
+      "verified": true
+    },
+    {
+      "id": "mb-float",
+      "protocol": "modbus-tcp",
+      "address": "hr:2",
+      "dataType": "float32",
+      "ok": true,
+      "message": "read-write-read 往返成功",
+      "latencyMs": 0,
+      "verified": true
+    },
+    {
+      "id": "mb-int32",
+      "protocol": "modbus-tcp",
+      "address": "hr:4",
+      "dataType": "int32",
+      "ok": true,
+      "message": "read 往返成功",
+      "latencyMs": 2,
+      "verified": true
+    },
+    {
+      "id": "ua-shift",
+      "protocol": "opcua",
+      "address": "ns=2;s=Shift",
+      "dataType": "bool",
+      "ok": true,
+      "message": "read-write-read 往返成功",
+      "latencyMs": 34,
+      "verified": true
+    },
+    {
+      "id": "ua-deckrun",
+      "protocol": "opcua",
+      "address": "ns=2;s=DeckRun",
+      "dataType": "float32",
+      "ok": true,
+      "message": "read-write-read 往返成功",
+      "latencyMs": 2,
+      "verified": true
+    }
+  ],
+  "writes": [
+    {
+      "id": "mb-deckrun",
+      "value": 7,
+      "writeOk": true,
+      "readBack": 7,
+      "match": true
+    },
+    {
+      "id": "mb-float",
+      "value": 2.5,
+      "writeOk": true,
+      "readBack": 2.5,
+      "match": true
+    },
+    {
+      "id": "ua-deckrun",
+      "value": 3.5,
+      "writeOk": true,
+      "readBack": 3.5,
+      "match": true
+    },
+    {
+      "id": "mb-shift",
+      "value": true,
+      "writeOk": true,
+      "readBack": true,
+      "match": true
+    }
+  ],
+  "writeThrough": {
+    "ok": true,
+    "fieldRegister": 0,
+    "simTag": 0
+  },
+  "allTestsOk": true,
+  "allWritesOk": true
+}

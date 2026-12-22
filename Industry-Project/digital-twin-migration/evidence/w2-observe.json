@@ -1,0 +1,72 @@
+{
+  "base": "http://127.0.0.1:4175",
+  "generatedAt": "2026-11-21T16:21:17.777Z",
+  "overview": {
+    "motion": {
+      "simDelta": 1.5,
+      "renderFrames": 51,
+      "renderHz": 34,
+      "maxDeviceDisplacementM": 0.407,
+      "movedMeshes": 4,
+      "posesIn1500ms": 44,
+      "framesIn1500ms": 7
+    },
+    "render": {
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "toneMapping": 6,
+      "shadows": true,
+      "meshes": 756,
+      "materials": 481,
+      "textures": 52,
+      "standardMaterials": 724,
+      "calls": 1416,
+      "tris": 4758190
+    },
+    "shareDefault": {
+      "scenePctOfApp": 77.5,
+      "overlays": [
+        "aside",
+        "#hud-strip"
+      ],
+      "canvasPctOfApp": 100
+    },
+    "shareSheetOpen": {
+      "scenePctOfApp": 51.6,
+      "overlays": [
+        "aside",
+        "#analytics",
+        "#hud-strip"
+      ],
+      "canvasPctOfApp": 100
+    },
+    "shareWithDrawer": {
+      "scenePctOfApp": 63.4,
+      "overlays": [
+        "aside",
+        "#selection",
+        "#hud-strip"
+      ],
+      "canvasPctOfApp": 100
+    },
+    "drawerTitle": "选择详情",
+    "sceneLed": {
+      "scenePctOfApp": 89.1,
+      "overlays": [
+        "#hud-strip"
+      ],
+      "canvasPctOfApp": 100,
+      "panelHidden": true,
+      "screenMode": true
+    }
+  },
+  "datawall": {
+    "defaultNoCanvas": {
+      "canvas": false
+    },
+    "sceneLed": {
+      "scenePctOfRoot": 62.9,
+      "hasCanvas": true
+    }
+  },
+  "pageErrors": []
+}

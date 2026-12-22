@@ -1,0 +1,53 @@
+{
+ "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\roller-conveyor.npz",
+ "title": "滚筒输送机 (roller-conveyor)",
+ "sheet": "A3",
+ "scale": "1:40",
+ "units": "mm",
+ "model_space": "1:1 (真实尺寸可直接量取)",
+ "model_size_mm": [
+  4000.0,
+  1634.0,
+  2147.0
+ ],
+ "parts": 437,
+ "tris": 51676,
+ "crease_deg": 26.0,
+ "occlusion_cell_m": 0.011111111111111112,
+ "views": {
+  "front": {
+   "visible": 1009,
+   "hidden": 10711,
+   "arcs": 53
+  },
+  "top": {
+   "visible": 3763,
+   "hidden": 9788,
+   "arcs": 0
+  },
+  "left": {
+   "visible": 282,
+   "hidden": 584,
+   "arcs": 0
+  }
+ },
+ "dimensions_mm": {
+  "front_width": 4000.0,
+  "front_height": 2147.0,
+  "top_width": 4000.0,
+  "top_depth": 1634.0,
+  "left_depth": 1634.0,
+  "front_chain": [
+   761.67,
+   2476.65,
+   535.47
+  ],
+  "left_chain": [
+   1211.06,
+   534.94,
+   401.0
+  ],
+  "radii": []
+ },
+ "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\roller-conveyor.dxf"
+}

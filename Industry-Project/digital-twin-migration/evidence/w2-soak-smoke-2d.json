@@ -1,0 +1,196 @@
+{
+  "schema": "digital-twin/w2-soak@1",
+  "generatedAt": "2026-11-21T14:07:21.492Z",
+  "config": {
+    "clients": 3,
+    "minutes": 1,
+    "gpu": "high",
+    "view": "datawall",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "base": "http://127.0.0.1:4174"
+  },
+  "ok": false,
+  "verdict": {
+    "poseP95MaxMs": 43.3,
+    "poseMaxGapMs": 56.6,
+    "poseOver200MsTotal": 0,
+    "geometryLeakSuspected": false,
+    "pageErrors": 0
+  },
+  "criteria": {
+    "pose-p95<=33ms": false,
+    "no-geometry-leak": true,
+    "no-page-errors": true,
+    "no-pose-dropout(maxGap<1000)": true
+  },
+  "perClient": [
+    {
+      "client": 0,
+      "gpu": null,
+      "seconds": 60,
+      "poseAvgBytes": 38583,
+      "pose": {
+        "count": 1700,
+        "hz": 28.33,
+        "p50": 34.6,
+        "p95": 43.1,
+        "p99": 46.2,
+        "max": 56.6,
+        "over200": 0
+      },
+      "frame": {
+        "count": 237,
+        "hz": 3.94,
+        "p50": 254.4,
+        "p95": 264.9,
+        "p99": 269,
+        "max": 271.8,
+        "over200": 235
+      },
+      "render": {
+        "count": 0,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null
+      },
+      "mem": {
+        "samples": 0,
+        "geoms": {
+          "first": null,
+          "last": null,
+          "slopePerMin": null
+        },
+        "tex": {
+          "first": null,
+          "last": null,
+          "slopePerMin": null
+        },
+        "programs": {
+          "first": null,
+          "last": null,
+          "slopePerMin": null
+        },
+        "heapMB": null,
+        "heapTrend": {
+          "first": null,
+          "last": null,
+          "slopePerMin": null
+        }
+      }
+    },
+    {
+      "client": 1,
+      "gpu": null,
+      "seconds": 60,
+      "poseAvgBytes": 38583,
+      "pose": {
+        "count": 1700,
+        "hz": 28.33,
+        "p50": 34.5,
+        "p95": 43.3,
+        "p99": 46.7,
+        "max": 55.6,
+        "over200": 0
+      },
+      "frame": {
+        "count": 237,
+        "hz": 3.94,
+        "p50": 254.7,
+        "p95": 264.5,
+        "p99": 268.8,
+        "max": 269.6,
+        "over200": 235
+      },
+      "render": {
+        "count": 0,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null
+      },
+      "mem": {
+        "samples": 0,
+        "geoms": {
+          "first": null,
+          "last": null,
+          "slopePerMin": null
+        },
+        "tex": {
+          "first": null,
+          "last": null,
+          "slopePerMin": null
+        },
+        "programs": {
+          "first": null,
+          "last": null,
+          "slopePerMin": null
+        },
+        "heapMB": null,
+        "heapTrend": {
+          "first": null,
+          "last": null,
+          "slopePerMin": null
+        }
+      }
+    },
+    {
+      "client": 2,
+      "gpu": null,
+      "seconds": 60,
+      "poseAvgBytes": 38582,
+      "pose": {
+        "count": 1701,
+        "hz": 28.33,
+        "p50": 34.6,
+        "p95": 42.8,
+        "p99": 45.9,
+        "max": 52.7,
+        "over200": 0
+      },
+      "frame": {
+        "count": 237,
+        "hz": 3.93,
+        "p50": 254.3,
+        "p95": 263.8,
+        "p99": 265.7,
+        "max": 268.3,
+        "over200": 235
+      },
+      "render": {
+        "count": 0,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "max": null
+      },
+      "mem": {
+        "samples": 0,
+        "geoms": {
+          "first": null,
+          "last": null,
+          "slopePerMin": null
+        },
+        "tex": {
+          "first": null,
+          "last": null,
+          "slopePerMin": null
+        },
+        "programs": {
+          "first": null,
+          "last": null,
+          "slopePerMin": null
+        },
+        "heapMB": null,
+        "heapTrend": {
+          "first": null,
+          "last": null,
+          "slopePerMin": null
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+ "generatedAt": "2026-11-23T02:49:42.612Z",
+ "method": "same /api/frame sequence; dt=tickDiff/60; Node-independent 引擎-formula expected vs twin rig.step+probe; tolerance 2e-5 (probe rounds 1e5)",
+ "sequence": {
+  "file": "evidence/rig-frame-sequence.json",
+  "frames": 360,
+  "tickRange": [
+   44,
+   4563
+  ]
+ },
+ "after": {
+  "checks": 209656,
+  "failures": 0,
+  "maxAbsDelta": 0.00001,
+  "failureSamples": []
+ },
+ "before": {
+  "checks": 16,
+  "failures": 13,
+  "details": [
+   {
+    "view": "lamps-stack",
+    "pid": "pt_159",
+    "demand": "lamp seg1 on → emissive≠0",
+    "met": false,
+    "evidence": "all mesh e=[0,0,0]"
+   },
+   {
+    "view": "lamps-stack",
+    "pid": "pt_159",
+    "demand": "lamp seg2 on → emissive≠0",
+    "met": false,
+    "evidence": "all mesh e=[0,0,0]"
+   },
+   {
+    "view": "lamps-stack",
+    "pid": "pt_159",
+    "demand": "bank lit → glow/instanceColor response",
+    "met": false,
+    "evidence": "glow=0, ic static"
+   },
+   {
+    "view": "lamps-buttons",
+    "pid": "pt_157",
+    "demand": "all lamps off → emissive=0",
+    "met": false,
+    "evidence": "baked emissive persists while channel off"
+   },
+   {
+    "view": "lamps-buttons",
+    "pid": "pt_145",
+    "demand": "lamp red on → emissive≠0",
+    "met": false,
+    "evidence": "all mesh e=[0,0,0]"
+   },
+   {
+    "view": "sensors",
+    "pid": "pt_152",
+    "demand": "lamp led on → emissive≠0",
+    "met": false,
+    "evidence": "all mesh e=[0,0,0]"
+   },
+   {
+    "view": "sensors",
+    "pid": "pt_193",
+    "demand": "lamp ossd on → emissive≠0",
+    "met": false,
+    "evidence": "all mesh e=[0,0,0]"
+   },
+   {
+    "view": "sensors",
+    "pid": "pt_143",
+    "demand": "lamp scan on → emissive≠0",
+    "met": false,
+    "evidence": "all mesh e=[0,0,0]"
+   },
+   {
+    "view": "conveyor",
+    "pid": "pt_209",
+    "demand": "spin rollerSpeed=0.4000000059604645 → roller rotation/offset",
+    "met": false,
+    "evidence": "m0 static, off=null"
+   },
+   {
+    "view": "chain",
+    "pid": "pt_151",
+    "demand": "chain speed=1 → UV offset scroll",
+    "met": false,
+    "evidence": "off [0,0]→[0,0]"
+   },
+   {
+    "view": "chain",
+    "pid": "pt_179",
+    "demand": "chain speed=0.6000000238418579 → UV offset scroll",
+    "met": false,
+    "evidence": "off [0,0]→[0,0]"
+   },
+   {
+    "view": "roller-close",
+    "pid": "pt_207",
+    "demand": "spin speed=0.4000000059604645 → roller rotation/offset",
+    "met": false,
+    "evidence": "m0 static, off=null"
+   },
+   {
+    "view": "chain-close",
+    "pid": "pt_151",
+    "demand": "chain speed=1 → UV offset scroll",
+    "met": false,
+    "evidence": "off [0,0]→[0,0]"
+   }
+  ],
+  "met": [
+   {
+    "view": "lamps-buttons",
+    "pid": "pt_156",
+    "demand": "lamp cap on → emissive≠0",
+    "met": true,
+    "evidence": "all mesh e=[0,0,0]"
+   },
+   {
+    "view": "lamps-buttons",
+    "pid": "pt_158",
+    "demand": "all lamps off → emissive=0",
+    "met": true,
+    "evidence": "baked emissive persists while channel off"
+   },
+   {
+    "view": "conveyor",
+    "pid": "pt_208",
+    "demand": "all lamps off → emissive=0",
+    "met": true,
+    "evidence": "baked emissive persists while channel off"
+   }
+  ],
+  "note": "met 项为瞬时巧合：导出 GLB 把 pt_156 cap 的 emissive 烘焙成了导出时刻的点亮色（静态、不随通道变化），全灭部件 emissive 本为 0；时间响应类需求全部未 met（见 details）。"
+ },
+ "counts": {
+  "lamps": 37,
+  "banks": 2,
+  "spins": 7,
+  "scrolls": 2,
+  "beams": 32,
+  "squashes": 1,
+  "basePoses": 161
+ },
+ "gaps": [
+  "conveyorSpeeds: 本场景无 finish:roller mesh link / belt 拷贝（与 引擎 同，运动走 values）",
+  "displays: 导出 GLB 不含 textFrom 标签网格（全场景 rig.json 无 textFrom link）",
+  "copySpeeds: 帧无该通道（无 posable conveying array）",
+  "beamHits: barcode-scanner / stretch-wrapper 的指示已由 lamps 通道承担，无独立传感面靶（冗余不重复驱动）"
+ ]
+}

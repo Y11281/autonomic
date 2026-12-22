@@ -1,0 +1,173 @@
+{
+  "schema": "digital-twin/independent-runtime-parity@1",
+  "generatedAt": "2026-11-19T03:51:02.185Z",
+  "seconds": 90,
+  "steps": 5401,
+  "checks": 106935530,
+  "failureCount": 0,
+  "maxAbsDelta": 0,
+  "failures": [],
+  "channels": {
+    "simTime": {
+      "checks": 5401,
+      "failures": 0,
+      "maxAbsDelta": 0
+    },
+    "count": {
+      "checks": 5401,
+      "failures": 0,
+      "maxAbsDelta": 0
+    },
+    "ids": {
+      "checks": 5792056,
+      "failures": 0,
+      "maxAbsDelta": 0
+    },
+    "positions": {
+      "checks": 17365366,
+      "failures": 0,
+      "maxAbsDelta": 0
+    },
+    "quats": {
+      "checks": 23152021,
+      "failures": 0,
+      "maxAbsDelta": 0
+    },
+    "halfExtents": {
+      "checks": 17365366,
+      "failures": 0,
+      "maxAbsDelta": 0
+    },
+    "colors": {
+      "checks": 17365366,
+      "failures": 0,
+      "maxAbsDelta": 0
+    },
+    "kinds": {
+      "checks": 5792056,
+      "failures": 0,
+      "maxAbsDelta": 0
+    },
+    "caps": {
+      "checks": 5792056,
+      "failures": 0,
+      "maxAbsDelta": 0
+    },
+    "partIds": {
+      "checks": 5792056,
+      "failures": 0,
+      "maxAbsDelta": 0
+    },
+    "shapeRefs": {
+      "checks": 108012,
+      "failures": 0,
+      "maxAbsDelta": 0
+    },
+    "joints": {
+      "checks": 243001,
+      "failures": 0,
+      "maxAbsDelta": 0
+    },
+    "subPoses": {
+      "checks": 372601,
+      "failures": 0,
+      "maxAbsDelta": 0
+    },
+    "copySpeeds": {
+      "checks": 5401,
+      "failures": 0,
+      "maxAbsDelta": 0
+    },
+    "lamps": {
+      "checks": 253801,
+      "failures": 0,
+      "maxAbsDelta": 0
+    },
+    "displays": {
+      "checks": 5401,
+      "failures": 0,
+      "maxAbsDelta": 0
+    },
+    "values": {
+      "checks": 102601,
+      "failures": 0,
+      "maxAbsDelta": 0
+    },
+    "conveyorSpeeds": {
+      "checks": 54010,
+      "failures": 0,
+      "maxAbsDelta": 0
+    },
+    "basePoses": {
+      "checks": 54001,
+      "failures": 0,
+      "maxAbsDelta": 0
+    },
+    "beamHits": {
+      "checks": 1465364,
+      "failures": 0,
+      "maxAbsDelta": 0
+    },
+    "dressings": {
+      "checks": 4547984,
+      "failures": 0,
+      "maxAbsDelta": 0
+    },
+    "tags": {
+      "checks": 183602,
+      "failures": 0,
+      "maxAbsDelta": 0
+    },
+    "watch": {
+      "checks": 1112606,
+      "failures": 0,
+      "maxAbsDelta": 0
+    }
+  },
+  "twinMeta": {
+    "runtimeKind": "independent-scene-runtime@1",
+    "viteSsr": false,
+    "editorDemoDependencies": 0,
+    "sourceSceneHash": "8a40dc491e48143b5bc8738f954140770eaf28090f9e6df63f0c2ee2daa04645",
+    "sourceProgramHash": "fdd983623c7236565d882abdc00c296d01f66c16d621bee0a33e100a32475d97",
+    "parts": 353,
+    "packages": 28,
+    "devicesWithPackage": 330,
+    "hz": 60,
+    "dt": 0.016666666666666666,
+    "defaultMs": 100,
+    "scanPeriod": 0.1,
+    "controllerTasks": [
+      {
+        "name": "MainTask",
+        "intervalMs": 10
+      }
+    ],
+    "drivenTags": 35,
+    "otherControllers": [],
+    "inputs": [
+      {
+        "at": 0,
+        "tag": "Stop",
+        "value": true
+      },
+      {
+        "at": 0,
+        "tag": "Guard",
+        "value": true
+      },
+      {
+        "at": 0.5,
+        "tag": "Start",
+        "value": true
+      },
+      {
+        "at": 1,
+        "tag": "Start",
+        "value": false
+      }
+    ],
+    "duration": 90
+  },
+  "wallMs": 23300
+}

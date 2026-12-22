@@ -1,0 +1,54 @@
+{
+ "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\flex-conveyor.npz",
+ "title": "伸缩柔性输送机 (flex-conveyor)",
+ "sheet": "A3",
+ "scale": "1:30",
+ "units": "mm",
+ "model_space": "1:1 (真实尺寸可直接量取)",
+ "model_size_mm": [
+  8150.0,
+  820.0,
+  800.0
+ ],
+ "parts": 25,
+ "tris": 16860,
+ "crease_deg": 26.0,
+ "occlusion_cell_m": 0.02263888836734825,
+ "views": {
+  "front": {
+   "visible": 4089,
+   "hidden": 5173,
+   "arcs": 213
+  },
+  "top": {
+   "visible": 6460,
+   "hidden": 8674,
+   "arcs": 0
+  },
+  "left": {
+   "visible": 243,
+   "hidden": 385,
+   "arcs": 0
+  }
+ },
+ "dimensions_mm": {
+  "front_width": 8150.0,
+  "front_height": 800.0,
+  "top_width": 8150.0,
+  "top_depth": 820.0,
+  "left_depth": 820.0,
+  "front_chain": [
+   375.0,
+   399.82,
+   442.75,
+   442.75,
+   442.75,
+   442.75,
+   442.75,
+   442.75
+  ],
+  "left_chain": [],
+  "radii": []
+ },
+ "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\flex-conveyor.dxf"
+}

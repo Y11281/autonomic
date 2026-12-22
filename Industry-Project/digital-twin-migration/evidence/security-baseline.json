@@ -1,0 +1,290 @@
+{
+  "schema": "digital-twin/security-baseline@1",
+  "generatedAt": "2026-11-23T01:06:12.321Z",
+  "ok": true,
+  "scope": "offline-loopback",
+  "verifiedBy": {
+    "tokens": "generated in this run, stored as sha256 or env: reference only",
+    "tls": "self-signed loopback certificate (openssl) — not a field trust chain",
+    "plc": "no field PLC contacted; address table lived in a temp file and was deleted"
+  },
+  "unverified": [
+    "Field TLS certificate authority, field network segmentation and field account provisioning are not verified here.",
+    "Token revocation is per-process: restarting the server drops sessions (no external IdP in this release)."
+  ],
+  "checks": [
+    {
+      "name": "baseline.anonymous-loopback-still-works",
+      "ok": true,
+      "detail": {
+        "status": 200
+      }
+    },
+    {
+      "name": "guard.refuses-non-loopback-without-auth",
+      "ok": true,
+      "detail": {
+        "code": 2,
+        "tail": "拒绝启动：--host 10.255.255.1 不是环回地址且未开 --auth。\n要么给 --auth <令牌表>，要么确实要在局域网裸跑再显式加 --allow-unauthenticated-lan。\n"
+      }
+    },
+    {
+      "name": "guard.explicit-override-passes-the-gate",
+      "ok": true,
+      "detail": {
+        "code": 1,
+        "tail": "rocessTicksAndRejections (node:internal/process/task_queues:90:21) {\r\n  code: 'EADDRNOTAVAIL',\r\n  errno: -4090,\r\n  syscall: 'listen',\r\n  address: '10.255.255.1',\r\n  port: 4183\r\n}\r\n\r\nNode.js v24.19.0\r\n"
+      }
+    },
+    {
+      "name": "guard.non-loopback-with-auth-allowed",
+      "ok": true,
+      "detail": {
+        "code": 1,
+        "tail": "process/task_queues:90:21) {\r\n  code: 'EADDRNOTAVAIL',\r\n  errno: -4090,\r\n  syscall: 'listen',\r\n  address: '10.255.255.1',\r\n  port: 4184\r\n}\r\n\r\nNode.js v24.19.0\r\n"
+      }
+    },
+    {
+      "name": "auth.up-and-anonymous-denied",
+      "ok": true,
+      "detail": {
+        "status": 401,
+        "body": {
+          "ok": false,
+          "code": "AUTH_REQUIRED",
+          "message": "需要有效令牌：POST /api/session 换会话，或直接带 Authorization: Bearer <token>"
+        }
+      }
+    },
+    {
+      "name": "auth.bad-token-same-code-as-missing",
+      "ok": true,
+      "detail": {
+        "status": 401,
+        "body": {
+          "ok": false,
+          "code": "AUTH_REQUIRED",
+          "message": "令牌无效或缺失"
+        }
+      }
+    },
+    {
+      "name": "auth.session-handshake",
+      "ok": true,
+      "detail": {
+        "status": 200,
+        "body": {
+          "ok": true,
+          "role": "viewer",
+          "label": "值守",
+          "expiresAt": 1795396031592
+        },
+        "cookie": "twin_session=90ad19b864155b99b7b497d945904f05.19f4465e865981b782e2454b571bbb2e801b3dcc3440a9a077355eaacf0bdac5; Path=/; HttpOnly; SameSite=Strict; Max-Age=60"
+      }
+    },
+    {
+      "name": "auth.cookie-reads-state",
+      "ok": true,
+      "detail": {
+        "status": 200
+      }
+    },
+    {
+      "name": "auth.sse-session-authorized",
+      "ok": true,
+      "detail": {
+        "status": 200,
+        "type": "text/event-stream; charset=utf-8",
+        "head": "retry: 1500\n\nevent: hello\ndata: {\"schema\":\"digital-twin/sim-api@2\",\"frameSchema\":\"digital-twin/sim-frame@1\",\"deviceCount"
+      }
+    },
+    {
+      "name": "auth.sse-anonymous-denied",
+      "ok": true,
+      "detail": {
+        "status": 401
+      }
+    },
+    {
+      "name": "rbac.viewer-cannot-write",
+      "ok": true,
+      "detail": {
+        "status": 403,
+        "body": {
+          "ok": false,
+          "code": "ROLE_DENIED",
+          "message": "/api/command 需要 operator 角色，当前 viewer",
+          "required": "operator"
+        }
+      }
+    },
+    {
+      "name": "rbac.operator-can-pause",
+      "ok": true,
+      "detail": {
+        "status": 200,
+        "message": "已暂停"
+      }
+    },
+    {
+      "name": "rbac.takeover-needs-engineer",
+      "ok": true,
+      "detail": {
+        "status": 403,
+        "body": {
+          "ok": false,
+          "code": "ROLE_DENIED",
+          "message": "/api/command 需要 engineer 角色，当前 operator",
+          "required": "engineer"
+        }
+      }
+    },
+    {
+      "name": "rbac.operator-can-claim",
+      "ok": true,
+      "detail": {
+        "status": 200,
+        "body": "控制权：op-1"
+      }
+    },
+    {
+      "name": "rbac.batch-cannot-downgrade",
+      "ok": true,
+      "detail": {
+        "status": 403,
+        "body": {
+          "ok": false,
+          "code": "ROLE_DENIED",
+          "message": "/api/batch 需要 engineer 角色，当前 operator",
+          "required": "engineer"
+        }
+      }
+    },
+    {
+      "name": "rbac.engineer-batch-ok",
+      "ok": true,
+      "detail": {
+        "status": 200,
+        "body": "stop-on-error"
+      }
+    },
+    {
+      "name": "rbac.address-table-not-for-viewer",
+      "ok": true,
+      "detail": {
+        "status": 403,
+        "body": {
+          "ok": false,
+          "code": "ROLE_DENIED",
+          "message": "/api/protocol/config 需要 operator 角色，当前 viewer",
+          "required": "operator"
+        }
+      }
+    },
+    {
+      "name": "rbac.operator-reads-address-table",
+      "ok": true,
+      "detail": {
+        "status": 200
+      }
+    },
+    {
+      "name": "rbac.address-table-write-needs-engineer",
+      "ok": true,
+      "detail": {
+        "status": 403
+      }
+    },
+    {
+      "name": "csrf.cross-origin-write-denied",
+      "ok": true,
+      "detail": {
+        "status": 403,
+        "body": {
+          "ok": false,
+          "code": "ORIGIN_DENIED",
+          "message": "跨站写请求被拒绝"
+        }
+      }
+    },
+    {
+      "name": "csrf.sec-fetch-cross-site-denied",
+      "ok": true,
+      "detail": {
+        "status": 403
+      }
+    },
+    {
+      "name": "csrf.same-origin-allowed",
+      "ok": true,
+      "detail": {
+        "status": 200
+      }
+    },
+    {
+      "name": "redact.save-accepted",
+      "ok": true,
+      "detail": {
+        "status": 200
+      }
+    },
+    {
+      "name": "redact.secret-never-echoed",
+      "ok": true,
+      "detail": {
+        "config": "{\"schema\":\"digital-twin/field-addresses@1\",\"writeThrough\":false,\"bindings\":[{\"id\":\"gate-probe\",\"tag\":\"GateProbe\",\"protocol\":\"opcua\",\"endpoint\":\"opc.tcp://***@10.0.0.9:4840\",\"address\":\"ns=2;s=Gate\",\"dataType\":\"bool\",\"wordOrder\":\"be\",\"scale\":",
+        "statusHasSecret": false
+      }
+    },
+    {
+      "name": "redact.masked-resubmit-rejected",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "body": {
+          "ok": false,
+          "code": "MASKED_VALUE",
+          "message": "提交内容里含回显遮罩 ***：请把真实的端点/地址重新填入后再保存"
+        }
+      }
+    },
+    {
+      "name": "redact.reject-left-config-intact",
+      "ok": true,
+      "detail": {
+        "binding": "gate-probe"
+      }
+    },
+    {
+      "name": "redact.test-left-no-address-file-in-project",
+      "ok": true,
+      "detail": {
+        "projectAddressFileExists": false,
+        "tempFileBytes": 134
+      }
+    },
+    {
+      "name": "tls.serves-https",
+      "ok": true,
+      "detail": {
+        "status": 401
+      }
+    },
+    {
+      "name": "tls.session-over-https-secure-cookie",
+      "ok": true,
+      "detail": {
+        "status": 200,
+        "cookie": "twin_session=d54601d8a960cfbda53ce33af1d9e690.23fa230fea90e2d1c4f5bc2ed2668b9a5d0badf75d6a1bebada9dcbe81bb8301; Path=/; "
+      }
+    },
+    {
+      "name": "tls.http-to-tls-port-rejected",
+      "ok": true,
+      "detail": {
+        "status": 0
+      }
+    }
+  ],
+  "failures": []
+}

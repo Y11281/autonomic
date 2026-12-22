@@ -1,0 +1,22 @@
+{
+  "schema": "digital-twin/multiwindow-smoke@1",
+  "verifiedAt": "2026-11-14T20:21:30Z",
+  "buildStamp": "2026-11-14T20:09:50.791Z",
+  "backend": "Tabbit Browser（真实 Chromium）scratch 标签页 → http://127.0.0.1:4174（serve.mjs，忠实驱动）",
+  "views": {
+    "overview": { "canvas": true, "sourceBadge": "接口驱动（引擎 忠实运行时） / 接口：已连接", "sceneObjects": "353 / 353", "textLength": 12163 },
+    "walk": { "gate": true, "enterEnabled": true, "readyWaitMs": 4098 },
+    "control": { "deviceCount": 12, "utilization": 8.3, "protocolTab": { "visible": true, "writeThroughToggle": true, "emptyNotice": true, "log": true } },
+    "datawall": { "svgCharts": 5, "alarmSection": true, "textLength": 1360 }
+  },
+  "errors": {
+    "app": 0,
+    "extensionInjected": [
+      "TypeError: g[T] is not a function @ chrome-extension://abkclgdmdkokpdkbpdkoiiemhcaafbkg/SideBar.d70b0916.js:11:219557",
+      "404 /hybridaction/zybTrackerStatisticsAction（同一扩展的埋点请求）"
+    ],
+    "note": "已用 pageerror stack 与 response URL 证实全部来自浏览器扩展，非应用代码。"
+  },
+  "screenshot": "evidence/multiwindow/protocol-tab-final.png",
+  "method": "Tabbit nodejs：四视图逐页打开 → 等 canvas / 进入按钮就绪 / 协议页签点击 → 截图；标签页全部关闭。"
+}

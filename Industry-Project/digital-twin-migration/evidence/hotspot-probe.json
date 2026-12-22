@@ -1,0 +1,85 @@
+{
+  "at": "2026-11-23T02:50:43.217Z",
+  "url": "http://127.0.0.1:4174",
+  "ok": true,
+  "checks": [
+    {
+      "name": "markers-checkbox-removed",
+      "ok": true,
+      "detail": {
+        "removed": true
+      }
+    },
+    {
+      "name": "alarm-chip-present",
+      "ok": true,
+      "detail": {
+        "count": "0",
+        "cls": "alarm-chip",
+        "label": "告警未确认 0 条（当前无故障、抱闸或限位告警），点击展开告警面板"
+      }
+    },
+    {
+      "name": "hotspot-hover-found",
+      "ok": true,
+      "detail": {
+        "hits": 2,
+        "sample": [
+          {
+            "x": 1150,
+            "y": 329,
+            "name": "Palletizer",
+            "state": "运行中",
+            "transform": "translate3d(1256.4px, 263px, 0px) translate(-50%, -190%)"
+          },
+          {
+            "x": 1196,
+            "y": 329,
+            "name": "Palletizer",
+            "state": "运行中",
+            "transform": "translate3d(1256.4px, 263px, 0px) translate(-50%, -190%)"
+          }
+        ]
+      }
+    },
+    {
+      "name": "hotspot-click-selects-same-device",
+      "ok": true,
+      "detail": {
+        "tip": "Palletizer",
+        "selected": {
+          "open": true,
+          "name": "Palletizer",
+          "rows": [
+            "名称",
+            "对象 ID",
+            "类型",
+            "组合编号"
+          ]
+        }
+      }
+    },
+    {
+      "name": "hotspot-tip-follows-or-hides",
+      "ok": true,
+      "detail": {
+        "show": "true",
+        "transform": "translate3d(758.2px, 386.1px, 0px) translate(-50%, -190%)"
+      }
+    },
+    {
+      "name": "alarm-chip-reveals-panel",
+      "ok": true,
+      "detail": {
+        "collapsed": false,
+        "focused": "sim-alarms",
+        "alarms": 1
+      }
+    },
+    {
+      "name": "no-page-errors",
+      "ok": true,
+      "detail": []
+    }
+  ]
+}

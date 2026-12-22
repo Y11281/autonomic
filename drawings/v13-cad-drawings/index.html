@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>v13 关键设备 · GLB → CAD 图纸（A2 外形总装图）</title>
+<style>
+:root{--bg:#f4f6f8;--paper:#fff;--ink:#16212c;--muted:#5d6a78;--line:#dfe5ea;--accent:#0b4f6c;--accent2:#0f7b8a;--soft:#eef5f8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI","Microsoft YaHei","PingFang SC",Arial,sans-serif;font-size:14.5px;line-height:1.7}
+.hero{background:#0b4f6c;color:#fff;padding:34px 24px 28px}
+.hero-in{max-width:1180px;margin:0 auto}
+.kicker{font-size:11.5px;letter-spacing:.18em;opacity:.75;margin-bottom:10px}
+.hero h1{margin:0 0 8px;font-size:26px;line-height:1.35}
+.hero p{margin:0;max-width:900px;opacity:.92;font-size:14px}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.stat{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.24);border-radius:8px;padding:7px 12px;font-size:12.5px}
+.wrap{max-width:1180px;margin:0 auto;padding:22px 24px 60px}
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin:0 0 16px}
+.toolbar a.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:9px 14px;border-radius:8px;font-size:13px}
+.toolbar .hint{color:var(--muted);font-size:12.5px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:18px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 4px 16px rgba(16,35,55,.05);display:flex;flex-direction:column}
+.thumb{display:block;background:#fff;border-bottom:1px solid var(--line);aspect-ratio:594/420;overflow:hidden}
+.thumb img{display:block;width:100%;height:100%;object-fit:contain}
+.card-body{padding:14px 16px 16px}
+.card-top{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--muted);margin-bottom:4px}
+.idx{font-weight:700;color:var(--accent2);font-size:13px;letter-spacing:.08em}
+.code{font-family:Consolas,monospace;font-size:11.5px;background:var(--soft);padding:2px 6px;border-radius:4px;color:var(--accent)}
+.card h3{margin:2px 0 10px;font-size:17px;color:#0a3d55}
+.card h3 .en{font-size:12px;font-weight:400;color:var(--muted);margin-left:4px}
+.meta{display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;margin:0 0 12px}
+.meta div{min-width:0}
+.meta dt{font-size:11px;color:var(--muted);margin:0}
+.meta dd{margin:0;font-size:12.8px;font-weight:600;color:#22313f}
+.links{display:flex;flex-wrap:wrap;gap:7px}
+.links a{font-size:12px;text-decoration:none;color:var(--accent);border:1px solid var(--line);padding:5px 9px;border-radius:6px;background:#fbfdfe}
+.links a.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+.links a:hover{border-color:var(--accent2)}
+section.block{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin-top:20px}
+section.block h2{margin:0 0 10px;font-size:19px;color:#0a3d55;border-bottom:2px solid var(--accent);padding-bottom:7px}
+section.block h3{font-size:15px;margin:14px 0 6px;color:var(--accent)}
+section.block p,section.block li{font-size:13.6px}
+section.block ul,section.block ol{padding-left:22px;margin:6px 0 10px}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:8px;margin-top:10px}
+table{border-collapse:collapse;width:100%;font-size:12.8px}
+th{background:var(--accent);color:#fff;text-align:left;padding:8px 9px;font-weight:600;white-space:nowrap}
+td{padding:7px 9px;border-top:1px solid var(--line);vertical-align:top}
+tr:nth-child(even) td{background:#f9fbfc}
+.muted{color:var(--muted);font-size:11.5px}
+a{color:var(--accent2)}
+.note{background:#fff7e8;border:1px solid #f0d9b5;color:#5c3a10;border-radius:8px;padding:10px 13px;font-size:13px;margin:10px 0}
+.tag{display:inline-block;font-size:11.5px;background:var(--soft);color:var(--accent);border-radius:999px;padding:2px 8px;margin:0 4px 4px 0}
+.footer{max-width:1180px;margin:0 auto;padding:0 24px 40px;color:var(--muted);font-size:12px}
+@media (max-width:640px){.hero h1{font-size:20px}.wrap{padding:14px 12px 40px}.card h3{font-size:15px}}
+@media print{.hero{background:#0b4f6c !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.card{break-inside:avoid}}
+</style></head>
+<body>
+<header class="hero"><div class="hero-in">
+  <div class="kicker">V13 · DIGITAL TWIN ASSETS → CAD DRAWINGS</div>
+  <h1>v13 关键设备 · GLB → CAD 图纸</h1>
+  <p>从 <code>v13/Industry-Project/digital-twin-migration/models/catalog</code> 抽取 5 台关键设备的 GLB 模型，生成 A2 图幅的外形总装图：第一角三视图（主/俯/左）+ 轴测图 + A—A 断面图，含可见/不可见轮廓、中心线、剖面线、总体尺寸、标题栏、明细栏/模型信息与技术说明。</p>
+  <div class="stats">
+    <span class="stat">5 台关键设备</span><span class="stat">5 张 A2 图纸</span><span class="stat">PDF · SVG · DXF</span>
+    <span class="stat">第一角投影 · 单位 mm</span><span class="stat">生成日期 2026-12-17</span>
+  </div>
+</div></header>
+<main class="wrap">
+  <div class="toolbar">
+    <a class="btn" href="v13_key_equipment_A2_drawings.pdf" target="_blank">下载合集 PDF（5 页 A2）</a>
+    <span class="hint">点击卡片预览图可打开单张 PDF；DXF 可在 AutoCAD / 中望 / LibreCAD 中按图层编辑。</span>
+  </div>
+  <div class="grid">
+    <article class="card">
+      <a class="thumb" href="pdf/six-axis-robot.pdf" target="_blank"><img src="previews/six-axis-robot.png" alt="六轴工业机器人 图纸预览" loading="lazy"></a>
+      <div class="card-body">
+        <div class="card-top"><span class="idx">01</span><span class="code">WT-EQ-RBT-001</span></div>
+        <h3>六轴工业机器人 <span class="en">Six-Axis Robot</span></h3>
+        <dl class="meta">
+          <div><dt>外形尺寸</dt><dd>1686 × 795 × 2608 mm</dd></div>
+          <div><dt>主视图比例</dt><dd>1:15</dd></div>
+          <div><dt>三角面 / 对象</dt><dd>58,438 / 40</dd></div>
+          <div><dt>断面 A—A</dt><dd>Y = 0.0 mm</dd></div>
+        </dl>
+        <div class="links">
+          <a class="primary" href="pdf/six-axis-robot.pdf" target="_blank">PDF 打印版</a>
+          <a href="sheets/six-axis-robot.svg" target="_blank">SVG 矢量</a>
+          <a href="sheets/six-axis-robot.dxf" target="_blank">DXF 可编辑</a>
+        </div>
+      </div>
+    </article>
+    <article class="card">
+      <a class="thumb" href="pdf/gantry.pdf" target="_blank"><img src="previews/gantry.png" alt="龙门搬运机器人 图纸预览" loading="lazy"></a>
+      <div class="card-body">
+        <div class="card-top"><span class="idx">02</span><span class="code">WT-EQ-GAN-001</span></div>
+        <h3>龙门搬运机器人 <span class="en">Gantry</span></h3>
+        <dl class="meta">
+          <div><dt>外形尺寸</dt><dd>4400 × 2400 × 1970 mm</dd></div>
+          <div><dt>主视图比例</dt><dd>1:20</dd></div>
+          <div><dt>三角面 / 对象</dt><dd>15,024 / 22</dd></div>
+          <div><dt>断面 A—A</dt><dd>X = 0.0 mm</dd></div>
+        </dl>
+        <div class="links">
+          <a class="primary" href="pdf/gantry.pdf" target="_blank">PDF 打印版</a>
+          <a href="sheets/gantry.svg" target="_blank">SVG 矢量</a>
+          <a href="sheets/gantry.dxf" target="_blank">DXF 可编辑</a>
+        </div>
+      </div>
+    </article>
+    <article class="card">
+      <a class="thumb" href="pdf/agv.pdf" target="_blank"><img src="previews/agv.png" alt="智能叉车AGV 图纸预览" loading="lazy"></a>
+      <div class="card-body">
+        <div class="card-top"><span class="idx">03</span><span class="code">WT-EQ-AGV-001</span></div>
+        <h3>智能叉车AGV <span class="en">AGV</span></h3>
+        <dl class="meta">
+          <div><dt>外形尺寸</dt><dd>2758 × 1259 × 2796 mm</dd></div>
+          <div><dt>主视图比例</dt><dd>1:20</dd></div>
+          <div><dt>三角面 / 对象</dt><dd>54,342 / 11</dd></div>
+          <div><dt>断面 A—A</dt><dd>X = 0.0 mm</dd></div>
+        </dl>
+        <div class="links">
+          <a class="primary" href="pdf/agv.pdf" target="_blank">PDF 打印版</a>
+          <a href="sheets/agv.svg" target="_blank">SVG 矢量</a>
+          <a href="sheets/agv.dxf" target="_blank">DXF 可编辑</a>
+        </div>
+      </div>
+    </article>
+    <article class="card">
+      <a class="thumb" href="pdf/stretch-wrapper.pdf" target="_blank"><img src="previews/stretch-wrapper.png" alt="缠绕包装机 图纸预览" loading="lazy"></a>
+      <div class="card-body">
+        <div class="card-top"><span class="idx">04</span><span class="code">WT-EQ-SWP-001</span></div>
+        <h3>缠绕包装机 <span class="en">Stretch-Wrapper</span></h3>
+        <dl class="meta">
+          <div><dt>外形尺寸</dt><dd>2496 × 838 × 3180 mm</dd></div>
+          <div><dt>主视图比例</dt><dd>1:20</dd></div>
+          <div><dt>三角面 / 对象</dt><dd>3,104 / 12</dd></div>
+          <div><dt>断面 A—A</dt><dd>X = 918.5 mm</dd></div>
+        </dl>
+        <div class="links">
+          <a class="primary" href="pdf/stretch-wrapper.pdf" target="_blank">PDF 打印版</a>
+          <a href="sheets/stretch-wrapper.svg" target="_blank">SVG 矢量</a>
+          <a href="sheets/stretch-wrapper.dxf" target="_blank">DXF 可编辑</a>
+        </div>
+      </div>
+    </article>
+    <article class="card">
+      <a class="thumb" href="pdf/belt-conveyor.pdf" target="_blank"><img src="previews/belt-conveyor.png" alt="皮带输送机 图纸预览" loading="lazy"></a>
+      <div class="card-body">
+        <div class="card-top"><span class="idx">05</span><span class="code">WT-EQ-BCV-001</span></div>
+        <h3>皮带输送机 <span class="en">Belt-Conveyor</span></h3>
+        <dl class="meta">
+          <div><dt>外形尺寸</dt><dd>4170 × 1634 × 2147 mm</dd></div>
+          <div><dt>主视图比例</dt><dd>1:20</dd></div>
+          <div><dt>三角面 / 对象</dt><dd>1,396 / 82</dd></div>
+          <div><dt>断面 A—A</dt><dd>X = -1918.2 mm</dd></div>
+        </dl>
+        <div class="links">
+          <a class="primary" href="pdf/belt-conveyor.pdf" target="_blank">PDF 打印版</a>
+          <a href="sheets/belt-conveyor.svg" target="_blank">SVG 矢量</a>
+          <a href="sheets/belt-conveyor.dxf" target="_blank">DXF 可编辑</a>
+        </div>
+      </div>
+    </article></div>
+
+  <section class="block">
+    <h2>图纸清单</h2>
+    <div class="tbl"><table>
+      <thead><tr><th>#</th><th>设备</th><th>图号</th><th>外形尺寸 X×Y×Z (mm)</th><th>主视图比例</th><th>三角面</th><th>断面 A—A</th><th>文件</th></tr></thead>
+      <tbody><tr><td>1</td><td><strong>六轴工业机器人</strong><br><span class='muted'>Six-Axis Robot</span></td><td>WT-EQ-RBT-001</td><td>1686 × 795 × 2608</td><td>1:15</td><td>58,438</td><td>Y=0.0</td><td><a href='pdf/six-axis-robot.pdf'>PDF</a> · <a href='sheets/six-axis-robot.svg'>SVG</a> · <a href='sheets/six-axis-robot.dxf'>DXF</a></td></tr><tr><td>2</td><td><strong>龙门搬运机器人</strong><br><span class='muted'>Gantry</span></td><td>WT-EQ-GAN-001</td><td>4400 × 2400 × 1970</td><td>1:20</td><td>15,024</td><td>X=0.0</td><td><a href='pdf/gantry.pdf'>PDF</a> · <a href='sheets/gantry.svg'>SVG</a> · <a href='sheets/gantry.dxf'>DXF</a></td></tr><tr><td>3</td><td><strong>智能叉车AGV</strong><br><span class='muted'>AGV</span></td><td>WT-EQ-AGV-001</td><td>2758 × 1259 × 2796</td><td>1:20</td><td>54,342</td><td>X=0.0</td><td><a href='pdf/agv.pdf'>PDF</a> · <a href='sheets/agv.svg'>SVG</a> · <a href='sheets/agv.dxf'>DXF</a></td></tr><tr><td>4</td><td><strong>缠绕包装机</strong><br><span class='muted'>Stretch-Wrapper</span></td><td>WT-EQ-SWP-001</td><td>2496 × 838 × 3180</td><td>1:20</td><td>3,104</td><td>X=918.5</td><td><a href='pdf/stretch-wrapper.pdf'>PDF</a> · <a href='sheets/stretch-wrapper.svg'>SVG</a> · <a href='sheets/stretch-wrapper.dxf'>DXF</a></td></tr><tr><td>5</td><td><strong>皮带输送机</strong><br><span class='muted'>Belt-Conveyor</span></td><td>WT-EQ-BCV-001</td><td>4170 × 1634 × 2147</td><td>1:20</td><td>1,396</td><td>X=-1918.2</td><td><a href='pdf/belt-conveyor.pdf'>PDF</a> · <a href='sheets/belt-conveyor.svg'>SVG</a> · <a href='sheets/belt-conveyor.dxf'>DXF</a></td></tr></tbody>
+    </table></div>
+  </section>
+
+  <section class="block">
+    <h2>每张图纸包含什么</h2>
+    <ul>
+      <li><strong>视图</strong>：主视图（自 -Y 看）、俯视图（置于主视图下方）、左视图（置于主视图右侧），符合第一角投影；右上角为轴测图（示意）。</li>
+      <li><strong>线型</strong>：粗实线为可见轮廓；浅灰虚线为不可见轮廓（隐藏线）；红色点划线为中心线与剖切符号；45° 细线为剖面线。</li>
+      <li><strong>断面</strong>：A—A 为常数坐标的剖切面（默认 X=常数；六轴机器人采用 Y=0 纵向剖面以表达臂/底座轮廓），自动选取切长较大且贯穿高度的位置，仅表达剖切面，含剖面线与断面尺寸；俯视图上标有剖切位置与投射方向。</li>
+      <li><strong>尺寸</strong>：总体外形尺寸 X/Y/Z（由模型包围盒量测，单位 mm）与断面轮廓尺寸；未注公差按 GB/T 1804-m（仅作示意）。</li>
+      <li><strong>表格与标题栏</strong>：明细栏（有语义部件名时按网格对象汇总）或模型信息（对象/顶点/三角面/材质/包围盒）；标题栏含图名、图号、比例、图幅、版本、日期、来源、投影法、单位；技术说明 6 条。</li>
+    </ul>
+  </section>
+
+  <section class="block">
+    <h2>生成方法与质量检查</h2>
+    <ol>
+      <li><strong>抽取与归一化</strong>：Blender 4.5 无界面导入 GLB（保持 +Y-up→Z-up 转换），取世界坐标、三角面与对象名；顶点按 0.1 mm 焊接；整体平移使 XY 居中、Z 落地（源尺寸与平移量记录在各 <code>sheets/*.json</code>）。</li>
+      <li><strong>特征线提取</strong>：提取边界边、折痕边（相邻面法线夹角 &gt; 35°）与轮廓边（相邻面朝向相反），作为候选线。</li>
+      <li><strong>消隐（HLR）</strong>：每个视图用正交投影 + 约 2100 px 的 Z-buffer 深度图；沿候选边采样并与深度图比较，得到可见/隐藏线段；隐藏线按长度筛选（每视图最多 600 段）。</li>
+      <li><strong>断面与剖面线</strong>：三角面与 X=常数平面求交，得到断面轮廓；45° 扫描线按奇偶规则裁剪剖面线。</li>
+      <li><strong>出图</strong>：RDP 折线简化（0.06 mm）后写入 SVG 与 DXF R12（GBK、mm、图层：VISIBLE/HIDDEN/CENTER/CUTPLANE/DIM/HATCH/SECTION/ISO/FRAME/TEXT/TITLE）；同一图元数据同时驱动 SVG 与 DXF，保证一致。</li>
+      <li><strong>检查</strong>：已逐张渲染 PNG 目视检查视图/标注/表格无越界与遮挡；DXF 实体数与图层数已核对；PDF 由 Chrome 按 594×420 mm 输出。</li>
+    </ol>
+    <div class="note"><strong>重要限制：</strong>本批图纸是由展示级 GLB 网格自动生成的<strong>外形/总装参考图</strong>，<strong>不是加工图</strong>。尺寸来自模型包围盒/几何量测，未做实物复核；未包含公差、GD&amp;T、材料、表面处理、焊接符号等制造信息；部分源模型部件名为通用命名（Mesh_0…），明细栏以模型信息代替；隐藏线为网格级 HLR，薄壁/重叠面处可能有冗余线。下料、加工、采购前请以源 CAD 或实测数据复核，并由工程师签审。</div>
+  </section>
+
+  <section class="block">
+    <h2>文件说明</h2>
+    <ul>
+      <li><code>pdf/&lt;slug&gt;.pdf</code>：单张 A2 PDF（594×420 mm），用于打印/评审；<code>v13_key_equipment_A2_drawings.pdf</code> 为 5 页合集。</li>
+      <li><code>sheets/&lt;slug&gt;.svg</code>：矢量图，可在 Illustrator/Inkscape/浏览器中编辑或放大；<code>sheets/&lt;slug&gt;.dxf</code>：AutoCAD R12 ASCII DXF（GBK 编码，图面 mm，1:1 出图），按图层可关/改隐藏线、中心线、尺寸等。</li>
+      <li><code>sheets/&lt;slug&gt;.json</code>：尺寸、比例、断面位置、三角面数、部件清单等元数据；<code>models/</code>：从 v13 抽取的 5 个 GLB 源文件；<code>scripts/</code>：可复现的提取/出图脚本。</li>
+    </ul>
+  </section>
+</main>
+<footer class="footer">来源：v13/Industry-Project/digital-twin-migration/models/catalog · 生成日期 2026-12-17 · 图纸为 AI 自动生成，待工程师审核。</footer>
+</body></html>

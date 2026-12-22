@@ -1,0 +1,7307 @@
+{
+  "generatedAt": "2026-11-19T02:12:45.882475+00:00",
+  "root": "D:\\shuziluansheng\\v12.0\\Industry-Project\\digital-twin-migration",
+  "manifest": "D:\\shuziluansheng\\v12.0\\Industry-Project\\digital-twin-migration\\data\\manifest.json",
+  "units": "metre",
+  "upAxis": "Y",
+  "declared": {
+    "models": 180,
+    "instances": 353,
+    "factory": {
+      "meshes": 1813,
+      "triangles": 2429440,
+      "bounds": {
+        "min": [
+          -24.266247062794864,
+          -1.6275413510203363,
+          -17.461016212463385
+        ],
+        "max": [
+          40.26624706279486,
+          18.048667907714844,
+          13.13899980628491
+        ]
+      },
+      "status": "exported",
+      "file": "models/factory.glb",
+      "bytes": 69341240,
+      "sourceObjects": 353
+    },
+    "failures": [],
+    "differences": [
+      {
+        "key": "Custom shader effect reduced to standard material:MeshStandardMaterial",
+        "kind": "Custom shader effect reduced to standard material",
+        "name": "MeshStandardMaterial"
+      },
+      {
+        "key": "Non-mesh overlay excluded from GLB:LineSegments",
+        "kind": "Non-mesh overlay excluded from GLB",
+        "name": "LineSegments"
+      },
+      {
+        "key": "Instance colors require verification:CylinderGeometry",
+        "kind": "Instance colors require verification",
+        "name": "CylinderGeometry"
+      },
+      {
+        "key": "Custom shader effect reduced to standard material:Floor_01",
+        "kind": "Custom shader effect reduced to standard material",
+        "name": "Floor_01"
+      }
+    ]
+  },
+  "models": [
+    {
+      "key": "0963e5134965df4a8055",
+      "packageId": "dt.agv",
+      "kind": "catalog",
+      "file": "models/catalog/dt-agv-0963e5134965df4a8055.glb",
+      "manifestMeshes": 11,
+      "manifestTriangles": 54342,
+      "manifestBytes": 2763228,
+      "joints": [
+        {
+          "name": "lift",
+          "link": "carriage",
+          "type": "prismatic",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": 0,
+          "max": 8
+        },
+        {
+          "name": "piston",
+          "link": "piston",
+          "type": "prismatic",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": 0,
+          "max": 4,
+          "cosmetic": true
+        },
+        {
+          "name": "wheelLF",
+          "link": "wheelLF",
+          "type": "revolute",
+          "axis": [
+            -1,
+            0,
+            0
+          ],
+          "min": -3.141592653589793,
+          "max": 3.141592653589793,
+          "cosmetic": true
+        },
+        {
+          "name": "wheelLR",
+          "link": "wheelLR",
+          "type": "revolute",
+          "axis": [
+            -1,
+            0,
+            0
+          ],
+          "min": -3.141592653589793,
+          "max": 3.141592653589793,
+          "cosmetic": true
+        },
+        {
+          "name": "wheelRF",
+          "link": "wheelRF",
+          "type": "revolute",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "min": -3.141592653589793,
+          "max": 3.141592653589793,
+          "cosmetic": true
+        },
+        {
+          "name": "wheelRR",
+          "link": "wheelRR",
+          "type": "revolute",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "min": -3.141592653589793,
+          "max": 3.141592653589793,
+          "cosmetic": true
+        }
+      ],
+      "actualBytes": 2763228,
+      "declaredBytes": 2763228,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 16828
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 2746372
+        }
+      ],
+      "gltfMeshes": 11,
+      "meshNodes": 11,
+      "instancedNodes": 0,
+      "nodes": 26,
+      "materials": 2,
+      "gltfTriangles": 54342,
+      "renderedTriangles": 54342,
+      "extensionsUsed": [
+        "EXT_texture_webp",
+        "KHR_materials_specular"
+      ],
+      "extensionsRequired": [
+        "EXT_texture_webp"
+      ],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "87f3ff6917579391c6d3",
+      "packageId": "dt.barcode-scanner",
+      "kind": "catalog",
+      "file": "models/catalog/dt-barcode-scanner-87f3ff6917579391c6d3.glb",
+      "manifestMeshes": 6,
+      "manifestTriangles": 1226,
+      "manifestBytes": 85340,
+      "joints": [],
+      "actualBytes": 85340,
+      "declaredBytes": 85340,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 7172
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 78140
+        }
+      ],
+      "gltfMeshes": 6,
+      "meshNodes": 6,
+      "instancedNodes": 0,
+      "nodes": 11,
+      "materials": 5,
+      "gltfTriangles": 1226,
+      "renderedTriangles": 1226,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "b66f4932af8fb41c2dbc",
+      "packageId": "dt.belt-conveyor",
+      "kind": "catalog",
+      "file": "models/catalog/dt-belt-conveyor-b66f4932af8fb41c2dbc.glb",
+      "manifestMeshes": 6,
+      "manifestTriangles": 1396,
+      "manifestBytes": 1519384,
+      "joints": [],
+      "actualBytes": 1519384,
+      "declaredBytes": 1519384,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 10728
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 1508628
+        }
+      ],
+      "gltfMeshes": 6,
+      "meshNodes": 6,
+      "instancedNodes": 6,
+      "nodes": 8,
+      "materials": 5,
+      "gltfTriangles": 94,
+      "renderedTriangles": 1396,
+      "extensionsUsed": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "extensionsRequired": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "d7ddf09cddbb002ce3ba",
+      "packageId": "dt.blade-stop",
+      "kind": "catalog",
+      "file": "models/catalog/dt-blade-stop-d7ddf09cddbb002ce3ba.glb",
+      "manifestMeshes": 6,
+      "manifestTriangles": 1042,
+      "manifestBytes": 76208,
+      "joints": [
+        {
+          "name": "raise",
+          "link": "bladeRoot",
+          "type": "prismatic",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": 0,
+          "max": 0.62
+        }
+      ],
+      "actualBytes": 76208,
+      "declaredBytes": 76208,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 6888
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 69292
+        }
+      ],
+      "gltfMeshes": 6,
+      "meshNodes": 6,
+      "instancedNodes": 0,
+      "nodes": 9,
+      "materials": 4,
+      "gltfTriangles": 1042,
+      "renderedTriangles": 1042,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "c5d56162e8bf520cf57d",
+      "packageId": "dt.bollards",
+      "kind": "catalog",
+      "file": "models/catalog/dt-bollards-c5d56162e8bf520cf57d.glb",
+      "manifestMeshes": 3,
+      "manifestTriangles": 1280,
+      "manifestBytes": 10300,
+      "joints": [],
+      "actualBytes": 10300,
+      "declaredBytes": 10300,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 5532
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 4740
+        }
+      ],
+      "gltfMeshes": 3,
+      "meshNodes": 3,
+      "instancedNodes": 3,
+      "nodes": 5,
+      "materials": 2,
+      "gltfTriangles": 142,
+      "renderedTriangles": 1280,
+      "extensionsUsed": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "extensionsRequired": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "545c84dabe8f7834c8a1",
+      "packageId": "dt.box",
+      "kind": "catalog",
+      "file": "models/catalog/dt-box-545c84dabe8f7834c8a1.glb",
+      "manifestMeshes": 1,
+      "manifestTriangles": 588,
+      "manifestBytes": 1321324,
+      "joints": [],
+      "actualBytes": 1321324,
+      "declaredBytes": 1321324,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 2064
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 1319232
+        }
+      ],
+      "gltfMeshes": 1,
+      "meshNodes": 1,
+      "instancedNodes": 0,
+      "nodes": 3,
+      "materials": 1,
+      "gltfTriangles": 588,
+      "renderedTriangles": 588,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "5f46fde953f5948f5f1d",
+      "packageId": "dt.box-spawner",
+      "kind": "catalog",
+      "file": "models/catalog/dt-box-spawner-5f46fde953f5948f5f1d.glb",
+      "manifestMeshes": 2,
+      "manifestTriangles": 52,
+      "manifestBytes": 6452,
+      "joints": [],
+      "actualBytes": 6452,
+      "declaredBytes": 6452,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 2688
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 3736
+        }
+      ],
+      "gltfMeshes": 2,
+      "meshNodes": 2,
+      "instancedNodes": 0,
+      "nodes": 6,
+      "materials": 2,
+      "gltfTriangles": 52,
+      "renderedTriangles": 52,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "d9ee7daf47a4b9bbb0e2",
+      "packageId": "dt.chain-transfer",
+      "kind": "catalog",
+      "file": "models/catalog/dt-chain-transfer-d9ee7daf47a4b9bbb0e2.glb",
+      "manifestMeshes": 3,
+      "manifestTriangles": 5500,
+      "manifestBytes": 408508,
+      "joints": [
+        {
+          "name": "lift",
+          "link": "chainBank",
+          "type": "prismatic",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": 0,
+          "max": 0.095
+        }
+      ],
+      "actualBytes": 408508,
+      "declaredBytes": 408508,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 4092
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 404388
+        }
+      ],
+      "gltfMeshes": 3,
+      "meshNodes": 3,
+      "instancedNodes": 0,
+      "nodes": 6,
+      "materials": 3,
+      "gltfTriangles": 5500,
+      "renderedTriangles": 5500,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "a92c43a012636d5bdd54",
+      "packageId": "dt.color-sensor",
+      "kind": "catalog",
+      "file": "models/catalog/dt-color-sensor-a92c43a012636d5bdd54.glb",
+      "manifestMeshes": 6,
+      "manifestTriangles": 888,
+      "manifestBytes": 53100,
+      "joints": [],
+      "actualBytes": 53100,
+      "declaredBytes": 53100,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 7232
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 45840
+        }
+      ],
+      "gltfMeshes": 6,
+      "meshNodes": 6,
+      "instancedNodes": 0,
+      "nodes": 10,
+      "materials": 6,
+      "gltfTriangles": 888,
+      "renderedTriangles": 888,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "be87ac936560dde769f7",
+      "packageId": "dt.curved-conveyor",
+      "kind": "catalog",
+      "file": "models/catalog/dt-curved-conveyor-be87ac936560dde769f7.glb",
+      "manifestMeshes": 5,
+      "manifestTriangles": 2132,
+      "manifestBytes": 1596600,
+      "joints": [],
+      "actualBytes": 1596600,
+      "declaredBytes": 1596600,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 6484
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 1590088
+        }
+      ],
+      "gltfMeshes": 5,
+      "meshNodes": 5,
+      "instancedNodes": 0,
+      "nodes": 7,
+      "materials": 5,
+      "gltfTriangles": 2132,
+      "renderedTriangles": 2132,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "5e213b62c47c9a670c91",
+      "packageId": "dt.curved-roller-conveyor",
+      "kind": "catalog",
+      "file": "models/catalog/dt-curved-roller-conveyor-5e213b62c47c9a670c91.glb",
+      "manifestMeshes": 6,
+      "manifestTriangles": 26196,
+      "manifestBytes": 116208,
+      "joints": [],
+      "actualBytes": 116208,
+      "declaredBytes": 116208,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 8780
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 107400
+        }
+      ],
+      "gltfMeshes": 6,
+      "meshNodes": 6,
+      "instancedNodes": 2,
+      "nodes": 8,
+      "materials": 5,
+      "gltfTriangles": 2608,
+      "renderedTriangles": 26196,
+      "extensionsUsed": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "extensionsRequired": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "791161363e5f915845a5",
+      "packageId": "dt.despawner",
+      "kind": "catalog",
+      "file": "models/catalog/dt-despawner-791161363e5f915845a5.glb",
+      "manifestMeshes": 1,
+      "manifestTriangles": 12,
+      "manifestBytes": 2340,
+      "joints": [],
+      "actualBytes": 2340,
+      "declaredBytes": 2340,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 1472
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 840
+        }
+      ],
+      "gltfMeshes": 1,
+      "meshNodes": 1,
+      "instancedNodes": 0,
+      "nodes": 4,
+      "materials": 1,
+      "gltfTriangles": 12,
+      "renderedTriangles": 12,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "09e38419cfc88dc2e42e",
+      "packageId": "dt.diffuse-sensor",
+      "kind": "catalog",
+      "file": "models/catalog/dt-diffuse-sensor-09e38419cfc88dc2e42e.glb",
+      "manifestMeshes": 6,
+      "manifestTriangles": 888,
+      "manifestBytes": 53136,
+      "joints": [],
+      "actualBytes": 53136,
+      "declaredBytes": 53136,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 7268
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 45840
+        }
+      ],
+      "gltfMeshes": 6,
+      "meshNodes": 6,
+      "instancedNodes": 0,
+      "nodes": 10,
+      "materials": 6,
+      "gltfTriangles": 888,
+      "renderedTriangles": 888,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "c643b93d3de039fb8de5",
+      "packageId": "dt.diverter",
+      "kind": "catalog",
+      "file": "models/catalog/dt-diverter-c643b93d3de039fb8de5.glb",
+      "manifestMeshes": 13,
+      "manifestTriangles": 4184,
+      "manifestBytes": 402556,
+      "joints": [
+        {
+          "name": "ext3",
+          "link": "partEnd",
+          "type": "prismatic",
+          "axis": [
+            0,
+            0,
+            -1
+          ],
+          "min": 0,
+          "max": 1.5
+        }
+      ],
+      "actualBytes": 402556,
+      "declaredBytes": 402556,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14860
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 387668
+        }
+      ],
+      "gltfMeshes": 13,
+      "meshNodes": 13,
+      "instancedNodes": 0,
+      "nodes": 17,
+      "materials": 11,
+      "gltfTriangles": 4184,
+      "renderedTriangles": 4184,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "92fecb34a38ad3735813",
+      "packageId": "dt.fence",
+      "kind": "catalog",
+      "file": "models/catalog/dt-fence-92fecb34a38ad3735813.glb",
+      "manifestMeshes": 2,
+      "manifestTriangles": 2340,
+      "manifestBytes": 161196,
+      "joints": [],
+      "actualBytes": 161196,
+      "declaredBytes": 161196,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 2488
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 158680
+        }
+      ],
+      "gltfMeshes": 2,
+      "meshNodes": 2,
+      "instancedNodes": 0,
+      "nodes": 4,
+      "materials": 2,
+      "gltfTriangles": 2340,
+      "renderedTriangles": 2340,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "7a78de9d7181aa3347da",
+      "packageId": "dt.flex-conveyor",
+      "kind": "catalog",
+      "file": "models/catalog/dt-flex-conveyor-7a78de9d7181aa3347da.glb",
+      "manifestMeshes": 25,
+      "manifestTriangles": 16860,
+      "manifestBytes": 1035388,
+      "joints": [
+        {
+          "name": "h0",
+          "link": "s0",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h1",
+          "link": "s1",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h2",
+          "link": "s2",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h3",
+          "link": "s3",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h4",
+          "link": "s4",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h5",
+          "link": "s5",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h6",
+          "link": "s6",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h7",
+          "link": "s7",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h8",
+          "link": "s8",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h9",
+          "link": "s9",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h10",
+          "link": "s10",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h11",
+          "link": "s11",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h12",
+          "link": "s12",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h13",
+          "link": "s13",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h14",
+          "link": "s14",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h15",
+          "link": "s15",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        }
+      ],
+      "actualBytes": 1035388,
+      "declaredBytes": 1035388,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 27960
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 1007400
+        }
+      ],
+      "gltfMeshes": 25,
+      "meshNodes": 25,
+      "instancedNodes": 0,
+      "nodes": 59,
+      "materials": 2,
+      "gltfTriangles": 16860,
+      "renderedTriangles": 16860,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "26a1e00b1a7d48337f9f",
+      "packageId": "dt.floor-marking",
+      "kind": "catalog",
+      "file": "models/catalog/dt-floor-marking-26a1e00b1a7d48337f9f.glb",
+      "manifestMeshes": 2,
+      "manifestTriangles": 70,
+      "manifestBytes": 7288,
+      "joints": [],
+      "actualBytes": 7288,
+      "declaredBytes": 7288,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 2420
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 4840
+        }
+      ],
+      "gltfMeshes": 2,
+      "meshNodes": 2,
+      "instancedNodes": 0,
+      "nodes": 4,
+      "materials": 2,
+      "gltfTriangles": 70,
+      "renderedTriangles": 70,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "5f89618745f303c29d58",
+      "packageId": "dt.gantry",
+      "kind": "catalog",
+      "file": "models/catalog/dt-gantry-5f89618745f303c29d58.glb",
+      "manifestMeshes": 22,
+      "manifestTriangles": 15024,
+      "manifestBytes": 3169164,
+      "joints": [
+        {
+          "name": "x",
+          "link": "xCarriage",
+          "type": "prismatic",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "min": -10,
+          "max": 10,
+          "minParam": {
+            "param": "frameLength",
+            "scale": -0.5,
+            "add": 0.06,
+            "max": 0
+          },
+          "maxParam": {
+            "param": "frameLength",
+            "scale": 0.5,
+            "add": -0.06,
+            "min": 0
+          },
+          "servo": {
+            "maxVelocity": 10,
+            "maxAccel": 50
+          }
+        },
+        {
+          "name": "y",
+          "link": "yCarriage",
+          "type": "prismatic",
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "min": -5,
+          "max": 5,
+          "minParam": {
+            "param": "frameWidth",
+            "scale": -0.5,
+            "add": 0.06,
+            "max": 0
+          },
+          "maxParam": {
+            "param": "frameWidth",
+            "scale": 0.5,
+            "add": -0.06,
+            "min": 0
+          },
+          "servo": {
+            "maxVelocity": 10,
+            "maxAccel": 50
+          }
+        },
+        {
+          "name": "z",
+          "link": "lift",
+          "type": "prismatic",
+          "axis": [
+            0,
+            -1,
+            0
+          ],
+          "min": 0,
+          "max": 10,
+          "maxParam": {
+            "param": "frameHeight",
+            "add": -0.225,
+            "min": 0
+          },
+          "servo": {
+            "maxVelocity": 10,
+            "maxAccel": 50
+          }
+        }
+      ],
+      "actualBytes": 3169164,
+      "declaredBytes": 3169164,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 21308
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 3147828
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 22,
+      "instancedNodes": 0,
+      "nodes": 54,
+      "materials": 3,
+      "gltfTriangles": 12198,
+      "renderedTriangles": 15024,
+      "extensionsUsed": [
+        "KHR_materials_emissive_strength"
+      ],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "266b668b4be04a47cd7a",
+      "packageId": "dt.guard-rail",
+      "kind": "catalog",
+      "file": "models/catalog/dt-guard-rail-266b668b4be04a47cd7a.glb",
+      "manifestMeshes": 3,
+      "manifestTriangles": 60,
+      "manifestBytes": 4068,
+      "joints": [],
+      "actualBytes": 4068,
+      "declaredBytes": 4068,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 3080
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 960
+        }
+      ],
+      "gltfMeshes": 3,
+      "meshNodes": 3,
+      "instancedNodes": 1,
+      "nodes": 8,
+      "materials": 3,
+      "gltfTriangles": 36,
+      "renderedTriangles": 60,
+      "extensionsUsed": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "extensionsRequired": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "03538e7dd94186e9babe",
+      "packageId": "dt.laser-sensor",
+      "kind": "catalog",
+      "file": "models/catalog/dt-laser-sensor-03538e7dd94186e9babe.glb",
+      "manifestMeshes": 7,
+      "manifestTriangles": 1292,
+      "manifestBytes": 74224,
+      "joints": [],
+      "actualBytes": 74224,
+      "declaredBytes": 74224,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 8460
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 65736
+        }
+      ],
+      "gltfMeshes": 7,
+      "meshNodes": 7,
+      "instancedNodes": 0,
+      "nodes": 11,
+      "materials": 7,
+      "gltfTriangles": 1292,
+      "renderedTriangles": 1292,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "9dde338fdd1bc62a2b7d",
+      "packageId": "dt.light-curtain",
+      "kind": "catalog",
+      "file": "models/catalog/dt-light-curtain-9dde338fdd1bc62a2b7d.glb",
+      "manifestMeshes": 7,
+      "manifestTriangles": 238,
+      "manifestBytes": 22284,
+      "joints": [],
+      "actualBytes": 22284,
+      "declaredBytes": 22284,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 8028
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 14228
+        }
+      ],
+      "gltfMeshes": 7,
+      "meshNodes": 7,
+      "instancedNodes": 0,
+      "nodes": 14,
+      "materials": 6,
+      "gltfTriangles": 238,
+      "renderedTriangles": 238,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "95652e1ee14b45b698bf",
+      "packageId": "dt.pallet",
+      "kind": "catalog",
+      "file": "models/catalog/dt-pallet-95652e1ee14b45b698bf.glb",
+      "manifestMeshes": 1,
+      "manifestTriangles": 2484,
+      "manifestBytes": 1634904,
+      "joints": [],
+      "actualBytes": 1634904,
+      "declaredBytes": 1634904,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 2172
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 1632704
+        }
+      ],
+      "gltfMeshes": 1,
+      "meshNodes": 1,
+      "instancedNodes": 0,
+      "nodes": 3,
+      "materials": 1,
+      "gltfTriangles": 2484,
+      "renderedTriangles": 2484,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "823544925c63c215dc75",
+      "packageId": "dt.pallet-dispenser",
+      "kind": "catalog",
+      "file": "models/catalog/dt-pallet-dispenser-823544925c63c215dc75.glb",
+      "manifestMeshes": 10,
+      "manifestTriangles": 6284,
+      "manifestBytes": 412892,
+      "joints": [
+        {
+          "name": "lift",
+          "link": "carriage",
+          "type": "prismatic",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -0.26,
+          "max": 0.01
+        },
+        {
+          "name": "forkW",
+          "link": "forkW",
+          "type": "prismatic",
+          "axis": [
+            -1,
+            0,
+            0
+          ],
+          "min": 0,
+          "max": 0.24
+        },
+        {
+          "name": "forkE",
+          "link": "forkE",
+          "type": "prismatic",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "min": 0,
+          "max": 0.24
+        }
+      ],
+      "actualBytes": 412892,
+      "declaredBytes": 412892,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 12560
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 400304
+        }
+      ],
+      "gltfMeshes": 10,
+      "meshNodes": 10,
+      "instancedNodes": 1,
+      "nodes": 18,
+      "materials": 7,
+      "gltfTriangles": 6220,
+      "renderedTriangles": 6284,
+      "extensionsUsed": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "extensionsRequired": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "29eb7b107e61c2cb82fc",
+      "packageId": "dt.pallet-spawner",
+      "kind": "catalog",
+      "file": "models/catalog/dt-pallet-spawner-29eb7b107e61c2cb82fc.glb",
+      "manifestMeshes": 2,
+      "manifestTriangles": 52,
+      "manifestBytes": 6460,
+      "joints": [],
+      "actualBytes": 6460,
+      "declaredBytes": 6460,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 2696
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 3736
+        }
+      ],
+      "gltfMeshes": 2,
+      "meshNodes": 2,
+      "instancedNodes": 0,
+      "nodes": 6,
+      "materials": 2,
+      "gltfTriangles": 52,
+      "renderedTriangles": 52,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "9923e64653c157cf93ad",
+      "packageId": "dt.platform",
+      "kind": "catalog",
+      "file": "models/catalog/dt-platform-9923e64653c157cf93ad.glb",
+      "manifestMeshes": 35,
+      "manifestTriangles": 7260,
+      "manifestBytes": 753992,
+      "joints": [],
+      "actualBytes": 753992,
+      "declaredBytes": 753992,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 30680
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 723284
+        }
+      ],
+      "gltfMeshes": 35,
+      "meshNodes": 35,
+      "instancedNodes": 20,
+      "nodes": 70,
+      "materials": 35,
+      "gltfTriangles": 6924,
+      "renderedTriangles": 7260,
+      "extensionsUsed": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "extensionsRequired": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "352950439a9c5b8c7bbb",
+      "packageId": "dt.push-button",
+      "kind": "catalog",
+      "file": "models/catalog/dt-push-button-352950439a9c5b8c7bbb.glb",
+      "manifestMeshes": 6,
+      "manifestTriangles": 718,
+      "manifestBytes": 55216,
+      "joints": [],
+      "actualBytes": 55216,
+      "declaredBytes": 55216,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 7680
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 47508
+        }
+      ],
+      "gltfMeshes": 6,
+      "meshNodes": 6,
+      "instancedNodes": 0,
+      "nodes": 10,
+      "materials": 6,
+      "gltfTriangles": 718,
+      "renderedTriangles": 718,
+      "extensionsUsed": [
+        "KHR_materials_unlit"
+      ],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "48282fd0cef0ed0348e3",
+      "packageId": "dt.rack",
+      "kind": "catalog",
+      "file": "models/catalog/dt-rack-48282fd0cef0ed0348e3.glb",
+      "manifestMeshes": 11,
+      "manifestTriangles": 18486,
+      "manifestBytes": 1240884,
+      "joints": [],
+      "actualBytes": 1240884,
+      "declaredBytes": 1240884,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 10892
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 1229964
+        }
+      ],
+      "gltfMeshes": 11,
+      "meshNodes": 11,
+      "instancedNodes": 3,
+      "nodes": 22,
+      "materials": 11,
+      "gltfTriangles": 18354,
+      "renderedTriangles": 18486,
+      "extensionsUsed": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "extensionsRequired": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "19f1095cfdd6a0f3ab69",
+      "packageId": "dt.roller-conveyor",
+      "kind": "catalog",
+      "file": "models/catalog/dt-roller-conveyor-19f1095cfdd6a0f3ab69.glb",
+      "manifestMeshes": 14,
+      "manifestTriangles": 51676,
+      "manifestBytes": 60108,
+      "joints": [],
+      "actualBytes": 60108,
+      "declaredBytes": 60108,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 13096
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 46984
+        }
+      ],
+      "gltfMeshes": 8,
+      "meshNodes": 14,
+      "instancedNodes": 6,
+      "nodes": 26,
+      "materials": 6,
+      "gltfTriangles": 824,
+      "renderedTriangles": 51676,
+      "extensionsUsed": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "extensionsRequired": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "1697af78e0b24bd85142",
+      "packageId": "dt.safety-gate",
+      "kind": "catalog",
+      "file": "models/catalog/dt-safety-gate-1697af78e0b24bd85142.glb",
+      "manifestMeshes": 4,
+      "manifestTriangles": 1806,
+      "manifestBytes": 93300,
+      "joints": [
+        {
+          "name": "swing",
+          "link": "hinge",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -3.15,
+          "max": 3.15
+        }
+      ],
+      "actualBytes": 93300,
+      "declaredBytes": 93300,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 4644
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 88628
+        }
+      ],
+      "gltfMeshes": 4,
+      "meshNodes": 4,
+      "instancedNodes": 0,
+      "nodes": 7,
+      "materials": 3,
+      "gltfTriangles": 1806,
+      "renderedTriangles": 1806,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "a0b30dfcfce0b2cf632b",
+      "packageId": "dt.shape",
+      "kind": "catalog",
+      "file": "models/catalog/dt-shape-a0b30dfcfce0b2cf632b.glb",
+      "manifestMeshes": 1,
+      "manifestTriangles": 12,
+      "manifestBytes": 2204,
+      "joints": [],
+      "actualBytes": 2204,
+      "declaredBytes": 2204,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 1336
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 840
+        }
+      ],
+      "gltfMeshes": 1,
+      "meshNodes": 1,
+      "instancedNodes": 0,
+      "nodes": 3,
+      "materials": 1,
+      "gltfTriangles": 12,
+      "renderedTriangles": 12,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "6ac94195d79d05163d52",
+      "packageId": "dt.six-axis-robot",
+      "kind": "catalog",
+      "file": "models/catalog/dt-six-axis-robot-6ac94195d79d05163d52.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 58442,
+      "manifestBytes": 6055516,
+      "joints": [
+        {
+          "name": "j1",
+          "link": "basePivot",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -3.14159265,
+          "max": 3.14159265
+        },
+        {
+          "name": "j2",
+          "link": "upperArm",
+          "type": "revolute",
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "min": -2.35619449,
+          "max": 2.35619449
+        },
+        {
+          "name": "j3",
+          "link": "forearm",
+          "type": "revolute",
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "min": -2.7925268,
+          "max": 2.7925268
+        },
+        {
+          "name": "j4",
+          "link": "wristRot",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -3.14159265,
+          "max": 3.14159265
+        },
+        {
+          "name": "j5",
+          "link": "wristPitch",
+          "type": "revolute",
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "min": -2.0943951,
+          "max": 2.0943951
+        },
+        {
+          "name": "j6",
+          "link": "tool",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -6.28318531,
+          "max": 6.28318531
+        }
+      ],
+      "actualBytes": 6055516,
+      "declaredBytes": 6055516,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 23356
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 6032132
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 1,
+      "nodes": 39,
+      "materials": 8,
+      "gltfTriangles": 45098,
+      "renderedTriangles": 58442,
+      "extensionsUsed": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "extensionsRequired": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "3ec16b4f414ac8f0545f",
+      "packageId": "dt.spur-conveyor",
+      "kind": "catalog",
+      "file": "models/catalog/dt-spur-conveyor-3ec16b4f414ac8f0545f.glb",
+      "manifestMeshes": 10,
+      "manifestTriangles": 3748,
+      "manifestBytes": 1579068,
+      "joints": [],
+      "actualBytes": 1579068,
+      "declaredBytes": 1579068,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 13964
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 1565076
+        }
+      ],
+      "gltfMeshes": 10,
+      "meshNodes": 10,
+      "instancedNodes": 5,
+      "nodes": 12,
+      "materials": 6,
+      "gltfTriangles": 1446,
+      "renderedTriangles": 3748,
+      "extensionsUsed": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "extensionsRequired": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "cd8b8e6e2e84c878d30a",
+      "packageId": "dt.spur-roller-conveyor",
+      "kind": "catalog",
+      "file": "models/catalog/dt-spur-roller-conveyor-cd8b8e6e2e84c878d30a.glb",
+      "manifestMeshes": 11,
+      "manifestTriangles": 31408,
+      "manifestBytes": 61504,
+      "joints": [],
+      "actualBytes": 61504,
+      "declaredBytes": 61504,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 16332
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 45144
+        }
+      ],
+      "gltfMeshes": 11,
+      "meshNodes": 11,
+      "instancedNodes": 7,
+      "nodes": 13,
+      "materials": 6,
+      "gltfTriangles": 868,
+      "renderedTriangles": 31408,
+      "extensionsUsed": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "extensionsRequired": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "49744e1270373c8a5f77",
+      "packageId": "dt.stack-light",
+      "kind": "catalog",
+      "file": "models/catalog/dt-stack-light-49744e1270373c8a5f77.glb",
+      "manifestMeshes": 9,
+      "manifestTriangles": 1128,
+      "manifestBytes": 19228,
+      "joints": [],
+      "actualBytes": 19228,
+      "declaredBytes": 19228,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 8600
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 10600
+        }
+      ],
+      "gltfMeshes": 9,
+      "meshNodes": 9,
+      "instancedNodes": 2,
+      "nodes": 27,
+      "materials": 9,
+      "gltfTriangles": 552,
+      "renderedTriangles": 1128,
+      "extensionsUsed": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "extensionsRequired": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "a9d9d5eb77ea0b52171a",
+      "packageId": "dt.stairs",
+      "kind": "catalog",
+      "file": "models/catalog/dt-stairs-a9d9d5eb77ea0b52171a.glb",
+      "manifestMeshes": 28,
+      "manifestTriangles": 2852,
+      "manifestBytes": 440744,
+      "joints": [],
+      "actualBytes": 440744,
+      "declaredBytes": 440744,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 18584
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 422132
+        }
+      ],
+      "gltfMeshes": 28,
+      "meshNodes": 28,
+      "instancedNodes": 2,
+      "nodes": 56,
+      "materials": 27,
+      "gltfTriangles": 2612,
+      "renderedTriangles": 2852,
+      "extensionsUsed": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "extensionsRequired": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "9fd2879107abe9c5e5a1",
+      "packageId": "dt.stretch-wrapper",
+      "kind": "catalog",
+      "file": "models/catalog/dt-stretch-wrapper-9fd2879107abe9c5e5a1.glb",
+      "manifestMeshes": 12,
+      "manifestTriangles": 3104,
+      "manifestBytes": 203536,
+      "joints": [
+        {
+          "name": "arm",
+          "link": "arm",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -0.01,
+          "max": 6.3
+        },
+        {
+          "name": "lift",
+          "link": "carriage",
+          "type": "prismatic",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": 0,
+          "max": 1.5
+        }
+      ],
+      "actualBytes": 203536,
+      "declaredBytes": 203536,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 13684
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 189824
+        }
+      ],
+      "gltfMeshes": 12,
+      "meshNodes": 12,
+      "instancedNodes": 0,
+      "nodes": 19,
+      "materials": 8,
+      "gltfTriangles": 3104,
+      "renderedTriangles": 3104,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "56e4aba5541b07689e71",
+      "packageId": "dt.turntable-conveyor",
+      "kind": "catalog",
+      "file": "models/catalog/dt-turntable-conveyor-56e4aba5541b07689e71.glb",
+      "manifestMeshes": 31,
+      "manifestTriangles": 12956,
+      "manifestBytes": 72696,
+      "joints": [
+        {
+          "name": "rotate",
+          "link": "deck",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -3.141592653589793,
+          "max": 3.141592653589793,
+          "rest": {
+            "param": "deckAngleDeg",
+            "scale": 0.017453292519943295
+          }
+        }
+      ],
+      "actualBytes": 72696,
+      "declaredBytes": 72696,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 26756
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 45912
+        }
+      ],
+      "gltfMeshes": 20,
+      "meshNodes": 31,
+      "instancedNodes": 8,
+      "nodes": 87,
+      "materials": 20,
+      "gltfTriangles": 1956,
+      "renderedTriangles": 12956,
+      "extensionsUsed": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "extensionsRequired": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "15de3640caed1f0171ce",
+      "packageId": "dt.unit-load",
+      "kind": "catalog",
+      "file": "models/catalog/dt-unit-load-15de3640caed1f0171ce.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5075800,
+      "joints": [],
+      "actualBytes": 5075800,
+      "declaredBytes": 5075800,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 13924
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "fdff9678f0c20adceebd",
+      "packageId": "dt.drum",
+      "kind": "catalog",
+      "file": "models/catalog/dt-drum-fdff9678f0c20adceebd.glb",
+      "manifestMeshes": 8,
+      "manifestTriangles": 1664,
+      "manifestBytes": 22856,
+      "joints": [],
+      "actualBytes": 22856,
+      "declaredBytes": 22856,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 5292
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 17536
+        }
+      ],
+      "gltfMeshes": 8,
+      "meshNodes": 8,
+      "instancedNodes": 0,
+      "nodes": 18,
+      "materials": 8,
+      "gltfTriangles": 1664,
+      "renderedTriangles": 1664,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "1082e4b42242b5ad77dd",
+      "packageId": "dt.ibc-tote",
+      "kind": "catalog",
+      "file": "models/catalog/dt-ibc-tote-1082e4b42242b5ad77dd.glb",
+      "manifestMeshes": 32,
+      "manifestTriangles": 488,
+      "manifestBytes": 20012,
+      "joints": [],
+      "actualBytes": 20012,
+      "declaredBytes": 20012,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 15560
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 4424
+        }
+      ],
+      "gltfMeshes": 32,
+      "meshNodes": 32,
+      "instancedNodes": 0,
+      "nodes": 66,
+      "materials": 32,
+      "gltfTriangles": 488,
+      "renderedTriangles": 488,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "20f41e6c3322b3afc8b2",
+      "packageId": "dt.tote",
+      "kind": "catalog",
+      "file": "models/catalog/dt-tote-20f41e6c3322b3afc8b2.glb",
+      "manifestMeshes": 1,
+      "manifestTriangles": 3888,
+      "manifestBytes": 135440,
+      "joints": [],
+      "actualBytes": 135440,
+      "declaredBytes": 135440,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 1492
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 133920
+        }
+      ],
+      "gltfMeshes": 1,
+      "meshNodes": 1,
+      "instancedNodes": 0,
+      "nodes": 3,
+      "materials": 1,
+      "gltfTriangles": 3888,
+      "renderedTriangles": 3888,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "9869dba3fae2c6f56c5b",
+      "packageId": null,
+      "kind": "variants",
+      "file": "models/variants/building-9869dba3fae2c6f56c5b.glb",
+      "manifestMeshes": 64,
+      "manifestTriangles": 1017938,
+      "manifestBytes": 44357700,
+      "joints": [],
+      "actualBytes": 44357700,
+      "declaredBytes": 44357700,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 75856
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 44281816
+        }
+      ],
+      "gltfMeshes": 39,
+      "meshNodes": 64,
+      "instancedNodes": 20,
+      "nodes": 106,
+      "materials": 29,
+      "gltfTriangles": 336946,
+      "renderedTriangles": 1017938,
+      "extensionsUsed": [
+        "KHR_materials_unlit",
+        "EXT_mesh_gpu_instancing",
+        "KHR_materials_specular"
+      ],
+      "extensionsRequired": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "465b50da82fe9ee2a364",
+      "packageId": "dt.roller-conveyor",
+      "kind": "variants",
+      "file": "models/variants/dt-roller-conveyor-465b50da82fe9ee2a364.glb",
+      "manifestMeshes": 32,
+      "manifestTriangles": 55496,
+      "manifestBytes": 73748,
+      "joints": [],
+      "actualBytes": 73748,
+      "declaredBytes": 73748,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 16600
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 57120
+        }
+      ],
+      "gltfMeshes": 10,
+      "meshNodes": 32,
+      "instancedNodes": 6,
+      "nodes": 44,
+      "materials": 6,
+      "gltfTriangles": 984,
+      "renderedTriangles": 55496,
+      "extensionsUsed": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "extensionsRequired": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "14bde856ca0f7f2daa2b",
+      "packageId": "dt.flex-conveyor",
+      "kind": "variants",
+      "file": "models/variants/dt-flex-conveyor-14bde856ca0f7f2daa2b.glb",
+      "manifestMeshes": 41,
+      "manifestTriangles": 19420,
+      "manifestBytes": 1247180,
+      "joints": [
+        {
+          "name": "h0",
+          "link": "s0",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h1",
+          "link": "s1",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h2",
+          "link": "s2",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h3",
+          "link": "s3",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h4",
+          "link": "s4",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h5",
+          "link": "s5",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h6",
+          "link": "s6",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h7",
+          "link": "s7",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h8",
+          "link": "s8",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h9",
+          "link": "s9",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h10",
+          "link": "s10",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h11",
+          "link": "s11",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h12",
+          "link": "s12",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h13",
+          "link": "s13",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h14",
+          "link": "s14",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        },
+        {
+          "name": "h15",
+          "link": "s15",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -1.2,
+          "max": 1.2,
+          "cosmetic": true
+        }
+      ],
+      "actualBytes": 1247180,
+      "declaredBytes": 1247180,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 44168
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 1202984
+        }
+      ],
+      "gltfMeshes": 41,
+      "meshNodes": 41,
+      "instancedNodes": 0,
+      "nodes": 75,
+      "materials": 3,
+      "gltfTriangles": 19420,
+      "renderedTriangles": 19420,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "3b2e11d4285dc62a970d",
+      "packageId": "dt.box-spawner",
+      "kind": "variants",
+      "file": "models/variants/dt-box-spawner-3b2e11d4285dc62a970d.glb",
+      "manifestMeshes": 2,
+      "manifestTriangles": 52,
+      "manifestBytes": 6560,
+      "joints": [],
+      "actualBytes": 6560,
+      "declaredBytes": 6560,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 2796
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 3736
+        }
+      ],
+      "gltfMeshes": 2,
+      "meshNodes": 2,
+      "instancedNodes": 0,
+      "nodes": 6,
+      "materials": 2,
+      "gltfTriangles": 52,
+      "renderedTriangles": 52,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "8e089e89011de981d95c",
+      "packageId": "dt.barcode-scanner",
+      "kind": "variants",
+      "file": "models/variants/dt-barcode-scanner-8e089e89011de981d95c.glb",
+      "manifestMeshes": 6,
+      "manifestTriangles": 1226,
+      "manifestBytes": 85500,
+      "joints": [],
+      "actualBytes": 85500,
+      "declaredBytes": 85500,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 7332
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 78140
+        }
+      ],
+      "gltfMeshes": 6,
+      "meshNodes": 6,
+      "instancedNodes": 0,
+      "nodes": 11,
+      "materials": 5,
+      "gltfTriangles": 1226,
+      "renderedTriangles": 1226,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "435e9479de0b3ebe3783",
+      "packageId": "dt.diffuse-sensor",
+      "kind": "variants",
+      "file": "models/variants/dt-diffuse-sensor-435e9479de0b3ebe3783.glb",
+      "manifestMeshes": 8,
+      "manifestTriangles": 1284,
+      "manifestBytes": 73556,
+      "joints": [],
+      "actualBytes": 73556,
+      "declaredBytes": 73556,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 9568
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 63960
+        }
+      ],
+      "gltfMeshes": 8,
+      "meshNodes": 8,
+      "instancedNodes": 0,
+      "nodes": 12,
+      "materials": 7,
+      "gltfTriangles": 1284,
+      "renderedTriangles": 1284,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "a4edc01b8c59b005fbb4",
+      "packageId": "dt.diverter",
+      "kind": "variants",
+      "file": "models/variants/dt-diverter-a4edc01b8c59b005fbb4.glb",
+      "manifestMeshes": 13,
+      "manifestTriangles": 4184,
+      "manifestBytes": 402640,
+      "joints": [
+        {
+          "name": "ext3",
+          "link": "partEnd",
+          "type": "prismatic",
+          "axis": [
+            0,
+            0,
+            -1
+          ],
+          "min": 0,
+          "max": 1.5
+        }
+      ],
+      "actualBytes": 402640,
+      "declaredBytes": 402640,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14944
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 387668
+        }
+      ],
+      "gltfMeshes": 13,
+      "meshNodes": 13,
+      "instancedNodes": 0,
+      "nodes": 17,
+      "materials": 11,
+      "gltfTriangles": 4184,
+      "renderedTriangles": 4184,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "81287ade29117670a485",
+      "packageId": "dt.fence",
+      "kind": "variants",
+      "file": "models/variants/dt-fence-81287ade29117670a485.glb",
+      "manifestMeshes": 2,
+      "manifestTriangles": 888,
+      "manifestBytes": 62196,
+      "joints": [],
+      "actualBytes": 62196,
+      "declaredBytes": 62196,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 2568
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 59600
+        }
+      ],
+      "gltfMeshes": 2,
+      "meshNodes": 2,
+      "instancedNodes": 0,
+      "nodes": 4,
+      "materials": 2,
+      "gltfTriangles": 888,
+      "renderedTriangles": 888,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "684d56a06317159c4716",
+      "packageId": "dt.fence",
+      "kind": "variants",
+      "file": "models/variants/dt-fence-684d56a06317159c4716.glb",
+      "manifestMeshes": 2,
+      "manifestTriangles": 672,
+      "manifestBytes": 48440,
+      "joints": [],
+      "actualBytes": 48440,
+      "declaredBytes": 48440,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 2652
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 45760
+        }
+      ],
+      "gltfMeshes": 2,
+      "meshNodes": 2,
+      "instancedNodes": 0,
+      "nodes": 4,
+      "materials": 2,
+      "gltfTriangles": 672,
+      "renderedTriangles": 672,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "3d03937e631c107919d5",
+      "packageId": "dt.roller-conveyor",
+      "kind": "variants",
+      "file": "models/variants/dt-roller-conveyor-3d03937e631c107919d5.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 31428,
+      "manifestBytes": 59344,
+      "joints": [],
+      "actualBytes": 59344,
+      "declaredBytes": 59344,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14324
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 44992
+        }
+      ],
+      "gltfMeshes": 9,
+      "meshNodes": 16,
+      "instancedNodes": 6,
+      "nodes": 28,
+      "materials": 6,
+      "gltfTriangles": 904,
+      "renderedTriangles": 31428,
+      "extensionsUsed": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "extensionsRequired": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "d71d726a66db2fdd044c",
+      "packageId": "dt.blade-stop",
+      "kind": "variants",
+      "file": "models/variants/dt-blade-stop-d71d726a66db2fdd044c.glb",
+      "manifestMeshes": 6,
+      "manifestTriangles": 1042,
+      "manifestBytes": 76308,
+      "joints": [
+        {
+          "name": "raise",
+          "link": "bladeRoot",
+          "type": "prismatic",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": 0,
+          "max": 0.62
+        }
+      ],
+      "actualBytes": 76308,
+      "declaredBytes": 76308,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 6988
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 69292
+        }
+      ],
+      "gltfMeshes": 6,
+      "meshNodes": 6,
+      "instancedNodes": 0,
+      "nodes": 9,
+      "materials": 4,
+      "gltfTriangles": 1042,
+      "renderedTriangles": 1042,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "b4c1dc61719ed6af3025",
+      "packageId": "dt.chain-transfer",
+      "kind": "variants",
+      "file": "models/variants/dt-chain-transfer-b4c1dc61719ed6af3025.glb",
+      "manifestMeshes": 103,
+      "manifestTriangles": 10192,
+      "manifestBytes": 6500616,
+      "joints": [
+        {
+          "name": "lift",
+          "link": "chainBank",
+          "type": "prismatic",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": 0,
+          "max": 0.095
+        }
+      ],
+      "actualBytes": 6500616,
+      "declaredBytes": 6500616,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 897876
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5602712
+        }
+      ],
+      "gltfMeshes": 103,
+      "meshNodes": 103,
+      "instancedNodes": 0,
+      "nodes": 208,
+      "materials": 4,
+      "gltfTriangles": 10192,
+      "renderedTriangles": 10192,
+      "extensionsUsed": [
+        "KHR_texture_transform"
+      ],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "04e2eb11d0987b28f77d",
+      "packageId": "dt.diffuse-sensor",
+      "kind": "variants",
+      "file": "models/variants/dt-diffuse-sensor-04e2eb11d0987b28f77d.glb",
+      "manifestMeshes": 6,
+      "manifestTriangles": 888,
+      "manifestBytes": 53240,
+      "joints": [],
+      "actualBytes": 53240,
+      "declaredBytes": 53240,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 7372
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 45840
+        }
+      ],
+      "gltfMeshes": 6,
+      "meshNodes": 6,
+      "instancedNodes": 0,
+      "nodes": 10,
+      "materials": 6,
+      "gltfTriangles": 888,
+      "renderedTriangles": 888,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "388e0ac73d71e01abe37",
+      "packageId": "dt.diffuse-sensor",
+      "kind": "variants",
+      "file": "models/variants/dt-diffuse-sensor-388e0ac73d71e01abe37.glb",
+      "manifestMeshes": 6,
+      "manifestTriangles": 888,
+      "manifestBytes": 53332,
+      "joints": [],
+      "actualBytes": 53332,
+      "declaredBytes": 53332,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 7464
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 45840
+        }
+      ],
+      "gltfMeshes": 6,
+      "meshNodes": 6,
+      "instancedNodes": 0,
+      "nodes": 10,
+      "materials": 6,
+      "gltfTriangles": 888,
+      "renderedTriangles": 888,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "40e0bc85c92a820d27f9",
+      "packageId": "dt.shape",
+      "kind": "variants",
+      "file": "models/variants/dt-shape-40e0bc85c92a820d27f9.glb",
+      "manifestMeshes": 1,
+      "manifestTriangles": 12,
+      "manifestBytes": 2464,
+      "joints": [],
+      "actualBytes": 2464,
+      "declaredBytes": 2464,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 1596
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 840
+        }
+      ],
+      "gltfMeshes": 1,
+      "meshNodes": 1,
+      "instancedNodes": 0,
+      "nodes": 3,
+      "materials": 1,
+      "gltfTriangles": 12,
+      "renderedTriangles": 12,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "71f366769d8b90c1bd62",
+      "packageId": "dt.shape",
+      "kind": "variants",
+      "file": "models/variants/dt-shape-71f366769d8b90c1bd62.glb",
+      "manifestMeshes": 1,
+      "manifestTriangles": 12,
+      "manifestBytes": 2468,
+      "joints": [],
+      "actualBytes": 2468,
+      "declaredBytes": 2468,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 1600
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 840
+        }
+      ],
+      "gltfMeshes": 1,
+      "meshNodes": 1,
+      "instancedNodes": 0,
+      "nodes": 3,
+      "materials": 1,
+      "gltfTriangles": 12,
+      "renderedTriangles": 12,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "f507741dbf0fe9102667",
+      "packageId": "dt.push-button",
+      "kind": "variants",
+      "file": "models/variants/dt-push-button-f507741dbf0fe9102667.glb",
+      "manifestMeshes": 6,
+      "manifestTriangles": 718,
+      "manifestBytes": 55316,
+      "joints": [],
+      "actualBytes": 55316,
+      "declaredBytes": 55316,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 7784
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 47504
+        }
+      ],
+      "gltfMeshes": 6,
+      "meshNodes": 6,
+      "instancedNodes": 0,
+      "nodes": 10,
+      "materials": 6,
+      "gltfTriangles": 718,
+      "renderedTriangles": 718,
+      "extensionsUsed": [
+        "KHR_materials_unlit"
+      ],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "3c72a677a5ee00531806",
+      "packageId": "dt.push-button",
+      "kind": "variants",
+      "file": "models/variants/dt-push-button-3c72a677a5ee00531806.glb",
+      "manifestMeshes": 6,
+      "manifestTriangles": 718,
+      "manifestBytes": 55356,
+      "joints": [],
+      "actualBytes": 55356,
+      "declaredBytes": 55356,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 7820
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 47508
+        }
+      ],
+      "gltfMeshes": 6,
+      "meshNodes": 6,
+      "instancedNodes": 0,
+      "nodes": 10,
+      "materials": 6,
+      "gltfTriangles": 718,
+      "renderedTriangles": 718,
+      "extensionsUsed": [
+        "KHR_materials_unlit"
+      ],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "144f23ef8e2aaa71fc08",
+      "packageId": "dt.push-button",
+      "kind": "variants",
+      "file": "models/variants/dt-push-button-144f23ef8e2aaa71fc08.glb",
+      "manifestMeshes": 7,
+      "manifestTriangles": 1864,
+      "manifestBytes": 103436,
+      "joints": [],
+      "actualBytes": 103436,
+      "declaredBytes": 103436,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 8892
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 94516
+        }
+      ],
+      "gltfMeshes": 7,
+      "meshNodes": 7,
+      "instancedNodes": 0,
+      "nodes": 11,
+      "materials": 7,
+      "gltfTriangles": 1864,
+      "renderedTriangles": 1864,
+      "extensionsUsed": [
+        "KHR_materials_unlit"
+      ],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "1206a43d1c4e59086f08",
+      "packageId": "dt.stack-light",
+      "kind": "variants",
+      "file": "models/variants/dt-stack-light-1206a43d1c4e59086f08.glb",
+      "manifestMeshes": 9,
+      "manifestTriangles": 1128,
+      "manifestBytes": 19300,
+      "joints": [],
+      "actualBytes": 19300,
+      "declaredBytes": 19300,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 8672
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 10600
+        }
+      ],
+      "gltfMeshes": 9,
+      "meshNodes": 9,
+      "instancedNodes": 2,
+      "nodes": 27,
+      "materials": 9,
+      "gltfTriangles": 552,
+      "renderedTriangles": 1128,
+      "extensionsUsed": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "extensionsRequired": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "7cb1e3ae84ac090a57d9",
+      "packageId": "dt.six-axis-robot",
+      "kind": "variants",
+      "file": "models/variants/dt-six-axis-robot-7cb1e3ae84ac090a57d9.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 51214,
+      "manifestBytes": 6055360,
+      "joints": [
+        {
+          "name": "j1",
+          "link": "basePivot",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -3.14159265,
+          "max": 3.14159265
+        },
+        {
+          "name": "j2",
+          "link": "upperArm",
+          "type": "revolute",
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "min": -2.35619449,
+          "max": 2.35619449
+        },
+        {
+          "name": "j3",
+          "link": "forearm",
+          "type": "revolute",
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "min": -2.7925268,
+          "max": 2.7925268
+        },
+        {
+          "name": "j4",
+          "link": "wristRot",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -3.14159265,
+          "max": 3.14159265
+        },
+        {
+          "name": "j5",
+          "link": "wristPitch",
+          "type": "revolute",
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "min": -2.0943951,
+          "max": 2.0943951
+        },
+        {
+          "name": "j6",
+          "link": "tool",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -6.28318531,
+          "max": 6.28318531
+        }
+      ],
+      "actualBytes": 6055360,
+      "declaredBytes": 6055360,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 23720
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 6031612
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 1,
+      "nodes": 39,
+      "materials": 8,
+      "gltfTriangles": 45098,
+      "renderedTriangles": 51214,
+      "extensionsUsed": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "extensionsRequired": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "f085b573166bb9ec94e0",
+      "packageId": "dt.shape",
+      "kind": "variants",
+      "file": "models/variants/dt-shape-f085b573166bb9ec94e0.glb",
+      "manifestMeshes": 1,
+      "manifestTriangles": 92,
+      "manifestBytes": 5228,
+      "joints": [],
+      "actualBytes": 5228,
+      "declaredBytes": 5228,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 1512
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 3688
+        }
+      ],
+      "gltfMeshes": 1,
+      "meshNodes": 1,
+      "instancedNodes": 0,
+      "nodes": 3,
+      "materials": 1,
+      "gltfTriangles": 92,
+      "renderedTriangles": 92,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "fbdaa83bbaca630db3ad",
+      "packageId": "dt.roller-conveyor",
+      "kind": "variants",
+      "file": "models/variants/dt-roller-conveyor-fbdaa83bbaca630db3ad.glb",
+      "manifestMeshes": 10,
+      "manifestTriangles": 21728,
+      "manifestBytes": 49988,
+      "joints": [],
+      "actualBytes": 49988,
+      "declaredBytes": 49988,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 12216
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 37744
+        }
+      ],
+      "gltfMeshes": 7,
+      "meshNodes": 10,
+      "instancedNodes": 6,
+      "nodes": 18,
+      "materials": 5,
+      "gltfTriangles": 812,
+      "renderedTriangles": 21728,
+      "extensionsUsed": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "extensionsRequired": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "ccd2096db64b2040c0dd",
+      "packageId": "dt.chain-transfer",
+      "kind": "variants",
+      "file": "models/variants/dt-chain-transfer-ccd2096db64b2040c0dd.glb",
+      "manifestMeshes": 3,
+      "manifestTriangles": 7700,
+      "manifestBytes": 535604,
+      "joints": [
+        {
+          "name": "lift",
+          "link": "chainBank",
+          "type": "prismatic",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": 0,
+          "max": 0.095
+        }
+      ],
+      "actualBytes": 535604,
+      "declaredBytes": 535604,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 4324
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 531252
+        }
+      ],
+      "gltfMeshes": 3,
+      "meshNodes": 3,
+      "instancedNodes": 0,
+      "nodes": 6,
+      "materials": 3,
+      "gltfTriangles": 7700,
+      "renderedTriangles": 7700,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "c8b31f36ad8ca0d2b2d4",
+      "packageId": "dt.shape",
+      "kind": "variants",
+      "file": "models/variants/dt-shape-c8b31f36ad8ca0d2b2d4.glb",
+      "manifestMeshes": 1,
+      "manifestTriangles": 12,
+      "manifestBytes": 2396,
+      "joints": [],
+      "actualBytes": 2396,
+      "declaredBytes": 2396,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 1528
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 840
+        }
+      ],
+      "gltfMeshes": 1,
+      "meshNodes": 1,
+      "instancedNodes": 0,
+      "nodes": 3,
+      "materials": 1,
+      "gltfTriangles": 12,
+      "renderedTriangles": 12,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "04d58f1a647e866089b8",
+      "packageId": "dt.diffuse-sensor",
+      "kind": "variants",
+      "file": "models/variants/dt-diffuse-sensor-04d58f1a647e866089b8.glb",
+      "manifestMeshes": 6,
+      "manifestTriangles": 888,
+      "manifestBytes": 53336,
+      "joints": [],
+      "actualBytes": 53336,
+      "declaredBytes": 53336,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 7468
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 45840
+        }
+      ],
+      "gltfMeshes": 6,
+      "meshNodes": 6,
+      "instancedNodes": 0,
+      "nodes": 10,
+      "materials": 6,
+      "gltfTriangles": 888,
+      "renderedTriangles": 888,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "ce2d3946ed8debe67110",
+      "packageId": "dt.shape",
+      "kind": "variants",
+      "file": "models/variants/dt-shape-ce2d3946ed8debe67110.glb",
+      "manifestMeshes": 1,
+      "manifestTriangles": 12,
+      "manifestBytes": 2480,
+      "joints": [],
+      "actualBytes": 2480,
+      "declaredBytes": 2480,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 1612
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 840
+        }
+      ],
+      "gltfMeshes": 1,
+      "meshNodes": 1,
+      "instancedNodes": 0,
+      "nodes": 3,
+      "materials": 1,
+      "gltfTriangles": 12,
+      "renderedTriangles": 12,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "e1b5ef033fc4b65c8752",
+      "packageId": "dt.fence",
+      "kind": "variants",
+      "file": "models/variants/dt-fence-e1b5ef033fc4b65c8752.glb",
+      "manifestMeshes": 2,
+      "manifestTriangles": 4356,
+      "manifestBytes": 298668,
+      "joints": [],
+      "actualBytes": 298668,
+      "declaredBytes": 298668,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 2680
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 295960
+        }
+      ],
+      "gltfMeshes": 2,
+      "meshNodes": 2,
+      "instancedNodes": 0,
+      "nodes": 4,
+      "materials": 2,
+      "gltfTriangles": 4356,
+      "renderedTriangles": 4356,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "7debc4889f2a8bfd4b2e",
+      "packageId": "dt.fence",
+      "kind": "variants",
+      "file": "models/variants/dt-fence-7debc4889f2a8bfd4b2e.glb",
+      "manifestMeshes": 2,
+      "manifestTriangles": 2088,
+      "manifestBytes": 144920,
+      "joints": [],
+      "actualBytes": 144920,
+      "declaredBytes": 144920,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 2572
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 142320
+        }
+      ],
+      "gltfMeshes": 2,
+      "meshNodes": 2,
+      "instancedNodes": 0,
+      "nodes": 4,
+      "materials": 2,
+      "gltfTriangles": 2088,
+      "renderedTriangles": 2088,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "aef2d67da0855381bf4e",
+      "packageId": "dt.fence",
+      "kind": "variants",
+      "file": "models/variants/dt-fence-aef2d67da0855381bf4e.glb",
+      "manifestMeshes": 2,
+      "manifestTriangles": 636,
+      "manifestBytes": 45828,
+      "joints": [],
+      "actualBytes": 45828,
+      "declaredBytes": 45828,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 2560
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 43240
+        }
+      ],
+      "gltfMeshes": 2,
+      "meshNodes": 2,
+      "instancedNodes": 0,
+      "nodes": 4,
+      "materials": 2,
+      "gltfTriangles": 636,
+      "renderedTriangles": 636,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "1332f1ec8fe2fa195135",
+      "packageId": "dt.fence",
+      "kind": "variants",
+      "file": "models/variants/dt-fence-1332f1ec8fe2fa195135.glb",
+      "manifestMeshes": 2,
+      "manifestTriangles": 2268,
+      "manifestBytes": 156344,
+      "joints": [],
+      "actualBytes": 156344,
+      "declaredBytes": 156344,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 2676
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 153640
+        }
+      ],
+      "gltfMeshes": 2,
+      "meshNodes": 2,
+      "instancedNodes": 0,
+      "nodes": 4,
+      "materials": 2,
+      "gltfTriangles": 2268,
+      "renderedTriangles": 2268,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "67a8706fe3306d48a8b1",
+      "packageId": "dt.fence",
+      "kind": "variants",
+      "file": "models/variants/dt-fence-67a8706fe3306d48a8b1.glb",
+      "manifestMeshes": 2,
+      "manifestTriangles": 864,
+      "manifestBytes": 60620,
+      "joints": [],
+      "actualBytes": 60620,
+      "declaredBytes": 60620,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 2672
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 57920
+        }
+      ],
+      "gltfMeshes": 2,
+      "meshNodes": 2,
+      "instancedNodes": 0,
+      "nodes": 4,
+      "materials": 2,
+      "gltfTriangles": 864,
+      "renderedTriangles": 864,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "ac8fb8c5ec77d2571ab9",
+      "packageId": "dt.fence",
+      "kind": "variants",
+      "file": "models/variants/dt-fence-ac8fb8c5ec77d2571ab9.glb",
+      "manifestMeshes": 2,
+      "manifestTriangles": 1392,
+      "manifestBytes": 97468,
+      "joints": [],
+      "actualBytes": 97468,
+      "declaredBytes": 97468,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 2560
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 94880
+        }
+      ],
+      "gltfMeshes": 2,
+      "meshNodes": 2,
+      "instancedNodes": 0,
+      "nodes": 4,
+      "materials": 2,
+      "gltfTriangles": 1392,
+      "renderedTriangles": 1392,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "8626012991a092751e83",
+      "packageId": "dt.fence",
+      "kind": "variants",
+      "file": "models/variants/dt-fence-8626012991a092751e83.glb",
+      "manifestMeshes": 2,
+      "manifestTriangles": 576,
+      "manifestBytes": 41732,
+      "joints": [],
+      "actualBytes": 41732,
+      "declaredBytes": 41732,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 2664
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 39040
+        }
+      ],
+      "gltfMeshes": 2,
+      "meshNodes": 2,
+      "instancedNodes": 0,
+      "nodes": 4,
+      "materials": 2,
+      "gltfTriangles": 576,
+      "renderedTriangles": 576,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "8af59019b3da407fd89b",
+      "packageId": "dt.fence",
+      "kind": "variants",
+      "file": "models/variants/dt-fence-8af59019b3da407fd89b.glb",
+      "manifestMeshes": 2,
+      "manifestTriangles": 1140,
+      "manifestBytes": 81108,
+      "joints": [],
+      "actualBytes": 81108,
+      "declaredBytes": 81108,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 2560
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 78520
+        }
+      ],
+      "gltfMeshes": 2,
+      "meshNodes": 2,
+      "instancedNodes": 0,
+      "nodes": 4,
+      "materials": 2,
+      "gltfTriangles": 1140,
+      "renderedTriangles": 1140,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "5e32c92a7767a4410c4f",
+      "packageId": "dt.safety-gate",
+      "kind": "variants",
+      "file": "models/variants/dt-safety-gate-5e32c92a7767a4410c4f.glb",
+      "manifestMeshes": 4,
+      "manifestTriangles": 1818,
+      "manifestBytes": 94212,
+      "joints": [
+        {
+          "name": "swing",
+          "link": "hinge",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -3.15,
+          "max": 3.15
+        }
+      ],
+      "actualBytes": 94212,
+      "declaredBytes": 94212,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 4716
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 89468
+        }
+      ],
+      "gltfMeshes": 4,
+      "meshNodes": 4,
+      "instancedNodes": 0,
+      "nodes": 7,
+      "materials": 3,
+      "gltfTriangles": 1818,
+      "renderedTriangles": 1818,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "0ed717436418a574f36d",
+      "packageId": "dt.light-curtain",
+      "kind": "variants",
+      "file": "models/variants/dt-light-curtain-0ed717436418a574f36d.glb",
+      "manifestMeshes": 7,
+      "manifestTriangles": 238,
+      "manifestBytes": 22392,
+      "joints": [],
+      "actualBytes": 22392,
+      "declaredBytes": 22392,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 8136
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 14228
+        }
+      ],
+      "gltfMeshes": 7,
+      "meshNodes": 7,
+      "instancedNodes": 0,
+      "nodes": 14,
+      "materials": 6,
+      "gltfTriangles": 238,
+      "renderedTriangles": 238,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "43eb16d1d1bf1c430848",
+      "packageId": "dt.diffuse-sensor",
+      "kind": "variants",
+      "file": "models/variants/dt-diffuse-sensor-43eb16d1d1bf1c430848.glb",
+      "manifestMeshes": 8,
+      "manifestTriangles": 1284,
+      "manifestBytes": 73468,
+      "joints": [],
+      "actualBytes": 73468,
+      "declaredBytes": 73468,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 9480
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 63960
+        }
+      ],
+      "gltfMeshes": 8,
+      "meshNodes": 8,
+      "instancedNodes": 0,
+      "nodes": 12,
+      "materials": 7,
+      "gltfTriangles": 1284,
+      "renderedTriangles": 1284,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "d5fbe348c120f421df95",
+      "packageId": "dt.diffuse-sensor",
+      "kind": "variants",
+      "file": "models/variants/dt-diffuse-sensor-d5fbe348c120f421df95.glb",
+      "manifestMeshes": 8,
+      "manifestTriangles": 1284,
+      "manifestBytes": 73468,
+      "joints": [],
+      "actualBytes": 73468,
+      "declaredBytes": 73468,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 9480
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 63960
+        }
+      ],
+      "gltfMeshes": 8,
+      "meshNodes": 8,
+      "instancedNodes": 0,
+      "nodes": 12,
+      "materials": 7,
+      "gltfTriangles": 1284,
+      "renderedTriangles": 1284,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "5f7275213d9040304439",
+      "packageId": "dt.light-curtain",
+      "kind": "variants",
+      "file": "models/variants/dt-light-curtain-5f7275213d9040304439.glb",
+      "manifestMeshes": 7,
+      "manifestTriangles": 238,
+      "manifestBytes": 22504,
+      "joints": [],
+      "actualBytes": 22504,
+      "declaredBytes": 22504,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 8248
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 14228
+        }
+      ],
+      "gltfMeshes": 7,
+      "meshNodes": 7,
+      "instancedNodes": 0,
+      "nodes": 14,
+      "materials": 6,
+      "gltfTriangles": 238,
+      "renderedTriangles": 238,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "068dc00d63b5a87fc50f",
+      "packageId": "dt.diffuse-sensor",
+      "kind": "variants",
+      "file": "models/variants/dt-diffuse-sensor-068dc00d63b5a87fc50f.glb",
+      "manifestMeshes": 8,
+      "manifestTriangles": 1284,
+      "manifestBytes": 73496,
+      "joints": [],
+      "actualBytes": 73496,
+      "declaredBytes": 73496,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 9508
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 63960
+        }
+      ],
+      "gltfMeshes": 8,
+      "meshNodes": 8,
+      "instancedNodes": 0,
+      "nodes": 12,
+      "materials": 7,
+      "gltfTriangles": 1284,
+      "renderedTriangles": 1284,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "73ad845d6690f348e3b3",
+      "packageId": "dt.diffuse-sensor",
+      "kind": "variants",
+      "file": "models/variants/dt-diffuse-sensor-73ad845d6690f348e3b3.glb",
+      "manifestMeshes": 8,
+      "manifestTriangles": 1284,
+      "manifestBytes": 73468,
+      "joints": [],
+      "actualBytes": 73468,
+      "declaredBytes": 73468,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 9480
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 63960
+        }
+      ],
+      "gltfMeshes": 8,
+      "meshNodes": 8,
+      "instancedNodes": 0,
+      "nodes": 12,
+      "materials": 7,
+      "gltfTriangles": 1284,
+      "renderedTriangles": 1284,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "606991f084185638f2e9",
+      "packageId": "dt.light-curtain",
+      "kind": "variants",
+      "file": "models/variants/dt-light-curtain-606991f084185638f2e9.glb",
+      "manifestMeshes": 7,
+      "manifestTriangles": 238,
+      "manifestBytes": 22340,
+      "joints": [],
+      "actualBytes": 22340,
+      "declaredBytes": 22340,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 8084
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 14228
+        }
+      ],
+      "gltfMeshes": 7,
+      "meshNodes": 7,
+      "instancedNodes": 0,
+      "nodes": 14,
+      "materials": 6,
+      "gltfTriangles": 238,
+      "renderedTriangles": 238,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "2c7f2a2cbe6b8e7b2864",
+      "packageId": "dt.diffuse-sensor",
+      "kind": "variants",
+      "file": "models/variants/dt-diffuse-sensor-2c7f2a2cbe6b8e7b2864.glb",
+      "manifestMeshes": 8,
+      "manifestTriangles": 1284,
+      "manifestBytes": 73552,
+      "joints": [],
+      "actualBytes": 73552,
+      "declaredBytes": 73552,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 9564
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 63960
+        }
+      ],
+      "gltfMeshes": 8,
+      "meshNodes": 8,
+      "instancedNodes": 0,
+      "nodes": 12,
+      "materials": 7,
+      "gltfTriangles": 1284,
+      "renderedTriangles": 1284,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "85651d7991d1d9409fcf",
+      "packageId": "dt.diffuse-sensor",
+      "kind": "variants",
+      "file": "models/variants/dt-diffuse-sensor-85651d7991d1d9409fcf.glb",
+      "manifestMeshes": 8,
+      "manifestTriangles": 1284,
+      "manifestBytes": 73552,
+      "joints": [],
+      "actualBytes": 73552,
+      "declaredBytes": 73552,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 9564
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 63960
+        }
+      ],
+      "gltfMeshes": 8,
+      "meshNodes": 8,
+      "instancedNodes": 0,
+      "nodes": 12,
+      "materials": 7,
+      "gltfTriangles": 1284,
+      "renderedTriangles": 1284,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "0b52f5034ff901e07976",
+      "packageId": "dt.floor-marking",
+      "kind": "variants",
+      "file": "models/variants/dt-floor-marking-0b52f5034ff901e07976.glb",
+      "manifestMeshes": 1,
+      "manifestTriangles": 8,
+      "manifestBytes": 2100,
+      "joints": [],
+      "actualBytes": 2100,
+      "declaredBytes": 2100,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 1512
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 560
+        }
+      ],
+      "gltfMeshes": 1,
+      "meshNodes": 1,
+      "instancedNodes": 0,
+      "nodes": 3,
+      "materials": 1,
+      "gltfTriangles": 8,
+      "renderedTriangles": 8,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "0816baa254b48fa38e44",
+      "packageId": "dt.floor-marking",
+      "kind": "variants",
+      "file": "models/variants/dt-floor-marking-0816baa254b48fa38e44.glb",
+      "manifestMeshes": 1,
+      "manifestTriangles": 8,
+      "manifestBytes": 2184,
+      "joints": [],
+      "actualBytes": 2184,
+      "declaredBytes": 2184,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 1596
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 560
+        }
+      ],
+      "gltfMeshes": 1,
+      "meshNodes": 1,
+      "instancedNodes": 0,
+      "nodes": 3,
+      "materials": 1,
+      "gltfTriangles": 8,
+      "renderedTriangles": 8,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "3e34405291e2fcbdcf9a",
+      "packageId": "dt.floor-marking",
+      "kind": "variants",
+      "file": "models/variants/dt-floor-marking-3e34405291e2fcbdcf9a.glb",
+      "manifestMeshes": 2,
+      "manifestTriangles": 12,
+      "manifestBytes": 3720,
+      "joints": [],
+      "actualBytes": 3720,
+      "declaredBytes": 3720,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 2852
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 840
+        }
+      ],
+      "gltfMeshes": 2,
+      "meshNodes": 2,
+      "instancedNodes": 0,
+      "nodes": 4,
+      "materials": 2,
+      "gltfTriangles": 12,
+      "renderedTriangles": 12,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "5b87a2fd0bb628ce00b5",
+      "packageId": "dt.roller-conveyor",
+      "kind": "variants",
+      "file": "models/variants/dt-roller-conveyor-5b87a2fd0bb628ce00b5.glb",
+      "manifestMeshes": 10,
+      "manifestTriangles": 55644,
+      "manifestBytes": 60760,
+      "joints": [],
+      "actualBytes": 60760,
+      "declaredBytes": 60760,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 12228
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 48504
+        }
+      ],
+      "gltfMeshes": 7,
+      "meshNodes": 10,
+      "instancedNodes": 6,
+      "nodes": 18,
+      "materials": 5,
+      "gltfTriangles": 812,
+      "renderedTriangles": 55644,
+      "extensionsUsed": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "extensionsRequired": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "332133f04629894ba96d",
+      "packageId": "dt.pallet-dispenser",
+      "kind": "variants",
+      "file": "models/variants/dt-pallet-dispenser-332133f04629894ba96d.glb",
+      "manifestMeshes": 10,
+      "manifestTriangles": 6284,
+      "manifestBytes": 413032,
+      "joints": [
+        {
+          "name": "lift",
+          "link": "carriage",
+          "type": "prismatic",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -0.26,
+          "max": 0.01
+        },
+        {
+          "name": "forkW",
+          "link": "forkW",
+          "type": "prismatic",
+          "axis": [
+            -1,
+            0,
+            0
+          ],
+          "min": 0,
+          "max": 0.24
+        },
+        {
+          "name": "forkE",
+          "link": "forkE",
+          "type": "prismatic",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "min": 0,
+          "max": 0.24
+        }
+      ],
+      "actualBytes": 413032,
+      "declaredBytes": 413032,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 12700
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 400304
+        }
+      ],
+      "gltfMeshes": 10,
+      "meshNodes": 10,
+      "instancedNodes": 1,
+      "nodes": 18,
+      "materials": 7,
+      "gltfTriangles": 6220,
+      "renderedTriangles": 6284,
+      "extensionsUsed": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "extensionsRequired": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "00944ec38dd7f8ca77e2",
+      "packageId": "dt.roller-conveyor",
+      "kind": "variants",
+      "file": "models/variants/dt-roller-conveyor-00944ec38dd7f8ca77e2.glb",
+      "manifestMeshes": 10,
+      "manifestTriangles": 58512,
+      "manifestBytes": 61600,
+      "joints": [],
+      "actualBytes": 61600,
+      "declaredBytes": 61600,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 12228
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 49344
+        }
+      ],
+      "gltfMeshes": 7,
+      "meshNodes": 10,
+      "instancedNodes": 6,
+      "nodes": 18,
+      "materials": 5,
+      "gltfTriangles": 812,
+      "renderedTriangles": 58512,
+      "extensionsUsed": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "extensionsRequired": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "4dbb10cee1cc44b3b4d5",
+      "packageId": "dt.stretch-wrapper",
+      "kind": "variants",
+      "file": "models/variants/dt-stretch-wrapper-4dbb10cee1cc44b3b4d5.glb",
+      "manifestMeshes": 12,
+      "manifestTriangles": 3104,
+      "manifestBytes": 203600,
+      "joints": [
+        {
+          "name": "arm",
+          "link": "arm",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -0.01,
+          "max": 6.3
+        },
+        {
+          "name": "lift",
+          "link": "carriage",
+          "type": "prismatic",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": 0,
+          "max": 1.5
+        }
+      ],
+      "actualBytes": 203600,
+      "declaredBytes": 203600,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 13748
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 189824
+        }
+      ],
+      "gltfMeshes": 12,
+      "meshNodes": 12,
+      "instancedNodes": 0,
+      "nodes": 19,
+      "materials": 8,
+      "gltfTriangles": 3104,
+      "renderedTriangles": 3104,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "6b7a8c64639dcb0a15bc",
+      "packageId": "dt.turntable-conveyor",
+      "kind": "variants",
+      "file": "models/variants/dt-turntable-conveyor-6b7a8c64639dcb0a15bc.glb",
+      "manifestMeshes": 31,
+      "manifestTriangles": 12928,
+      "manifestBytes": 72748,
+      "joints": [
+        {
+          "name": "rotate",
+          "link": "deck",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -3.141592653589793,
+          "max": 3.141592653589793,
+          "rest": {
+            "param": "deckAngleDeg",
+            "scale": 0.017453292519943295
+          }
+        }
+      ],
+      "actualBytes": 72748,
+      "declaredBytes": 72748,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 26928
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 45792
+        }
+      ],
+      "gltfMeshes": 20,
+      "meshNodes": 31,
+      "instancedNodes": 8,
+      "nodes": 87,
+      "materials": 20,
+      "gltfTriangles": 1956,
+      "renderedTriangles": 12928,
+      "extensionsUsed": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "extensionsRequired": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "6709870a0baf7c136bf1",
+      "packageId": "dt.roller-conveyor",
+      "kind": "variants",
+      "file": "models/variants/dt-roller-conveyor-6709870a0baf7c136bf1.glb",
+      "manifestMeshes": 10,
+      "manifestTriangles": 23640,
+      "manifestBytes": 50420,
+      "joints": [],
+      "actualBytes": 50420,
+      "declaredBytes": 50420,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 12088
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 38304
+        }
+      ],
+      "gltfMeshes": 7,
+      "meshNodes": 10,
+      "instancedNodes": 6,
+      "nodes": 18,
+      "materials": 5,
+      "gltfTriangles": 812,
+      "renderedTriangles": 23640,
+      "extensionsUsed": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "extensionsRequired": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "7153801a78677dc28889",
+      "packageId": "dt.diffuse-sensor",
+      "kind": "variants",
+      "file": "models/variants/dt-diffuse-sensor-7153801a78677dc28889.glb",
+      "manifestMeshes": 6,
+      "manifestTriangles": 888,
+      "manifestBytes": 53316,
+      "joints": [],
+      "actualBytes": 53316,
+      "declaredBytes": 53316,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 7448
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 45840
+        }
+      ],
+      "gltfMeshes": 6,
+      "meshNodes": 6,
+      "instancedNodes": 0,
+      "nodes": 10,
+      "materials": 6,
+      "gltfTriangles": 888,
+      "renderedTriangles": 888,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "2f01701161f46e051a4e",
+      "packageId": "dt.shape",
+      "kind": "variants",
+      "file": "models/variants/dt-shape-2f01701161f46e051a4e.glb",
+      "manifestMeshes": 1,
+      "manifestTriangles": 12,
+      "manifestBytes": 2484,
+      "joints": [],
+      "actualBytes": 2484,
+      "declaredBytes": 2484,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 1616
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 840
+        }
+      ],
+      "gltfMeshes": 1,
+      "meshNodes": 1,
+      "instancedNodes": 0,
+      "nodes": 3,
+      "materials": 1,
+      "gltfTriangles": 12,
+      "renderedTriangles": 12,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "4260a156a15ecbed248d",
+      "packageId": "dt.diffuse-sensor",
+      "kind": "variants",
+      "file": "models/variants/dt-diffuse-sensor-4260a156a15ecbed248d.glb",
+      "manifestMeshes": 6,
+      "manifestTriangles": 888,
+      "manifestBytes": 53260,
+      "joints": [],
+      "actualBytes": 53260,
+      "declaredBytes": 53260,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 7392
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 45840
+        }
+      ],
+      "gltfMeshes": 6,
+      "meshNodes": 6,
+      "instancedNodes": 0,
+      "nodes": 10,
+      "materials": 6,
+      "gltfTriangles": 888,
+      "renderedTriangles": 888,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "5b8ba8ee8cbaf31cc71d",
+      "packageId": "dt.diffuse-sensor",
+      "kind": "variants",
+      "file": "models/variants/dt-diffuse-sensor-5b8ba8ee8cbaf31cc71d.glb",
+      "manifestMeshes": 6,
+      "manifestTriangles": 888,
+      "manifestBytes": 53320,
+      "joints": [],
+      "actualBytes": 53320,
+      "declaredBytes": 53320,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 7452
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 45840
+        }
+      ],
+      "gltfMeshes": 6,
+      "meshNodes": 6,
+      "instancedNodes": 0,
+      "nodes": 10,
+      "materials": 6,
+      "gltfTriangles": 888,
+      "renderedTriangles": 888,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "cc45c80861e641647924",
+      "packageId": "dt.agv",
+      "kind": "variants",
+      "file": "models/variants/dt-agv-cc45c80861e641647924.glb",
+      "manifestMeshes": 11,
+      "manifestTriangles": 54342,
+      "manifestBytes": 2763460,
+      "joints": [
+        {
+          "name": "lift",
+          "link": "carriage",
+          "type": "prismatic",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": 0,
+          "max": 8
+        },
+        {
+          "name": "piston",
+          "link": "piston",
+          "type": "prismatic",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": 0,
+          "max": 4,
+          "cosmetic": true
+        },
+        {
+          "name": "wheelLF",
+          "link": "wheelLF",
+          "type": "revolute",
+          "axis": [
+            -1,
+            0,
+            0
+          ],
+          "min": -3.141592653589793,
+          "max": 3.141592653589793,
+          "cosmetic": true
+        },
+        {
+          "name": "wheelLR",
+          "link": "wheelLR",
+          "type": "revolute",
+          "axis": [
+            -1,
+            0,
+            0
+          ],
+          "min": -3.141592653589793,
+          "max": 3.141592653589793,
+          "cosmetic": true
+        },
+        {
+          "name": "wheelRF",
+          "link": "wheelRF",
+          "type": "revolute",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "min": -3.141592653589793,
+          "max": 3.141592653589793,
+          "cosmetic": true
+        },
+        {
+          "name": "wheelRR",
+          "link": "wheelRR",
+          "type": "revolute",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "min": -3.141592653589793,
+          "max": 3.141592653589793,
+          "cosmetic": true
+        }
+      ],
+      "actualBytes": 2763460,
+      "declaredBytes": 2763460,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 17060
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 2746372
+        }
+      ],
+      "gltfMeshes": 11,
+      "meshNodes": 11,
+      "instancedNodes": 0,
+      "nodes": 26,
+      "materials": 2,
+      "gltfTriangles": 54342,
+      "renderedTriangles": 54342,
+      "extensionsUsed": [
+        "EXT_texture_webp",
+        "KHR_materials_specular"
+      ],
+      "extensionsRequired": [
+        "EXT_texture_webp"
+      ],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "edca006f622c28fe2f8c",
+      "packageId": "dt.agv",
+      "kind": "variants",
+      "file": "models/variants/dt-agv-edca006f622c28fe2f8c.glb",
+      "manifestMeshes": 11,
+      "manifestTriangles": 54342,
+      "manifestBytes": 2763448,
+      "joints": [
+        {
+          "name": "lift",
+          "link": "carriage",
+          "type": "prismatic",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": 0,
+          "max": 8
+        },
+        {
+          "name": "piston",
+          "link": "piston",
+          "type": "prismatic",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": 0,
+          "max": 4,
+          "cosmetic": true
+        },
+        {
+          "name": "wheelLF",
+          "link": "wheelLF",
+          "type": "revolute",
+          "axis": [
+            -1,
+            0,
+            0
+          ],
+          "min": -3.141592653589793,
+          "max": 3.141592653589793,
+          "cosmetic": true
+        },
+        {
+          "name": "wheelLR",
+          "link": "wheelLR",
+          "type": "revolute",
+          "axis": [
+            -1,
+            0,
+            0
+          ],
+          "min": -3.141592653589793,
+          "max": 3.141592653589793,
+          "cosmetic": true
+        },
+        {
+          "name": "wheelRF",
+          "link": "wheelRF",
+          "type": "revolute",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "min": -3.141592653589793,
+          "max": 3.141592653589793,
+          "cosmetic": true
+        },
+        {
+          "name": "wheelRR",
+          "link": "wheelRR",
+          "type": "revolute",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "min": -3.141592653589793,
+          "max": 3.141592653589793,
+          "cosmetic": true
+        }
+      ],
+      "actualBytes": 2763448,
+      "declaredBytes": 2763448,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 17048
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 2746372
+        }
+      ],
+      "gltfMeshes": 11,
+      "meshNodes": 11,
+      "instancedNodes": 0,
+      "nodes": 26,
+      "materials": 2,
+      "gltfTriangles": 54342,
+      "renderedTriangles": 54342,
+      "extensionsUsed": [
+        "EXT_texture_webp",
+        "KHR_materials_specular"
+      ],
+      "extensionsRequired": [
+        "EXT_texture_webp"
+      ],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "bab327a29c582a2ed183",
+      "packageId": "dt.floor-marking",
+      "kind": "variants",
+      "file": "models/variants/dt-floor-marking-bab327a29c582a2ed183.glb",
+      "manifestMeshes": 1,
+      "manifestTriangles": 8,
+      "manifestBytes": 2228,
+      "joints": [],
+      "actualBytes": 2228,
+      "declaredBytes": 2228,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 1640
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 560
+        }
+      ],
+      "gltfMeshes": 1,
+      "meshNodes": 1,
+      "instancedNodes": 0,
+      "nodes": 3,
+      "materials": 1,
+      "gltfTriangles": 8,
+      "renderedTriangles": 8,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "6a5cbcd7aac3c73e4ec1",
+      "packageId": "dt.floor-marking",
+      "kind": "variants",
+      "file": "models/variants/dt-floor-marking-6a5cbcd7aac3c73e4ec1.glb",
+      "manifestMeshes": 1,
+      "manifestTriangles": 8,
+      "manifestBytes": 2180,
+      "joints": [],
+      "actualBytes": 2180,
+      "declaredBytes": 2180,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 1592
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 560
+        }
+      ],
+      "gltfMeshes": 1,
+      "meshNodes": 1,
+      "instancedNodes": 0,
+      "nodes": 3,
+      "materials": 1,
+      "gltfTriangles": 8,
+      "renderedTriangles": 8,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "fbd5cbe69170d5f2f7d3",
+      "packageId": "dt.rack",
+      "kind": "variants",
+      "file": "models/variants/dt-rack-fbd5cbe69170d5f2f7d3.glb",
+      "manifestMeshes": 13,
+      "manifestTriangles": 26296,
+      "manifestBytes": 1791004,
+      "joints": [],
+      "actualBytes": 1791004,
+      "declaredBytes": 1791004,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 13568
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 1777408
+        }
+      ],
+      "gltfMeshes": 13,
+      "meshNodes": 13,
+      "instancedNodes": 3,
+      "nodes": 24,
+      "materials": 13,
+      "gltfTriangles": 26140,
+      "renderedTriangles": 26296,
+      "extensionsUsed": [
+        "EXT_mesh_gpu_instancing",
+        "KHR_materials_unlit"
+      ],
+      "extensionsRequired": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "ad2e0bb2f76897c80084",
+      "packageId": "dt.rack",
+      "kind": "variants",
+      "file": "models/variants/dt-rack-ad2e0bb2f76897c80084.glb",
+      "manifestMeshes": 13,
+      "manifestTriangles": 26296,
+      "manifestBytes": 1793520,
+      "joints": [],
+      "actualBytes": 1793520,
+      "declaredBytes": 1793520,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 13564
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 1779928
+        }
+      ],
+      "gltfMeshes": 13,
+      "meshNodes": 13,
+      "instancedNodes": 3,
+      "nodes": 24,
+      "materials": 13,
+      "gltfTriangles": 26140,
+      "renderedTriangles": 26296,
+      "extensionsUsed": [
+        "EXT_mesh_gpu_instancing",
+        "KHR_materials_unlit"
+      ],
+      "extensionsRequired": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "e0c2c8b6b43f0965de42",
+      "packageId": "dt.rack",
+      "kind": "variants",
+      "file": "models/variants/dt-rack-e0c2c8b6b43f0965de42.glb",
+      "manifestMeshes": 13,
+      "manifestTriangles": 26296,
+      "manifestBytes": 1794060,
+      "joints": [],
+      "actualBytes": 1794060,
+      "declaredBytes": 1794060,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 13568
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 1780464
+        }
+      ],
+      "gltfMeshes": 13,
+      "meshNodes": 13,
+      "instancedNodes": 3,
+      "nodes": 24,
+      "materials": 13,
+      "gltfTriangles": 26140,
+      "renderedTriangles": 26296,
+      "extensionsUsed": [
+        "EXT_mesh_gpu_instancing",
+        "KHR_materials_unlit"
+      ],
+      "extensionsRequired": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "40f60d51a751ad6bcb55",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-40f60d51a751ad6bcb55.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076076,
+      "joints": [],
+      "actualBytes": 5076076,
+      "declaredBytes": 5076076,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14200
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "57d4de9ccadae5462e8e",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-57d4de9ccadae5462e8e.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076072,
+      "joints": [],
+      "actualBytes": 5076072,
+      "declaredBytes": 5076072,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14196
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "b7c837a9c4c37910bbb8",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-b7c837a9c4c37910bbb8.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076064,
+      "joints": [],
+      "actualBytes": 5076064,
+      "declaredBytes": 5076064,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14188
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "020d19a732d56c4acae3",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-020d19a732d56c4acae3.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076068,
+      "joints": [],
+      "actualBytes": 5076068,
+      "declaredBytes": 5076068,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14192
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "d507c1e264cbede16e19",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-d507c1e264cbede16e19.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076080,
+      "joints": [],
+      "actualBytes": 5076080,
+      "declaredBytes": 5076080,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14204
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "e180b3568252979b3715",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-e180b3568252979b3715.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076084,
+      "joints": [],
+      "actualBytes": 5076084,
+      "declaredBytes": 5076084,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14208
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "4d5bc45204427d78f979",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-4d5bc45204427d78f979.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076240,
+      "joints": [],
+      "actualBytes": 5076240,
+      "declaredBytes": 5076240,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14364
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "8200f0728d2ff5b1b4ac",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-8200f0728d2ff5b1b4ac.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076516,
+      "joints": [],
+      "actualBytes": 5076516,
+      "declaredBytes": 5076516,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14640
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "c8a49d421d1d3c641f63",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-c8a49d421d1d3c641f63.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076228,
+      "joints": [],
+      "actualBytes": 5076228,
+      "declaredBytes": 5076228,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14352
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "20a98b3d669b7b9a0657",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-20a98b3d669b7b9a0657.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076228,
+      "joints": [],
+      "actualBytes": 5076228,
+      "declaredBytes": 5076228,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14352
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "ecf6514c15abee8b4614",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-ecf6514c15abee8b4614.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076516,
+      "joints": [],
+      "actualBytes": 5076516,
+      "declaredBytes": 5076516,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14640
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "f1dcc608929347871d03",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-f1dcc608929347871d03.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076180,
+      "joints": [],
+      "actualBytes": 5076180,
+      "declaredBytes": 5076180,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14304
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "0195f40a36928de9cd2e",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-0195f40a36928de9cd2e.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076452,
+      "joints": [],
+      "actualBytes": 5076452,
+      "declaredBytes": 5076452,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14576
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "aaf22255ef09ad501485",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-aaf22255ef09ad501485.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076452,
+      "joints": [],
+      "actualBytes": 5076452,
+      "declaredBytes": 5076452,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14576
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "c24b874720771293ed98",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-c24b874720771293ed98.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076168,
+      "joints": [],
+      "actualBytes": 5076168,
+      "declaredBytes": 5076168,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14292
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "84d7f4ad900e1a636eff",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-84d7f4ad900e1a636eff.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076348,
+      "joints": [],
+      "actualBytes": 5076348,
+      "declaredBytes": 5076348,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14472
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "9424a6718f3ca323120e",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-9424a6718f3ca323120e.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5075996,
+      "joints": [],
+      "actualBytes": 5075996,
+      "declaredBytes": 5075996,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14120
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "ed19632a63629fa09422",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-ed19632a63629fa09422.glb",
+      "manifestMeshes": 11,
+      "manifestTriangles": 8364,
+      "manifestBytes": 4319192,
+      "joints": [],
+      "actualBytes": 4319192,
+      "declaredBytes": 4319192,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 10856
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 4308308
+        }
+      ],
+      "gltfMeshes": 11,
+      "meshNodes": 11,
+      "instancedNodes": 0,
+      "nodes": 25,
+      "materials": 11,
+      "gltfTriangles": 8364,
+      "renderedTriangles": 8364,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "06020d3d696d67fb6acc",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-06020d3d696d67fb6acc.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5075996,
+      "joints": [],
+      "actualBytes": 5075996,
+      "declaredBytes": 5075996,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14120
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "be68f24a3cf143b0dc84",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-be68f24a3cf143b0dc84.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076068,
+      "joints": [],
+      "actualBytes": 5076068,
+      "declaredBytes": 5076068,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14192
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "a0c11d137e01dbef098d",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-a0c11d137e01dbef098d.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076408,
+      "joints": [],
+      "actualBytes": 5076408,
+      "declaredBytes": 5076408,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14532
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "e66acda13daccdf1e113",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-e66acda13daccdf1e113.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076404,
+      "joints": [],
+      "actualBytes": 5076404,
+      "declaredBytes": 5076404,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14528
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "7ea01946f3d1a808d9c2",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-7ea01946f3d1a808d9c2.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076060,
+      "joints": [],
+      "actualBytes": 5076060,
+      "declaredBytes": 5076060,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14184
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "7beb6d01ede78cf7d085",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-7beb6d01ede78cf7d085.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076408,
+      "joints": [],
+      "actualBytes": 5076408,
+      "declaredBytes": 5076408,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14532
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "d545cec77ab43e6b304c",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-d545cec77ab43e6b304c.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076008,
+      "joints": [],
+      "actualBytes": 5076008,
+      "declaredBytes": 5076008,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14132
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "ed0a414ef5dfdffcbc52",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-ed0a414ef5dfdffcbc52.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5075996,
+      "joints": [],
+      "actualBytes": 5075996,
+      "declaredBytes": 5075996,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14120
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "275cd966ff8ddbcc7f33",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-275cd966ff8ddbcc7f33.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076344,
+      "joints": [],
+      "actualBytes": 5076344,
+      "declaredBytes": 5076344,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14468
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "bb011afa6313b85017bd",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-bb011afa6313b85017bd.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076000,
+      "joints": [],
+      "actualBytes": 5076000,
+      "declaredBytes": 5076000,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14124
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "5f8904704c79ac6fd2c6",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-5f8904704c79ac6fd2c6.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076348,
+      "joints": [],
+      "actualBytes": 5076348,
+      "declaredBytes": 5076348,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14472
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "7d3d8643b262129b4a2d",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-7d3d8643b262129b4a2d.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076016,
+      "joints": [],
+      "actualBytes": 5076016,
+      "declaredBytes": 5076016,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14140
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "8c560c21f8ea48de4193",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-8c560c21f8ea48de4193.glb",
+      "manifestMeshes": 11,
+      "manifestTriangles": 8364,
+      "manifestBytes": 4319256,
+      "joints": [],
+      "actualBytes": 4319256,
+      "declaredBytes": 4319256,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 10920
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 4308308
+        }
+      ],
+      "gltfMeshes": 11,
+      "meshNodes": 11,
+      "instancedNodes": 0,
+      "nodes": 25,
+      "materials": 11,
+      "gltfTriangles": 8364,
+      "renderedTriangles": 8364,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "6a577201cd97f22e11d6",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-6a577201cd97f22e11d6.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076432,
+      "joints": [],
+      "actualBytes": 5076432,
+      "declaredBytes": 5076432,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14556
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "2cb2a500353db82239be",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-2cb2a500353db82239be.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076004,
+      "joints": [],
+      "actualBytes": 5076004,
+      "declaredBytes": 5076004,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14128
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "fe9e3f66d2a3e934db42",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-fe9e3f66d2a3e934db42.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076440,
+      "joints": [],
+      "actualBytes": 5076440,
+      "declaredBytes": 5076440,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14564
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "cbd9d84986d5769f51ab",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-cbd9d84986d5769f51ab.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076500,
+      "joints": [],
+      "actualBytes": 5076500,
+      "declaredBytes": 5076500,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14624
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "b23b6a23bfe118dad40c",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-b23b6a23bfe118dad40c.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076064,
+      "joints": [],
+      "actualBytes": 5076064,
+      "declaredBytes": 5076064,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14188
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "74ffc0c751f9aeec91cb",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-74ffc0c751f9aeec91cb.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076492,
+      "joints": [],
+      "actualBytes": 5076492,
+      "declaredBytes": 5076492,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14616
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "1493e234055083052a53",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-1493e234055083052a53.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076060,
+      "joints": [],
+      "actualBytes": 5076060,
+      "declaredBytes": 5076060,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14184
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "6e3b468eb6f9debef4d1",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-6e3b468eb6f9debef4d1.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076016,
+      "joints": [],
+      "actualBytes": 5076016,
+      "declaredBytes": 5076016,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14140
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "00a03dd3f2c92fd40ddf",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-00a03dd3f2c92fd40ddf.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076440,
+      "joints": [],
+      "actualBytes": 5076440,
+      "declaredBytes": 5076440,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14564
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "8611b2b566cd8a7bc7ef",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-8611b2b566cd8a7bc7ef.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076436,
+      "joints": [],
+      "actualBytes": 5076436,
+      "declaredBytes": 5076436,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14560
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "efc2c7f3c605466442db",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-efc2c7f3c605466442db.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076004,
+      "joints": [],
+      "actualBytes": 5076004,
+      "declaredBytes": 5076004,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14128
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "4b76f6a9c2fdf63e4c80",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-4b76f6a9c2fdf63e4c80.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076436,
+      "joints": [],
+      "actualBytes": 5076436,
+      "declaredBytes": 5076436,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14560
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "1cc8c3fc258fccd5badd",
+      "packageId": "dt.floor-marking",
+      "kind": "variants",
+      "file": "models/variants/dt-floor-marking-1cc8c3fc258fccd5badd.glb",
+      "manifestMeshes": 1,
+      "manifestTriangles": 8,
+      "manifestBytes": 2228,
+      "joints": [],
+      "actualBytes": 2228,
+      "declaredBytes": 2228,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 1640
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 560
+        }
+      ],
+      "gltfMeshes": 1,
+      "meshNodes": 1,
+      "instancedNodes": 0,
+      "nodes": 3,
+      "materials": 1,
+      "gltfTriangles": 8,
+      "renderedTriangles": 8,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "b916cf170755ce5c25da",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-b916cf170755ce5c25da.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076072,
+      "joints": [],
+      "actualBytes": 5076072,
+      "declaredBytes": 5076072,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14196
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "9eea42b9eb24c6c7c3cd",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-9eea42b9eb24c6c7c3cd.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076072,
+      "joints": [],
+      "actualBytes": 5076072,
+      "declaredBytes": 5076072,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14196
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "7a39f012054c01cb2fff",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-7a39f012054c01cb2fff.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076072,
+      "joints": [],
+      "actualBytes": 5076072,
+      "declaredBytes": 5076072,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14196
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "9ee7a6ec70e6c94a141c",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-9ee7a6ec70e6c94a141c.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076068,
+      "joints": [],
+      "actualBytes": 5076068,
+      "declaredBytes": 5076068,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14192
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "4b865eb1d0bf059c3164",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-4b865eb1d0bf059c3164.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5075912,
+      "joints": [],
+      "actualBytes": 5075912,
+      "declaredBytes": 5075912,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14036
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "19734b4fdcc5eea938fd",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-19734b4fdcc5eea938fd.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5075912,
+      "joints": [],
+      "actualBytes": 5075912,
+      "declaredBytes": 5075912,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14036
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "0d5fcfe4ea1347798ae7",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-0d5fcfe4ea1347798ae7.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5075912,
+      "joints": [],
+      "actualBytes": 5075912,
+      "declaredBytes": 5075912,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14036
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "d38d04a3fbbebc161d61",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-d38d04a3fbbebc161d61.glb",
+      "manifestMeshes": 11,
+      "manifestTriangles": 8364,
+      "manifestBytes": 4318952,
+      "joints": [],
+      "actualBytes": 4318952,
+      "declaredBytes": 4318952,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 10616
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 4308308
+        }
+      ],
+      "gltfMeshes": 11,
+      "meshNodes": 11,
+      "instancedNodes": 0,
+      "nodes": 25,
+      "materials": 11,
+      "gltfTriangles": 8364,
+      "renderedTriangles": 8364,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "3f26a9946be1fe2c06e5",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-3f26a9946be1fe2c06e5.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076032,
+      "joints": [],
+      "actualBytes": 5076032,
+      "declaredBytes": 5076032,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14156
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "18c6282e2a43529d8774",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-18c6282e2a43529d8774.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076028,
+      "joints": [],
+      "actualBytes": 5076028,
+      "declaredBytes": 5076028,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14152
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "cea7374b52db812cb6a2",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-cea7374b52db812cb6a2.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076028,
+      "joints": [],
+      "actualBytes": 5076028,
+      "declaredBytes": 5076028,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14152
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "dda4ee4b99915850d53f",
+      "packageId": "dt.unit-load",
+      "kind": "variants",
+      "file": "models/variants/dt-unit-load-dda4ee4b99915850d53f.glb",
+      "manifestMeshes": 16,
+      "manifestTriangles": 11304,
+      "manifestBytes": 5076028,
+      "joints": [],
+      "actualBytes": 5076028,
+      "declaredBytes": 5076028,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 14152
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 5061848
+        }
+      ],
+      "gltfMeshes": 16,
+      "meshNodes": 16,
+      "instancedNodes": 0,
+      "nodes": 35,
+      "materials": 16,
+      "gltfTriangles": 11304,
+      "renderedTriangles": 11304,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "950cd895b2ad195c84fb",
+      "packageId": "dt.floor-marking",
+      "kind": "variants",
+      "file": "models/variants/dt-floor-marking-950cd895b2ad195c84fb.glb",
+      "manifestMeshes": 1,
+      "manifestTriangles": 8,
+      "manifestBytes": 2208,
+      "joints": [],
+      "actualBytes": 2208,
+      "declaredBytes": 2208,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 1620
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 560
+        }
+      ],
+      "gltfMeshes": 1,
+      "meshNodes": 1,
+      "instancedNodes": 0,
+      "nodes": 3,
+      "materials": 1,
+      "gltfTriangles": 8,
+      "renderedTriangles": 8,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "6b58e5788cd4c29f2317",
+      "packageId": "dt.floor-marking",
+      "kind": "variants",
+      "file": "models/variants/dt-floor-marking-6b58e5788cd4c29f2317.glb",
+      "manifestMeshes": 1,
+      "manifestTriangles": 88,
+      "manifestBytes": 7832,
+      "joints": [],
+      "actualBytes": 7832,
+      "declaredBytes": 7832,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 1644
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 6160
+        }
+      ],
+      "gltfMeshes": 1,
+      "meshNodes": 1,
+      "instancedNodes": 0,
+      "nodes": 3,
+      "materials": 1,
+      "gltfTriangles": 88,
+      "renderedTriangles": 88,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "343e862cb6b9d6bde279",
+      "packageId": "dt.floor-marking",
+      "kind": "variants",
+      "file": "models/variants/dt-floor-marking-343e862cb6b9d6bde279.glb",
+      "manifestMeshes": 1,
+      "manifestTriangles": 12,
+      "manifestBytes": 2396,
+      "joints": [],
+      "actualBytes": 2396,
+      "declaredBytes": 2396,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 1528
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 840
+        }
+      ],
+      "gltfMeshes": 1,
+      "meshNodes": 1,
+      "instancedNodes": 0,
+      "nodes": 3,
+      "materials": 1,
+      "gltfTriangles": 12,
+      "renderedTriangles": 12,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "b7935c6ddb4f43ee6c76",
+      "packageId": "dt.platform",
+      "kind": "variants",
+      "file": "models/variants/dt-platform-b7935c6ddb4f43ee6c76.glb",
+      "manifestMeshes": 35,
+      "manifestTriangles": 10020,
+      "manifestBytes": 911424,
+      "joints": [],
+      "actualBytes": 911424,
+      "declaredBytes": 911424,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 31712
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 879684
+        }
+      ],
+      "gltfMeshes": 35,
+      "meshNodes": 35,
+      "instancedNodes": 20,
+      "nodes": 70,
+      "materials": 35,
+      "gltfTriangles": 9420,
+      "renderedTriangles": 10020,
+      "extensionsUsed": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "extensionsRequired": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "acf6cd6ee6e94f774397",
+      "packageId": "dt.stairs",
+      "kind": "variants",
+      "file": "models/variants/dt-stairs-acf6cd6ee6e94f774397.glb",
+      "manifestMeshes": 17,
+      "manifestTriangles": 3560,
+      "manifestBytes": 480384,
+      "joints": [],
+      "actualBytes": 480384,
+      "declaredBytes": 480384,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 13504
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 466852
+        }
+      ],
+      "gltfMeshes": 17,
+      "meshNodes": 17,
+      "instancedNodes": 2,
+      "nodes": 34,
+      "materials": 16,
+      "gltfTriangles": 3176,
+      "renderedTriangles": 3560,
+      "extensionsUsed": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "extensionsRequired": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "d6f1031ed2afd2e75462",
+      "packageId": "dt.floor-marking",
+      "kind": "variants",
+      "file": "models/variants/dt-floor-marking-d6f1031ed2afd2e75462.glb",
+      "manifestMeshes": 1,
+      "manifestTriangles": 8,
+      "manifestBytes": 2324,
+      "joints": [],
+      "actualBytes": 2324,
+      "declaredBytes": 2324,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 1736
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 560
+        }
+      ],
+      "gltfMeshes": 1,
+      "meshNodes": 1,
+      "instancedNodes": 0,
+      "nodes": 3,
+      "materials": 1,
+      "gltfTriangles": 8,
+      "renderedTriangles": 8,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "a1d70fcc5e66774a4344",
+      "packageId": "dt.push-button",
+      "kind": "variants",
+      "file": "models/variants/dt-push-button-a1d70fcc5e66774a4344.glb",
+      "manifestMeshes": 7,
+      "manifestTriangles": 1864,
+      "manifestBytes": 103428,
+      "joints": [],
+      "actualBytes": 103428,
+      "declaredBytes": 103428,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 8884
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 94516
+        }
+      ],
+      "gltfMeshes": 7,
+      "meshNodes": 7,
+      "instancedNodes": 0,
+      "nodes": 11,
+      "materials": 7,
+      "gltfTriangles": 1864,
+      "renderedTriangles": 1864,
+      "extensionsUsed": [
+        "KHR_materials_unlit"
+      ],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "ab65eef2641ce57e7d1e",
+      "packageId": "dt.push-button",
+      "kind": "variants",
+      "file": "models/variants/dt-push-button-ab65eef2641ce57e7d1e.glb",
+      "manifestMeshes": 7,
+      "manifestTriangles": 1864,
+      "manifestBytes": 103464,
+      "joints": [],
+      "actualBytes": 103464,
+      "declaredBytes": 103464,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 8920
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 94516
+        }
+      ],
+      "gltfMeshes": 7,
+      "meshNodes": 7,
+      "instancedNodes": 0,
+      "nodes": 11,
+      "materials": 7,
+      "gltfTriangles": 1864,
+      "renderedTriangles": 1864,
+      "extensionsUsed": [
+        "KHR_materials_unlit"
+      ],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "487df28cfbaeeda6cdac",
+      "packageId": "dt.push-button",
+      "kind": "variants",
+      "file": "models/variants/dt-push-button-487df28cfbaeeda6cdac.glb",
+      "manifestMeshes": 7,
+      "manifestTriangles": 1864,
+      "manifestBytes": 103532,
+      "joints": [],
+      "actualBytes": 103532,
+      "declaredBytes": 103532,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 8988
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 94516
+        }
+      ],
+      "gltfMeshes": 7,
+      "meshNodes": 7,
+      "instancedNodes": 0,
+      "nodes": 11,
+      "materials": 7,
+      "gltfTriangles": 1864,
+      "renderedTriangles": 1864,
+      "extensionsUsed": [
+        "KHR_materials_unlit"
+      ],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "95a0c543c4dd5014c10b",
+      "packageId": "dt.push-button",
+      "kind": "variants",
+      "file": "models/variants/dt-push-button-95a0c543c4dd5014c10b.glb",
+      "manifestMeshes": 7,
+      "manifestTriangles": 1864,
+      "manifestBytes": 103556,
+      "joints": [],
+      "actualBytes": 103556,
+      "declaredBytes": 103556,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 9012
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 94516
+        }
+      ],
+      "gltfMeshes": 7,
+      "meshNodes": 7,
+      "instancedNodes": 0,
+      "nodes": 11,
+      "materials": 7,
+      "gltfTriangles": 1864,
+      "renderedTriangles": 1864,
+      "extensionsUsed": [
+        "KHR_materials_unlit"
+      ],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "755eaafd8b40dae5aa62",
+      "packageId": "dt.bollards",
+      "kind": "variants",
+      "file": "models/variants/dt-bollards-755eaafd8b40dae5aa62.glb",
+      "manifestMeshes": 3,
+      "manifestTriangles": 512,
+      "manifestBytes": 9744,
+      "joints": [],
+      "actualBytes": 9744,
+      "declaredBytes": 9744,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 5696
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 4020
+        }
+      ],
+      "gltfMeshes": 3,
+      "meshNodes": 3,
+      "instancedNodes": 3,
+      "nodes": 5,
+      "materials": 2,
+      "gltfTriangles": 142,
+      "renderedTriangles": 512,
+      "extensionsUsed": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "extensionsRequired": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "1e148b45ca482f1485a5",
+      "packageId": "dt.guard-rail",
+      "kind": "variants",
+      "file": "models/variants/dt-guard-rail-1e148b45ca482f1485a5.glb",
+      "manifestMeshes": 3,
+      "manifestTriangles": 60,
+      "manifestBytes": 4260,
+      "joints": [],
+      "actualBytes": 4260,
+      "declaredBytes": 4260,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 3272
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 960
+        }
+      ],
+      "gltfMeshes": 3,
+      "meshNodes": 3,
+      "instancedNodes": 1,
+      "nodes": 8,
+      "materials": 3,
+      "gltfTriangles": 36,
+      "renderedTriangles": 60,
+      "extensionsUsed": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "extensionsRequired": [
+        "EXT_mesh_gpu_instancing"
+      ],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "873e4bb2c41f167bea2f",
+      "packageId": "dt.floor-marking",
+      "kind": "variants",
+      "file": "models/variants/dt-floor-marking-873e4bb2c41f167bea2f.glb",
+      "manifestMeshes": 1,
+      "manifestTriangles": 22,
+      "manifestBytes": 3080,
+      "joints": [],
+      "actualBytes": 3080,
+      "declaredBytes": 3080,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 1512
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 1540
+        }
+      ],
+      "gltfMeshes": 1,
+      "meshNodes": 1,
+      "instancedNodes": 0,
+      "nodes": 3,
+      "materials": 1,
+      "gltfTriangles": 22,
+      "renderedTriangles": 22,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "b9263aa94f9a05d30769",
+      "packageId": "dt.floor-marking",
+      "kind": "variants",
+      "file": "models/variants/dt-floor-marking-b9263aa94f9a05d30769.glb",
+      "manifestMeshes": 2,
+      "manifestTriangles": 20,
+      "manifestBytes": 4168,
+      "joints": [],
+      "actualBytes": 4168,
+      "declaredBytes": 4168,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 2740
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 1400
+        }
+      ],
+      "gltfMeshes": 2,
+      "meshNodes": 2,
+      "instancedNodes": 0,
+      "nodes": 4,
+      "materials": 2,
+      "gltfTriangles": 20,
+      "renderedTriangles": 20,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    },
+    {
+      "key": "6623080ed32c7bdfd6a3",
+      "packageId": "dt.floor-marking",
+      "kind": "variants",
+      "file": "models/variants/dt-floor-marking-6623080ed32c7bdfd6a3.glb",
+      "manifestMeshes": 2,
+      "manifestTriangles": 14,
+      "manifestBytes": 3848,
+      "joints": [],
+      "actualBytes": 3848,
+      "declaredBytes": 3848,
+      "chunks": [
+        {
+          "type": "JSON",
+          "bytes": 2772
+        },
+        {
+          "type": "BIN\u0000",
+          "bytes": 1048
+        }
+      ],
+      "gltfMeshes": 2,
+      "meshNodes": 2,
+      "instancedNodes": 0,
+      "nodes": 4,
+      "materials": 2,
+      "gltfTriangles": 14,
+      "renderedTriangles": 14,
+      "extensionsUsed": [],
+      "extensionsRequired": [],
+      "externalResources": [],
+      "bufferErrors": []
+    }
+  ],
+  "issues": [
+    {
+      "severity": "warning",
+      "type": "unlit-material-extension",
+      "key": "352950439a9c5b8c7bbb"
+    },
+    {
+      "severity": "warning",
+      "type": "unlit-material-extension",
+      "key": "9869dba3fae2c6f56c5b"
+    },
+    {
+      "severity": "warning",
+      "type": "unlit-material-extension",
+      "key": "f507741dbf0fe9102667"
+    },
+    {
+      "severity": "warning",
+      "type": "unlit-material-extension",
+      "key": "3c72a677a5ee00531806"
+    },
+    {
+      "severity": "warning",
+      "type": "unlit-material-extension",
+      "key": "144f23ef8e2aaa71fc08"
+    },
+    {
+      "severity": "warning",
+      "type": "unlit-material-extension",
+      "key": "fbd5cbe69170d5f2f7d3"
+    },
+    {
+      "severity": "warning",
+      "type": "unlit-material-extension",
+      "key": "ad2e0bb2f76897c80084"
+    },
+    {
+      "severity": "warning",
+      "type": "unlit-material-extension",
+      "key": "e0c2c8b6b43f0965de42"
+    },
+    {
+      "severity": "warning",
+      "type": "unlit-material-extension",
+      "key": "a1d70fcc5e66774a4344"
+    },
+    {
+      "severity": "warning",
+      "type": "unlit-material-extension",
+      "key": "ab65eef2641ce57e7d1e"
+    },
+    {
+      "severity": "warning",
+      "type": "unlit-material-extension",
+      "key": "487df28cfbaeeda6cdac"
+    },
+    {
+      "severity": "warning",
+      "type": "unlit-material-extension",
+      "key": "95a0c543c4dd5014c10b"
+    }
+  ],
+  "totals": {
+    "status:exported": 177,
+    "kind:catalog": 41,
+    "baseTriangles": 1515572,
+    "renderedTriangles": 2595714,
+    "manifestTriangles": 2595714,
+    "actualBytes": 383115892,
+    "kind:variants": 139,
+    "status:no-geometry": 3
+  },
+  "extensionUsage": {
+    "EXT_mesh_gpu_instancing": 32,
+    "EXT_texture_webp": 3,
+    "KHR_materials_emissive_strength": 1,
+    "KHR_materials_specular": 4,
+    "KHR_materials_unlit": 12,
+    "KHR_texture_transform": 1
+  },
+  "requiredExtensionUsage": {
+    "EXT_mesh_gpu_instancing": 32,
+    "EXT_texture_webp": 3
+  },
+  "summary": {
+    "exportedAudited": 177,
+    "errors": 0,
+    "warnings": 12,
+    "readable": 177,
+    "unreadable": 0
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "schema": "digital-twin/industrial-research@1",
+  "researchedAt": "2026-11-19T04:12:59+08:00",
+  "searchService": {
+    "status": "blocked",
+    "detail": "WebSearch returned HTTP 403 subscription permission_denied; direct official URLs were used instead."
+  },
+  "sources": [
+    {
+      "id": "iso-23247-1",
+      "url": "https://www.iso.org/standard/75066.html",
+      "status": "blocked-403",
+      "use": "Candidate manufacturing digital-twin framework reference; no conformance claim until the official text is accessible."
+    },
+    {
+      "id": "iso-iec-25010",
+      "url": "https://www.iso.org/standard/78176.html",
+      "status": "blocked-403",
+      "use": "Candidate product-quality reference; project thresholds are explicitly project-defined and not ISO certification."
+    },
+    {
+      "id": "wcag-2-2",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "status": "blocked-403",
+      "use": "Keyboard, focus, contrast and non-color-only cues remain planned checks; no WCAG conformance claim."
+    },
+    {
+      "id": "isa-iec-62443",
+      "url": "https://www.isa.org/standards-and-publications/isa-standards/isa-iec-62443-series-of-standards",
+      "status": "accessed",
+      "finding": "IACS security is a lifecycle and shared-responsibility concern covering asset owners, product suppliers, integrators and service suppliers; relevant parts include 3-2, 3-3, 4-1 and 4-2.",
+      "use": "Default loopback deployment, input validation, audit evidence and explicit exclusion of unsecured LAN exposure; not a security-level certification."
+    },
+    {
+      "id": "isa18",
+      "url": "https://www.isa.org/standards-and-publications/isa-standards/isa-standards-committees/isa18",
+      "status": "accessed-committee-overview",
+      "finding": "The committee scope covers terminology and practices for alarm design, installation, operation, maintenance and modification.",
+      "use": "Alarm lifecycle, acknowledgement and audit are required; the full ISA-18.2 text was not accessed, so no compliance claim is made."
+    },
+    {
+      "id": "opc-ua-part1",
+      "url": "https://reference.opcfoundation.org/Core/Part1/v105/docs/",
+      "status": "accessed",
+      "finding": "OPC 10000-1 release 1.05.06 overview and concepts page was reachable; the official specification remains authoritative if representations differ.",
+      "use": "Protocol behavior must be distinguished from simulation; no field verification without a real endpoint and address map."
+    },
+    {
+      "id": "opc-ua-security-objectives",
+      "url": "https://reference.opcfoundation.org/Core/Part2/v105/docs/4.2",
+      "status": "accessed",
+      "finding": "Security objectives include authentication, authorization, confidentiality, integrity, non-repudiation, auditability and availability.",
+      "use": "Command audit, authorization boundaries and availability/failure checks; loopback tests are not field security validation."
+    },
+    {
+      "id": "opc-ua-redundancy",
+      "url": "https://reference.opcfoundation.org/Core/Part4/v105/docs/6.6",
+      "status": "accessed",
+      "finding": "Redundancy requires explicit server/client/network behavior, time synchronization and failover actions; degraded service is distinguishable from healthy service.",
+      "use": "Expose live/degraded/stale/offline honestly; full OPC UA redundancy is a later-stage feature, not claimed here."
+    },
+    {
+      "id": "modbus-specifications",
+      "url": "https://modbus.org/specs.php",
+      "status": "blocked-403",
+      "use": "No Modbus conformance claim; existing loopback evidence only."
+    },
+    {
+      "id": "nvidia-digital-twins",
+      "url": "https://www.nvidia.com/en-us/omniverse/solutions/digital-twins/",
+      "status": "accessed",
+      "finding": "The page connects twins to 1D/2D/3D sources, real-time data, physical behavior, simulation and operating workflows; cases include Amazon Robotics warehouse simulation and KION multi-robot validation.",
+      "use": "Prioritize behavior/data fidelity and validation workflows; do not infer equivalent vendor capabilities or marketing outcomes."
+    },
+    {
+      "id": "siemens-digital-twin",
+      "url": "https://www.sw.siemens.com/en-US/digital-twin/",
+      "status": "accessed",
+      "finding": "The accessible Hymer case combines virtual verification, configuration management, work instructions, rendering and analytics across a lifecycle.",
+      "use": "Connect visual review with configuration provenance and operating instructions rather than treating rendering as the whole twin."
+    },
+    {
+      "id": "aws-iot-twinmaker",
+      "url": "https://docs.aws.amazon.com/iot-twinmaker/latest/guide/what-is-twinmaker.html",
+      "status": "accessed",
+      "finding": "Minimum elements include modeled equipment/spaces/processes, connected contextual data, useful visualization and end-user access; entity properties and scene tags link data to 3D context. AWS explicitly warns against using the service as a substitute for human safety monitoring in hazardous systems.",
+      "use": "Use stable device IDs, linked 3D alarms and source-qualified data; this delivery is not a safety-rated controller."
+    }
+  ]
+}

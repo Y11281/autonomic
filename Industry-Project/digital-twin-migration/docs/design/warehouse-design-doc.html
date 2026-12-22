@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>智能仓储数字孪生 · 全厂分区布局与镜头脚本 · 总设计文档</title>
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#091321; --surface:#101c2b; --surface-2:#142337; --surface-3:#0b1623;
+  --line:#2a3c52; --line-soft:#1f3246;
+  --ink:#dce8f5; --muted:#8ea5bc; --faint:#6f8aa5;
+  --cyan:#55d6e8; --green:#3ed598; --amber:#f2b84b; --red:#ef7169;
+  --mono:"JetBrains Mono","Manrope",ui-monospace,Consolas,monospace;
+  --s-50:4px; --s-75:8px; --s-100:12px; --s-200:16px; --s-300:24px; --s-400:32px;
+  --r-md:8px; --r-lg:12px; --r-xl:16px;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Manrope","Microsoft YaHei",system-ui,sans-serif;line-height:1.6;text-wrap:pretty}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.wrap{max-width:1080px;margin:0 auto;padding:var(--s-400) var(--s-300)}
+h1{font-size:30px;line-height:38px;font-weight:600;margin:0 0 var(--s-100)}
+h2{font-size:22px;font-weight:600;margin:var(--s-400) 0 var(--s-200);padding-bottom:var(--s-75);border-bottom:1px solid var(--line)}
+h3{font-size:17px;font-weight:600;margin:var(--s-300) 0 var(--s-100)}
+p{margin:0 0 var(--s-200);color:var(--muted)}
+strong{color:var(--ink)}
+.eyebrow{color:var(--cyan);font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:var(--s-100)}
+.meta{display:grid;grid-template-columns:120px minmax(0,1fr);gap:6px 16px;font-size:13px;background:var(--surface);border:1px solid var(--line-soft);border-radius:var(--r-lg);padding:var(--s-200);margin:var(--s-300) 0}
+.meta dt{color:var(--faint);font-size:12px}
+.meta dd{margin:0;color:var(--ink)}
+.meta dd .mono{color:var(--cyan)}
+.doc{background:var(--surface);border:1px solid var(--line-soft);border-radius:var(--r-xl);padding:var(--s-200);margin:var(--s-300) 0;overflow-x:auto}
+.doc h4{margin:0 0 var(--s-100);font-size:14px;color:var(--cyan);font-weight:600}
+table{border-collapse:collapse;width:100%;font-size:13px;margin:var(--s-100) 0}
+th{text-align:left;color:var(--faint);font-size:11px;font-weight:600;letter-spacing:.04em;padding:6px 8px;border-bottom:1px solid var(--line)}
+td{padding:6px 8px;border-bottom:1px solid var(--line-soft);color:var(--muted)}
+td:first-child{color:var(--ink)}
+td .mono{color:var(--cyan)}
+tr:last-child td{border-bottom:none}
+svg{max-width:100%;height:auto;display:block}
+.fig{background:var(--surface-3);border:1px solid var(--line-soft);border-radius:var(--r-lg);padding:var(--s-200);margin:var(--s-300) 0}
+.fig-t{font-size:12px;color:var(--faint);margin-top:var(--s-100);text-align:center}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--s-100);margin:var(--s-300) 0}
+.kpi{background:var(--surface-2);border:1px solid var(--line-soft);border-radius:var(--r-md);padding:var(--s-200)}
+.kpi span{display:block;font-size:11px;color:var(--faint)}
+.kpi strong{display:block;font-family:var(--mono);font-size:26px;font-weight:600;color:var(--cyan);line-height:1.2}
+.note{font-size:12px;color:var(--faint);border-left:3px solid var(--line);padding-left:var(--s-200);margin:var(--s-200) 0}
+.tag{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11px;border:1px solid var(--line);color:var(--muted);margin-right:4px}
+.tag.c{color:var(--cyan);border-color:#1f4a58}
+.tag.g{color:var(--green);border-color:#1c4a3a}
+.tag.a{color:var(--amber);border-color:#5a4520}
+.flow{stroke:var(--cyan);stroke-width:2;fill:none;stroke-dasharray:5 4}
+.eq{fill:#16293c;stroke:#3d5a74;stroke-width:1}
+.eq.c{stroke:var(--cyan)}
+.zone-r{fill:#101f30;stroke:var(--line);stroke-width:1.2}
+.zone-r.alt{fill:#122335}
+.lbl{font-family:"Manrope",sans-serif;font-size:11px;fill:var(--muted)}
+.lbl-t{font-family:"Manrope",sans-serif;font-size:13px;font-weight:600;fill:var(--ink)}
+.lbl-z{font-family:var(--mono);font-size:10px;fill:var(--faint);letter-spacing:.06em}
+.cam{fill:var(--cyan)}
+.cam-n{font-family:var(--mono);font-size:9px;font-weight:700;fill:#06202a}
+@media (max-width:820px){.wrap{padding:var(--s-300) var(--s-200)}.kpis{grid-template-columns:1fr 1fr}.meta{grid-template-columns:1fr}}
+@media print{body{background:#fff;color:#000}.doc,.fig,.kpi,.meta{background:#fff;border-color:#ccc}p,td,.lbl,.note{color:#333}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<p class="eyebrow">智能仓储数字孪生 · 设计文档</p>
+<h1>全厂分区布局与镜头脚本</h1>
+<p>本总设计文档把全厂<b>分区、设备、数据与镜头（相机）脚本</b>整合为一份完整设计说明，含<b>配图（Scaled 总平面配图）</b>与<b>设计图纸（分区/机位/时间轴图纸）</b>。所有数据为设计值（示意图），未接现场遥测。</p>
+<dl class="meta">
+<dt>项目</dt><dd>智能仓储数字孪生驾驶舱 · 全厂布局第二版</dd>
+<dt>范围</dt><dd>立体库 + 收发货 + 码垛 + 总装产线 + AGV 环线</dd>
+<dt>总平面</dt><dd><span class="mono">144 m × 84 m</span>（1800×1050 单位，1 单位 = 0.08 m）</dd>
+<dt>分区</dt><dd><span class="mono">7</span> 个（Z0–Z6）</dd>
+<dt>库位</dt><dd>立体库 <span class="mono">600</span> 库位（6 排 × 10 段 × 5 层 × 2 位）</dd>
+<dt>库位占用</dt><dd><span class="mono">67%</span></dd>
+<dt>镜头机位</dt><dd><span class="mono">8</span> 个（C1–C8，沿物料流向）</dd>
+<dt>整圈巡航</dt><dd>停留 <span class="mono">28.4 s</span> + 过渡 <span class="mono">21.0 s</span> = <span class="mono">49.4 s</span></dd>
+<dt>版本</dt><dd>第二版 · 真实相机路径（样条缓动）</dd>
+</dl>
+<div class="kpis">
+<div class="kpi"><span>总平面</span><strong>144×84</strong></div>
+<div class="kpi"><span>分区</span><strong>7</strong></div>
+<div class="kpi"><span>立体库库位</span><strong>600</strong></div>
+<div class="kpi"><span>镜头机位</span><strong>8</strong></div>
+</div>
+</div>
+</body>
+</html>
+<h2>1 · 物料流向与分区</h2>
+<p>全厂按<b>物料真实流向</b>布局。镜头巡航顺序即物料流向：<span class="tag c">Z0 原料</span>→<span class="tag c">Z1 收货</span>→<span class="tag c">Z2 立体库</span>→<span class="tag c">Z3 码垛</span>→<span class="tag c">Z6 产线</span>→<span class="tag g">Z5 AGV</span>→<span class="tag c">Z4 发货</span>。</p>
+<div class="fig">
+<h4>图 1 · 物料流向图</h4>
+<svg viewBox="0 0 1000 250" role="img" aria-label="物料流向图">
+<g>
+<rect x="20" y="60" width="118" height="78" rx="10" class="zone-r"/><text x="79" y="95" class="lbl-z" text-anchor="middle">Z0</text><text x="79" y="113" class="lbl-t" text-anchor="middle">原料库</text>
+<rect x="160" y="60" width="118" height="78" rx="10" class="zone-r alt"/><text x="219" y="95" class="lbl-z" text-anchor="middle">Z1</text><text x="219" y="113" class="lbl-t" text-anchor="middle">收货</text>
+<rect x="300" y="60" width="130" height="78" rx="10" class="zone-r"/><text x="365" y="95" class="lbl-z" text-anchor="middle">Z2</text><text x="365" y="113" class="lbl-t" text-anchor="middle">立体库</text>
+<rect x="452" y="60" width="118" height="78" rx="10" class="zone-r alt"/><text x="511" y="95" class="lbl-z" text-anchor="middle">Z3</text><text x="511" y="113" class="lbl-t" text-anchor="middle">码垛</text>
+<rect x="600" y="60" width="130" height="78" rx="10" class="zone-r"/><text x="665" y="95" class="lbl-z" text-anchor="middle">Z6</text><text x="665" y="113" class="lbl-t" text-anchor="middle">总装产线</text>
+<rect x="760" y="60" width="118" height="78" rx="10" class="zone-r alt"/><text x="819" y="95" class="lbl-z" text-anchor="middle">Z4</text><text x="819" y="113" class="lbl-t" text-anchor="middle">发货</text>
+<rect x="452" y="178" width="426" height="46" rx="10" fill="#0f1e2e" stroke="#2a3c52"/><text x="665" y="206" class="lbl" text-anchor="middle">Z5 · AGV 环线 + 主输送干线</text>
+</g>
+<path class="flow" d="M138,99 L160,99 M278,99 L300,99 M430,99 L452,99 M570,99 L600,99 M730,99 L760,99"/>
+<path class="flow" d="M511,138 L511,178 M819,138 L819,178 M665,138 L665,178"/>
+<text x="365" y="160" class="lbl-z" text-anchor="middle">入库 / 出库</text>
+<path class="flow" d="M300,150 L430,150 M365,150 L365,138"/>
+</svg>
+<div class="fig-t">图 1 · 物料流向：Z0→Z1→Z2(入库)→Z2(出库)→Z3→Z6→Z5→Z4。AGV 环线连接全部分区转运。</div>
+</div>
+<h3>1.1 · 分区清单</h3>
+<div class="doc">
+<table>
+<thead><tr><th>分区</th><th>名称</th><th>EN</th><th>坐标 (x,y,w,h)</th><th>关键内容</th><th>数量</th></tr></thead>
+<tbody>
+<tr><td>Z0</td><td>原料库</td><td>RAW</td><td class="mono">40,40,240,300</td><td>原料托盘堆 + 上料口</td><td>8 托盘位</td></tr>
+<tr><td>Z1</td><td>收货暂存区</td><td>RECEIVING</td><td class="mono">300,40,230,300</td><td>4×5 暂存格 + 收货月台</td><td class="mono">20 位</td></tr>
+<tr><td>Z2</td><td>立体库高层货架区</td><td>HIGH-BAY</td><td class="mono">550,40,470,300</td><td>6 排×10 段×5 层高层货架 + 6 堆垛机</td><td class="mono">600 库位</td></tr>
+<tr><td>Z3</td><td>码垛 / 拆垛区</td><td>PALLETIZING</td><td class="mono">1040,40,250,300</td><td>3 台六轴机器人 + 8 垛位</td><td>3 机器人</td></tr>
+<tr><td>Z4</td><td>发货区</td><td>SHIPPING</td><td class="mono">1310,40,450,300</td><td>4×4 发货格 + 发货月台</td><td class="mono">16 位</td></tr>
+<tr><td>Z5</td><td>AGV + 主输送干线</td><td>TRANSPORT</td><td class="mono">40,360,1720,280</td><td>AGV 环线 + 主输送干线（贯穿全厂）</td><td>AGV 环线</td></tr>
+<tr><td>Z6</td><td>总装产线</td><td>PRODUCTION</td><td class="mono">40,660,1720,350</td><td>装配(6 工位) → 测试(4 台) → 包装(3 机器人)</td><td>三段产线</td></tr>
+</tbody>
+</table>
+</div>
+<p class="note"><b>规模对比</b>：第二版总平面 144×84 m，立体库由第一版 4 排×8 段×4 层（320 库位）扩大到 <b>6 排×10 段×5 层（600 库位）</b>，新增 Z0 原料库与 Z6 总装产线，使全厂形成完整物料闭环。</p>
+<h2>2 · 总平面配图</h2>
+<div class="fig">
+<h4>图 2 · 全厂总平面配图（Scaled，含全部设备与机位）</h4>
+<svg viewBox="0 0 1800 1050" role="img" aria-label="全厂总平面配图">
+<rect x="20" y="20" width="1760" height="1010" fill="#0d1a2a" stroke="#2a3c52" stroke-width="2"/>
+<rect class="zone-r" x="40" y="40" width="240" height="300" rx="6"/><text x="56" y="62" class="lbl-z">Z0 · RAW</text><text x="56" y="84" class="lbl-t">原料库</text>
+<rect class="zone-r alt" x="300" y="40" width="230" height="300" rx="6"/><text x="316" y="62" class="lbl-z">Z1 · RECEIVING</text><text x="316" y="84" class="lbl-t">收货暂存区</text>
+<rect class="zone-r" x="550" y="40" width="470" height="300" rx="6"/><text x="566" y="62" class="lbl-z">Z2 · HIGH-BAY</text><text x="566" y="84" class="lbl-t">立体库高层货架区</text>
+<rect class="zone-r alt" x="1040" y="40" width="250" height="300" rx="6"/><text x="1056" y="62" class="lbl-z">Z3 · PALLETIZING</text><text x="1056" y="84" class="lbl-t">码垛 / 拆垛区</text>
+<rect class="zone-r" x="1310" y="40" width="450" height="300" rx="6"/><text x="1326" y="62" class="lbl-z">Z4 · SHIPPING</text><text x="1326" y="84" class="lbl-t">发货区</text>
+<rect class="zone-r alt" x="40" y="360" width="1720" height="280" rx="6"/><text x="56" y="382" class="lbl-z">Z5 · TRANSPORT CORRIDOR</text><text x="56" y="404" class="lbl-t">AGV 环线 + 主输送干线</text>
+<rect class="zone-r" x="40" y="660" width="1720" height="350" rx="6"/><text x="56" y="682" class="lbl-z">Z6 · PRODUCTION</text><text x="56" y="704" class="lbl-t">总装产线（装配 / 测试 / 包装）</text>
+</svg>
+</div>
+<p class="note">图 2 概览版（分区边界）。下方图 3 为详细版，逐台设备绘制。</p>
+<div class="fig">
+<h4>图 3 · 全厂总平面详细配图（逐台设备）</h4>
+<svg viewBox="0 0 1800 1050" role="img" aria-label="全厂总平面详细配图">
+<rect x="20" y="20" width="1760" height="1010" fill="#0d1a2a" stroke="#2a3c52" stroke-width="2"/>
+<rect class="zone-r" x="40" y="40" width="240" height="300" rx="6"/><text x="56" y="62" class="lbl-z">Z0 · RAW</text><text x="56" y="84" class="lbl-t">原料库</text>
+<rect class="zone-r alt" x="300" y="40" width="230" height="300" rx="6"/><text x="316" y="62" class="lbl-z">Z1 · RECEIVING</text><text x="316" y="84" class="lbl-t">收货暂存区</text>
+<rect class="zone-r" x="550" y="40" width="470" height="300" rx="6"/><text x="566" y="62" class="lbl-z">Z2 · HIGH-BAY</text><text x="566" y="84" class="lbl-t">立体库高层货架区</text>
+<rect class="zone-r alt" x="1040" y="40" width="250" height="300" rx="6"/><text x="1056" y="62" class="lbl-z">Z3 · PALLETIZING</text><text x="1056" y="84" class="lbl-t">码垛 / 拆垛区</text>
+<rect class="zone-r" x="1310" y="40" width="450" height="300" rx="6"/><text x="1326" y="62" class="lbl-z">Z4 · SHIPPING</text><text x="1326" y="84" class="lbl-t">发货区</text>
+<rect class="zone-r alt" x="40" y="360" width="1720" height="280" rx="6"/><text x="56" y="382" class="lbl-z">Z5 · TRANSPORT CORRIDOR</text><text x="56" y="404" class="lbl-t">AGV 环线 + 主输送干线</text>
+<rect class="zone-r" x="40" y="660" width="1720" height="350" rx="6"/><text x="56" y="682" class="lbl-z">Z6 · PRODUCTION</text><text x="56" y="704" class="lbl-t">总装产线（装配 / 测试 / 包装）</text>
+<!-- Z0 原料托盘 4x2 -->
+<g>
+<rect class="eq" x="56" y="104" width="40" height="44" rx="2"/><rect class="eq" x="102" y="104" width="40" height="44" rx="2"/>
+<rect class="eq" x="56" y="154" width="40" height="44" rx="2"/><rect class="eq" x="102" y="154" width="40" height="44" rx="2"/>
+<rect class="eq" x="56" y="204" width="40" height="44" rx="2"/><rect class="eq" x="102" y="204" width="40" height="44" rx="2"/>
+<rect class="eq" x="56" y="254" width="40" height="44" rx="2"/><rect class="eq" x="102" y="254" width="40" height="44" rx="2"/>
+</g>
+<rect x="56" y="312" width="210" height="20" rx="3" fill="#1c3a4e" stroke="#55d6e8" stroke-width="1"/><text x="161" y="326" text-anchor="middle" class="lbl-z" fill="#8fe6f4">原料上料口 INFEED</text>
+<!-- Z1 收货暂存 4x5 -->
+<g>
+<rect class="eq" x="316" y="104" width="36" height="40" rx="2"/><rect class="eq" x="358" y="104" width="36" height="40" rx="2"/><rect class="eq" x="400" y="104" width="36" height="40" rx="2"/><rect class="eq" x="442" y="104" width="36" height="40" rx="2"/><rect class="eq" x="484" y="104" width="36" height="40" rx="2"/>
+<rect class="eq" x="316" y="150" width="36" height="40" rx="2"/><rect class="eq" x="358" y="150" width="36" height="40" rx="2"/><rect class="eq" x="400" y="150" width="36" height="40" rx="2"/><rect class="eq" x="442" y="150" width="36" height="40" rx="2"/><rect class="eq" x="484" y="150" width="36" height="40" rx="2"/>
+<rect class="eq" x="316" y="196" width="36" height="40" rx="2"/><rect class="eq" x="358" y="196" width="36" height="40" rx="2"/><rect class="eq" x="400" y="196" width="36" height="40" rx="2"/><rect class="eq" x="442" y="196" width="36" height="40" rx="2"/><rect class="eq" x="484" y="196" width="36" height="40" rx="2"/>
+<rect class="eq" x="316" y="242" width="36" height="40" rx="2"/><rect class="eq" x="358" y="242" width="36" height="40" rx="2"/><rect class="eq" x="400" y="242" width="36" height="40" rx="2"/><rect class="eq" x="442" y="242" width="36" height="40" rx="2"/><rect class="eq" x="484" y="242" width="36" height="40" rx="2"/>
+</g>
+<rect x="316" y="312" width="198" height="20" rx="3" fill="#1c3a4e" stroke="#55d6e8" stroke-width="1"/><text x="415" y="326" text-anchor="middle" class="lbl-z" fill="#8fe6f4">收货月台 DOCK IN</text>
+<!-- Z2 立体库 6排x10段x5层 -->
+<g>
+<rect class="eq c" x="566" y="100" width="426" height="40" rx="2"/>
+<rect class="eq c" x="566" y="146" width="426" height="40" rx="2"/>
+<rect class="eq c" x="566" y="192" width="426" height="40" rx="2"/>
+<rect class="eq c" x="566" y="238" width="426" height="40" rx="2"/>
+<rect class="eq c" x="566" y="284" width="426" height="40" rx="2"/>
+</g>
+<text x="790" y="322" text-anchor="middle" class="lbl-z">6 排 × 10 段 × 5 层 × 2 位 = 600 库位 · 6 堆垛机</text>
+<!-- Z3 码垛机器人 + 垛位 -->
+<g>
+<circle cx="1080" cy="150" r="15" fill="#1c3a4e" stroke="#55d6e8" stroke-width="1.5"/><circle cx="1080" cy="150" r="5.5" fill="#55d6e8"/>
+<circle cx="1160" cy="150" r="15" fill="#1c3a4e" stroke="#55d6e8" stroke-width="1.5"/><circle cx="1160" cy="150" r="5.5" fill="#55d6e8"/>
+<circle cx="1240" cy="150" r="15" fill="#1c3a4e" stroke="#55d6e8" stroke-width="1.5"/><circle cx="1240" cy="150" r="5.5" fill="#55d6e8"/>
+</g>
+<g>
+<rect class="eq" x="1060" y="220" width="46" height="46" rx="2"/><rect class="eq" x="1114" y="220" width="46" height="46" rx="2"/><rect class="eq" x="1168" y="220" width="46" height="46" rx="2"/><rect class="eq" x="1222" y="220" width="46" height="46" rx="2"/>
+<rect class="eq" x="1060" y="272" width="46" height="46" rx="2"/><rect class="eq" x="1114" y="272" width="46" height="46" rx="2"/><rect class="eq" x="1168" y="272" width="46" height="46" rx="2"/><rect class="eq" x="1222" y="272" width="46" height="46" rx="2"/>
+</g>
+<!-- Z4 发货 4x4 -->
+<g>
+<rect class="eq" x="1326" y="104" width="46" height="46" rx="2"/><rect class="eq" x="1378" y="104" width="46" height="46" rx="2"/><rect class="eq" x="1430" y="104" width="46" height="46" rx="2"/><rect class="eq" x="1482" y="104" width="46" height="46" rx="2"/>
+<rect class="eq" x="1326" y="156" width="46" height="46" rx="2"/><rect class="eq" x="1378" y="156" width="46" height="46" rx="2"/><rect class="eq" x="1430" y="156" width="46" height="46" rx="2"/><rect class="eq" x="1482" y="156" width="46" height="46" rx="2"/>
+<rect class="eq" x="1326" y="208" width="46" height="46" rx="2"/><rect class="eq" x="1378" y="208" width="46" height="46" rx="2"/><rect class="eq" x="1430" y="208" width="46" height="46" rx="2"/><rect class="eq" x="1482" y="208" width="46" height="46" rx="2"/>
+<rect class="eq" x="1326" y="260" width="46" height="46" rx="2"/><rect class="eq" x="1378" y="260" width="46" height="46" rx="2"/><rect class="eq" x="1430" y="260" width="46" height="46" rx="2"/><rect class="eq" x="1482" y="260" width="46" height="46" rx="2"/>
+</g>
+<rect x="1326" y="312" width="418" height="20" rx="3" fill="#1c3a4e" stroke="#55d6e8" stroke-width="1"/><text x="1535" y="326" text-anchor="middle" class="lbl-z" fill="#8fe6f4">发货月台 DOCK OUT</text>
+<!-- Z5 主输送干线 + AGV 环线 -->
+<g>
+<line x1="60" y1="430" x2="1740" y2="430" stroke="#3d5a74" stroke-width="6" stroke-linecap="round"/>
+<line x1="60" y1="430" x2="1740" y2="430" stroke="#55d6e8" stroke-width="2" stroke-dasharray="4 6"/>
+<text x="900" y="418" text-anchor="middle" class="lbl-z">主输送干线 MAIN CONVEYOR</text>
+<path d="M160,500 L1660,500 M160,500 L160,700 M1660,500 L1660,700 M160,700 L1660,700" fill="none" stroke="#3ed598" stroke-width="1.4" stroke-dasharray="3 5" opacity=".5"/>
+<text x="1668" y="494" class="lbl-z">AGV 环线</text>
+</g>
+<!-- Z6 产线三段 -->
+<g>
+<line x1="60" y1="790" x2="1740" y2="790" stroke="#3d5a74" stroke-width="6" stroke-linecap="round"/>
+<line x1="60" y1="790" x2="1740" y2="790" stroke="#55d6e8" stroke-width="2" stroke-dasharray="4 6"/>
+<rect x="80" y="734" width="120" height="112" rx="6" fill="none" stroke="#2a4a5e" stroke-width="1.2" stroke-dasharray="4 4"/><text x="140" y="726" text-anchor="middle" class="lbl">装配 ASSEMBLY</text>
+<rect x="700" y="734" width="120" height="112" rx="6" fill="none" stroke="#2a4a5e" stroke-width="1.2" stroke-dasharray="4 4"/><text x="760" y="726" text-anchor="middle" class="lbl">测试 TEST</text>
+<rect x="1320" y="734" width="120" height="112" rx="6" fill="none" stroke="#2a4a5e" stroke-width="1.2" stroke-dasharray="4 4"/><text x="1380" y="726" text-anchor="middle" class="lbl">包装 PACKING</text>
+<circle cx="110" cy="760" r="15" fill="#1c3a4e" stroke="#55d6e8" stroke-width="1.5"/><circle cx="110" cy="760" r="5.5" fill="#55d6e8"/>
+<circle cx="260" cy="760" r="15" fill="#1c3a4e" stroke="#55d6e8" stroke-width="1.5"/><circle cx="260" cy="760" r="5.5" fill="#55d6e8"/>
+<circle cx="410" cy="760" r="15" fill="#1c3a4e" stroke="#55d6e8" stroke-width="1.5"/><circle cx="410" cy="760" r="5.5" fill="#55d6e8"/>
+<circle cx="560" cy="760" r="15" fill="#1c3a4e" stroke="#55d6e8" stroke-width="1.5"/><circle cx="560" cy="760" r="5.5" fill="#55d6e8"/>
+<circle cx="710" cy="760" r="15" fill="#1c3a4e" stroke="#55d6e8" stroke-width="1.5"/><circle cx="710" cy="760" r="5.5" fill="#55d6e8"/>
+<rect x="730" y="750" width="34" height="34" rx="3" fill="#1c3a4e" stroke="#55d6e8" stroke-width="1"/><rect x="776" y="750" width="34" height="34" rx="3" fill="#1c3a4e" stroke="#55d6e8" stroke-width="1"/><rect x="822" y="750" width="34" height="34" rx="3" fill="#1c3a4e" stroke="#55d6e8" stroke-width="1"/><rect x="868" y="750" width="34" height="34" rx="3" fill="#1c3a4e" stroke="#55d6e8" stroke-width="1"/>
+<circle cx="1360" cy="760" r="15" fill="#1c3a4e" stroke="#55d6e8" stroke-width="1.5"/><circle cx="1360" cy="760" r="5.5" fill="#55d6e8"/>
+<circle cx="1440" cy="760" r="15" fill="#1c3a4e" stroke="#55d6e8" stroke-width="1.5"/><circle cx="1440" cy="760" r="5.5" fill="#55d6e8"/>
+<circle cx="1520" cy="760" r="15" fill="#1c3a4e" stroke="#55d6e8" stroke-width="1.5"/><circle cx="1520" cy="760" r="5.5" fill="#55d6e8"/>
+</g>
+<line x1="20" y1="1044" x2="1780" y2="1044" stroke="#264257" stroke-width=".8" stroke-dasharray="2 3"/>
+<text x="900" y="1038" text-anchor="middle" class="lbl-z">全厂 144 m × 84 m（1 单位 = 0.08 m）</text>
+<!-- 机位 -->
+<g>
+<circle class="cam" cx="160" cy="200" r="9"/><text x="160" y="203.5" text-anchor="middle" class="cam-n">C1</text>
+<circle class="cam" cx="415" cy="200" r="9"/><text x="415" y="203.5" text-anchor="middle" class="cam-n">C2</text>
+<circle class="cam" cx="790" cy="190" r="9"/><text x="790" y="203.5" text-anchor="middle" class="cam-n">C3</text>
+<circle class="cam" cx="640" cy="230" r="9"/><text x="640" y="233.5" text-anchor="middle" class="cam-n">C4</text>
+<circle class="cam" cx="1160" cy="190" r="9"/><text x="1160" y="193.5" text-anchor="middle" class="cam-n">C5</text>
+<circle class="cam" cx="900" cy="790" r="9"/><text x="900" y="793.5" text-anchor="middle" class="cam-n">C6</text>
+<circle class="cam" cx="900" cy="520" r="9"/><text x="900" y="523.5" text-anchor="middle" class="cam-n">C7</text>
+<circle class="cam" cx="1535" cy="200" r="9"/><text x="1535" y="203.5" text-anchor="middle" class="cam-n">C8</text>
+</g>
+</svg>
+<div class="fig-t">图 3 · 全厂总平面详细配图。圆点 C1–C8 为镜头机位，沿物料流向 Z0→Z1→Z2→Z3→Z6→Z5→Z4 巡航。</div>
+</div>
+<h3>2.1 · 设备清单（逐台）</h3>
+<div class="doc">
+<table>
+<thead><tr><th>分区</th><th>设备</th><th>数量</th><th>规格 / 参数</th><th>坐标中心 (x,y)</th></tr></thead>
+<tbody>
+<tr><td>Z0</td><td>原料托盘位</td><td class="mono">8</td><td>40×44 单位托盘，原料暂存</td><td class="mono">56–142, 104–298</td></tr>
+<tr><td>Z0</td><td>原料上料口</td><td class="mono">1</td><td>上料口，连接 Z1 收货</td><td class="mono">161, 322</td></tr>
+<tr><td>Z1</td><td>收货暂存格</td><td class="mono">20</td><td>4 行×5 列，36×40 单位托盘</td><td class="mono">316–520, 104–282</td></tr>
+<tr><td>Z1</td><td>收货月台</td><td class="mono">1</td><td>DOCK IN，接收 Z0 上料</td><td class="mono">415, 322</td></tr>
+<tr><td>Z2</td><td>高层货架段</td><td class="mono">60</td><td>6 排×10 段，每段 5 层×2 位</td><td class="mono">566–992, 100–324</td></tr>
+<tr><td>Z2</td><td>库位</td><td class="mono">600</td><td>逐位建模，占用 67%</td><td class="mono">逐位</td></tr>
+<tr><td>Z2</td><td>堆垛机</td><td class="mono">6</td><td>排间巷道运行，每排 1 台</td><td class="mono">巷道 6 条</td></tr>
+<tr><td>Z3</td><td>六轴机器人</td><td class="mono">3</td><td>基座 r=15，码垛</td><td class="mono">1080/1160/1240, 150</td></tr>
+<tr><td>Z3</td><td>垛位</td><td class="mono">8</td><td>4 列×2 行，46×46 单位</td><td class="mono">1060–1268, 220–318</td></tr>
+<tr><td>Z4</td><td>发货暂存格</td><td class="mono">16</td><td>4 行×4 列，46×46 单位</td><td class="mono">1326–1528, 104–306</td></tr>
+<tr><td>Z4</td><td>发货月台</td><td class="mono">1</td><td>DOCK OUT</td><td class="mono">1535, 322</td></tr>
+<tr><td>Z5</td><td>主输送干线</td><td class="mono">1</td><td>贯穿全厂 y=430，双向</td><td class="mono">60–1740, 430</td></tr>
+<tr><td>Z5</td><td>AGV 环线</td><td class="mono">1</td><td>矩形环线，连接各分区</td><td class="mono">160/1660, 500–700</td></tr>
+<tr><td>Z6</td><td>装配工位（机器人）</td><td class="mono">6</td><td>沿产线 y=760，间隔 150</td><td class="mono">110–710, 760</td></tr>
+<tr><td>Z6</td><td>测试台</td><td class="mono">4</td><td>34×34 单位</td><td class="mono">730–902, 767</td></tr>
+<tr><td>Z6</td><td>包装机器人</td><td class="mono">3</td><td>沿产线 y=760</td><td class="mono">1360/1440/1520, 760</td></tr>
+<tr><td>Z6</td><td>产线段</td><td class="mono">3</td><td>装配 / 测试 / 包装，各 120 宽</td><td class="mono">80/700/1320, 734</td></tr>
+</tbody>
+</table>
+</div>
+<h2>3 · 镜头（相机）脚本</h2>
+<p>镜头脚本按<b>物料真实流向</b>设计 8 个机位（C1–C8），每个机位含<b>停留时长</b>、<b>推近幅度</b>、<b>站间过渡</b>与<b>途经控制点</b>；站间用<b>三次贝塞尔样条 + 进出站缓动</b>平滑过渡，使镜头像沿真实通道 / 产线扫过，而非直线跳切。</p>
+<h3>3.1 · 巡航顺序</h3>
+<div class="doc">
+<table>
+<thead><tr><th>序</th><th>机位</th><th>名称</th><th>分区</th><th>落点 (cx,cy)</th></tr></thead>
+<tbody>
+<tr><td>1</td><td class="mono">C1</td><td>原料库入口</td><td class="mono">Z0</td><td class="mono">160, 200</td></tr>
+<tr><td>2</td><td class="mono">C2</td><td>收货月台</td><td class="mono">Z1</td><td class="mono">415, 200</td></tr>
+<tr><td>3</td><td class="mono">C3</td><td>立体库全景</td><td class="mono">Z2</td><td class="mono">790, 190</td></tr>
+<tr><td>4</td><td class="mono">C4</td><td>堆垛机巷道特写</td><td class="mono">Z2</td><td class="mono">640, 230</td></tr>
+<tr><td>5</td><td class="mono">C5</td><td>码垛机器人近景</td><td class="mono">Z3</td><td class="mono">1160, 190</td></tr>
+<tr><td>6</td><td class="mono">C6</td><td>总装产线跟随</td><td class="mono">Z6</td><td class="mono">900, 790</td></tr>
+<tr><td>7</td><td class="mono">C7</td><td>AGV 环线</td><td class="mono">Z5</td><td class="mono">900, 520</td></tr>
+<tr><td>8</td><td class="mono">C8</td><td>发货月台</td><td class="mono">Z4</td><td class="mono">1535, 200</td></tr>
+</tbody>
+</table>
+</div>
+<h3>3.2 · 机位参数（停留 / 推近 / 过渡）</h3>
+<div class="doc">
+<table>
+<thead><tr><th>机位</th><th>停留时长</th><th>取景框 (w×h)</th><th>推近幅度</th><th>视场半径</th><th>站间过渡</th></tr></thead>
+<tbody>
+<tr><td class="mono">C1</td><td class="mono">3.4 s</td><td class="mono">240×300</td><td class="mono">聚焦 Z0 分区</td><td class="mono">r=110</td><td class="mono">2.6 s</td></tr>
+<tr><td class="mono">C2</td><td class="mono">3.2 s</td><td class="mono">230×300</td><td class="mono">聚焦 Z1 分区</td><td class="mono">r=105</td><td class="mono">2.6 s</td></tr>
+<tr><td class="mono">C3</td><td class="mono">4.2 s</td><td class="mono">470×300</td><td class="mono">全景 Z2（600 库位）</td><td class="mono">r=230</td><td class="mono">2.8 s</td></tr>
+<tr><td class="mono">C4</td><td class="mono">3.0 s</td><td class="mono">150×270</td><td class="mono">特写堆垛机巷道</td><td class="mono">r=95</td><td class="mono">2.2 s</td></tr>
+<tr><td class="mono">C5</td><td class="mono">3.4 s</td><td class="mono">250×300</td><td class="mono">近景 3 机器人</td><td class="mono">r=115</td><td class="mono">2.6 s</td></tr>
+<tr><td class="mono">C6</td><td class="mono">4.6 s</td><td class="mono">1680×340</td><td class="mono">横向跟随整条产线</td><td class="mono">r=200</td><td class="mono">3.0 s</td></tr>
+<tr><td class="mono">C7</td><td class="mono">3.2 s</td><td class="mono">1600×250</td><td class="mono">扫过 AGV 环线</td><td class="mono">r=150</td><td class="mono">2.6 s</td></tr>
+<tr><td class="mono">C8</td><td class="mono">3.4 s</td><td class="mono">450×300</td><td class="mono">聚焦 Z4 分区</td><td class="mono">r=135</td><td class="mono">2.6 s</td></tr>
+</tbody>
+</table>
+</div>
+<p class="note"><b>推近幅度口径</b>：「聚焦分区」机位取景框等于该分区包围盒（如 C1 = Z0 的 240×300），落点是分区中心而非全厂缩略，因此机位本身即为该分区的近景；C3/C6/C7 为全景 / 跟随机位，取景框跨多个分区。「🔍 推近」控件再对当前机位框做 0.52× 的二段推近。</p>
+<h3>3.3 · 过渡缓动设计</h3>
+<div class="doc">
+<table>
+<thead><tr><th>环节</th><th>实现</th><th>说明</th></tr></thead>
+<tbody>
+<tr><td>停留 → 过渡</td><td class="mono">dwell 结束后进入 move 阶段</td><td>进站先减速停留、出站再加速离场</td></tr>
+<tr><td>路径</td><td class="mono">三次贝塞尔 via 控制点</td><td>途经 Z5 走廊 / 产线方向，非直线跳</td></tr>
+<tr><td>缓动曲线</td><td class="mono">easeInOutCubic</td><td class="mono">t&lt;.5 ? 4t³ : 1-(−2t+2)³/2</td></tr>
+<tr><td>框插值</td><td class="mono">x/y/w/h 四元同时插值</td><td>推近与平移同步，无跳变</td></tr>
+<tr><td>倍速</td><td class="mono">0.5×–3×（dt×speed）</td><td>整体巡航时长按倍速缩放</td></tr>
+<tr><td>reduced-motion</td><td class="mono">静态落到 C1，不自动巡航</td><td>可手动点机位 / 分区定点</td></tr>
+</tbody>
+</table>
+</div>
+<h3>3.4 · 巡航时间轴图纸</h3>
+<div class="fig">
+<h4>图 4 · 巡航时间轴（停留 + 过渡，整圈 49.4 s @1×）</h4>
+<svg viewBox="0 0 1000 150" role="img" aria-label="巡航时间轴">
+<!-- 按比例：total = 28.4 dwell + 21.0 move = 49.4s；可用宽 60..960 = 900px，1s ≈ 18.2px -->
+<g>
+<!-- move 段（虚线）+ dwell 段（实线）+ 停靠点 -->
+<!-- C1: move2.6 → dwell3.4 -->
+<rect x="60" y="70" width="47" height="8" rx="3" fill="none" stroke="#2a4a5e" stroke-dasharray="4 3"/>
+<rect x="107" y="70" width="62" height="8" rx="3" fill="#1b3049"/><circle cx="138" cy="74" r="12" fill="#142337" stroke="#2a4a5e"/><text x="138" y="78" text-anchor="middle" class="cam-n" fill="#8ea5bc">1</text>
+<!-- C2: move2.6 → dwell3.2 -->
+<rect x="169" y="70" width="47" height="8" rx="3" fill="none" stroke="#2a4a5e" stroke-dasharray="4 3"/>
+<rect x="216" y="70" width="58" height="8" rx="3" fill="#1b3049"/><circle cx="245" cy="74" r="12" fill="#142337" stroke="#2a4a5e"/><text x="245" y="78" text-anchor="middle" class="cam-n" fill="#8ea5bc">2</text>
+<!-- C3: move2.8 → dwell4.2 -->
+<rect x="274" y="70" width="51" height="8" rx="3" fill="none" stroke="#2a4a5e" stroke-dasharray="4 3"/>
+<rect x="325" y="70" width="76" height="8" rx="3" fill="#1b3049"/><circle cx="363" cy="74" r="12" fill="#142337" stroke="#2a4a5e"/><text x="363" y="78" text-anchor="middle" class="cam-n" fill="#8ea5bc">3</text>
+<!-- C4: move2.2 → dwell3.0 -->
+<rect x="401" y="70" width="40" height="8" rx="3" fill="none" stroke="#2a4a5e" stroke-dasharray="4 3"/>
+<rect x="441" y="70" width="55" height="8" rx="3" fill="#1b3049"/><circle cx="468" cy="74" r="12" fill="#142337" stroke="#2a4a5e"/><text x="468" y="78" text-anchor="middle" class="cam-n" fill="#8ea5bc">4</text>
+<!-- C5: move2.6 → dwell3.4 -->
+<rect x="496" y="70" width="47" height="8" rx="3" fill="none" stroke="#2a4a5e" stroke-dasharray="4 3"/>
+<rect x="543" y="70" width="62" height="8" rx="3" fill="#1b3049"/><circle cx="574" cy="74" r="12" fill="#142337" stroke="#2a4a5e"/><text x="574" y="78" text-anchor="middle" class="cam-n" fill="#8ea5bc">5</text>
+<!-- C6: move3.0 → dwell4.6 -->
+<rect x="605" y="70" width="55" height="8" rx="3" fill="none" stroke="#2a4a5e" stroke-dasharray="4 3"/>
+<rect x="660" y="70" width="84" height="8" rx="3" fill="#1b3049"/><circle cx="702" cy="74" r="12" fill="#142337" stroke="#2a4a5e"/><text x="702" y="78" text-anchor="middle" class="cam-n" fill="#8ea5bc">6</text>
+<!-- C7: move2.6 → dwell3.2 -->
+<rect x="744" y="70" width="47" height="8" rx="3" fill="none" stroke="#2a4a5e" stroke-dasharray="4 3"/>
+<rect x="791" y="70" width="58" height="8" rx="3" fill="#1b3049"/><circle cx="820" cy="74" r="12" fill="#142337" stroke="#2a4a5e"/><text x="820" y="78" text-anchor="middle" class="cam-n" fill="#8ea5bc">7</text>
+<!-- C8: move2.6 → dwell3.4 -->
+<rect x="849" y="70" width="47" height="8" rx="3" fill="none" stroke="#2a4a5e" stroke-dasharray="4 3"/>
+<rect x="896" y="70" width="62" height="8" rx="3" fill="#1b3049"/><circle cx="927" cy="74" r="12" fill="#142337" stroke="#2a4a5e"/><text x="927" y="78" text-anchor="middle" class="cam-n" fill="#8ea5bc">8</text>
+</g>
+<text x="60" y="130" class="lbl-z">虚线 = 站间过渡（贝塞尔缓动）　实线 = 停留　整圈 49.4 s @1×，可 0.5×–3× 缩放</text>
+<text x="60" y="30" class="lbl">巡航顺序：C1→C2→C3→C4→C5→C6→C7→C8（物料流向）</text>
+</svg>
+<div class="fig-t">图 4 · 巡航时间轴。停留合计 28.4 s，过渡合计 21.0 s，整圈 49.4 s（@1× 倍速）。</div>
+</div>
+<h2>4 · 数据口径与假设</h2>
+<ul>
+<li><b>总平面</b>：1800×1050 单位，1 单位 = 0.08 m → <span class="mono">144 m × 84 m</span>。</li>
+<li><b>立体库库位</b>：6 排×10 段×5 层×2 位 = <span class="mono">600</span>；占用 <span class="mono">67%</span>（示意分布 <span class="mono">(r·10+c+l+b)%3≠0</span>）。</li>
+<li><b>巡航时长</b>：停留 <span class="mono">28.4 s</span> + 过渡 <span class="mono">21.0 s</span> = 整圈 <span class="mono">49.4 s</span>（@1×）。</li>
+<li><b>机位落点</b>：均为对应分区中心或关键设备近景，非全厂缩略坐标。</li>
+<li class="note"><b>说明</b>：以上为<b>设计值 / 示意数据</b>，未接现场遥测，仅用于布局与镜头脚本演示。真实部署需接设备契约与实时数据。</li>
+</ul>

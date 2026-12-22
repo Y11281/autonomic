@@ -1,0 +1,47 @@
+{
+  "target": "http://127.0.0.1:5173/app/?scene=demo",
+  "at": "2026-11-15T10:49:51.088Z",
+  "shots": [
+    {
+      "i": 0,
+      "f": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\evidence\\dt-observe\\oip-00.jpg",
+      "bytes": 340810
+    },
+    {
+      "i": 1,
+      "f": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\evidence\\dt-observe\\oip-01.jpg",
+      "bytes": 340827
+    },
+    {
+      "i": 2,
+      "f": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\evidence\\dt-observe\\oip-02.jpg",
+      "bytes": 340827
+    },
+    {
+      "i": 3,
+      "f": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\evidence\\dt-observe\\oip-03.jpg",
+      "bytes": 340827
+    },
+    {
+      "i": 4,
+      "f": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\evidence\\dt-observe\\oip-04.jpg",
+      "bytes": 340827
+    },
+    {
+      "i": 5,
+      "f": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\evidence\\dt-observe\\oip-05.jpg",
+      "bytes": 340827
+    },
+    {
+      "i": 6,
+      "f": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\evidence\\dt-observe\\oip-06.jpg",
+      "bytes": 340827
+    },
+    {
+      "i": 7,
+      "f": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\evidence\\dt-observe\\oip-07.jpg",
+      "bytes": 340827
+    }
+  ],
+  "logs": []
+}

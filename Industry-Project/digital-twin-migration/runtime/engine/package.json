@@ -1,0 +1,15 @@
+{
+  "name": "dt-vendored-runtime",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "内置仿真引擎源码（core/sim/plc/editor）与零件行为、Jolt 物理构建；作为独立数字孪生的唯一驱动权威。属本项目交付资产，随仓库分发自足运行。",
+  "dependencies": {
+    "fflate": "^0.8.3",
+    "jolt-physics": "file:../vendor/jolt-physics-1.1.0-dt.9.tgz",
+    "meshoptimizer": "1.2.0",
+    "ses": "2.3.0",
+    "three": "^0.186.0",
+    "three-mesh-bvh": "^0.9.10"
+  }
+}

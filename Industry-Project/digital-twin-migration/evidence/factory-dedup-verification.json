@@ -1,0 +1,25 @@
+{
+  "schema": "digital-twin/glb-dedup-verification@1",
+  "generatedAt": "2026-11-19T02:07:44.532Z",
+  "before": {
+    "file": "backups/factory.refined.glb",
+    "bytes": 239694336,
+    "images": 1109,
+    "textures": 1110
+  },
+  "after": {
+    "file": "models/factory.glb",
+    "bytes": 69341240,
+    "images": 51,
+    "textures": 51
+  },
+  "checks": {
+    "nodesIdentical": true,
+    "meshesIdentical": true,
+    "accessorPayloadsIdentical": true,
+    "materialParametersIdentical": true,
+    "materialImageContentIdentical": true,
+    "pt179RootsIdentical": true
+  },
+  "ok": true
+}

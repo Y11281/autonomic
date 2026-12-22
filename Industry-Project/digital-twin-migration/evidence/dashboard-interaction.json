@@ -1,0 +1,17 @@
+{
+  "verifiedAt": "2026-11-13T22:15:00+08:00",
+  "device": {"instanceId": "pt_151", "name": "Layer former", "joint": "lift", "link": "chainBank", "type": "prismatic", "axis": [0, 1, 0], "min": 0, "max": 0.095},
+  "facts": {
+    "before": [0, 0, 0],
+    "atMax": {"position": [0, 0.095, 0], "uiOutput": "0.0950", "limitEvents": 1},
+    "clampedInput": {"requested": 0.2, "accepted": 0.095, "position": [0, 0.095, 0]},
+    "reset": {"position": [0, 0, 0], "uiValue": "0"},
+    "demo": {"finalPosition": [0, 0.095, 0], "activeAfterCompletion": 0, "tags": 43},
+    "speedTableVisible": true,
+    "typecheck": "PASS",
+    "productionBuild": "PASS"
+  },
+  "screenshots": ["evidence/dashboard-initial.png", "evidence/dashboard-final.png"],
+  "browserDiagnostics": "Two zybTrackerStatisticsAction 404s and extension TypeError/lastError messages were traced to browser extensions, not project resources or project code.",
+  "limits": "Only pt_151 prismatic interaction is fully verified. Revolute joints, other devices, backend, real PLC and online telemetry remain unverified."
+}

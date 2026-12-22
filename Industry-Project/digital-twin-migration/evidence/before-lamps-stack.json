@@ -1,0 +1,993 @@
+{
+ "view": "lamps-stack",
+ "waitedMs": 2017,
+ "active": true,
+ "samples": [
+  {
+   "frame": {
+    "tick": 103721,
+    "clock": 1728.683,
+    "values": {
+     "pt_1": {
+      "speed": 1
+     },
+     "pt_2": {
+      "speed": 1
+     },
+     "pt_145": {
+      "diverted": true
+     },
+     "pt_149": {
+      "speed": 1
+     },
+     "pt_150": {
+      "active": true
+     },
+     "pt_151": {
+      "raised": false,
+      "speed": 0
+     },
+     "pt_159": {
+      "value": 3
+     },
+     "pt_160": {
+      "jobs": -1
+     },
+     "pt_162": {
+      "speed": 0
+     },
+     "pt_179": {
+      "raised": false,
+      "speed": 0
+     },
+     "pt_192": {
+      "open": false
+     },
+     "pt_205": {
+      "speed": 0
+     },
+     "pt_207": {
+      "speed": 0
+     },
+     "pt_209": {
+      "speed": 0,
+      "deckAngleDeg": 0,
+      "rollerSpeed": 0
+     },
+     "pt_210": {
+      "speed": 0
+     }
+    },
+    "conveyorSpeeds": {
+     "pt_1": 1,
+     "pt_2": 0,
+     "pt_149": 1,
+     "pt_151": 0,
+     "pt_162": 0,
+     "pt_179": 0,
+     "pt_205": 0,
+     "pt_207": 0,
+     "pt_209": 0,
+     "pt_210": 0
+    },
+    "lamps": {
+     "pt_143": {
+      "scan": true,
+      "read": false
+     },
+     "pt_144": {
+      "led": false
+     },
+     "pt_145": {
+      "green": false,
+      "red": true
+     },
+     "pt_152": {
+      "led": true
+     },
+     "pt_153": {
+      "led": true
+     },
+     "pt_156": {
+      "cap": true
+     },
+     "pt_157": {
+      "cap": false
+     },
+     "pt_158": {
+      "cap": false
+     },
+     "pt_159": {
+      "seg1": true,
+      "seg2": true,
+      "seg3": false,
+      "seg4": false,
+      "seg5": false,
+      "seg6": false,
+      "seg7": false,
+      "seg8": false
+     },
+     "pt_160": {
+      "vacuumLamp": false
+     },
+     "pt_181": {
+      "led": true
+     },
+     "pt_193": {
+      "ossd": true,
+      "stop": false,
+      "muting": false
+     },
+     "pt_194": {
+      "led": false
+     },
+     "pt_195": {
+      "led": false
+     },
+     "pt_196": {
+      "ossd": true,
+      "stop": false,
+      "muting": false
+     },
+     "pt_197": {
+      "led": false
+     },
+     "pt_198": {
+      "led": false
+     },
+     "pt_199": {
+      "ossd": true,
+      "stop": false,
+      "muting": false
+     },
+     "pt_200": {
+      "led": false
+     },
+     "pt_201": {
+      "led": false
+     },
+     "pt_206": {
+      "ready": true,
+      "low": false
+     },
+     "pt_208": {
+      "beacon": false
+     },
+     "pt_211": {
+      "led": false
+     },
+     "pt_214": {
+      "led": true
+     },
+     "pt_215": {
+      "led": false
+     },
+     "pt_216": {
+      "beacon": false
+     },
+     "pt_217": {
+      "beacon": false
+     },
+     "pt_319": {
+      "cap": false
+     },
+     "pt_320": {
+      "cap": false
+     },
+     "pt_321": {
+      "cap": false
+     },
+     "pt_322": {
+      "cap": false
+     }
+    },
+    "beams": {
+     "pt_2": {
+      "lanes": 16,
+      "hits": 16,
+      "d0": 0.06803
+     },
+     "pt_143": {
+      "lanes": 1,
+      "hits": 1,
+      "d0": 0.2477
+     },
+     "pt_144": {
+      "lanes": 1,
+      "hits": 0,
+      "d0": 1.642
+     },
+     "pt_152": {
+      "lanes": 1,
+      "hits": 1,
+      "d0": 0.63201
+     },
+     "pt_153": {
+      "lanes": 1,
+      "hits": 1,
+      "d0": 0.26247
+     },
+     "pt_181": {
+      "lanes": 1,
+      "hits": 1,
+      "d0": 0.33564
+     },
+     "pt_193": {
+      "lanes": 4,
+      "hits": 0,
+      "d0": 1.786
+     },
+     "pt_194": {
+      "lanes": 1,
+      "hits": 0,
+      "d0": 1.642
+     },
+     "pt_195": {
+      "lanes": 1,
+      "hits": 0,
+      "d0": 1.642
+     },
+     "pt_196": {
+      "lanes": 4,
+      "hits": 0,
+      "d0": 1.284
+     },
+     "pt_197": {
+      "lanes": 1,
+      "hits": 0,
+      "d0": 1.14
+     },
+     "pt_198": {
+      "lanes": 1,
+      "hits": 0,
+      "d0": 1.14
+     },
+     "pt_199": {
+      "lanes": 4,
+      "hits": 0,
+      "d0": 1.534
+     },
+     "pt_200": {
+      "lanes": 1,
+      "hits": 0,
+      "d0": 1.39
+     },
+     "pt_201": {
+      "lanes": 1,
+      "hits": 0,
+      "d0": 1.39
+     },
+     "pt_208": {
+      "lanes": 2,
+      "hits": 0,
+      "d0": 1.3
+     },
+     "pt_211": {
+      "lanes": 1,
+      "hits": 0,
+      "d0": 1.37061
+     },
+     "pt_214": {
+      "lanes": 1,
+      "hits": 1,
+      "d0": 0.0838
+     },
+     "pt_215": {
+      "lanes": 1,
+      "hits": 0,
+      "d0": 1.39
+     }
+    }
+   },
+   "probe": [
+    {
+     "partId": "pt_159",
+     "meshes": [
+      {
+       "name": "mesh_315",
+       "v": 100,
+       "c": [
+        0.0086,
+        0.0091,
+        0.011
+       ],
+       "e": [
+        0,
+        0,
+        0
+       ],
+       "ei": 1,
+       "op": 1,
+       "off": null,
+       "glow": 0
+      },
+      {
+       "name": "mesh_316",
+       "v": 100,
+       "c": [
+        0.0086,
+        0.0091,
+        0.011
+       ],
+       "e": [
+        0,
+        0,
+        0
+       ],
+       "ei": 1,
+       "op": 1,
+       "off": null,
+       "glow": 0
+      },
+      {
+       "name": "mesh_317",
+       "v": 100,
+       "c": [
+        0.0086,
+        0.0091,
+        0.011
+       ],
+       "e": [
+        0,
+        0,
+        0
+       ],
+       "ei": 1,
+       "op": 1,
+       "off": null,
+       "glow": 0
+      },
+      {
+       "name": "mesh_318",
+       "v": 100,
+       "c": [
+        0.792,
+        0.819,
+        0.933
+       ],
+       "e": [
+        0,
+        0,
+        0
+       ],
+       "ei": 1,
+       "op": 1,
+       "off": null,
+       "glow": 0
+      },
+      {
+       "name": "mesh_319",
+       "v": 100,
+       "c": [
+        0.0086,
+        0.0091,
+        0.011
+       ],
+       "e": [
+        0,
+        0,
+        0
+       ],
+       "ei": 1,
+       "op": 1,
+       "off": null,
+       "glow": 0,
+       "count": 3,
+       "m0": [
+        0.0365,
+        0,
+        0,
+        0,
+        0,
+        0.006,
+        0,
+        0,
+        0,
+        0,
+        0.0365,
+        0,
+        0,
+        0,
+        0,
+        1
+       ],
+       "ic": null
+      },
+      {
+       "name": "mesh_320",
+       "v": 100,
+       "c": [
+        0.0086,
+        0.0091,
+        0.011
+       ],
+       "e": [
+        0,
+        0,
+        0
+       ],
+       "ei": 1,
+       "op": 1,
+       "off": null,
+       "glow": 0
+      },
+      {
+       "name": "mesh_321",
+       "v": 100,
+       "c": [
+        0.0086,
+        0.0091,
+        0.011
+       ],
+       "e": [
+        0,
+        0,
+        0
+       ],
+       "ei": 1,
+       "op": 1,
+       "off": null,
+       "glow": 0
+      },
+      {
+       "name": "mesh_322",
+       "v": 83,
+       "c": [
+        0.0086,
+        0.0091,
+        0.011
+       ],
+       "e": [
+        0,
+        0,
+        0
+       ],
+       "ei": 1,
+       "op": 1,
+       "off": null,
+       "glow": 0
+      },
+      {
+       "name": "mesh_323",
+       "v": 100,
+       "c": [
+        1,
+        1,
+        1
+       ],
+       "e": [
+        0,
+        0,
+        0
+       ],
+       "ei": 1,
+       "op": 1,
+       "off": null,
+       "glow": 0,
+       "count": 8,
+       "m0": [
+        0.035,
+        0,
+        0,
+        0,
+        0,
+        0.05,
+        0,
+        0,
+        0,
+        0,
+        0.035,
+        0,
+        0,
+        0.246,
+        0,
+        1
+       ],
+       "ic": [
+        0.017,
+        0.0623,
+        0.0242,
+        0.1381,
+        0.0864,
+        0.0189
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "frame": {
+    "tick": 103842,
+    "clock": 1730.7,
+    "values": {
+     "pt_1": {
+      "speed": 1
+     },
+     "pt_2": {
+      "speed": 1
+     },
+     "pt_145": {
+      "diverted": true
+     },
+     "pt_149": {
+      "speed": 1
+     },
+     "pt_150": {
+      "active": true
+     },
+     "pt_151": {
+      "raised": false,
+      "speed": 0
+     },
+     "pt_159": {
+      "value": 3
+     },
+     "pt_160": {
+      "jobs": -1
+     },
+     "pt_162": {
+      "speed": 0
+     },
+     "pt_179": {
+      "raised": false,
+      "speed": 0
+     },
+     "pt_192": {
+      "open": false
+     },
+     "pt_205": {
+      "speed": 0
+     },
+     "pt_207": {
+      "speed": 0
+     },
+     "pt_209": {
+      "speed": 0,
+      "deckAngleDeg": 0,
+      "rollerSpeed": 0
+     },
+     "pt_210": {
+      "speed": 0
+     }
+    },
+    "conveyorSpeeds": {
+     "pt_1": 1,
+     "pt_2": 0,
+     "pt_149": 1,
+     "pt_151": 0,
+     "pt_162": 0,
+     "pt_179": 0,
+     "pt_205": 0,
+     "pt_207": 0,
+     "pt_209": 0,
+     "pt_210": 0
+    },
+    "lamps": {
+     "pt_143": {
+      "scan": true,
+      "read": false
+     },
+     "pt_144": {
+      "led": false
+     },
+     "pt_145": {
+      "green": false,
+      "red": true
+     },
+     "pt_152": {
+      "led": true
+     },
+     "pt_153": {
+      "led": true
+     },
+     "pt_156": {
+      "cap": true
+     },
+     "pt_157": {
+      "cap": false
+     },
+     "pt_158": {
+      "cap": false
+     },
+     "pt_159": {
+      "seg1": true,
+      "seg2": true,
+      "seg3": false,
+      "seg4": false,
+      "seg5": false,
+      "seg6": false,
+      "seg7": false,
+      "seg8": false
+     },
+     "pt_160": {
+      "vacuumLamp": false
+     },
+     "pt_181": {
+      "led": true
+     },
+     "pt_193": {
+      "ossd": true,
+      "stop": false,
+      "muting": false
+     },
+     "pt_194": {
+      "led": false
+     },
+     "pt_195": {
+      "led": false
+     },
+     "pt_196": {
+      "ossd": true,
+      "stop": false,
+      "muting": false
+     },
+     "pt_197": {
+      "led": false
+     },
+     "pt_198": {
+      "led": false
+     },
+     "pt_199": {
+      "ossd": true,
+      "stop": false,
+      "muting": false
+     },
+     "pt_200": {
+      "led": false
+     },
+     "pt_201": {
+      "led": false
+     },
+     "pt_206": {
+      "ready": true,
+      "low": false
+     },
+     "pt_208": {
+      "beacon": false
+     },
+     "pt_211": {
+      "led": false
+     },
+     "pt_214": {
+      "led": true
+     },
+     "pt_215": {
+      "led": false
+     },
+     "pt_216": {
+      "beacon": false
+     },
+     "pt_217": {
+      "beacon": false
+     },
+     "pt_319": {
+      "cap": false
+     },
+     "pt_320": {
+      "cap": false
+     },
+     "pt_321": {
+      "cap": false
+     },
+     "pt_322": {
+      "cap": false
+     }
+    },
+    "beams": {
+     "pt_2": {
+      "lanes": 16,
+      "hits": 16,
+      "d0": 0.06803
+     },
+     "pt_143": {
+      "lanes": 1,
+      "hits": 1,
+      "d0": 0.2477
+     },
+     "pt_144": {
+      "lanes": 1,
+      "hits": 0,
+      "d0": 1.642
+     },
+     "pt_152": {
+      "lanes": 1,
+      "hits": 1,
+      "d0": 0.63201
+     },
+     "pt_153": {
+      "lanes": 1,
+      "hits": 1,
+      "d0": 0.26247
+     },
+     "pt_181": {
+      "lanes": 1,
+      "hits": 1,
+      "d0": 0.33564
+     },
+     "pt_193": {
+      "lanes": 4,
+      "hits": 0,
+      "d0": 1.786
+     },
+     "pt_194": {
+      "lanes": 1,
+      "hits": 0,
+      "d0": 1.642
+     },
+     "pt_195": {
+      "lanes": 1,
+      "hits": 0,
+      "d0": 1.642
+     },
+     "pt_196": {
+      "lanes": 4,
+      "hits": 0,
+      "d0": 1.284
+     },
+     "pt_197": {
+      "lanes": 1,
+      "hits": 0,
+      "d0": 1.14
+     },
+     "pt_198": {
+      "lanes": 1,
+      "hits": 0,
+      "d0": 1.14
+     },
+     "pt_199": {
+      "lanes": 4,
+      "hits": 0,
+      "d0": 1.534
+     },
+     "pt_200": {
+      "lanes": 1,
+      "hits": 0,
+      "d0": 1.39
+     },
+     "pt_201": {
+      "lanes": 1,
+      "hits": 0,
+      "d0": 1.39
+     },
+     "pt_208": {
+      "lanes": 2,
+      "hits": 0,
+      "d0": 1.3
+     },
+     "pt_211": {
+      "lanes": 1,
+      "hits": 0,
+      "d0": 1.37061
+     },
+     "pt_214": {
+      "lanes": 1,
+      "hits": 1,
+      "d0": 0.0838
+     },
+     "pt_215": {
+      "lanes": 1,
+      "hits": 0,
+      "d0": 1.39
+     }
+    }
+   },
+   "probe": [
+    {
+     "partId": "pt_159",
+     "meshes": [
+      {
+       "name": "mesh_315",
+       "v": 100,
+       "c": [
+        0.0086,
+        0.0091,
+        0.011
+       ],
+       "e": [
+        0,
+        0,
+        0
+       ],
+       "ei": 1,
+       "op": 1,
+       "off": null,
+       "glow": 0
+      },
+      {
+       "name": "mesh_316",
+       "v": 100,
+       "c": [
+        0.0086,
+        0.0091,
+        0.011
+       ],
+       "e": [
+        0,
+        0,
+        0
+       ],
+       "ei": 1,
+       "op": 1,
+       "off": null,
+       "glow": 0
+      },
+      {
+       "name": "mesh_317",
+       "v": 100,
+       "c": [
+        0.0086,
+        0.0091,
+        0.011
+       ],
+       "e": [
+        0,
+        0,
+        0
+       ],
+       "ei": 1,
+       "op": 1,
+       "off": null,
+       "glow": 0
+      },
+      {
+       "name": "mesh_318",
+       "v": 100,
+       "c": [
+        0.792,
+        0.819,
+        0.933
+       ],
+       "e": [
+        0,
+        0,
+        0
+       ],
+       "ei": 1,
+       "op": 1,
+       "off": null,
+       "glow": 0
+      },
+      {
+       "name": "mesh_319",
+       "v": 100,
+       "c": [
+        0.0086,
+        0.0091,
+        0.011
+       ],
+       "e": [
+        0,
+        0,
+        0
+       ],
+       "ei": 1,
+       "op": 1,
+       "off": null,
+       "glow": 0,
+       "count": 3,
+       "m0": [
+        0.0365,
+        0,
+        0,
+        0,
+        0,
+        0.006,
+        0,
+        0,
+        0,
+        0,
+        0.0365,
+        0,
+        0,
+        0,
+        0,
+        1
+       ],
+       "ic": null
+      },
+      {
+       "name": "mesh_320",
+       "v": 100,
+       "c": [
+        0.0086,
+        0.0091,
+        0.011
+       ],
+       "e": [
+        0,
+        0,
+        0
+       ],
+       "ei": 1,
+       "op": 1,
+       "off": null,
+       "glow": 0
+      },
+      {
+       "name": "mesh_321",
+       "v": 100,
+       "c": [
+        0.0086,
+        0.0091,
+        0.011
+       ],
+       "e": [
+        0,
+        0,
+        0
+       ],
+       "ei": 1,
+       "op": 1,
+       "off": null,
+       "glow": 0
+      },
+      {
+       "name": "mesh_322",
+       "v": 83,
+       "c": [
+        0.0086,
+        0.0091,
+        0.011
+       ],
+       "e": [
+        0,
+        0,
+        0
+       ],
+       "ei": 1,
+       "op": 1,
+       "off": null,
+       "glow": 0
+      },
+      {
+       "name": "mesh_323",
+       "v": 100,
+       "c": [
+        1,
+        1,
+        1
+       ],
+       "e": [
+        0,
+        0,
+        0
+       ],
+       "ei": 1,
+       "op": 1,
+       "off": null,
+       "glow": 0,
+       "count": 8,
+       "m0": [
+        0.035,
+        0,
+        0,
+        0,
+        0,
+        0.05,
+        0,
+        0,
+        0,
+        0,
+        0.035,
+        0,
+        0,
+        0.246,
+        0,
+        1
+       ],
+       "ic": [
+        0.017,
+        0.0623,
+        0.0242,
+        0.1381,
+        0.0864,
+        0.0189
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

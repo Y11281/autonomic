@@ -1,0 +1,12 @@
+{
+  "schema": "digital-twin/plc-runtime-input@1",
+  "simHz": 60,
+  "scanMsFallback": 100,
+  "durationSec": 90,
+  "inputs": [
+    { "at": 0, "tag": "Stop", "value": true },
+    { "at": 0, "tag": "Guard", "value": true },
+    { "at": 0.5, "tag": "Start", "value": true },
+    { "at": 1.0, "tag": "Start", "value": false }
+  ]
+}

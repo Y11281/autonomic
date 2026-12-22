@@ -1,0 +1,9 @@
+# Binary assets are stored as ordinary blobs (no Git LFS), -text disables EOL conversion.
+*.glb -text
+*.gltf -text
+*.bin -text
+*.png -text
+*.jpg -text
+*.jpeg -text
+*.webp -text
+*.mp4 -text

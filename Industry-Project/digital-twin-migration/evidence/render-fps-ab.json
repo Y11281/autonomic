@@ -1,0 +1,47 @@
+{
+  "generatedAt": "2026-11-21T17:33:34.104Z",
+  "asShipped": {
+    "renderFps": 0.52,
+    "rafFps": 1.03,
+    "calls": 1445,
+    "triangles": 4948510,
+    "geometries": 539,
+    "textures": 60,
+    "shadows": true,
+    "shadowAuto": true,
+    "simTime": 807.8
+  },
+  "rigOff": {
+    "renderFps": 0,
+    "rafFps": 0.32,
+    "calls": 1445,
+    "triangles": 4948510,
+    "geometries": 539,
+    "textures": 60,
+    "shadows": true,
+    "shadowAuto": true,
+    "simTime": 810.8833
+  },
+  "rigOn": {
+    "renderFps": 0,
+    "rafFps": 0.66,
+    "calls": 1445,
+    "triangles": 4948510,
+    "geometries": 539,
+    "textures": 60,
+    "shadows": true,
+    "shadowAuto": true,
+    "simTime": 814
+  },
+  "noShadow": {
+    "renderFps": 0.46,
+    "rafFps": 1.16,
+    "calls": 687,
+    "triangles": 2430454,
+    "geometries": 539,
+    "textures": 60,
+    "shadows": true,
+    "shadowAuto": false,
+    "simTime": 818.3667
+  }
+}

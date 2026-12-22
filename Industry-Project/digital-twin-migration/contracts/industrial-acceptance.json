@@ -1,0 +1,126 @@
+{
+  "schema": "digital-twin/industrial-acceptance@1",
+  "releaseProfile": "faithful-simulation-industrial-initial@1",
+  "createdAt": "2026-11-19T04:12:59+08:00",
+  "status": "delivered-verified",
+  "rules": {
+    "failClosed": true,
+    "allowVisualMotionAsParity": false,
+    "allowLoopbackAsFieldVerification": false,
+    "allowLegacyFallbackInProduction": false,
+    "allowUnverifiedPerformanceClaims": false
+  },
+  "gates": [
+    {
+      "id": "G0",
+      "title": "Baseline and acceptance provenance",
+      "required": true,
+      "status": "pass",
+      "evidence": ["evidence/release-integrity-baseline.json", "evidence/industrial-research.json", "docs/INDUSTRIAL_ACCEPTANCE.md"]
+    },
+    {
+      "id": "G1",
+      "title": "Original acceptance and corrected drive timeline",
+      "required": true,
+      "status": "pass",
+      "criteria": {
+        "acceptanceFailures": 0,
+        "timelineUnsupportedClaims": 0,
+        "casesPerLayer": 5,
+        "coursesPerPallet": 3,
+        "casesPerCompletedPallet": 15
+      },
+      "evidence": ["DRIVE_TIMELINE.md", "evidence/drive-timeline-verification.json", "evidence/gate1-whole-cell.log"]
+    },
+    {
+      "id": "G2",
+      "title": "Independent runtime and full semantic parity",
+      "required": true,
+      "status": "pass",
+      "criteria": {
+        "productionViteSsrDependencies": 0,
+        "productionEditorDemoDependencies": 0,
+        "runtimeFailures": 0,
+        "runtimeMaxAbsDelta": 0,
+        "missingCargoEvents": 0,
+        "extraCargoEvents": 0,
+        "partPackagesAudited": 38,
+        "sharedPartModuleDirectoriesAudited": 1,
+        "unexplainedRenderDeltas": 0
+      },
+      "evidence": ["evidence/parity-independent-runtime.json", "evidence/matched-industrial.log", "evidence/matched-quaternion.log", "evidence/industrial-browser-acceptance.json", "evidence/parity-rig-industrial.log"]
+    },
+    {
+      "id": "G3",
+      "title": "Assets, layout and measured rendering performance",
+      "required": true,
+      "status": "pass",
+      "criteria": {
+        "readableGlb": 177,
+        "sceneInstances": 353,
+        "persistentConsoleErrors": 0,
+        "persistentTextureWarnings": 0,
+        "overviewMedianFpsAt1920x1080": 120.48192771084074,
+        "overviewOnePercentLowFpsAt1920x1080": 59.88023952095874,
+        "unboundedMemoryGrowth": false
+      },
+      "evidence": ["evidence/model-audit-industrial.json", "evidence/factory-dedup-verification.json", "evidence/unlit-material-review.json", "evidence/cargo-dedup-delivery-browser.log", "evidence/fault-recovery-acceptance.json"]
+    },
+    {
+      "id": "G4",
+      "title": "Unified API and four-view industrial interaction",
+      "required": true,
+      "status": "pass",
+      "criteria": {
+        "silentLegacyFallbacks": 0,
+        "crossViewSchemaMismatches": 0,
+        "crossViewClockMismatches": 0,
+        "unhandledCommandRejections": 0,
+        "keyboardInaccessiblePrimaryActions": 0,
+        "consoleErrors": 0
+      },
+      "evidence": ["evidence/industrial-api-acceptance.json", "evidence/industrial-interaction-acceptance.json"]
+    },
+    {
+      "id": "G5",
+      "title": "Fault recovery, reliability and release acceptance",
+      "required": true,
+      "status": "pass",
+      "criteria": {
+        "typecheckFailures": 0,
+        "fullBuildFailures": 0,
+        "requiredAcceptanceFailures": 0,
+        "unresolvedResetRaces": 0,
+        "unresolvedReconnectFailures": 0
+      },
+      "evidence": ["evidence/build-industrial.log", "evidence/fault-recovery-acceptance.json"]
+    },
+    {
+      "id": "G6",
+      "title": "Delivery manifest and post-copy verification",
+      "required": true,
+      "status": "pass",
+      "criteria": {
+        "deliveryHashMismatches": 0,
+        "deliverySmokeFailures": 0,
+        "authorityTreeChanges": 0
+      },
+      "evidence": ["evidence/delivery-runtime-parity-90.json", "evidence/delivery-api-acceptance.log", "evidence/delivery-browser-acceptance.log", "evidence/delivery-interaction-acceptance.log", "evidence/delivery-fault-recovery.log", "evidence/delivery-hash-verification.json"]
+    },
+    {
+      "id": "FIELD-PLC",
+      "title": "Real PLC address map and field read-write-read verification",
+      "required": false,
+      "status": "blocked-external-input",
+      "reason": "No real field address map or endpoint was supplied; loopback is not field verification."
+    },
+    {
+      "id": "ASSET-RIGHTS",
+      "title": "Asset rights declaration",
+      "required": false,
+      "status": "declared-by-rights-holder",
+      "reason": "The user declared ownership or sufficient authorization for the delivered assets and permission to remove attribution. Third-party runtime library licenses remain in force.",
+      "evidence": ["THIRD_PARTY_NOTICES.md"]
+    }
+  ]
+}

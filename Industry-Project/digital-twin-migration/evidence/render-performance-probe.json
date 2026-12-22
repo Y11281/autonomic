@@ -1,0 +1,35 @@
+{
+  "inventory": {
+    "meshes": 1809,
+    "materials": 1534,
+    "textures": 1115,
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  },
+  "scenarios": [
+    {
+      "name": "half-resolution",
+      "medianFps": 1.9964064683569516,
+      "p99FrameMs": 968.5999999999985,
+      "medianRenderCpuMs": 114.40000000037253,
+      "calls": 1442,
+      "triangles": 2882498
+    },
+    {
+      "name": "simple-material-lighting",
+      "medianFps": 2.9949086552860007,
+      "p99FrameMs": 981,
+      "medianRenderCpuMs": 140.40000000037253,
+      "calls": 1442,
+      "triangles": 2882498
+    },
+    {
+      "name": "cargo-only",
+      "medianFps": 238.0952380949906,
+      "p99FrameMs": 146.1999999999971,
+      "medianRenderCpuMs": 1.7999999998137355,
+      "calls": 4,
+      "triangles": 788788
+    }
+  ],
+  "logs": []
+}

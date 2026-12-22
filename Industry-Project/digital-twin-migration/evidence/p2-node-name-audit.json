@@ -1,0 +1,185 @@
+{
+  "auditAt": "2026-11-14T02:53:03.875Z",
+  "report": {
+    "pt_179/chainBank": {
+      "instanceFound": true,
+      "instanceName": "pt_179",
+      "byName": false,
+      "byNamePath": null,
+      "matchCount": 1,
+      "matches": [
+        {
+          "name": "chainBank_1",
+          "type": "Object3D",
+          "path": "Object3D/chainBank_1",
+          "children": [
+            "mesh_364",
+            "mesh_365",
+            "mesh_366"
+          ]
+        }
+      ],
+      "childNames": [
+        ""
+      ]
+    },
+    "pt_208/carriage": {
+      "instanceFound": true,
+      "instanceName": "pt_208",
+      "byName": false,
+      "byNamePath": null,
+      "matchCount": 1,
+      "matches": [
+        {
+          "name": "carriage_1",
+          "type": "Object3D",
+          "path": "Object3D/arm/carriage_1",
+          "children": [
+            "eye",
+            "mesh_493",
+            "mesh_494",
+            "mesh_495",
+            "mesh_496"
+          ]
+        }
+      ],
+      "childNames": [
+        ""
+      ]
+    },
+    "pt_216/carriage": {
+      "instanceFound": true,
+      "instanceName": "pt_216",
+      "byName": false,
+      "byNamePath": null,
+      "matchCount": 1,
+      "matches": [
+        {
+          "name": "carriage_2",
+          "type": "Object3D",
+          "path": "Object3D/carriage_2",
+          "children": [
+            "forks",
+            "bladeL",
+            "bladeR",
+            "gripper_1"
+          ]
+        }
+      ],
+      "childNames": [
+        ""
+      ]
+    },
+    "pt_217/carriage": {
+      "instanceFound": true,
+      "instanceName": "pt_217",
+      "byName": false,
+      "byNamePath": null,
+      "matchCount": 1,
+      "matches": [
+        {
+          "name": "carriage_3",
+          "type": "Object3D",
+          "path": "Object3D/carriage_3",
+          "children": [
+            "forks_1",
+            "bladeL_1",
+            "bladeR_1",
+            "gripper_2"
+          ]
+        }
+      ],
+      "childNames": [
+        ""
+      ]
+    },
+    "pt_151/chainBank": {
+      "instanceFound": true,
+      "instanceName": "pt_151",
+      "byName": true,
+      "byNamePath": "Object3D/chainBank",
+      "matchCount": 1,
+      "matches": [
+        {
+          "name": "chainBank",
+          "type": "Object3D",
+          "path": "Object3D/chainBank",
+          "children": [
+            "mesh_279",
+            "mesh_280",
+            "mesh_281"
+          ]
+        }
+      ],
+      "childNames": [
+        ""
+      ]
+    },
+    "pt_206/carriage": {
+      "instanceFound": true,
+      "instanceName": "pt_206",
+      "byName": true,
+      "byNamePath": "Object3D/carriage",
+      "matchCount": 1,
+      "matches": [
+        {
+          "name": "carriage",
+          "type": "Object3D",
+          "path": "Object3D/carriage",
+          "children": [
+            "forkW",
+            "forkE",
+            "mesh_478",
+            "mesh_479"
+          ]
+        }
+      ],
+      "childNames": [
+        ""
+      ]
+    },
+    "pt_208/arm": {
+      "instanceFound": true,
+      "instanceName": "pt_208",
+      "byName": true,
+      "byNamePath": "Object3D/arm",
+      "matchCount": 1,
+      "matches": [
+        {
+          "name": "arm",
+          "type": "Object3D",
+          "path": "Object3D/arm",
+          "children": [
+            "carriage_1",
+            "mesh_497",
+            "mesh_498",
+            "mesh_499"
+          ]
+        }
+      ],
+      "childNames": [
+        ""
+      ]
+    },
+    "pt_216/piston": {
+      "instanceFound": true,
+      "instanceName": "pt_216",
+      "byName": true,
+      "byNamePath": "Object3D/piston",
+      "matchCount": 1,
+      "matches": [
+        {
+          "name": "piston",
+          "type": "Object3D",
+          "path": "Object3D/piston",
+          "children": [
+            "AGV_Mast_02"
+          ]
+        }
+      ],
+      "childNames": [
+        ""
+      ]
+    }
+  }
+}

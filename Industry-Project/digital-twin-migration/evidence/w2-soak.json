@@ -1,0 +1,217 @@
+{
+  "schema": "digital-twin/w2-soak@1",
+  "generatedAt": "2026-11-21T15:28:27.275Z",
+  "config": {
+    "clients": 3,
+    "minutes": 5,
+    "gpu": "swiftshader",
+    "view": "overview",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "base": "http://127.0.0.1:4174"
+  },
+  "ok": false,
+  "verdict": {
+    "clientPoseP95MaxMs": 809,
+    "serverFanoutPose": {
+      "count": 1268,
+      "hz": 4.23,
+      "p50": 126,
+      "p95": 805,
+      "p99": 1223,
+      "max": 1665,
+      "avgBytes": 42648
+    },
+    "poseMaxGapMs": 1665.4,
+    "poseOver200MsTotal": 1485,
+    "geometryLeakSuspected": false,
+    "pageErrors": 0,
+    "clientsReported": "3/3"
+  },
+  "criteria": {
+    "all-clients-reported": true,
+    "no-geometry-leak": true,
+    "no-page-errors": true,
+    "no-pose-dropout(maxGap<1000)": false,
+    "server-fanout-pose-p95<=45ms": false,
+    "client-pose-p95<=33ms(strict-single-client-target)": false
+  },
+  "serverPose": {
+    "count": 1268,
+    "hz": 4.23,
+    "p50": 126,
+    "p95": 805,
+    "p99": 1223,
+    "max": 1665,
+    "avgBytes": 42648
+  },
+  "perClient": [
+    {
+      "client": 0,
+      "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "seconds": 303.1,
+      "poseAvgBytes": 42592,
+      "pose": {
+        "count": 1300,
+        "hz": 4.31,
+        "p50": 116.6,
+        "p95": 808.2,
+        "p99": 1223.1,
+        "max": 1663.2,
+        "over200": 495
+      },
+      "frame": {
+        "count": 533,
+        "hz": 1.77,
+        "p50": 480.5,
+        "p95": 1190,
+        "p99": 1651.6,
+        "max": 1829.1,
+        "over200": 506
+      },
+      "render": {
+        "count": 133,
+        "p50": 2187,
+        "p95": 2850,
+        "p99": 3458.9,
+        "max": 3525.8
+      },
+      "mem": {
+        "samples": 60,
+        "geoms": {
+          "first": 539,
+          "last": 539,
+          "slopePerMin": 0
+        },
+        "tex": {
+          "first": 59,
+          "last": 59,
+          "slopePerMin": 0
+        },
+        "programs": {
+          "first": 43,
+          "last": 43,
+          "slopePerMin": 0
+        },
+        "heapMB": 53.3,
+        "heapTrend": {
+          "first": 53.6,
+          "last": 58.3,
+          "slopePerMin": 1.17
+        }
+      }
+    },
+    {
+      "client": 1,
+      "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "seconds": 303.3,
+      "poseAvgBytes": 42592,
+      "pose": {
+        "count": 1300,
+        "hz": 4.31,
+        "p50": 117.4,
+        "p95": 809,
+        "p99": 1223.9,
+        "max": 1665.4,
+        "over200": 496
+      },
+      "frame": {
+        "count": 533,
+        "hz": 1.77,
+        "p50": 487.8,
+        "p95": 1190.5,
+        "p99": 1633.2,
+        "max": 1817.5,
+        "over200": 506
+      },
+      "render": {
+        "count": 131,
+        "p50": 2228,
+        "p95": 2783.7,
+        "p99": 3467.2,
+        "max": 3542.6
+      },
+      "mem": {
+        "samples": 60,
+        "geoms": {
+          "first": 539,
+          "last": 539,
+          "slopePerMin": 0
+        },
+        "tex": {
+          "first": 59,
+          "last": 59,
+          "slopePerMin": 0
+        },
+        "programs": {
+          "first": 43,
+          "last": 43,
+          "slopePerMin": 0
+        },
+        "heapMB": 65.1,
+        "heapTrend": {
+          "first": 55.1,
+          "last": 58.5,
+          "slopePerMin": 0.78
+        }
+      }
+    },
+    {
+      "client": 2,
+      "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "seconds": 303.3,
+      "poseAvgBytes": 42650,
+      "pose": {
+        "count": 1266,
+        "hz": 4.22,
+        "p50": 124.7,
+        "p95": 804.5,
+        "p99": 1222.9,
+        "max": 1663.2,
+        "over200": 494
+      },
+      "frame": {
+        "count": 527,
+        "hz": 1.75,
+        "p50": 490.3,
+        "p95": 1177.4,
+        "p99": 1620.8,
+        "max": 1825.3,
+        "over200": 496
+      },
+      "render": {
+        "count": 133,
+        "p50": 2171.8,
+        "p95": 2778.9,
+        "p99": 3371.3,
+        "max": 3454.7
+      },
+      "mem": {
+        "samples": 60,
+        "geoms": {
+          "first": 539,
+          "last": 539,
+          "slopePerMin": 0
+        },
+        "tex": {
+          "first": 59,
+          "last": 59,
+          "slopePerMin": 0
+        },
+        "programs": {
+          "first": 43,
+          "last": 43,
+          "slopePerMin": 0
+        },
+        "heapMB": 52.8,
+        "heapTrend": {
+          "first": 70,
+          "last": 57.1,
+          "slopePerMin": -3.65
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "digital-twin/unlit-material-review@1",
+  "generatedAt": "2026-11-19T02:15:00+08:00",
+  "ok": true,
+  "total": 12,
+  "unresolved": 0,
+  "groups": [
+    {
+      "kind": "push-button",
+      "count": 8,
+      "reason": "按钮文字与标识使用无光照材质，避免标识受场景光照影响；不是设备主体退化为无光照。",
+      "authority": "src/render/parts/sdk/rigLabels.ts"
+    },
+    {
+      "kind": "rack",
+      "count": 3,
+      "reason": "货架标识使用无光照材质，保持标签可读；不是货架结构缺少 PBR。",
+      "authority": "src/render/parts/sdk/rigLabels.ts"
+    },
+    {
+      "kind": "building",
+      "count": 1,
+      "reason": "建筑使用预烘焙墙光，EXIT 标识按自发光标识绘制；转换为普通 PBR 会破坏既有烘焙照明。",
+      "authority": "src/render/parts/wallLightmaps.ts and src/render/parts/building.ts"
+    }
+  ],
+  "evidence": "evidence/model-audit-industrial.json"
+}

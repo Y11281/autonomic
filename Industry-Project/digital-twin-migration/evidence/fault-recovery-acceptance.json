@@ -1,0 +1,5869 @@
+{
+  "schema": "digital-twin/fault-recovery-acceptance@1",
+  "generatedAt": "2026-11-22T19:15:10.578Z",
+  "ok": true,
+  "checks": [
+    {
+      "name": "offline.visible-stale",
+      "ok": true,
+      "detail": "数据断线或陈旧（不启用替代仿真）"
+    },
+    {
+      "name": "offline.no-fake-progress",
+      "ok": true,
+      "detail": {
+        "offlineClock": 0,
+        "frozenClock": 0
+      }
+    },
+    {
+      "name": "offline.recovery",
+      "ok": true,
+      "detail": "接口驱动（独立忠实运行时）"
+    },
+    {
+      "name": "restart.visible-disconnect",
+      "ok": true,
+      "detail": "数据断线或陈旧（不启用替代仿真）"
+    },
+    {
+      "name": "restart.recovered-same-contract",
+      "ok": true,
+      "detail": "接口驱动（独立忠实运行时）"
+    },
+    {
+      "name": "reset.race-rejected",
+      "ok": true,
+      "detail": {
+        "firstReset": {
+          "status": 200,
+          "body": {
+            "ok": true,
+            "message": "复位中：重建真实运行时…",
+            "code": "OK",
+            "requestId": "fault-reset-1",
+            "control": {
+              "clientId": "fault-reset",
+              "claimedAt": 1795374898083,
+              "lastSeenAt": 1795374898083,
+              "leaseMs": 120000,
+              "expiresInMs": 120000
+            },
+            "state": {
+              "schema": "digital-twin/sim-state@1",
+              "clock": 0,
+              "tick": 0,
+              "cycleId": 0,
+              "dt": 0.016666666666666666,
+              "running": false,
+              "auto": true,
+              "commands": 1,
+              "control": {
+                "clientId": "fault-reset",
+                "claimedAt": 1795374898083,
+                "lastSeenAt": 1795374898083,
+                "leaseMs": 120000,
+                "expiresInMs": 119999
+              },
+              "leaseTtlMs": 120000,
+              "generatedAt": "2026-11-22T19:14:58.084Z",
+              "devices": [
+                {
+                  "instanceId": "pt_192",
+                  "deviceKey": "5e32c92a7767a4410c4f",
+                  "packageId": "dt.safety-gate",
+                  "modelKey": "5e32c92a7767a4410c4f",
+                  "name": "Cell gate",
+                  "kind": "safety-gate",
+                  "phase": "idle",
+                  "phaseLabel": "待机",
+                  "busy": false,
+                  "position": [
+                    5.25,
+                    0,
+                    1.35
+                  ],
+                  "yaw": 0,
+                  "joints": [
+                    {
+                      "name": "swing",
+                      "link": "hinge",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -3.15,
+                      "max": 3.15,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    }
+                  ],
+                  "lamps": {},
+                  "grips": {},
+                  "reports": {},
+                  "zones": {},
+                  "surface": {
+                    "mode": "stopped",
+                    "speed": 0,
+                    "velocity": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "notes": [],
+                  "override": []
+                },
+                {
+                  "instanceId": "pt_151",
+                  "deviceKey": "b4c1dc61719ed6af3025",
+                  "packageId": "dt.chain-transfer",
+                  "modelKey": "b4c1dc61719ed6af3025",
+                  "name": "Layer former",
+                  "kind": "chain-transfer",
+                  "phase": "idle",
+                  "phaseLabel": "待机",
+                  "busy": false,
+                  "position": [
+                    3.7125,
+                    0.97,
+                    0.039
+                  ],
+                  "yaw": 3.141593,
+                  "joints": [
+                    {
+                      "name": "lift",
+                      "link": "chainBank",
+                      "type": "prismatic",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": 0,
+                      "max": 0.095,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    }
+                  ],
+                  "lamps": {},
+                  "grips": {},
+                  "reports": {},
+                  "zones": {},
+                  "surface": {
+                    "mode": "stopped",
+                    "speed": 0,
+                    "velocity": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "notes": [],
+                  "override": []
+                },
+                {
+                  "instanceId": "pt_209",
+                  "deviceKey": "6b7a8c64639dcb0a15bc",
+                  "packageId": "dt.turntable-conveyor",
+                  "modelKey": "6b7a8c64639dcb0a15bc",
+                  "name": "Outfeed turntable",
+                  "kind": "turntable-conveyor",
+                  "phase": "idle",
+                  "phaseLabel": "待机",
+                  "busy": false,
+                  "position": [
+                    3.6995,
+                    1,
+                    -8.75
+                  ],
+                  "yaw": 1.570796,
+                  "joints": [
+                    {
+                      "name": "rotate",
+                      "link": "deck",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -3.141592653589793,
+                      "max": 3.141592653589793,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    }
+                  ],
+                  "lamps": {},
+                  "grips": {},
+                  "reports": {},
+                  "zones": {},
+                  "surface": {
+                    "mode": "stopped",
+                    "speed": 0,
+                    "velocity": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "notes": [],
+                  "override": []
+                },
+                {
+                  "instanceId": "pt_206",
+                  "deviceKey": "332133f04629894ba96d",
+                  "packageId": "dt.pallet-dispenser",
+                  "modelKey": "332133f04629894ba96d",
+                  "name": "Pallet dispenser",
+                  "kind": "pallet-dispenser",
+                  "phase": "idle",
+                  "phaseLabel": "待机",
+                  "busy": false,
+                  "position": [
+                    -0.67198,
+                    1.065,
+                    -2.2
+                  ],
+                  "yaw": 0,
+                  "joints": [
+                    {
+                      "name": "lift",
+                      "link": "carriage",
+                      "type": "prismatic",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -0.26,
+                      "max": 0.01,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "forkW",
+                      "link": "forkW",
+                      "type": "prismatic",
+                      "axis": [
+                        -1,
+                        0,
+                        0
+                      ],
+                      "min": 0,
+                      "max": 0.24,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "forkE",
+                      "link": "forkE",
+                      "type": "prismatic",
+                      "axis": [
+                        1,
+                        0,
+                        0
+                      ],
+                      "min": 0,
+                      "max": 0.24,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    }
+                  ],
+                  "lamps": {},
+                  "grips": {},
+                  "reports": {},
+                  "zones": {},
+                  "surface": {
+                    "mode": "stopped",
+                    "speed": 0,
+                    "velocity": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "notes": [],
+                  "override": []
+                },
+                {
+                  "instanceId": "pt_179",
+                  "deviceKey": "ccd2096db64b2040c0dd",
+                  "packageId": "dt.chain-transfer",
+                  "modelKey": "ccd2096db64b2040c0dd",
+                  "name": "Pallet transfer",
+                  "kind": "chain-transfer",
+                  "phase": "idle",
+                  "phaseLabel": "待机",
+                  "busy": false,
+                  "position": [
+                    3.6995,
+                    0.97,
+                    -2.2125
+                  ],
+                  "yaw": -1.570796,
+                  "joints": [
+                    {
+                      "name": "lift",
+                      "link": "chainBank",
+                      "type": "prismatic",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": 0,
+                      "max": 0.095,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    }
+                  ],
+                  "lamps": {},
+                  "grips": {},
+                  "reports": {},
+                  "zones": {},
+                  "surface": {
+                    "mode": "stopped",
+                    "speed": 0,
+                    "velocity": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "notes": [],
+                  "override": []
+                },
+                {
+                  "instanceId": "pt_160",
+                  "deviceKey": "7cb1e3ae84ac090a57d9",
+                  "packageId": "dt.six-axis-robot",
+                  "modelKey": "7cb1e3ae84ac090a57d9",
+                  "name": "Palletizer",
+                  "kind": "six-axis-robot",
+                  "phase": "idle",
+                  "phaseLabel": "待机",
+                  "busy": false,
+                  "position": [
+                    5.9,
+                    0.7,
+                    -1
+                  ],
+                  "yaw": 3.141593,
+                  "joints": [
+                    {
+                      "name": "j1",
+                      "link": "basePivot",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -3.14159265,
+                      "max": 3.14159265,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "j2",
+                      "link": "upperArm",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        0,
+                        1
+                      ],
+                      "min": -2.35619449,
+                      "max": 2.35619449,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "j3",
+                      "link": "forearm",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        0,
+                        1
+                      ],
+                      "min": -2.7925268,
+                      "max": 2.7925268,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "j4",
+                      "link": "wristRot",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -3.14159265,
+                      "max": 3.14159265,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "j5",
+                      "link": "wristPitch",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        0,
+                        1
+                      ],
+                      "min": -2.0943951,
+                      "max": 2.0943951,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "j6",
+                      "link": "tool",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -6.28318531,
+                      "max": 6.28318531,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    }
+                  ],
+                  "lamps": {},
+                  "grips": {},
+                  "reports": {},
+                  "zones": {},
+                  "surface": {
+                    "mode": "stopped",
+                    "speed": 0,
+                    "velocity": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "notes": [],
+                  "override": []
+                },
+                {
+                  "instanceId": "pt_216",
+                  "deviceKey": "cc45c80861e641647924",
+                  "packageId": "dt.agv",
+                  "modelKey": "cc45c80861e641647924",
+                  "name": "Rack truck",
+                  "kind": "agv",
+                  "phase": "idle",
+                  "phaseLabel": "待机",
+                  "busy": false,
+                  "position": [
+                    24.51396,
+                    0,
+                    -11.56802
+                  ],
+                  "yaw": 3.141593,
+                  "joints": [
+                    {
+                      "name": "lift",
+                      "link": "carriage",
+                      "type": "prismatic",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": 0,
+                      "max": 8,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "piston",
+                      "link": "piston",
+                      "type": "prismatic",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": 0,
+                      "max": 4,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "wheelLF",
+                      "link": "wheelLF",
+                      "type": "revolute",
+                      "axis": [
+                        -1,
+                        0,
+                        0
+                      ],
+                      "min": -3.141592653589793,
+                      "max": 3.141592653589793,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "wheelLR",
+                      "link": "wheelLR",
+                      "type": "revolute",
+                      "axis": [
+                        -1,
+                        0,
+                        0
+                      ],
+                      "min": -3.141592653589793,
+                      "max": 3.141592653589793,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "wheelRF",
+                      "link": "wheelRF",
+                      "type": "revolute",
+                      "axis": [
+                        1,
+                        0,
+                        0
+                      ],
+                      "min": -3.141592653589793,
+                      "max": 3.141592653589793,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "wheelRR",
+                      "link": "wheelRR",
+                      "type": "revolute",
+                      "axis": [
+                        1,
+                        0,
+                        0
+                      ],
+                      "min": -3.141592653589793,
+                      "max": 3.141592653589793,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    }
+                  ],
+                  "lamps": {},
+                  "grips": {},
+                  "reports": {},
+                  "zones": {},
+                  "surface": {
+                    "mode": "stopped",
+                    "speed": 0,
+                    "velocity": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "notes": [],
+                  "override": []
+                },
+                {
+                  "instanceId": "pt_150",
+                  "deviceKey": "d71d726a66db2fdd044c",
+                  "packageId": "dt.blade-stop",
+                  "modelKey": "d71d726a66db2fdd044c",
+                  "name": "Row stop",
+                  "kind": "blade-stop",
+                  "phase": "idle",
+                  "phaseLabel": "待机",
+                  "busy": false,
+                  "position": [
+                    4.3125,
+                    1,
+                    0.039
+                  ],
+                  "yaw": 0,
+                  "joints": [
+                    {
+                      "name": "raise",
+                      "link": "bladeRoot",
+                      "type": "prismatic",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": 0,
+                      "max": 0.62,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    }
+                  ],
+                  "lamps": {},
+                  "grips": {},
+                  "reports": {},
+                  "zones": {},
+                  "surface": {
+                    "mode": "stopped",
+                    "speed": 0,
+                    "velocity": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "notes": [],
+                  "override": []
+                },
+                {
+                  "instanceId": "pt_208",
+                  "deviceKey": "4dbb10cee1cc44b3b4d5",
+                  "packageId": "dt.stretch-wrapper",
+                  "modelKey": "4dbb10cee1cc44b3b4d5",
+                  "name": "Stretch wrapper",
+                  "kind": "stretch-wrapper",
+                  "phase": "idle",
+                  "phaseLabel": "待机",
+                  "busy": false,
+                  "position": [
+                    3.6995,
+                    1,
+                    -4.9
+                  ],
+                  "yaw": 0,
+                  "joints": [
+                    {
+                      "name": "arm",
+                      "link": "arm",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -0.01,
+                      "max": 6.3,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "lift",
+                      "link": "carriage",
+                      "type": "prismatic",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": 0,
+                      "max": 1.5,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    }
+                  ],
+                  "lamps": {},
+                  "grips": {},
+                  "reports": {},
+                  "zones": {},
+                  "surface": {
+                    "mode": "stopped",
+                    "speed": 0,
+                    "velocity": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "notes": [],
+                  "override": []
+                },
+                {
+                  "instanceId": "pt_217",
+                  "deviceKey": "edca006f622c28fe2f8c",
+                  "packageId": "dt.agv",
+                  "modelKey": "edca006f622c28fe2f8c",
+                  "name": "Supply truck",
+                  "kind": "agv",
+                  "phase": "idle",
+                  "phaseLabel": "待机",
+                  "busy": false,
+                  "position": [
+                    -0.67198,
+                    0,
+                    -5.65198
+                  ],
+                  "yaw": -1.570796,
+                  "joints": [
+                    {
+                      "name": "lift",
+                      "link": "carriage",
+                      "type": "prismatic",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": 0,
+                      "max": 8,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "piston",
+                      "link": "piston",
+                      "type": "prismatic",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": 0,
+                      "max": 4,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "wheelLF",
+                      "link": "wheelLF",
+                      "type": "revolute",
+                      "axis": [
+                        -1,
+                        0,
+                        0
+                      ],
+                      "min": -3.141592653589793,
+                      "max": 3.141592653589793,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "wheelLR",
+                      "link": "wheelLR",
+                      "type": "revolute",
+                      "axis": [
+                        -1,
+                        0,
+                        0
+                      ],
+                      "min": -3.141592653589793,
+                      "max": 3.141592653589793,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "wheelRF",
+                      "link": "wheelRF",
+                      "type": "revolute",
+                      "axis": [
+                        1,
+                        0,
+                        0
+                      ],
+                      "min": -3.141592653589793,
+                      "max": 3.141592653589793,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "wheelRR",
+                      "link": "wheelRR",
+                      "type": "revolute",
+                      "axis": [
+                        1,
+                        0,
+                        0
+                      ],
+                      "min": -3.141592653589793,
+                      "max": 3.141592653589793,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    }
+                  ],
+                  "lamps": {},
+                  "grips": {},
+                  "reports": {},
+                  "zones": {},
+                  "surface": {
+                    "mode": "stopped",
+                    "speed": 0,
+                    "velocity": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "notes": [],
+                  "override": []
+                },
+                {
+                  "instanceId": "pt_2",
+                  "deviceKey": "14bde856ca0f7f2daa2b",
+                  "packageId": "dt.flex-conveyor",
+                  "modelKey": "14bde856ca0f7f2daa2b",
+                  "name": "Trailer flex",
+                  "kind": "flex-conveyor",
+                  "phase": "idle",
+                  "phaseLabel": "待机",
+                  "busy": false,
+                  "position": [
+                    -19,
+                    1,
+                    0.039
+                  ],
+                  "yaw": 0,
+                  "joints": [
+                    {
+                      "name": "h0",
+                      "link": "s0",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -1.2,
+                      "max": 1.2,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "h1",
+                      "link": "s1",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -1.2,
+                      "max": 1.2,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "h2",
+                      "link": "s2",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -1.2,
+                      "max": 1.2,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "h3",
+                      "link": "s3",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -1.2,
+                      "max": 1.2,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "h4",
+                      "link": "s4",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -1.2,
+                      "max": 1.2,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "h5",
+                      "link": "s5",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -1.2,
+                      "max": 1.2,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "h6",
+                      "link": "s6",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -1.2,
+                      "max": 1.2,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "h7",
+                      "link": "s7",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -1.2,
+                      "max": 1.2,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "h8",
+                      "link": "s8",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -1.2,
+                      "max": 1.2,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "h9",
+                      "link": "s9",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -1.2,
+                      "max": 1.2,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "h10",
+                      "link": "s10",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -1.2,
+                      "max": 1.2,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "h11",
+                      "link": "s11",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -1.2,
+                      "max": 1.2,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "h12",
+                      "link": "s12",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -1.2,
+                      "max": 1.2,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "h13",
+                      "link": "s13",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -1.2,
+                      "max": 1.2,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "h14",
+                      "link": "s14",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -1.2,
+                      "max": 1.2,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "h15",
+                      "link": "s15",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -1.2,
+                      "max": 1.2,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    }
+                  ],
+                  "lamps": {},
+                  "grips": {},
+                  "reports": {},
+                  "zones": {},
+                  "surface": {
+                    "mode": "stopped",
+                    "speed": 0,
+                    "velocity": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "notes": [],
+                  "override": []
+                },
+                {
+                  "instanceId": "pt_145",
+                  "deviceKey": "a4edc01b8c59b005fbb4",
+                  "packageId": "dt.diverter",
+                  "modelKey": "a4edc01b8c59b005fbb4",
+                  "name": "Turning plow",
+                  "kind": "diverter",
+                  "phase": "idle",
+                  "phaseLabel": "待机",
+                  "busy": false,
+                  "position": [
+                    0.775,
+                    0.8,
+                    1.875
+                  ],
+                  "yaw": 0,
+                  "joints": [
+                    {
+                      "name": "ext3",
+                      "link": "partEnd",
+                      "type": "prismatic",
+                      "axis": [
+                        0,
+                        0,
+                        -1
+                      ],
+                      "min": 0,
+                      "max": 1.5,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    }
+                  ],
+                  "lamps": {},
+                  "grips": {},
+                  "reports": {},
+                  "zones": {},
+                  "surface": {
+                    "mode": "stopped",
+                    "speed": 0,
+                    "velocity": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "notes": [],
+                  "override": []
+                }
+              ],
+              "tags": [
+                {
+                  "tag": "ArmCmd",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "ArmEnable",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "ArmExec",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "ArmIdle",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "BoxAtEye",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "CaseCurtain",
+                  "value": true,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "CaseMuteA1",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "CaseMuteA2",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "CaseMuted",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Cases",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "CycleEnable",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "DeckRun",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "DispBusy",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "EStop",
+                  "value": true,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "EStopDock",
+                  "value": true,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "EStopGate",
+                  "value": true,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "EStopOutfeed",
+                  "value": true,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "EStopSupply",
+                  "value": true,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "FeedCurtain",
+                  "value": true,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "FeedMuteA1",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "FeedMuteA2",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "FeedMuted",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "FlexFull",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "FlexRun",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Guard",
+                  "value": true,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Infeed",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Lane",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "LaneFull",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "LayerReady",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "LoadFlex",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "LoadOut",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "MagLevel",
+                  "value": -1,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.BlinkOff.ET",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.BlinkOff.Q",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.BlinkOn.ET",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.BlinkOn.Q",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.CaseMuting.Clear",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.CaseMuting.Expired",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.CaseMuting.Muted",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.FeedMuting.Clear",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.FeedMuting.Expired",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.FeedMuting.Muted",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.FeedSpeed",
+                  "value": 0.6000000238418579,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.InPlace.ET",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.InPlace.Q",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.InfeedSpeed",
+                  "value": 1,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_C1",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_C2",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_E1",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_E2",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_M1",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_M2",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R1",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R10",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R11",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R12",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R13",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R14",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R15",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R16",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R17",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R18",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R19",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R2",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R20",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R21",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R22",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R23",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R24",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R25",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R26",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R27",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R28",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R29",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R3",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R4",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R5",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R6",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R7",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R8",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R9",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LineSpeed",
+                  "value": 0.4000000059604645,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LoadLeft.Q",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.MagEmpty.ET",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.MagEmpty.Q",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.Moving",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.OutMuting.Clear",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.OutMuting.Expired",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.OutMuting.Muted",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.OutStep",
+                  "value": 100,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.PalletFeed",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.Raised.ET",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.Raised.Q",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.RowPacked.ET",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.RowPacked.Q",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.RunFell.Q",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.RunLamp",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.RunSpeed",
+                  "value": 1,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.S3Done",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.S3Slot",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.S3Step",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.ShiftPulse.ET",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.ShiftPulse.Q",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.ShiftRate",
+                  "value": 1,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.Shifted.Q",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.Started",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.Step",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.Supply.Cmd",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.Supply.Done",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.Supply.Exec",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.Supply.Fork",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.Supply.Slot",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.Supply.Step",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.Supply.Want",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.Truck.Cmd",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.Truck.Done",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.Truck.Exec",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.Truck.Fork",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.Truck.Slot",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.Truck.Step",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.Truck.Want",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.TruckDone",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.TruckSlot",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.TruckStep",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.TurnSettle.ET",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.TurnSettle.Q",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.armNow",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.blocked",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.caseClear",
+                  "value": true,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.deckMoving",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.eStopOk",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.even",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.feedClear",
+                  "value": true,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.feedRun",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.feeding",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.half",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.laneMoving",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.laneRun",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.lastLayer",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.layerDone",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.layerIdx",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.layerStep",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.outClear",
+                  "value": true,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.outIdle",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.outMoving",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.outNow",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.outRun",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.palletFull",
+                  "value": true,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.phase0",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.phase1",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.picking",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.placeIdx",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.ready",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.request",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.resupply",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.rowDone",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.rowPhase",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.rowSent",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.rowTarget",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.rowsPushed",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.running",
+                  "value": true,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.safe",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.shiftRun",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.shifting",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.thisRowTurned",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.tripCause",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.tripped",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.turnMoving",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.turnedFirst",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "OutCurtain",
+                  "value": true,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "OutMuteA1",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "OutMuteA2",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "OutMuted",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "PalletDispense",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "PalletIn",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "PalletInfeed",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "PalletLift",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "PalletOut",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "PalletReady",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "PalletXfer",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Pallets",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "RackCmd",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "RackExec",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "RackFork",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "RackIdle",
+                  "value": true,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "RowForm",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "RowReady",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Shift",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "ShiftSpeed",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "SpawnRun",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Start",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "StartLamp",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Stop",
+                  "value": true,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "SupplyCmd",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "SupplyExec",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "SupplyFork",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "SupplyIdle",
+                  "value": true,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Tower",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Turn",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "TurnCmd",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "TurnDone",
+                  "value": true,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "TurnEye",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "TurnRun",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "WrapDone",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "WrapInPos",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "WrapStart",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                }
+              ],
+              "kpis": {
+                "deviceCount": 12,
+                "busyDevices": 0,
+                "idleDevices": 12,
+                "movingJoints": 0,
+                "atLimit": 0,
+                "tagCount": 206,
+                "plcTags": 206,
+                "phases": {
+                  "待机": 12
+                },
+                "cargoCount": 1053
+              },
+              "events": [
+                {
+                  "at": 1795374896911,
+                  "clock": 0,
+                  "level": "info",
+                  "device": "world",
+                  "instanceId": "",
+                  "text": "忠实驱动已就绪：独立场景运行包（PLC + behavior + Jolt），1400s 差分零失败"
+                }
+              ],
+              "errors": {
+                "total": 0,
+                "streak": 0,
+                "last": null
+              }
+            }
+          }
+        },
+        "secondReset": {
+          "status": 409,
+          "body": {
+            "ok": false,
+            "code": "RESET_IN_PROGRESS",
+            "message": "复位进行中，请等待新周期首帧",
+            "requestId": "fault-reset-2",
+            "control": {
+              "clientId": "fault-reset",
+              "claimedAt": 1795374898083,
+              "lastSeenAt": 1795374898083,
+              "leaseMs": 120000,
+              "expiresInMs": 119998
+            },
+            "state": {
+              "schema": "digital-twin/sim-state@1",
+              "clock": 0,
+              "tick": 0,
+              "cycleId": 0,
+              "dt": 0.016666666666666666,
+              "running": false,
+              "auto": true,
+              "commands": 2,
+              "control": {
+                "clientId": "fault-reset",
+                "claimedAt": 1795374898083,
+                "lastSeenAt": 1795374898083,
+                "leaseMs": 120000,
+                "expiresInMs": 119998
+              },
+              "leaseTtlMs": 120000,
+              "generatedAt": "2026-11-22T19:14:58.085Z",
+              "devices": [
+                {
+                  "instanceId": "pt_192",
+                  "deviceKey": "5e32c92a7767a4410c4f",
+                  "packageId": "dt.safety-gate",
+                  "modelKey": "5e32c92a7767a4410c4f",
+                  "name": "Cell gate",
+                  "kind": "safety-gate",
+                  "phase": "idle",
+                  "phaseLabel": "待机",
+                  "busy": false,
+                  "position": [
+                    5.25,
+                    0,
+                    1.35
+                  ],
+                  "yaw": 0,
+                  "joints": [
+                    {
+                      "name": "swing",
+                      "link": "hinge",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -3.15,
+                      "max": 3.15,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    }
+                  ],
+                  "lamps": {},
+                  "grips": {},
+                  "reports": {},
+                  "zones": {},
+                  "surface": {
+                    "mode": "stopped",
+                    "speed": 0,
+                    "velocity": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "notes": [],
+                  "override": []
+                },
+                {
+                  "instanceId": "pt_151",
+                  "deviceKey": "b4c1dc61719ed6af3025",
+                  "packageId": "dt.chain-transfer",
+                  "modelKey": "b4c1dc61719ed6af3025",
+                  "name": "Layer former",
+                  "kind": "chain-transfer",
+                  "phase": "idle",
+                  "phaseLabel": "待机",
+                  "busy": false,
+                  "position": [
+                    3.7125,
+                    0.97,
+                    0.039
+                  ],
+                  "yaw": 3.141593,
+                  "joints": [
+                    {
+                      "name": "lift",
+                      "link": "chainBank",
+                      "type": "prismatic",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": 0,
+                      "max": 0.095,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    }
+                  ],
+                  "lamps": {},
+                  "grips": {},
+                  "reports": {},
+                  "zones": {},
+                  "surface": {
+                    "mode": "stopped",
+                    "speed": 0,
+                    "velocity": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "notes": [],
+                  "override": []
+                },
+                {
+                  "instanceId": "pt_209",
+                  "deviceKey": "6b7a8c64639dcb0a15bc",
+                  "packageId": "dt.turntable-conveyor",
+                  "modelKey": "6b7a8c64639dcb0a15bc",
+                  "name": "Outfeed turntable",
+                  "kind": "turntable-conveyor",
+                  "phase": "idle",
+                  "phaseLabel": "待机",
+                  "busy": false,
+                  "position": [
+                    3.6995,
+                    1,
+                    -8.75
+                  ],
+                  "yaw": 1.570796,
+                  "joints": [
+                    {
+                      "name": "rotate",
+                      "link": "deck",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -3.141592653589793,
+                      "max": 3.141592653589793,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    }
+                  ],
+                  "lamps": {},
+                  "grips": {},
+                  "reports": {},
+                  "zones": {},
+                  "surface": {
+                    "mode": "stopped",
+                    "speed": 0,
+                    "velocity": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "notes": [],
+                  "override": []
+                },
+                {
+                  "instanceId": "pt_206",
+                  "deviceKey": "332133f04629894ba96d",
+                  "packageId": "dt.pallet-dispenser",
+                  "modelKey": "332133f04629894ba96d",
+                  "name": "Pallet dispenser",
+                  "kind": "pallet-dispenser",
+                  "phase": "idle",
+                  "phaseLabel": "待机",
+                  "busy": false,
+                  "position": [
+                    -0.67198,
+                    1.065,
+                    -2.2
+                  ],
+                  "yaw": 0,
+                  "joints": [
+                    {
+                      "name": "lift",
+                      "link": "carriage",
+                      "type": "prismatic",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -0.26,
+                      "max": 0.01,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "forkW",
+                      "link": "forkW",
+                      "type": "prismatic",
+                      "axis": [
+                        -1,
+                        0,
+                        0
+                      ],
+                      "min": 0,
+                      "max": 0.24,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "forkE",
+                      "link": "forkE",
+                      "type": "prismatic",
+                      "axis": [
+                        1,
+                        0,
+                        0
+                      ],
+                      "min": 0,
+                      "max": 0.24,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    }
+                  ],
+                  "lamps": {},
+                  "grips": {},
+                  "reports": {},
+                  "zones": {},
+                  "surface": {
+                    "mode": "stopped",
+                    "speed": 0,
+                    "velocity": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "notes": [],
+                  "override": []
+                },
+                {
+                  "instanceId": "pt_179",
+                  "deviceKey": "ccd2096db64b2040c0dd",
+                  "packageId": "dt.chain-transfer",
+                  "modelKey": "ccd2096db64b2040c0dd",
+                  "name": "Pallet transfer",
+                  "kind": "chain-transfer",
+                  "phase": "idle",
+                  "phaseLabel": "待机",
+                  "busy": false,
+                  "position": [
+                    3.6995,
+                    0.97,
+                    -2.2125
+                  ],
+                  "yaw": -1.570796,
+                  "joints": [
+                    {
+                      "name": "lift",
+                      "link": "chainBank",
+                      "type": "prismatic",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": 0,
+                      "max": 0.095,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    }
+                  ],
+                  "lamps": {},
+                  "grips": {},
+                  "reports": {},
+                  "zones": {},
+                  "surface": {
+                    "mode": "stopped",
+                    "speed": 0,
+                    "velocity": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "notes": [],
+                  "override": []
+                },
+                {
+                  "instanceId": "pt_160",
+                  "deviceKey": "7cb1e3ae84ac090a57d9",
+                  "packageId": "dt.six-axis-robot",
+                  "modelKey": "7cb1e3ae84ac090a57d9",
+                  "name": "Palletizer",
+                  "kind": "six-axis-robot",
+                  "phase": "idle",
+                  "phaseLabel": "待机",
+                  "busy": false,
+                  "position": [
+                    5.9,
+                    0.7,
+                    -1
+                  ],
+                  "yaw": 3.141593,
+                  "joints": [
+                    {
+                      "name": "j1",
+                      "link": "basePivot",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -3.14159265,
+                      "max": 3.14159265,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "j2",
+                      "link": "upperArm",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        0,
+                        1
+                      ],
+                      "min": -2.35619449,
+                      "max": 2.35619449,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "j3",
+                      "link": "forearm",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        0,
+                        1
+                      ],
+                      "min": -2.7925268,
+                      "max": 2.7925268,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "j4",
+                      "link": "wristRot",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -3.14159265,
+                      "max": 3.14159265,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "j5",
+                      "link": "wristPitch",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        0,
+                        1
+                      ],
+                      "min": -2.0943951,
+                      "max": 2.0943951,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "j6",
+                      "link": "tool",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -6.28318531,
+                      "max": 6.28318531,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    }
+                  ],
+                  "lamps": {},
+                  "grips": {},
+                  "reports": {},
+                  "zones": {},
+                  "surface": {
+                    "mode": "stopped",
+                    "speed": 0,
+                    "velocity": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "notes": [],
+                  "override": []
+                },
+                {
+                  "instanceId": "pt_216",
+                  "deviceKey": "cc45c80861e641647924",
+                  "packageId": "dt.agv",
+                  "modelKey": "cc45c80861e641647924",
+                  "name": "Rack truck",
+                  "kind": "agv",
+                  "phase": "idle",
+                  "phaseLabel": "待机",
+                  "busy": false,
+                  "position": [
+                    24.51396,
+                    0,
+                    -11.56802
+                  ],
+                  "yaw": 3.141593,
+                  "joints": [
+                    {
+                      "name": "lift",
+                      "link": "carriage",
+                      "type": "prismatic",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": 0,
+                      "max": 8,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "piston",
+                      "link": "piston",
+                      "type": "prismatic",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": 0,
+                      "max": 4,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "wheelLF",
+                      "link": "wheelLF",
+                      "type": "revolute",
+                      "axis": [
+                        -1,
+                        0,
+                        0
+                      ],
+                      "min": -3.141592653589793,
+                      "max": 3.141592653589793,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "wheelLR",
+                      "link": "wheelLR",
+                      "type": "revolute",
+                      "axis": [
+                        -1,
+                        0,
+                        0
+                      ],
+                      "min": -3.141592653589793,
+                      "max": 3.141592653589793,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "wheelRF",
+                      "link": "wheelRF",
+                      "type": "revolute",
+                      "axis": [
+                        1,
+                        0,
+                        0
+                      ],
+                      "min": -3.141592653589793,
+                      "max": 3.141592653589793,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "wheelRR",
+                      "link": "wheelRR",
+                      "type": "revolute",
+                      "axis": [
+                        1,
+                        0,
+                        0
+                      ],
+                      "min": -3.141592653589793,
+                      "max": 3.141592653589793,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    }
+                  ],
+                  "lamps": {},
+                  "grips": {},
+                  "reports": {},
+                  "zones": {},
+                  "surface": {
+                    "mode": "stopped",
+                    "speed": 0,
+                    "velocity": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "notes": [],
+                  "override": []
+                },
+                {
+                  "instanceId": "pt_150",
+                  "deviceKey": "d71d726a66db2fdd044c",
+                  "packageId": "dt.blade-stop",
+                  "modelKey": "d71d726a66db2fdd044c",
+                  "name": "Row stop",
+                  "kind": "blade-stop",
+                  "phase": "idle",
+                  "phaseLabel": "待机",
+                  "busy": false,
+                  "position": [
+                    4.3125,
+                    1,
+                    0.039
+                  ],
+                  "yaw": 0,
+                  "joints": [
+                    {
+                      "name": "raise",
+                      "link": "bladeRoot",
+                      "type": "prismatic",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": 0,
+                      "max": 0.62,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    }
+                  ],
+                  "lamps": {},
+                  "grips": {},
+                  "reports": {},
+                  "zones": {},
+                  "surface": {
+                    "mode": "stopped",
+                    "speed": 0,
+                    "velocity": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "notes": [],
+                  "override": []
+                },
+                {
+                  "instanceId": "pt_208",
+                  "deviceKey": "4dbb10cee1cc44b3b4d5",
+                  "packageId": "dt.stretch-wrapper",
+                  "modelKey": "4dbb10cee1cc44b3b4d5",
+                  "name": "Stretch wrapper",
+                  "kind": "stretch-wrapper",
+                  "phase": "idle",
+                  "phaseLabel": "待机",
+                  "busy": false,
+                  "position": [
+                    3.6995,
+                    1,
+                    -4.9
+                  ],
+                  "yaw": 0,
+                  "joints": [
+                    {
+                      "name": "arm",
+                      "link": "arm",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -0.01,
+                      "max": 6.3,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "lift",
+                      "link": "carriage",
+                      "type": "prismatic",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": 0,
+                      "max": 1.5,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    }
+                  ],
+                  "lamps": {},
+                  "grips": {},
+                  "reports": {},
+                  "zones": {},
+                  "surface": {
+                    "mode": "stopped",
+                    "speed": 0,
+                    "velocity": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "notes": [],
+                  "override": []
+                },
+                {
+                  "instanceId": "pt_217",
+                  "deviceKey": "edca006f622c28fe2f8c",
+                  "packageId": "dt.agv",
+                  "modelKey": "edca006f622c28fe2f8c",
+                  "name": "Supply truck",
+                  "kind": "agv",
+                  "phase": "idle",
+                  "phaseLabel": "待机",
+                  "busy": false,
+                  "position": [
+                    -0.67198,
+                    0,
+                    -5.65198
+                  ],
+                  "yaw": -1.570796,
+                  "joints": [
+                    {
+                      "name": "lift",
+                      "link": "carriage",
+                      "type": "prismatic",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": 0,
+                      "max": 8,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "piston",
+                      "link": "piston",
+                      "type": "prismatic",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": 0,
+                      "max": 4,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "wheelLF",
+                      "link": "wheelLF",
+                      "type": "revolute",
+                      "axis": [
+                        -1,
+                        0,
+                        0
+                      ],
+                      "min": -3.141592653589793,
+                      "max": 3.141592653589793,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "wheelLR",
+                      "link": "wheelLR",
+                      "type": "revolute",
+                      "axis": [
+                        -1,
+                        0,
+                        0
+                      ],
+                      "min": -3.141592653589793,
+                      "max": 3.141592653589793,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "wheelRF",
+                      "link": "wheelRF",
+                      "type": "revolute",
+                      "axis": [
+                        1,
+                        0,
+                        0
+                      ],
+                      "min": -3.141592653589793,
+                      "max": 3.141592653589793,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "wheelRR",
+                      "link": "wheelRR",
+                      "type": "revolute",
+                      "axis": [
+                        1,
+                        0,
+                        0
+                      ],
+                      "min": -3.141592653589793,
+                      "max": 3.141592653589793,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    }
+                  ],
+                  "lamps": {},
+                  "grips": {},
+                  "reports": {},
+                  "zones": {},
+                  "surface": {
+                    "mode": "stopped",
+                    "speed": 0,
+                    "velocity": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "notes": [],
+                  "override": []
+                },
+                {
+                  "instanceId": "pt_2",
+                  "deviceKey": "14bde856ca0f7f2daa2b",
+                  "packageId": "dt.flex-conveyor",
+                  "modelKey": "14bde856ca0f7f2daa2b",
+                  "name": "Trailer flex",
+                  "kind": "flex-conveyor",
+                  "phase": "idle",
+                  "phaseLabel": "待机",
+                  "busy": false,
+                  "position": [
+                    -19,
+                    1,
+                    0.039
+                  ],
+                  "yaw": 0,
+                  "joints": [
+                    {
+                      "name": "h0",
+                      "link": "s0",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -1.2,
+                      "max": 1.2,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "h1",
+                      "link": "s1",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -1.2,
+                      "max": 1.2,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "h2",
+                      "link": "s2",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -1.2,
+                      "max": 1.2,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "h3",
+                      "link": "s3",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -1.2,
+                      "max": 1.2,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "h4",
+                      "link": "s4",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -1.2,
+                      "max": 1.2,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "h5",
+                      "link": "s5",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -1.2,
+                      "max": 1.2,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "h6",
+                      "link": "s6",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -1.2,
+                      "max": 1.2,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "h7",
+                      "link": "s7",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -1.2,
+                      "max": 1.2,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "h8",
+                      "link": "s8",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -1.2,
+                      "max": 1.2,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "h9",
+                      "link": "s9",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -1.2,
+                      "max": 1.2,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "h10",
+                      "link": "s10",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -1.2,
+                      "max": 1.2,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "h11",
+                      "link": "s11",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -1.2,
+                      "max": 1.2,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "h12",
+                      "link": "s12",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -1.2,
+                      "max": 1.2,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "h13",
+                      "link": "s13",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -1.2,
+                      "max": 1.2,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "h14",
+                      "link": "s14",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -1.2,
+                      "max": 1.2,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    },
+                    {
+                      "name": "h15",
+                      "link": "s15",
+                      "type": "revolute",
+                      "axis": [
+                        0,
+                        1,
+                        0
+                      ],
+                      "min": -1.2,
+                      "max": 1.2,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    }
+                  ],
+                  "lamps": {},
+                  "grips": {},
+                  "reports": {},
+                  "zones": {},
+                  "surface": {
+                    "mode": "stopped",
+                    "speed": 0,
+                    "velocity": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "notes": [],
+                  "override": []
+                },
+                {
+                  "instanceId": "pt_145",
+                  "deviceKey": "a4edc01b8c59b005fbb4",
+                  "packageId": "dt.diverter",
+                  "modelKey": "a4edc01b8c59b005fbb4",
+                  "name": "Turning plow",
+                  "kind": "diverter",
+                  "phase": "idle",
+                  "phaseLabel": "待机",
+                  "busy": false,
+                  "position": [
+                    0.775,
+                    0.8,
+                    1.875
+                  ],
+                  "yaw": 0,
+                  "joints": [
+                    {
+                      "name": "ext3",
+                      "link": "partEnd",
+                      "type": "prismatic",
+                      "axis": [
+                        0,
+                        0,
+                        -1
+                      ],
+                      "min": 0,
+                      "max": 1.5,
+                      "value": 0,
+                      "moving": false,
+                      "atLimit": false,
+                      "clamped": false
+                    }
+                  ],
+                  "lamps": {},
+                  "grips": {},
+                  "reports": {},
+                  "zones": {},
+                  "surface": {
+                    "mode": "stopped",
+                    "speed": 0,
+                    "velocity": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "notes": [],
+                  "override": []
+                }
+              ],
+              "tags": [
+                {
+                  "tag": "ArmCmd",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "ArmEnable",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "ArmExec",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "ArmIdle",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "BoxAtEye",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "CaseCurtain",
+                  "value": true,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "CaseMuteA1",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "CaseMuteA2",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "CaseMuted",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Cases",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "CycleEnable",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "DeckRun",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "DispBusy",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "EStop",
+                  "value": true,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "EStopDock",
+                  "value": true,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "EStopGate",
+                  "value": true,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "EStopOutfeed",
+                  "value": true,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "EStopSupply",
+                  "value": true,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "FeedCurtain",
+                  "value": true,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "FeedMuteA1",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "FeedMuteA2",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "FeedMuted",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "FlexFull",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "FlexRun",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Guard",
+                  "value": true,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Infeed",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Lane",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "LaneFull",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "LayerReady",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "LoadFlex",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "LoadOut",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "MagLevel",
+                  "value": -1,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.BlinkOff.ET",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.BlinkOff.Q",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.BlinkOn.ET",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.BlinkOn.Q",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.CaseMuting.Clear",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.CaseMuting.Expired",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.CaseMuting.Muted",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.FeedMuting.Clear",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.FeedMuting.Expired",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.FeedMuting.Muted",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.FeedSpeed",
+                  "value": 0.6000000238418579,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.InPlace.ET",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.InPlace.Q",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.InfeedSpeed",
+                  "value": 1,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_C1",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_C2",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_E1",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_E2",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_M1",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_M2",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R1",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R10",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R11",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R12",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R13",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R14",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R15",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R16",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R17",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R18",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R19",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R2",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R20",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R21",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R22",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R23",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R24",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R25",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R26",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R27",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R28",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R29",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R3",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R4",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R5",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R6",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R7",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R8",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LD_R9",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LineSpeed",
+                  "value": 0.4000000059604645,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.LoadLeft.Q",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.MagEmpty.ET",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.MagEmpty.Q",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.Moving",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.OutMuting.Clear",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.OutMuting.Expired",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.OutMuting.Muted",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.OutStep",
+                  "value": 100,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.PalletFeed",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.Raised.ET",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.Raised.Q",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.RowPacked.ET",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.RowPacked.Q",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.RunFell.Q",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.RunLamp",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.RunSpeed",
+                  "value": 1,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.S3Done",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.S3Slot",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.S3Step",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.ShiftPulse.ET",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.ShiftPulse.Q",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.ShiftRate",
+                  "value": 1,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.Shifted.Q",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.Started",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.Step",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.Supply.Cmd",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.Supply.Done",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.Supply.Exec",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.Supply.Fork",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.Supply.Slot",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.Supply.Step",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.Supply.Want",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.Truck.Cmd",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.Truck.Done",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.Truck.Exec",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.Truck.Fork",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.Truck.Slot",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.Truck.Step",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.Truck.Want",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.TruckDone",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.TruckSlot",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.TruckStep",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.TurnSettle.ET",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.TurnSettle.Q",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.armNow",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.blocked",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.caseClear",
+                  "value": true,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.deckMoving",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.eStopOk",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.even",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.feedClear",
+                  "value": true,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.feedRun",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.feeding",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.half",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.laneMoving",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.laneRun",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.lastLayer",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.layerDone",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.layerIdx",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.layerStep",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.outClear",
+                  "value": true,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.outIdle",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.outMoving",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.outNow",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.outRun",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.palletFull",
+                  "value": true,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.phase0",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.phase1",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.picking",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.placeIdx",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.ready",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.request",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.resupply",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.rowDone",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.rowPhase",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.rowSent",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.rowTarget",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.rowsPushed",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.running",
+                  "value": true,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.safe",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.shiftRun",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.shifting",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.thisRowTurned",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.tripCause",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.tripped",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.turnMoving",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Main.turnedFirst",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "OutCurtain",
+                  "value": true,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "OutMuteA1",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "OutMuteA2",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "OutMuted",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "PalletDispense",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "PalletIn",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "PalletInfeed",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "PalletLift",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "PalletOut",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "PalletReady",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "PalletXfer",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Pallets",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "RackCmd",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "RackExec",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "RackFork",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "RackIdle",
+                  "value": true,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "RowForm",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "RowReady",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Shift",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "ShiftSpeed",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "SpawnRun",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Start",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "StartLamp",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Stop",
+                  "value": true,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "SupplyCmd",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "SupplyExec",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "SupplyFork",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "SupplyIdle",
+                  "value": true,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Tower",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "Turn",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "TurnCmd",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "TurnDone",
+                  "value": true,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "TurnEye",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "TurnRun",
+                  "value": 0,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "WrapDone",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "WrapInPos",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                },
+                {
+                  "tag": "WrapStart",
+                  "value": false,
+                  "writer": "plc",
+                  "writes": 1,
+                  "changedAt": 0,
+                  "lastBy": "dt-plc"
+                }
+              ],
+              "kpis": {
+                "deviceCount": 12,
+                "busyDevices": 0,
+                "idleDevices": 12,
+                "movingJoints": 0,
+                "atLimit": 0,
+                "tagCount": 206,
+                "plcTags": 206,
+                "phases": {
+                  "待机": 12
+                },
+                "cargoCount": 1053
+              },
+              "events": [
+                {
+                  "at": 1795374898085,
+                  "clock": 0,
+                  "level": "warn",
+                  "device": "control",
+                  "instanceId": "",
+                  "text": "fault-reset-2 · fault-reset · RESET_IN_PROGRESS · 复位进行中，请等待新周期首帧"
+                },
+                {
+                  "at": 1795374896911,
+                  "clock": 0,
+                  "level": "info",
+                  "device": "world",
+                  "instanceId": "",
+                  "text": "忠实驱动已就绪：独立场景运行包（PLC + behavior + Jolt），1400s 差分零失败"
+                }
+              ],
+              "errors": {
+                "total": 0,
+                "streak": 0,
+                "last": null
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "reset.one-new-cycle",
+      "ok": true,
+      "detail": {
+        "ok": true,
+        "schema": "digital-twin/sim-api@2",
+        "uptimeS": 2,
+        "clock": 0,
+        "tick": 0,
+        "cycleId": 1,
+        "dt": 0.016666666666666666,
+        "deviceCount": 12,
+        "auto": true,
+        "running": false,
+        "resetting": false,
+        "control": {
+          "clientId": "fault-reset",
+          "claimedAt": 1795374898083,
+          "lastSeenAt": 1795374898083,
+          "leaseMs": 120000,
+          "expiresInMs": 119873
+        },
+        "leaseTtlMs": 120000,
+        "demoCycles": 0,
+        "demoLoop": null,
+        "commands": 0,
+        "stepErrors": 0,
+        "errorStreak": 0,
+        "alarmCounts": {
+          "critical": 0,
+          "warning": 0,
+          "info": 0,
+          "unacked": 0,
+          "acked": 0,
+          "cleared": 0
+        },
+        "sseClients": 1,
+        "sseBroadcasts": 5,
+        "trendSamples": 2,
+        "dataSource": "independent-scene-runtime@1",
+        "protocolBindings": 0,
+        "protocolWriteThrough": false,
+        "runtimeState": {
+          "enabled": false,
+          "file": null,
+          "writeErrors": 0,
+          "lastSavedAt": null,
+          "restoredFrom": null,
+          "restoreError": null,
+          "corruptFile": null,
+          "acksQueued": 0,
+          "ackRestoreWindowMs": 30000,
+          "leaseRestored": false,
+          "restoreStats": null
+        },
+        "host": "127.0.0.1",
+        "note": "忠实驱动：独立场景运行包（迁移 scene + compiled PLC + behavior + Jolt），生产无 Vite SSR/editor；1400s 独立差分 1841432979 checks / 0 failures / maxAbsDelta=0。现场地址未提供前绑定表为空、verified=false。"
+      }
+    },
+    {
+      "name": "input.invalid-json",
+      "ok": true,
+      "detail": 400
+    },
+    {
+      "name": "input.oversized",
+      "ok": true,
+      "detail": 413
+    },
+    {
+      "name": "input.invalid-path",
+      "ok": true,
+      "detail": 400
+    },
+    {
+      "name": "memory.bounded-after-recovery",
+      "ok": true,
+      "detail": {
+        "baselineHeap": 50742414,
+        "finalHeap": 52404813,
+        "growth": 1662399
+      }
+    },
+    {
+      "name": "sse.single-client-after-recovery",
+      "ok": true,
+      "detail": 1
+    },
+    {
+      "name": "browser.no-errors-or-texture-warnings",
+      "ok": true,
+      "detail": []
+    }
+  ],
+  "failures": [],
+  "logs": [],
+  "expectedNetworkLogs": [
+    {
+      "type": "expected-network",
+      "text": "Failed to load resource: net::ERR_CONNECTION_RESET"
+    },
+    {
+      "type": "expected-network",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "type": "expected-network",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "type": "expected-network",
+      "text": "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "type": "expected-network",
+      "text": "Failed to load resource: net::ERR_CONNECTION_RESET"
+    }
+  ],
+  "baselineHeap": 50742414,
+  "finalHeap": 52404813,
+  "serverLogs": [
+    "[sim] 忠实驱动已加载 12 个可驱动实例（独立场景运行包，无 Vite SSR/editor），运行=off · 租约 120s\n",
+    "[protocol] 地址表 0 条绑定，writeThrough=false（D:\\shuziluansheng\\v12.0\\Industry-Project\\digital-twin-migration\\data\\field-addresses.json）\n",
+    "独立迁移查看器：http://127.0.0.1:4180 （静态 viewer/dist + 本地模拟驱动接口 /api/*）\n",
+    "[security] 鉴权=关（匿名可执行 /api/command，仅适用于环回开发） · TLS=关 · 绑定=127.0.0.1（环回）\n[audit] 操作账本=关闭（--no-audit：本轮写操作不留痕，只可用于自动化门）\n[state] 运行状态=关闭（--no-state：重启后控制权与确认全部归零） · 重启接手=未启用\n[api] /api/health /api/state /api/frame /api/devices /api/catalog /api/metrics /api/trends /api/alarms /api/alarms/ack /api/alarms/unack /api/speeds /api/scene /api/tags /api/events /api/audit /api/stream /api/command /api/batch /api/session /api/protocol/*\n",
+    "[sim] 忠实驱动已加载 12 个可驱动实例（独立场景运行包，无 Vite SSR/editor），运行=off · 租约 120s\n",
+    "[protocol] 地址表 0 条绑定，writeThrough=false（D:\\shuziluansheng\\v12.0\\Industry-Project\\digital-twin-migration\\data\\field-addresses.json）\n",
+    "独立迁移查看器：http://127.0.0.1:4180 （静态 viewer/dist + 本地模拟驱动接口 /api/*）\n[security] 鉴权=关（匿名可执行 /api/command，仅适用于环回开发） · TLS=关 · 绑定=127.0.0.1（环回）\n",
+    "[audit] 操作账本=关闭（--no-audit：本轮写操作不留痕，只可用于自动化门）\n[state] 运行状态=关闭（--no-state：重启后控制权与确认全部归零） · 重启接手=未启用\n[api] /api/health /api/state /api/frame /api/devices /api/catalog /api/metrics /api/trends /api/alarms /api/alarms/ack /api/alarms/unack /api/speeds /api/scene /api/tags /api/events /api/audit /api/stream /api/command /api/batch /api/session /api/protocol/*\n",
+    "[sim] 忠实驱动已加载 12 个可驱动实例（独立场景运行包，无 Vite SSR/editor），运行=off · 租约 120s\n",
+    "[protocol] 地址表 0 条绑定，writeThrough=false（D:\\shuziluansheng\\v12.0\\Industry-Project\\digital-twin-migration\\data\\field-addresses.json）\n",
+    "独立迁移查看器：http://127.0.0.1:4180 （静态 viewer/dist + 本地模拟驱动接口 /api/*）\n",
+    "[security] 鉴权=关（匿名可执行 /api/command，仅适用于环回开发） · TLS=关 · 绑定=127.0.0.1（环回）\n[audit] 操作账本=关闭（--no-audit：本轮写操作不留痕，只可用于自动化门）\n",
+    "[state] 运行状态=关闭（--no-state：重启后控制权与确认全部归零） · 重启接手=未启用\n[api] /api/health /api/state /api/frame /api/devices /api/catalog /api/metrics /api/trends /api/alarms /api/alarms/ack /api/alarms/unack /api/speeds /api/scene /api/tags /api/events /api/audit /api/stream /api/command /api/batch /api/session /api/protocol/*\n"
+  ]
+}

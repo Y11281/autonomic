@@ -1,0 +1,65 @@
+{
+  "files": [
+    {
+      "i": 0,
+      "f": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\evidence\\dt-observe\\run-00.jpg",
+      "bytes": 344480,
+      "state": "{\"clock\":{\"measured\":1.6119270200041624,\"smoothed\":0.581022654358423,\"shortfall\":null,\"base\":{\"real\":16427.67499999993,\"sim\":4.033333333333333},\"windows\":2,\"short\":false},\"framed\":true,\"frameWire\":{\"joints\":0}}"
+    },
+    {
+      "i": 1,
+      "f": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\evidence\\dt-observe\\run-01.jpg",
+      "bytes": 341488,
+      "state": "{\"clock\":{\"measured\":0.9787021777701419,\"smoothed\":0.996038711124178,\"shortfall\":null,\"base\":{\"real\":24617.334999999963,\"sim\":14.333333333333334},\"windows\":18,\"short\":false},\"framed\":true,\"frameWire\":{\"joints\":0}}"
+    },
+    {
+      "i": 2,
+      "f": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\evidence\\dt-observe\\run-02.jpg",
+      "bytes": 342886,
+      "state": "{\"clock\":{\"measured\":1.0077171630484796,\"smoothed\":1.0019068106859035,\"shortfall\":null,\"base\":{\"real\":33265.90000000002,\"sim\":23},\"windows\":35,\"short\":false},\"framed\":true,\"frameWire\":{\"joints\":0}}"
+    },
+    {
+      "i": 3,
+      "f": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\evidence\\dt-observe\\run-03.jpg",
+      "bytes": 342938,
+      "state": "{\"clock\":{\"measured\":1.0041526571174424,\"smoothed\":1.0038136264557072,\"shortfall\":null,\"base\":{\"real\":41944.06999999995,\"sim\":31.683333333333334},\"windows\":52,\"short\":false},\"framed\":true,\"frameWire\":{\"joints\":0}}"
+    },
+    {
+      "i": 4,
+      "f": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\evidence\\dt-observe\\run-04.jpg",
+      "bytes": 343658,
+      "state": "{\"clock\":{\"measured\":1.00743225018121,\"smoothed\":1.0036612159675935,\"shortfall\":null,\"base\":{\"real\":50162.419999999925,\"sim\":39.9},\"windows\":68,\"short\":false},\"framed\":true,\"frameWire\":{\"joints\":0}}"
+    },
+    {
+      "i": 5,
+      "f": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\evidence\\dt-observe\\run-05.jpg",
+      "bytes": 344309,
+      "state": "{\"clock\":{\"measured\":0.9954507898901371,\"smoothed\":0.9979829479088033,\"shortfall\":null,\"base\":{\"real\":62340.65000000002,\"sim\":52.06666666666667},\"windows\":92,\"short\":false},\"framed\":true,\"frameWire\":{\"joints\":0}}"
+    },
+    {
+      "i": 6,
+      "f": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\evidence\\dt-observe\\run-06.jpg",
+      "bytes": 345270,
+      "state": "{\"clock\":{\"measured\":0.9973570039394212,\"smoothed\":1.0009966213606913,\"shortfall\":null,\"base\":{\"real\":73034.22999999998,\"sim\":62.766666666666666},\"windows\":113,\"short\":false},\"framed\":true,\"frameWire\":{\"joints\":0}}"
+    },
+    {
+      "i": 7,
+      "f": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\evidence\\dt-observe\\run-07.jpg",
+      "bytes": 345117,
+      "state": "{\"clock\":{\"measured\":1.0049241282282988,\"smoothed\":1.0028168968554467,\"shortfall\":null,\"base\":{\"real\":81730.90000000002,\"sim\":71.46666666666667},\"windows\":130,\"short\":false},\"framed\":true,\"frameWire\":{\"joints\":0}}"
+    },
+    {
+      "i": 8,
+      "f": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\evidence\\dt-observe\\run-08.jpg",
+      "bytes": 344880,
+      "state": "{\"clock\":{\"measured\":0.9766292617660032,\"smoothed\":0.9953608613360013,\"shortfall\":null,\"base\":{\"real\":89907.96499999997,\"sim\":79.63333333333334},\"windows\":146,\"short\":false},\"framed\":true,\"frameWire\":{\"joints\":0}}"
+    },
+    {
+      "i": 9,
+      "f": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\evidence\\dt-observe\\run-09.jpg",
+      "bytes": 344281,
+      "state": "{\"clock\":{\"measured\":1.0051294023048356,\"smoothed\":0.9996004936489613,\"shortfall\":null,\"base\":{\"real\":98604.17499999993,\"sim\":88.33333333333333},\"windows\":163,\"short\":false},\"framed\":true,\"frameWire\":{\"joints\":0}}"
+    }
+  ],
+  "logs": []
+}

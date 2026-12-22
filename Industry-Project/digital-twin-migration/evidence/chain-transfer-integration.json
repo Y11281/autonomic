@@ -1,0 +1,91 @@
+{
+  "schema": "digital-twin/refine-integration@1",
+  "device": "dt.chain-transfer",
+  "instanceRefined": "pt_151",
+  "instanceNotRefined": "pt_179",
+  "createdAt": "2026-11-15T03:56:00+08:00",
+  "variantSwap": {
+    "file": "models/variants/dt-chain-transfer-b4c1dc61719ed6af3025.glb",
+    "bytes": 6500616,
+    "originalBackup": "backups/variants/dt-chain-transfer-b4c1dc61719ed6af3025.original.glb",
+    "originalBytes": 599052,
+    "meshes": 103,
+    "triangles": 10192,
+    "boundsLocal": {
+      "min": [-0.5823793090879917, -0.3622000024557114, -0.8019999861717224],
+      "max": [0.5823793090879917, 4.999999873689376e-05, 0.8019999861717224]
+    }
+  },
+  "manifest": {
+    "file": "data/manifest.json",
+    "modelIndex": 54,
+    "key": "b4c1dc61719ed6af3025",
+    "updatedFields": ["meshes", "triangles", "bytes", "bounds"],
+    "assertedUnchanged": ["key", "label", "packageId", "kind", "sourceId", "params", "joints", "links", "status", "file", "generatedPieces"],
+    "joints": [{ "name": "lift", "link": "chainBank", "type": "prismatic", "axis": [0, 1, 0], "min": 0, "max": 0.095 }],
+    "backup": "data/manifest.before-refine.json"
+  },
+  "driveContract": {
+    "file": "contracts/device-drive-contract.json",
+    "changed": false,
+    "reason": "驱动 parity 红线：契约保持原 引擎 语义（key b4c1dc61, triangles 8800, 原 bounds）",
+    "parityAfterSwap": {
+      "wholeCell": { "checks": 133358, "failures": 0, "maxAbsDelta": 0 },
+      "live": { "checks": 133358, "failures": 0, "maxAbsDelta": 0 }
+    }
+  },
+  "factoryGraft": {
+    "script": "refine/chain-transfer/integrate_factory_glb.py",
+    "method": "raw glTF JSON+BIN merge（不经过 three.js 解码，避免 1514 材质有损往返）",
+    "graftNode": 748,
+    "graftNodeName": "chainBank",
+    "oldMeshNodes": [749, 750, 751],
+    "refinedChainBankRemapped": 3743,
+    "refinedDeckRemapped": 3746,
+    "refinedRootRemapped": 3741,
+    "indexOffsets": { "accessor": 2095, "bufferView": 3188, "image": 1093, "material": 1514, "mesh": 1623, "node": 3740, "sampler": 1094, "texture": 1094 },
+    "output": "models/factory.glb",
+    "outputBytes": 239694336,
+    "nodes": 3948,
+    "meshes": 1726,
+    "materials": 1518,
+    "originalBackup": "backups/factory.original.glb",
+    "originalBytes": 233191020,
+    "mergeArtifact": "backups/factory.refined.glb",
+    "untouched": "pt_179 及其余全部实例节点逐字节不变；仅 pt_151 chainBank 子树重指向",
+    "forestCheck": { "danglingChildren": 0, "multiParentNodes": 0 }
+  },
+  "browserVerification": {
+    "backend": "Tabbit (real Chromium, GPU readback)",
+    "refinedMeshesRendered": 102,
+    "chainBankResolve": "exact name match, world position [3.7125, 0.97, 0.039]",
+    "deckResolve": "exact name match",
+    "worldBounds": {
+      "min": [3.13012, 0.6078, -0.763],
+      "max": [4.29488, 0.97005, 0.841]
+    },
+    "lift": { "distinctLocalY": [0.095, 0], "driver": "faithful PLC tag 'Shift'", "alarm": "Layer former · lift 触及限位 [0, 0.095]" },
+    "views": ["overview", "control", "datawall", "walk"],
+    "screenshots": {
+      "overviewCloseup": "C:\\Users\\32765\\AppData\\Local\\Tabbit Browser\\User Data\\LocalAgent\\Runtime\\artifacts\\task-57d95ac0-fc3f-4dbc-9526-352b37e03969\\screenshot-shot-2e12a512-f468-4d55-b1d9-553f472deb1c.png",
+      "control": "C:\\Users\\32765\\AppData\\Local\\Tabbit Browser\\User Data\\LocalAgent\\Runtime\\artifacts\\task-2af5be5f-437f-481d-84e9-df7f07babfb9\\screenshot-shot-88551db1-8dfa-4e13-9bc9-bde61629c115.png",
+      "datawall": "C:\\Users\\32765\\AppData\\Local\\Tabbit Browser\\User Data\\LocalAgent\\Runtime\\artifacts\\task-2af5be5f-437f-481d-84e9-df7f07babfb9\\screenshot-shot-a510cd10-0483-424e-b10c-188f62097c51.png",
+      "walk": "C:\\Users\\32765\\AppData\\Local\\Tabbit Browser\\User Data\\LocalAgent\\Runtime\\artifacts\\task-8c4e2fe8-1a52-410b-ac2f-de11e4031c27\\screenshot-shot-a667f618-f88f-48b1-af67-78a8dad1628b.png"
+    }
+  },
+  "deviations": [
+    { "kind": "bounds", "detail": "精修 GLB 局部 Y-max +0.00005 vs 原件 -0.000109 → 0.159 mm；世界放置不变", "verified": true },
+    { "kind": "instancing", "detail": "精修件不含 EXT_mesh_gpu_instancing（逐网格以保留可动作层级）；原件含实例化", "verified": true },
+    { "kind": "coverage", "detail": "pt_179（7 链变体 ccd2096d）未精修，保留原几何；精修工厂为 8 链 pt_151", "verified": true }
+  ],
+  "distRebuilds": ["2026-11-14T19:39:39.845Z", "2026-11-14T19:53:17.975Z", "2026-11-14T19:55:06.570Z"],
+  "uiFixes": [
+    "pilot.ts：指针锁定被拒绝/不可用时降级为按住左键拖拽转向（700ms 看门狗 + pointerlockerror），Esc 退出；HUD 新增转向模式行",
+    "walk.ts：进入按钮在资产/控制器就绪前 disabled，杜绝死点击；就绪后启用"
+  ],
+  "cleanup": [
+    "models/variants/*.original.glb → backups/variants/",
+    "models/factory.refined.glb → backups/factory.refined.glb（与 factory.glb 同内容的合并产物）",
+    "viewer/dist 内上述两个冗余文件已删除（build 递归复制 models，源树已干净）"
+  ]
+}

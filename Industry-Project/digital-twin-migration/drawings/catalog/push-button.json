@@ -1,0 +1,60 @@
+{
+ "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\push-button.npz",
+ "title": "按钮操作盒 (push-button)",
+ "sheet": "A3",
+ "scale": "1:1.5",
+ "units": "mm",
+ "model_space": "1:1 (真实尺寸可直接量取)",
+ "model_size_mm": [
+  102.16,
+  63.37,
+  90.0
+ ],
+ "parts": 5,
+ "tris": 716,
+ "crease_deg": 26.0,
+ "occlusion_cell_m": 0.003,
+ "views": {
+  "front": {
+   "visible": 199,
+   "hidden": 209,
+   "arcs": 19
+  },
+  "top": {
+   "visible": 111,
+   "hidden": 285,
+   "arcs": 0
+  },
+  "left": {
+   "visible": 106,
+   "hidden": 270,
+   "arcs": 0
+  }
+ },
+ "dimensions_mm": {
+  "front_width": 102.16,
+  "front_height": 90.0,
+  "top_width": 102.16,
+  "top_depth": 63.37,
+  "left_depth": 63.37,
+  "front_chain": [
+   21.61,
+   15.21,
+   28.52,
+   15.21,
+   21.61
+  ],
+  "left_chain": [
+   24.13,
+   20.7,
+   14.43,
+   20.21
+  ],
+  "radii": [
+   20.87,
+   17.42,
+   17.42
+  ]
+ },
+ "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\push-button.dxf"
+}

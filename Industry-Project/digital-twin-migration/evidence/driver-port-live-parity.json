@@ -1,0 +1,100 @@
+{
+ "kind": "driver-port-live-parity",
+ "purpose": "Stage 3 gate: the stepwise live-runner (dt-runtime.mjs) that serve.mjs drives reproduces the authoritative whole-cell original effect tick for tick. Passing this AND parity-whole-cell means both the vendored runtime and the live transcription are faithful.",
+ "generatedAt": "2026-11-14T20:18:52.844Z",
+ "method": "createOipRuntime() (transcribed runProjectTest construction + interleave, inert test machinery omitted) stepped for the full duration with the recorder copied verbatim from the reference capture. Compared event-stream-by-event-stream (grouped by key) at tolerance 1e-6, bools exact. signalTimeline recorded from the runner PLC watch on scan steps.",
+ "authority": {
+  "liveRunner": "viewer/src/sim/dt-runtime.mjs",
+  "transcribedFrom": "src/editor/project/projectTestRunner.ts L189-353 (引擎, read-only)",
+  "vendoredRuntimeRoot": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\runtime\\oip",
+  "referenceEvidence": "evidence/driver-parity-whole-cell.json",
+  "referenceGeneratedAt": "2026-11-14T15:59:03.301Z",
+  "joltVendorTgzSha256": "bfb73ebff5a582efb0e947fa3d7b2fe60fe91387c1ce252c450247bdfe2084e6",
+  "referenceJoltVendorTgzSha256": "bfb73ebff5a582efb0e947fa3d7b2fe60fe91387c1ce252c450247bdfe2084e6"
+ },
+ "runtimeMeta": {
+  "runtimeRoot": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\runtime\\oip",
+  "parts": 353,
+  "devicesWithPackage": 330,
+  "hz": 60,
+  "dt": 0.016666666666666666,
+  "defaultMs": 100,
+  "scanPeriod": 0.1,
+  "controllerTasks": [
+   {
+    "name": "MainTask",
+    "intervalMs": 10
+   }
+  ],
+  "drivenTags": 35,
+  "otherControllers": [],
+  "inputs": [
+   {
+    "at": 0,
+    "tag": "Stop",
+    "value": true
+   },
+   {
+    "at": 0,
+    "tag": "Guard",
+    "value": true
+   },
+   {
+    "at": 0.5,
+    "tag": "Start",
+    "value": true
+   },
+   {
+    "at": 1,
+    "tag": "Start",
+    "value": false
+   }
+  ],
+  "duration": 90
+ },
+ "tolerance": 0.000001,
+ "deviceMotion": {
+  "keys": 109,
+  "actualEvents": 10463,
+  "expectedEvents": 10463,
+  "countFail": 0,
+  "checks": 96762,
+  "failures": 0,
+  "maxAbsDelta": 0,
+  "firstFailures": []
+ },
+ "signalTimeline": {
+  "keys": 206,
+  "actualEvents": 9118,
+  "expectedEvents": 9118,
+  "countFail": 0,
+  "checks": 36472,
+  "failures": 0,
+  "maxAbsDelta": 0,
+  "firstFailures": []
+ },
+ "cargoCount": {
+  "keys": 1,
+  "actualEvents": 31,
+  "expectedEvents": 31,
+  "countFail": 0,
+  "checks": 124,
+  "failures": 0,
+  "maxAbsDelta": 0,
+  "firstFailures": []
+ },
+ "crossCheck": {
+  "liveScans": 5399,
+  "referenceScans": 5399,
+  "scansMatch": true,
+  "statesMatch": true,
+  "note": "ladder<->ST scan-exact cross-check is a program property already proven by parity-whole-cell (Stage 2); the live runner does not run the ST twin."
+ },
+ "totals": {
+  "checks": 133358,
+  "failures": 0,
+  "maxAbsDelta": 0
+ },
+ "passed": true,
+ "result": "PASS - live-runner reproduces the whole-cell original effect (parity)"
+}

@@ -1,0 +1,52 @@
+{
+ "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\rack.npz",
+ "title": "仓储货架 (rack)",
+ "sheet": "A3",
+ "scale": "1:80",
+ "units": "mm",
+ "model_space": "1:1 (真实尺寸可直接量取)",
+ "model_size_mm": [
+  5503.0,
+  1184.0,
+  6558.0
+ ],
+ "parts": 22,
+ "tris": 18486,
+ "crease_deg": 26.0,
+ "occlusion_cell_m": 0.018216666910383435,
+ "views": {
+  "front": {
+   "visible": 3566,
+   "hidden": 6684,
+   "arcs": 0
+  },
+  "top": {
+   "visible": 1832,
+   "hidden": 3132,
+   "arcs": 0
+  },
+  "left": {
+   "visible": 586,
+   "hidden": 862,
+   "arcs": 0
+  }
+ },
+ "dimensions_mm": {
+  "front_width": 5503.0,
+  "front_height": 6558.0,
+  "top_width": 5503.0,
+  "top_depth": 1184.0,
+  "left_depth": 1184.0,
+  "front_chain": [
+   1321.0,
+   2870.0,
+   1219.0
+  ],
+  "left_chain": [
+   1530.0,
+   4880.0
+  ],
+  "radii": []
+ },
+ "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\rack.dxf"
+}

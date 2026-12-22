@@ -1,0 +1,54 @@
+{
+ "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\color-sensor.npz",
+ "title": "色标传感器 (color-sensor)",
+ "sheet": "A3",
+ "scale": "1:3",
+ "units": "mm",
+ "model_space": "1:1 (真实尺寸可直接量取)",
+ "model_size_mm": [
+  97.0,
+  83.0,
+  230.0
+ ],
+ "parts": 6,
+ "tris": 888,
+ "crease_deg": 26.0,
+ "occlusion_cell_m": 0.003,
+ "views": {
+  "front": {
+   "visible": 131,
+   "hidden": 192,
+   "arcs": 0
+  },
+  "top": {
+   "visible": 120,
+   "hidden": 221,
+   "arcs": 5
+  },
+  "left": {
+   "visible": 138,
+   "hidden": 211,
+   "arcs": 2
+  }
+ },
+ "dimensions_mm": {
+  "front_width": 97.0,
+  "front_height": 230.0,
+  "top_width": 97.0,
+  "top_depth": 83.0,
+  "left_depth": 83.0,
+  "front_chain": [
+   28.0,
+   69.0
+  ],
+  "left_chain": [
+   70.0,
+   36.0,
+   26.0,
+   52.0,
+   34.0
+  ],
+  "radii": []
+ },
+ "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\color-sensor.dxf"
+}

@@ -1,0 +1,2981 @@
+{
+  "simTime": 660.017,
+  "count": 1189,
+  "robot": [
+    [
+      "base",
+      [
+        5.9,
+        0.7,
+        -1
+      ]
+    ],
+    [
+      "basePivot",
+      [
+        5.9,
+        0.7,
+        -1
+      ]
+    ],
+    [
+      "linkage1",
+      [
+        5.9,
+        1.091,
+        -1
+      ]
+    ],
+    [
+      "hydBaseAnchor",
+      [
+        5.5341,
+        1.636,
+        -0.4483
+      ]
+    ],
+    [
+      "hyd1",
+      [
+        5.5341,
+        1.636,
+        -0.4483
+      ]
+    ],
+    [
+      "shoulder",
+      [
+        5.9,
+        2.23,
+        -1
+      ]
+    ],
+    [
+      "upperArm",
+      [
+        7.0575,
+        1.6398,
+        -1.431
+      ]
+    ],
+    [
+      "linkage2",
+      [
+        7.0575,
+        1.6398,
+        -1.431
+      ]
+    ],
+    [
+      "hydRodAnchor",
+      [
+        6.9596,
+        1.4133,
+        -0.9785
+      ]
+    ],
+    [
+      "hyd2",
+      [
+        6.9596,
+        1.4133,
+        -0.9785
+      ]
+    ],
+    [
+      "elbow",
+      [
+        5.6289,
+        3.2953,
+        -0.8811
+      ]
+    ],
+    [
+      "forearm",
+      [
+        5.689,
+        3.3391,
+        -0.7275
+      ]
+    ],
+    [
+      "linkage3",
+      [
+        5.689,
+        3.3391,
+        -0.7275
+      ]
+    ],
+    [
+      "wristRot",
+      [
+        4.2967,
+        2.8673,
+        -0.3822
+      ]
+    ],
+    [
+      "linkage4",
+      [
+        4.2967,
+        2.8673,
+        -0.3822
+      ]
+    ],
+    [
+      "wristPitch",
+      [
+        3.7792,
+        2.7606,
+        -0.1875
+      ]
+    ],
+    [
+      "linkage5",
+      [
+        3.7792,
+        2.7606,
+        -0.1875
+      ]
+    ],
+    [
+      "tool",
+      [
+        3.7792,
+        2.3973,
+        -0.1875
+      ]
+    ],
+    [
+      "toolSuction",
+      [
+        3.7792,
+        2.3539,
+        -0.1875
+      ]
+    ],
+    [
+      "gripper",
+      [
+        3.7792,
+        2.1157,
+        -0.1875
+      ]
+    ],
+    [
+      "eoat",
+      [
+        3.7792,
+        2.382,
+        -0.1875
+      ]
+    ]
+  ],
+  "agv": {
+    "pt_216": {
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "child": [
+        15.9874,
+        0,
+        -11.5534
+      ],
+      "rootLocal": [
+        0,
+        0,
+        0
+      ],
+      "rootYaw": 0,
+      "childYaw": 0.00679786006773965,
+      "worldRootYaw": 0,
+      "worldChildYaw": -3.134795
+    },
+    "pt_217": {
+      "root": [
+        0,
+        0,
+        0
+      ],
+      "child": [
+        -0.672,
+        0,
+        -8.1853
+      ],
+      "rootLocal": [
+        0,
+        0,
+        0
+      ],
+      "rootYaw": 0,
+      "childYaw": 1.5707963267948983,
+      "worldRootYaw": 0,
+      "worldChildYaw": -1.570796
+    }
+  },
+  "links": [
+    [
+      "pt_2",
+      "s0",
+      [
+        -19,
+        1,
+        0.039
+      ]
+    ],
+    [
+      "pt_2",
+      "e0",
+      [
+        -18.1635,
+        1.025,
+        -0.229
+      ]
+    ],
+    [
+      "pt_2",
+      "s1",
+      [
+        -17.9544,
+        1,
+        0.039
+      ]
+    ],
+    [
+      "pt_2",
+      "e1",
+      [
+        -17.1179,
+        1.025,
+        -0.229
+      ]
+    ],
+    [
+      "pt_2",
+      "s2",
+      [
+        -16.9087,
+        1,
+        0.039
+      ]
+    ],
+    [
+      "pt_2",
+      "e2",
+      [
+        -16.0722,
+        1.025,
+        -0.229
+      ]
+    ],
+    [
+      "pt_2",
+      "s3",
+      [
+        -15.8631,
+        1,
+        0.039
+      ]
+    ],
+    [
+      "pt_2",
+      "e3",
+      [
+        -15.0266,
+        1.025,
+        -0.229
+      ]
+    ],
+    [
+      "pt_2",
+      "s4",
+      [
+        -14.8175,
+        1,
+        0.039
+      ]
+    ],
+    [
+      "pt_2",
+      "e4",
+      [
+        -13.981,
+        1.025,
+        -0.229
+      ]
+    ],
+    [
+      "pt_2",
+      "s5",
+      [
+        -13.7719,
+        1,
+        0.039
+      ]
+    ],
+    [
+      "pt_2",
+      "e5",
+      [
+        -12.9354,
+        1.025,
+        -0.229
+      ]
+    ],
+    [
+      "pt_2",
+      "s6",
+      [
+        -12.7262,
+        1,
+        0.039
+      ]
+    ],
+    [
+      "pt_2",
+      "e6",
+      [
+        -11.8897,
+        1.025,
+        -0.229
+      ]
+    ],
+    [
+      "pt_2",
+      "s7",
+      [
+        -11.6806,
+        1,
+        0.039
+      ]
+    ],
+    [
+      "pt_2",
+      "e7",
+      [
+        -10.8441,
+        1.025,
+        -0.229
+      ]
+    ],
+    [
+      "pt_2",
+      "s8",
+      [
+        -10.635,
+        1,
+        0.039
+      ]
+    ],
+    [
+      "pt_2",
+      "e8",
+      [
+        -9.7985,
+        1.025,
+        -0.229
+      ]
+    ],
+    [
+      "pt_2",
+      "s9",
+      [
+        -9.5894,
+        1,
+        0.039
+      ]
+    ],
+    [
+      "pt_2",
+      "e9",
+      [
+        -8.7529,
+        1.025,
+        -0.229
+      ]
+    ],
+    [
+      "pt_2",
+      "s10",
+      [
+        -8.5437,
+        1,
+        0.039
+      ]
+    ],
+    [
+      "pt_2",
+      "e10",
+      [
+        -7.7072,
+        1.025,
+        -0.229
+      ]
+    ],
+    [
+      "pt_2",
+      "s11",
+      [
+        -7.4981,
+        1,
+        0.039
+      ]
+    ],
+    [
+      "pt_2",
+      "e11",
+      [
+        -6.6616,
+        1.025,
+        -0.229
+      ]
+    ],
+    [
+      "pt_2",
+      "s12",
+      [
+        -6.4525,
+        1,
+        0.039
+      ]
+    ],
+    [
+      "pt_2",
+      "e12",
+      [
+        -5.616,
+        1.025,
+        -0.229
+      ]
+    ],
+    [
+      "pt_2",
+      "s13",
+      [
+        -5.4069,
+        1,
+        0.039
+      ]
+    ],
+    [
+      "pt_2",
+      "e13",
+      [
+        -4.5704,
+        1.025,
+        -0.229
+      ]
+    ],
+    [
+      "pt_2",
+      "s14",
+      [
+        -4.3613,
+        1,
+        0.039
+      ]
+    ],
+    [
+      "pt_2",
+      "e14",
+      [
+        -3.5248,
+        1.025,
+        -0.229
+      ]
+    ],
+    [
+      "pt_2",
+      "s15",
+      [
+        -3.3156,
+        1,
+        0.039
+      ]
+    ],
+    [
+      "pt_2",
+      "e15",
+      [
+        -2.4791,
+        1.025,
+        -0.229
+      ]
+    ],
+    [
+      "pt_145",
+      "pusher",
+      [
+        0.775,
+        0.8,
+        1.875
+      ]
+    ],
+    [
+      "pt_145",
+      "partEnd",
+      [
+        0.775,
+        1.247,
+        0.372
+      ]
+    ],
+    [
+      "pt_150",
+      "bladeRoot",
+      [
+        4.3125,
+        1.2,
+        0.039
+      ]
+    ],
+    [
+      "pt_151",
+      "chainBank",
+      [
+        3.7125,
+        0.97,
+        0.039
+      ]
+    ],
+    [
+      "pt_160",
+      "base",
+      [
+        5.9,
+        0.7,
+        -1
+      ]
+    ],
+    [
+      "pt_160",
+      "basePivot",
+      [
+        5.9,
+        0.7,
+        -1
+      ]
+    ],
+    [
+      "pt_160",
+      "linkage1",
+      [
+        5.9,
+        1.091,
+        -1
+      ]
+    ],
+    [
+      "pt_160",
+      "hydBaseAnchor",
+      [
+        5.5341,
+        1.636,
+        -0.4483
+      ]
+    ],
+    [
+      "pt_160",
+      "hyd1",
+      [
+        5.5341,
+        1.636,
+        -0.4483
+      ]
+    ],
+    [
+      "pt_160",
+      "shoulder",
+      [
+        5.9,
+        2.23,
+        -1
+      ]
+    ],
+    [
+      "pt_160",
+      "upperArm",
+      [
+        7.0575,
+        1.6398,
+        -1.431
+      ]
+    ],
+    [
+      "pt_160",
+      "linkage2",
+      [
+        7.0575,
+        1.6398,
+        -1.431
+      ]
+    ],
+    [
+      "pt_160",
+      "hydRodAnchor",
+      [
+        6.9596,
+        1.4133,
+        -0.9785
+      ]
+    ],
+    [
+      "pt_160",
+      "hyd2",
+      [
+        6.9596,
+        1.4133,
+        -0.9785
+      ]
+    ],
+    [
+      "pt_160",
+      "elbow",
+      [
+        5.6289,
+        3.2953,
+        -0.8811
+      ]
+    ],
+    [
+      "pt_160",
+      "forearm",
+      [
+        5.689,
+        3.3391,
+        -0.7275
+      ]
+    ],
+    [
+      "pt_160",
+      "linkage3",
+      [
+        5.689,
+        3.3391,
+        -0.7275
+      ]
+    ],
+    [
+      "pt_160",
+      "wristRot",
+      [
+        4.2967,
+        2.8673,
+        -0.3822
+      ]
+    ],
+    [
+      "pt_160",
+      "linkage4",
+      [
+        4.2967,
+        2.8673,
+        -0.3822
+      ]
+    ],
+    [
+      "pt_160",
+      "wristPitch",
+      [
+        3.7792,
+        2.7606,
+        -0.1875
+      ]
+    ],
+    [
+      "pt_160",
+      "linkage5",
+      [
+        3.7792,
+        2.7606,
+        -0.1875
+      ]
+    ],
+    [
+      "pt_160",
+      "tool",
+      [
+        3.7792,
+        2.3973,
+        -0.1875
+      ]
+    ],
+    [
+      "pt_160",
+      "toolSuction",
+      [
+        3.7792,
+        2.3539,
+        -0.1875
+      ]
+    ],
+    [
+      "pt_160",
+      "gripper",
+      [
+        3.7792,
+        2.1157,
+        -0.1875
+      ]
+    ],
+    [
+      "pt_160",
+      "eoat",
+      [
+        3.7792,
+        2.382,
+        -0.1875
+      ]
+    ],
+    [
+      "pt_179",
+      "chainBank",
+      [
+        3.6995,
+        0.97,
+        -2.2125
+      ]
+    ],
+    [
+      "pt_192",
+      "hinge",
+      [
+        4.7,
+        0,
+        1.35
+      ]
+    ],
+    [
+      "pt_206",
+      "carriage",
+      [
+        -0.672,
+        1.065,
+        -2.2
+      ]
+    ],
+    [
+      "pt_206",
+      "forkW",
+      [
+        -0.902,
+        1.065,
+        -2.2
+      ]
+    ],
+    [
+      "pt_206",
+      "forkE",
+      [
+        -0.442,
+        1.065,
+        -2.2
+      ]
+    ],
+    [
+      "pt_206",
+      "pos",
+      [
+        -0.672,
+        1.315,
+        -2.2
+      ]
+    ],
+    [
+      "pt_206",
+      "ready",
+      [
+        0.433,
+        1.785,
+        -1.58
+      ]
+    ],
+    [
+      "pt_206",
+      "low",
+      [
+        0.433,
+        1.785,
+        -1.42
+      ]
+    ],
+    [
+      "pt_208",
+      "arm",
+      [
+        3.6995,
+        2.66,
+        -4.9
+      ]
+    ],
+    [
+      "pt_208",
+      "carriage",
+      [
+        2.7474,
+        1.03,
+        -5.6628
+      ]
+    ],
+    [
+      "pt_208",
+      "eye",
+      [
+        2.8566,
+        1.5,
+        -5.5753
+      ]
+    ],
+    [
+      "pt_208",
+      "inPos",
+      [
+        5.1195,
+        1.6,
+        -5.43
+      ]
+    ],
+    [
+      "pt_208",
+      "beacon",
+      [
+        5.3995,
+        3,
+        -4.9
+      ]
+    ],
+    [
+      "pt_209",
+      "deck",
+      [
+        3.6995,
+        0.878,
+        -8.75
+      ]
+    ],
+    [
+      "pt_209",
+      "drum",
+      [
+        3.6995,
+        0.714,
+        -8.75
+      ]
+    ],
+    [
+      "pt_209",
+      "roller",
+      [
+        3.6995,
+        1,
+        -8.75
+      ]
+    ],
+    [
+      "pt_209",
+      "motorPivot",
+      [
+        4.5995,
+        0.968,
+        -8.75
+      ]
+    ],
+    [
+      "pt_209",
+      "mPocket",
+      [
+        4.6175,
+        0.929,
+        -8.8575
+      ]
+    ],
+    [
+      "pt_209",
+      "mRimN",
+      [
+        4.5365,
+        0.93,
+        -8.8575
+      ]
+    ],
+    [
+      "pt_209",
+      "mRimS",
+      [
+        4.6985,
+        0.93,
+        -8.8575
+      ]
+    ],
+    [
+      "pt_209",
+      "mRimW",
+      [
+        4.6175,
+        0.93,
+        -8.682
+      ]
+    ],
+    [
+      "pt_209",
+      "mRimE",
+      [
+        4.6175,
+        0.93,
+        -9.033
+      ]
+    ],
+    [
+      "pt_209",
+      "mGearbox",
+      [
+        4.5995,
+        0.942,
+        -8.75
+      ]
+    ],
+    [
+      "pt_209",
+      "mHousing",
+      [
+        4.5485,
+        0.96,
+        -8.75
+      ]
+    ],
+    [
+      "pt_209",
+      "mShaft",
+      [
+        4.522,
+        0.96,
+        -8.75
+      ]
+    ],
+    [
+      "pt_209",
+      "mCollar",
+      [
+        4.526,
+        0.96,
+        -8.75
+      ]
+    ],
+    [
+      "pt_209",
+      "mBearing",
+      [
+        4.5135,
+        0.96,
+        -8.75
+      ]
+    ],
+    [
+      "pt_209",
+      "mBearingBoltLB",
+      [
+        4.52,
+        0.943,
+        -8.733
+      ]
+    ],
+    [
+      "pt_209",
+      "mBearingBoltLT",
+      [
+        4.52,
+        0.977,
+        -8.733
+      ]
+    ],
+    [
+      "pt_209",
+      "mBearingBoltRB",
+      [
+        4.52,
+        0.943,
+        -8.767
+      ]
+    ],
+    [
+      "pt_209",
+      "mBearingBoltRT",
+      [
+        4.52,
+        0.977,
+        -8.767
+      ]
+    ],
+    [
+      "pt_209",
+      "mAdapter",
+      [
+        4.5995,
+        0.939,
+        -8.8075
+      ]
+    ],
+    [
+      "pt_209",
+      "mBody",
+      [
+        4.5995,
+        0.939,
+        -8.89
+      ]
+    ],
+    [
+      "pt_209",
+      "mFin35",
+      [
+        4.6285,
+        0.9804,
+        -8.89
+      ]
+    ],
+    [
+      "pt_209",
+      "mFin60",
+      [
+        4.6432,
+        0.9642,
+        -8.89
+      ]
+    ],
+    [
+      "pt_209",
+      "mFin120",
+      [
+        4.6432,
+        0.9137,
+        -8.89
+      ]
+    ],
+    [
+      "pt_209",
+      "mFin145",
+      [
+        4.6285,
+        0.8976,
+        -8.89
+      ]
+    ],
+    [
+      "pt_209",
+      "mFin215",
+      [
+        4.5705,
+        0.8976,
+        -8.89
+      ]
+    ],
+    [
+      "pt_209",
+      "mFin240",
+      [
+        4.5558,
+        0.9137,
+        -8.89
+      ]
+    ],
+    [
+      "pt_209",
+      "mFin270",
+      [
+        4.549,
+        0.939,
+        -8.89
+      ]
+    ],
+    [
+      "pt_209",
+      "mFin300",
+      [
+        4.5558,
+        0.9642,
+        -8.89
+      ]
+    ],
+    [
+      "pt_209",
+      "mFin325",
+      [
+        4.5705,
+        0.9804,
+        -8.89
+      ]
+    ],
+    [
+      "pt_209",
+      "mEndBell",
+      [
+        4.5995,
+        0.939,
+        -8.971
+      ]
+    ],
+    [
+      "pt_209",
+      "mCowl",
+      [
+        4.5995,
+        0.939,
+        -8.997
+      ]
+    ],
+    [
+      "pt_209",
+      "mGrille",
+      [
+        4.5995,
+        0.939,
+        -9.0185
+      ]
+    ],
+    [
+      "pt_209",
+      "mTerminal",
+      [
+        4.6625,
+        0.939,
+        -8.88
+      ]
+    ],
+    [
+      "pt_209",
+      "mTermLid",
+      [
+        4.6805,
+        0.939,
+        -8.88
+      ]
+    ],
+    [
+      "pt_209",
+      "mGland",
+      [
+        4.6625,
+        0.939,
+        -8.918
+      ]
+    ],
+    [
+      "pt_209",
+      "mNameplate",
+      [
+        4.5995,
+        0.985,
+        -8.89
+      ]
+    ],
+    [
+      "pt_209",
+      "slewRing",
+      [
+        3.6995,
+        0.4875,
+        -8.75
+      ]
+    ],
+    [
+      "pt_209",
+      "slewRingWeb",
+      [
+        3.6995,
+        0.4875,
+        -8.75
+      ]
+    ],
+    [
+      "pt_209",
+      "leg0",
+      [
+        4.1379,
+        0.45,
+        -9.1884
+      ]
+    ],
+    [
+      "pt_209",
+      "leg1",
+      [
+        4.1379,
+        0.45,
+        -8.3116
+      ]
+    ],
+    [
+      "pt_209",
+      "leg2",
+      [
+        3.2611,
+        0.45,
+        -8.3116
+      ]
+    ],
+    [
+      "pt_209",
+      "leg3",
+      [
+        3.2611,
+        0.45,
+        -9.1884
+      ]
+    ],
+    [
+      "pt_209",
+      "foot0",
+      [
+        4.1379,
+        0,
+        -9.1884
+      ]
+    ],
+    [
+      "pt_209",
+      "foot1",
+      [
+        4.1379,
+        0,
+        -8.3116
+      ]
+    ],
+    [
+      "pt_209",
+      "foot2",
+      [
+        3.2611,
+        0,
+        -8.3116
+      ]
+    ],
+    [
+      "pt_209",
+      "foot3",
+      [
+        3.2611,
+        0,
+        -9.1884
+      ]
+    ],
+    [
+      "pt_209",
+      "baseBeamA",
+      [
+        3.6995,
+        0.44,
+        -8.75
+      ]
+    ],
+    [
+      "pt_209",
+      "baseBeamB",
+      [
+        3.6995,
+        0.44,
+        -8.75
+      ]
+    ],
+    [
+      "pt_209",
+      "slewArm",
+      [
+        3.6995,
+        0.44,
+        -9.0205
+      ]
+    ],
+    [
+      "pt_209",
+      "slewPinion",
+      [
+        3.6995,
+        0.4875,
+        -9.291
+      ]
+    ],
+    [
+      "pt_209",
+      "slewGearbox",
+      [
+        3.6995,
+        0.44,
+        -9.291
+      ]
+    ],
+    [
+      "pt_209",
+      "slewMotor",
+      [
+        3.6995,
+        0.325,
+        -9.291
+      ]
+    ],
+    [
+      "pt_209",
+      "slewCowl",
+      [
+        3.6995,
+        0.225,
+        -9.291
+      ]
+    ],
+    [
+      "pt_209",
+      "slewGrille",
+      [
+        3.6995,
+        0.2035,
+        -9.291
+      ]
+    ],
+    [
+      "pt_216",
+      "body",
+      [
+        15.9874,
+        0,
+        -11.5534
+      ]
+    ],
+    [
+      "pt_216",
+      "mast",
+      [
+        15.9874,
+        0,
+        -11.5534
+      ]
+    ],
+    [
+      "pt_216",
+      "piston",
+      [
+        15.9874,
+        1.6503,
+        -11.5534
+      ]
+    ],
+    [
+      "pt_216",
+      "beacon",
+      [
+        16.4374,
+        2.38,
+        -11.5503
+      ]
+    ],
+    [
+      "pt_216",
+      "wheelLF",
+      [
+        16.2752,
+        0.125,
+        -11.9614
+      ]
+    ],
+    [
+      "pt_216",
+      "wheelLR",
+      [
+        15.3657,
+        0.125,
+        -12.0326
+      ]
+    ],
+    [
+      "pt_216",
+      "wheelRF",
+      [
+        16.2696,
+        0.125,
+        -11.1415
+      ]
+    ],
+    [
+      "pt_216",
+      "wheelRR",
+      [
+        15.3592,
+        0.125,
+        -11.0826
+      ]
+    ],
+    [
+      "pt_216",
+      "carriage",
+      [
+        15.2374,
+        3.4005,
+        -11.5585
+      ]
+    ],
+    [
+      "pt_216",
+      "forks",
+      [
+        15.9874,
+        3.3005,
+        -11.5534
+      ]
+    ],
+    [
+      "pt_216",
+      "bladeL",
+      [
+        15.9874,
+        3.3005,
+        -11.5534
+      ]
+    ],
+    [
+      "pt_216",
+      "bladeR",
+      [
+        15.9874,
+        3.3005,
+        -11.5534
+      ]
+    ],
+    [
+      "pt_216",
+      "gripper",
+      [
+        14.7374,
+        3.8505,
+        -11.5619
+      ]
+    ],
+    [
+      "pt_217",
+      "body",
+      [
+        -0.672,
+        0,
+        -8.1853
+      ]
+    ],
+    [
+      "pt_217",
+      "mast",
+      [
+        -0.672,
+        0,
+        -8.1853
+      ]
+    ],
+    [
+      "pt_217",
+      "piston",
+      [
+        -0.672,
+        0.0452,
+        -8.1853
+      ]
+    ],
+    [
+      "pt_217",
+      "beacon",
+      [
+        -0.672,
+        2.38,
+        -7.7353
+      ]
+    ],
+    [
+      "pt_217",
+      "wheelLF",
+      [
+        -0.262,
+        0.125,
+        -7.9003
+      ]
+    ],
+    [
+      "pt_217",
+      "wheelLR",
+      [
+        -0.197,
+        0.125,
+        -8.8103
+      ]
+    ],
+    [
+      "pt_217",
+      "wheelRF",
+      [
+        -1.082,
+        0.125,
+        -7.9003
+      ]
+    ],
+    [
+      "pt_217",
+      "wheelRR",
+      [
+        -1.147,
+        0.125,
+        -8.8103
+      ]
+    ],
+    [
+      "pt_217",
+      "carriage",
+      [
+        -0.672,
+        0.1905,
+        -8.9353
+      ]
+    ],
+    [
+      "pt_217",
+      "forks",
+      [
+        -0.672,
+        0.0905,
+        -8.1853
+      ]
+    ],
+    [
+      "pt_217",
+      "bladeL",
+      [
+        -0.672,
+        0.0905,
+        -8.1853
+      ]
+    ],
+    [
+      "pt_217",
+      "bladeR",
+      [
+        -0.672,
+        0.0905,
+        -8.1853
+      ]
+    ],
+    [
+      "pt_217",
+      "gripper",
+      [
+        -0.672,
+        0.6405,
+        -9.4353
+      ]
+    ]
+  ],
+  "cargoInfeedRendered": [
+    [
+      "dt-cargo-box",
+      1079,
+      3.998,
+      1.2,
+      0.65
+    ],
+    [
+      "dt-cargo-box",
+      1080,
+      3.398,
+      1.2,
+      0.65
+    ],
+    [
+      "dt-cargo-box",
+      1081,
+      4.098,
+      1.2,
+      0.15
+    ],
+    [
+      "dt-cargo-box",
+      1082,
+      3.698,
+      1.2,
+      0.15
+    ],
+    [
+      "dt-cargo-box",
+      1083,
+      3.298,
+      1.2,
+      0.15
+    ],
+    [
+      "dt-cargo-film",
+      63,
+      3.699,
+      1.067,
+      -2.201
+    ]
+  ],
+  "cargoInfeedRenderedCount": 6,
+  "nzSpeeds": [],
+  "joints160": {
+    "j1": 0.35976959897923205,
+    "j2": -0.7351706156776463,
+    "j3": -1.0264281330978653,
+    "j4": 0,
+    "j5": -1.3799939048142815,
+    "j6": 0.35976959897923205
+  },
+  "liveVerify": {
+    "total": 150,
+    "consistent": 150,
+    "inconsistent": [],
+    "rows": [
+      {
+        "instanceId": "pt_2",
+        "deviceKey": "14bde856ca0f7f2daa2b",
+        "link": "s0",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_2",
+        "deviceKey": "14bde856ca0f7f2daa2b",
+        "link": "e0",
+        "anchor": "s0",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_2",
+        "deviceKey": "14bde856ca0f7f2daa2b",
+        "link": "s1",
+        "anchor": "s0",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_2",
+        "deviceKey": "14bde856ca0f7f2daa2b",
+        "link": "e1",
+        "anchor": "s1",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_2",
+        "deviceKey": "14bde856ca0f7f2daa2b",
+        "link": "s2",
+        "anchor": "s1",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_2",
+        "deviceKey": "14bde856ca0f7f2daa2b",
+        "link": "e2",
+        "anchor": "s2",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_2",
+        "deviceKey": "14bde856ca0f7f2daa2b",
+        "link": "s3",
+        "anchor": "s2",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_2",
+        "deviceKey": "14bde856ca0f7f2daa2b",
+        "link": "e3",
+        "anchor": "s3",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_2",
+        "deviceKey": "14bde856ca0f7f2daa2b",
+        "link": "s4",
+        "anchor": "s3",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_2",
+        "deviceKey": "14bde856ca0f7f2daa2b",
+        "link": "e4",
+        "anchor": "s4",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_2",
+        "deviceKey": "14bde856ca0f7f2daa2b",
+        "link": "s5",
+        "anchor": "s4",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_2",
+        "deviceKey": "14bde856ca0f7f2daa2b",
+        "link": "e5",
+        "anchor": "s5",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_2",
+        "deviceKey": "14bde856ca0f7f2daa2b",
+        "link": "s6",
+        "anchor": "s5",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_2",
+        "deviceKey": "14bde856ca0f7f2daa2b",
+        "link": "e6",
+        "anchor": "s6",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_2",
+        "deviceKey": "14bde856ca0f7f2daa2b",
+        "link": "s7",
+        "anchor": "s6",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_2",
+        "deviceKey": "14bde856ca0f7f2daa2b",
+        "link": "e7",
+        "anchor": "s7",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_2",
+        "deviceKey": "14bde856ca0f7f2daa2b",
+        "link": "s8",
+        "anchor": "s7",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_2",
+        "deviceKey": "14bde856ca0f7f2daa2b",
+        "link": "e8",
+        "anchor": "s8",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_2",
+        "deviceKey": "14bde856ca0f7f2daa2b",
+        "link": "s9",
+        "anchor": "s8",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_2",
+        "deviceKey": "14bde856ca0f7f2daa2b",
+        "link": "e9",
+        "anchor": "s9",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_2",
+        "deviceKey": "14bde856ca0f7f2daa2b",
+        "link": "s10",
+        "anchor": "s9",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_2",
+        "deviceKey": "14bde856ca0f7f2daa2b",
+        "link": "e10",
+        "anchor": "s10",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_2",
+        "deviceKey": "14bde856ca0f7f2daa2b",
+        "link": "s11",
+        "anchor": "s10",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_2",
+        "deviceKey": "14bde856ca0f7f2daa2b",
+        "link": "e11",
+        "anchor": "s11",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_2",
+        "deviceKey": "14bde856ca0f7f2daa2b",
+        "link": "s12",
+        "anchor": "s11",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_2",
+        "deviceKey": "14bde856ca0f7f2daa2b",
+        "link": "e12",
+        "anchor": "s12",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_2",
+        "deviceKey": "14bde856ca0f7f2daa2b",
+        "link": "s13",
+        "anchor": "s12",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_2",
+        "deviceKey": "14bde856ca0f7f2daa2b",
+        "link": "e13",
+        "anchor": "s13",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_2",
+        "deviceKey": "14bde856ca0f7f2daa2b",
+        "link": "s14",
+        "anchor": "s13",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_2",
+        "deviceKey": "14bde856ca0f7f2daa2b",
+        "link": "e14",
+        "anchor": "s14",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_2",
+        "deviceKey": "14bde856ca0f7f2daa2b",
+        "link": "s15",
+        "anchor": "s14",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_2",
+        "deviceKey": "14bde856ca0f7f2daa2b",
+        "link": "e15",
+        "anchor": "s15",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_145",
+        "deviceKey": "a4edc01b8c59b005fbb4",
+        "link": "pusher",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_145",
+        "deviceKey": "a4edc01b8c59b005fbb4",
+        "link": "partEnd",
+        "anchor": "pusher",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_150",
+        "deviceKey": "d71d726a66db2fdd044c",
+        "link": "bladeRoot",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_151",
+        "deviceKey": "b4c1dc61719ed6af3025",
+        "link": "chainBank",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_160",
+        "deviceKey": "7cb1e3ae84ac090a57d9",
+        "link": "base",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_160",
+        "deviceKey": "7cb1e3ae84ac090a57d9",
+        "link": "basePivot",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 3e-8,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_160",
+        "deviceKey": "7cb1e3ae84ac090a57d9",
+        "link": "linkage1",
+        "anchor": "basePivot",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_160",
+        "deviceKey": "7cb1e3ae84ac090a57d9",
+        "link": "hydBaseAnchor",
+        "anchor": "basePivot",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_160",
+        "deviceKey": "7cb1e3ae84ac090a57d9",
+        "link": "hyd1",
+        "anchor": "hydBaseAnchor",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_160",
+        "deviceKey": "7cb1e3ae84ac090a57d9",
+        "link": "shoulder",
+        "anchor": "basePivot",
+        "positionError": 0,
+        "quaternionErrorRad": 3e-8,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_160",
+        "deviceKey": "7cb1e3ae84ac090a57d9",
+        "link": "upperArm",
+        "anchor": "shoulder",
+        "positionError": 0,
+        "quaternionErrorRad": 5.2e-8,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_160",
+        "deviceKey": "7cb1e3ae84ac090a57d9",
+        "link": "linkage2",
+        "anchor": "upperArm",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_160",
+        "deviceKey": "7cb1e3ae84ac090a57d9",
+        "link": "hydRodAnchor",
+        "anchor": "upperArm",
+        "positionError": 0,
+        "quaternionErrorRad": 4.2e-8,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_160",
+        "deviceKey": "7cb1e3ae84ac090a57d9",
+        "link": "hyd2",
+        "anchor": "hydRodAnchor",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_160",
+        "deviceKey": "7cb1e3ae84ac090a57d9",
+        "link": "elbow",
+        "anchor": "upperArm",
+        "positionError": 0,
+        "quaternionErrorRad": 6e-8,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_160",
+        "deviceKey": "7cb1e3ae84ac090a57d9",
+        "link": "forearm",
+        "anchor": "elbow",
+        "positionError": 0,
+        "quaternionErrorRad": 4.2e-8,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_160",
+        "deviceKey": "7cb1e3ae84ac090a57d9",
+        "link": "linkage3",
+        "anchor": "forearm",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_160",
+        "deviceKey": "7cb1e3ae84ac090a57d9",
+        "link": "wristRot",
+        "anchor": "forearm",
+        "positionError": 0,
+        "quaternionErrorRad": 6e-8,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_160",
+        "deviceKey": "7cb1e3ae84ac090a57d9",
+        "link": "linkage4",
+        "anchor": "wristRot",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_160",
+        "deviceKey": "7cb1e3ae84ac090a57d9",
+        "link": "wristPitch",
+        "anchor": "wristRot",
+        "positionError": 0,
+        "quaternionErrorRad": 4.2e-8,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_160",
+        "deviceKey": "7cb1e3ae84ac090a57d9",
+        "link": "linkage5",
+        "anchor": "wristPitch",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_160",
+        "deviceKey": "7cb1e3ae84ac090a57d9",
+        "link": "tool",
+        "anchor": "wristPitch",
+        "positionError": 0,
+        "quaternionErrorRad": 5.2e-8,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_160",
+        "deviceKey": "7cb1e3ae84ac090a57d9",
+        "link": "toolSuction",
+        "anchor": "tool",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_160",
+        "deviceKey": "7cb1e3ae84ac090a57d9",
+        "link": "gripper",
+        "anchor": "tool",
+        "positionError": 0,
+        "quaternionErrorRad": 6e-8,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_160",
+        "deviceKey": "7cb1e3ae84ac090a57d9",
+        "link": "eoat",
+        "anchor": "tool",
+        "positionError": 0,
+        "quaternionErrorRad": 6e-8,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_179",
+        "deviceKey": "ccd2096db64b2040c0dd",
+        "link": "chainBank",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_192",
+        "deviceKey": "5e32c92a7767a4410c4f",
+        "link": "hinge",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_206",
+        "deviceKey": "332133f04629894ba96d",
+        "link": "carriage",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_206",
+        "deviceKey": "332133f04629894ba96d",
+        "link": "forkW",
+        "anchor": "carriage",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_206",
+        "deviceKey": "332133f04629894ba96d",
+        "link": "forkE",
+        "anchor": "carriage",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_206",
+        "deviceKey": "332133f04629894ba96d",
+        "link": "pos",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_206",
+        "deviceKey": "332133f04629894ba96d",
+        "link": "ready",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_206",
+        "deviceKey": "332133f04629894ba96d",
+        "link": "low",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_208",
+        "deviceKey": "4dbb10cee1cc44b3b4d5",
+        "link": "arm",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_208",
+        "deviceKey": "4dbb10cee1cc44b3b4d5",
+        "link": "carriage",
+        "anchor": "arm",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_208",
+        "deviceKey": "4dbb10cee1cc44b3b4d5",
+        "link": "eye",
+        "anchor": "carriage",
+        "positionError": 0,
+        "quaternionErrorRad": 3e-8,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_208",
+        "deviceKey": "4dbb10cee1cc44b3b4d5",
+        "link": "inPos",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_208",
+        "deviceKey": "4dbb10cee1cc44b3b4d5",
+        "link": "beacon",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "deck",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "drum",
+        "anchor": "deck",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "roller",
+        "anchor": "deck",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "leg0",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "leg1",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "leg2",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "leg3",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "foot0",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "foot1",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "foot2",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "foot3",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "motorPivot",
+        "anchor": "deck",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "mPocket",
+        "anchor": "motorPivot",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "mRimN",
+        "anchor": "motorPivot",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "mRimS",
+        "anchor": "motorPivot",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "mRimW",
+        "anchor": "motorPivot",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "mRimE",
+        "anchor": "motorPivot",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "mGearbox",
+        "anchor": "motorPivot",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "mHousing",
+        "anchor": "motorPivot",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "mShaft",
+        "anchor": "motorPivot",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "mCollar",
+        "anchor": "motorPivot",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "mBearing",
+        "anchor": "motorPivot",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "mBearingBoltLB",
+        "anchor": "motorPivot",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "mBearingBoltLT",
+        "anchor": "motorPivot",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "mBearingBoltRB",
+        "anchor": "motorPivot",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "mBearingBoltRT",
+        "anchor": "motorPivot",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "mAdapter",
+        "anchor": "motorPivot",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "mBody",
+        "anchor": "motorPivot",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "mFin35",
+        "anchor": "motorPivot",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "mFin60",
+        "anchor": "motorPivot",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "mFin120",
+        "anchor": "motorPivot",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "mFin145",
+        "anchor": "motorPivot",
+        "positionError": 0,
+        "quaternionErrorRad": 3e-8,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "mFin215",
+        "anchor": "motorPivot",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "mFin240",
+        "anchor": "motorPivot",
+        "positionError": 0,
+        "quaternionErrorRad": 3e-8,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "mFin270",
+        "anchor": "motorPivot",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "mFin300",
+        "anchor": "motorPivot",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "mFin325",
+        "anchor": "motorPivot",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "mEndBell",
+        "anchor": "motorPivot",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "mCowl",
+        "anchor": "motorPivot",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "mGrille",
+        "anchor": "motorPivot",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "mTerminal",
+        "anchor": "motorPivot",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "mTermLid",
+        "anchor": "motorPivot",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "mGland",
+        "anchor": "motorPivot",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "mNameplate",
+        "anchor": "motorPivot",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "slewRing",
+        "anchor": "deck",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "slewRingWeb",
+        "anchor": "deck",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "baseBeamA",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "baseBeamB",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "slewArm",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "slewPinion",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "slewGearbox",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "slewMotor",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "slewCowl",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_209",
+        "deviceKey": "6b7a8c64639dcb0a15bc",
+        "link": "slewGrille",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_216",
+        "deviceKey": "cc45c80861e641647924",
+        "link": "body",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_216",
+        "deviceKey": "cc45c80861e641647924",
+        "link": "mast",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_216",
+        "deviceKey": "cc45c80861e641647924",
+        "link": "piston",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_216",
+        "deviceKey": "cc45c80861e641647924",
+        "link": "beacon",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_216",
+        "deviceKey": "cc45c80861e641647924",
+        "link": "wheelLF",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_216",
+        "deviceKey": "cc45c80861e641647924",
+        "link": "wheelLR",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_216",
+        "deviceKey": "cc45c80861e641647924",
+        "link": "wheelRF",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_216",
+        "deviceKey": "cc45c80861e641647924",
+        "link": "wheelRR",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_216",
+        "deviceKey": "cc45c80861e641647924",
+        "link": "carriage",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_216",
+        "deviceKey": "cc45c80861e641647924",
+        "link": "forks",
+        "anchor": "carriage",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_216",
+        "deviceKey": "cc45c80861e641647924",
+        "link": "bladeL",
+        "anchor": "carriage",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_216",
+        "deviceKey": "cc45c80861e641647924",
+        "link": "bladeR",
+        "anchor": "carriage",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_216",
+        "deviceKey": "cc45c80861e641647924",
+        "link": "gripper",
+        "anchor": "carriage",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_217",
+        "deviceKey": "edca006f622c28fe2f8c",
+        "link": "body",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_217",
+        "deviceKey": "edca006f622c28fe2f8c",
+        "link": "mast",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_217",
+        "deviceKey": "edca006f622c28fe2f8c",
+        "link": "piston",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_217",
+        "deviceKey": "edca006f622c28fe2f8c",
+        "link": "beacon",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_217",
+        "deviceKey": "edca006f622c28fe2f8c",
+        "link": "wheelLF",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 4.2e-8,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_217",
+        "deviceKey": "edca006f622c28fe2f8c",
+        "link": "wheelLR",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 4.2e-8,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_217",
+        "deviceKey": "edca006f622c28fe2f8c",
+        "link": "wheelRF",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 4.2e-8,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_217",
+        "deviceKey": "edca006f622c28fe2f8c",
+        "link": "wheelRR",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 4.2e-8,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_217",
+        "deviceKey": "edca006f622c28fe2f8c",
+        "link": "carriage",
+        "anchor": null,
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_217",
+        "deviceKey": "edca006f622c28fe2f8c",
+        "link": "forks",
+        "anchor": "carriage",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_217",
+        "deviceKey": "edca006f622c28fe2f8c",
+        "link": "bladeL",
+        "anchor": "carriage",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_217",
+        "deviceKey": "edca006f622c28fe2f8c",
+        "link": "bladeR",
+        "anchor": "carriage",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      },
+      {
+        "instanceId": "pt_217",
+        "deviceKey": "edca006f622c28fe2f8c",
+        "link": "gripper",
+        "anchor": "carriage",
+        "positionError": 0,
+        "quaternionErrorRad": 0,
+        "consistent": true
+      }
+    ]
+  }
+}

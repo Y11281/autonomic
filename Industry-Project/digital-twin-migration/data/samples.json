@@ -1,0 +1,912 @@
+{
+  "models": [
+    {
+      "key": "7cb1e3ae84ac090a57d9",
+      "label": "Palletizer",
+      "packageId": "dt.six-axis-robot",
+      "kind": "samples",
+      "sourceId": "pt_160",
+      "params": {
+        "speed": 120,
+        "accel": 720,
+        "scale": 1.7,
+        "toolSizeX": 0.7058823529411765,
+        "toolSizeZ": 0.5882352941176471,
+        "cupPitchX": 0.2,
+        "cupPitchZ": 0.2,
+        "cupMarginX": 0.05,
+        "cupMarginZ": 0.05,
+        "cupsEnabled": true,
+        "commandTag": "ArmCmd",
+        "executeTag": "ArmExec",
+        "doneTag": "ArmIdle",
+        "enableTag": "ArmEnable",
+        "gripperTag": "",
+        "in1Tag": "",
+        "in2Tag": "",
+        "in3Tag": "",
+        "in4Tag": "",
+        "out1Tag": "",
+        "out2Tag": "",
+        "out3Tag": "",
+        "out4Tag": "",
+        "waypoints": [
+          [
+            -0.527,
+            -24.644,
+            -89.81,
+            0,
+            -65.546,
+            -0.527
+          ],
+          [
+            31.373,
+            -51.018,
+            -43.032,
+            0,
+            -85.95,
+            31.373
+          ],
+          [
+            31.373,
+            -57.346,
+            -51.132,
+            0,
+            -71.522,
+            31.373
+          ],
+          [
+            -29.065,
+            -47.616,
+            -30.183,
+            0,
+            -102.201,
+            -29.065
+          ],
+          [
+            -29.065,
+            -53.711,
+            -54.291,
+            0,
+            -71.998,
+            -29.065
+          ],
+          [
+            -29.065,
+            -49.792,
+            -50.028,
+            0,
+            -80.18,
+            -29.065
+          ],
+          [
+            -29.065,
+            -47.47,
+            -42.987,
+            0,
+            -89.543,
+            -29.065
+          ]
+        ],
+        "waypointNames": "Home\nAbove pick\nPick\nAbove pallet\nCourse 1\nCourse 2\nCourse 3",
+        "blendWaypoints": [],
+        "blendDeg": 12,
+        "jobs": [
+          [
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            2,
+            0
+          ],
+          [
+            0,
+            2,
+            1,
+            0
+          ],
+          [
+            0,
+            3,
+            0.4,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            3,
+            1
+          ],
+          [
+            1,
+            1,
+            4,
+            0
+          ],
+          [
+            1,
+            2,
+            0,
+            0
+          ],
+          [
+            1,
+            3,
+            0.4,
+            0
+          ],
+          [
+            1,
+            1,
+            3,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            3,
+            1
+          ],
+          [
+            2,
+            1,
+            5,
+            0
+          ],
+          [
+            2,
+            2,
+            0,
+            0
+          ],
+          [
+            2,
+            3,
+            0.4,
+            0
+          ],
+          [
+            2,
+            1,
+            3,
+            1
+          ],
+          [
+            2,
+            1,
+            0,
+            0
+          ],
+          [
+            3,
+            1,
+            3,
+            1
+          ],
+          [
+            3,
+            1,
+            6,
+            0
+          ],
+          [
+            3,
+            2,
+            0,
+            0
+          ],
+          [
+            3,
+            3,
+            0.4,
+            0
+          ],
+          [
+            3,
+            1,
+            3,
+            1
+          ],
+          [
+            3,
+            1,
+            0,
+            0
+          ]
+        ],
+        "jobNames": "Pick layer\nPlace course 1\nPlace course 2\nPlace course 3",
+        "pose": [
+          [
+            -0.527,
+            -24.644,
+            -89.81,
+            0,
+            -65.546,
+            -0.527
+          ]
+        ]
+      },
+      "joints": [
+        {
+          "name": "j1",
+          "link": "basePivot",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -3.14159265,
+          "max": 3.14159265
+        },
+        {
+          "name": "j2",
+          "link": "upperArm",
+          "type": "revolute",
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "min": -2.35619449,
+          "max": 2.35619449
+        },
+        {
+          "name": "j3",
+          "link": "forearm",
+          "type": "revolute",
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "min": -2.7925268,
+          "max": 2.7925268
+        },
+        {
+          "name": "j4",
+          "link": "wristRot",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -3.14159265,
+          "max": 3.14159265
+        },
+        {
+          "name": "j5",
+          "link": "wristPitch",
+          "type": "revolute",
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "min": -2.0943951,
+          "max": 2.0943951
+        },
+        {
+          "name": "j6",
+          "link": "tool",
+          "type": "revolute",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "min": -6.28318531,
+          "max": 6.28318531
+        }
+      ],
+      "links": [
+        {
+          "name": "base",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "quat": [
+            0,
+            -0.7071068,
+            0,
+            0.70710677
+          ]
+        },
+        {
+          "name": "basePivot",
+          "offset": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "linkage1",
+          "parent": "basePivot",
+          "offset": [
+            0,
+            0.23,
+            0
+          ],
+          "quat": [
+            0,
+            -0.7071068,
+            0,
+            0.70710677
+          ]
+        },
+        {
+          "name": "hydBaseAnchor",
+          "parent": "basePivot",
+          "offset": [
+            0.31569114,
+            0.5505995,
+            -0.22799234
+          ],
+          "quat": [
+            0.05364445,
+            -0.70634111,
+            0.0538397,
+            0.70377966
+          ]
+        },
+        {
+          "name": "hyd1",
+          "parent": "hydBaseAnchor",
+          "offset": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "shoulder",
+          "parent": "basePivot",
+          "offset": [
+            0,
+            0.9,
+            0
+          ]
+        },
+        {
+          "name": "upperArm",
+          "parent": "shoulder",
+          "offset": [
+            -0.72657037,
+            -0.34717786,
+            -0.00242546
+          ]
+        },
+        {
+          "name": "linkage2",
+          "parent": "upperArm",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "quat": [
+            -0.50000002,
+            -0.49999996,
+            -0.49999998,
+            0.50000004
+          ]
+        },
+        {
+          "name": "hydRodAnchor",
+          "parent": "upperArm",
+          "offset": [
+            0.19884515,
+            0.00020599,
+            -0.228842
+          ],
+          "quat": [
+            -0.32043198,
+            0.62891006,
+            0.31849341,
+            0.63273804
+          ]
+        },
+        {
+          "name": "hyd2",
+          "parent": "hydRodAnchor",
+          "offset": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "elbow",
+          "parent": "upperArm",
+          "offset": [
+            0.01472515,
+            1.3262625,
+            -0.00687705
+          ]
+        },
+        {
+          "name": "forearm",
+          "parent": "elbow",
+          "offset": [
+            -0.01825523,
+            0.01825523,
+            -0.09700517
+          ]
+        },
+        {
+          "name": "linkage3",
+          "parent": "forearm",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "quat": [
+            0.5,
+            0.5,
+            0.50000002,
+            -0.49999998
+          ]
+        },
+        {
+          "name": "wristRot",
+          "parent": "forearm",
+          "offset": [
+            0.11355525,
+            0.87549424,
+            0.09818761
+          ]
+        },
+        {
+          "name": "linkage4",
+          "parent": "wristRot",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "quat": [
+            0.5,
+            0.5,
+            0.50000002,
+            -0.49999998
+          ]
+        },
+        {
+          "name": "wristPitch",
+          "parent": "wristRot",
+          "offset": [
+            0,
+            0.33123374,
+            0
+          ]
+        },
+        {
+          "name": "linkage5",
+          "parent": "wristPitch",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "quat": [
+            0.50000001,
+            -0.50000001,
+            0.50000002,
+            0.49999996
+          ]
+        },
+        {
+          "name": "tool",
+          "parent": "wristPitch",
+          "offset": [
+            0,
+            0.21365428,
+            0
+          ]
+        },
+        {
+          "name": "toolSuction",
+          "parent": "tool",
+          "offset": [
+            0,
+            0.02553463,
+            0
+          ],
+          "quat": [
+            0.7071068,
+            -2e-8,
+            -1e-8,
+            0.70710677
+          ]
+        },
+        {
+          "name": "gripper",
+          "parent": "tool",
+          "offset": [
+            0,
+            0.165672,
+            0
+          ]
+        },
+        {
+          "name": "eoat",
+          "parent": "tool",
+          "offset": [
+            0,
+            0.009,
+            0
+          ],
+          "quat": [
+            0,
+            0,
+            1,
+            0
+          ]
+        }
+      ],
+      "generatedPieces": [],
+      "meshes": 16,
+      "triangles": 51214,
+      "bounds": {
+        "min": [
+          -1.690215652489079,
+          0.01231971951201558,
+          -0.713613086504787
+        ],
+        "max": [
+          2.108517964681034,
+          3.517153135388001,
+          0.6428869451246954
+        ]
+      },
+      "status": "exported",
+      "file": "models/samples/dt-six-axis-robot-7cb1e3ae84ac090a57d9.glb",
+      "bytes": 6055360
+    },
+    {
+      "key": "465b50da82fe9ee2a364",
+      "label": "Infeed",
+      "packageId": "dt.roller-conveyor",
+      "kind": "samples",
+      "sourceId": "pt_1",
+      "params": {
+        "length": 4.2,
+        "width": 1.6019999999999999,
+        "frameHeight": 0.17,
+        "fpmUnits": false,
+        "speedFpm": 197,
+        "speed": 1,
+        "accelTime": 0.2,
+        "decelTime": 0.2,
+        "friction": 0.42,
+        "skew": 0,
+        "tiltDeg": 0,
+        "leftGuard": true,
+        "rightGuard": true,
+        "guardOpenings": [],
+        "standHeight": 1,
+        "speedTag": "Infeed",
+        "speedFpmTag": "",
+        "runTag": "",
+        "runningTag": "",
+        "speedAt30": 1,
+        "speedAt30Fpm": 197,
+        "velocityTag": "",
+        "inchesPerPulse": 1,
+        "pulseTag": "",
+        "encoderTag": ""
+      },
+      "joints": [],
+      "links": [
+        {
+          "name": "deck",
+          "offset": [
+            0,
+            -0.02,
+            0
+          ]
+        },
+        {
+          "name": "roller",
+          "offset": [
+            0,
+            -0.024,
+            0
+          ]
+        },
+        {
+          "name": "wallL",
+          "offset": [
+            0,
+            -0.09,
+            -0.767
+          ]
+        },
+        {
+          "name": "wallR",
+          "offset": [
+            0,
+            -0.09,
+            0.767
+          ]
+        },
+        {
+          "name": "flangeL",
+          "offset": [
+            0,
+            -0.0025,
+            -0.782
+          ]
+        },
+        {
+          "name": "flangeR",
+          "offset": [
+            0,
+            -0.0025,
+            0.782
+          ]
+        },
+        {
+          "name": "guardL",
+          "offset": [
+            0,
+            0.0725,
+            -0.7745
+          ]
+        },
+        {
+          "name": "guardR",
+          "offset": [
+            0,
+            0.0725,
+            0.7745
+          ]
+        },
+        {
+          "name": "lipL",
+          "offset": [
+            0,
+            0.1475,
+            -0.787
+          ]
+        },
+        {
+          "name": "lipR",
+          "offset": [
+            0,
+            0.1475,
+            0.787
+          ]
+        },
+        {
+          "name": "legs",
+          "offset": [
+            0,
+            -2,
+            0
+          ]
+        }
+      ],
+      "generatedPieces": [],
+      "meshes": 32,
+      "triangles": 55496,
+      "bounds": {
+        "min": [
+          -2.1033200472593307,
+          -0.996999999973923,
+          -0.8395499922335148
+        ],
+        "max": [
+          2.1,
+          0.15000000059604646,
+          0.8395499922335148
+        ]
+      },
+      "status": "exported",
+      "file": "models/samples/dt-roller-conveyor-465b50da82fe9ee2a364.glb",
+      "bytes": 73748
+    },
+    {
+      "key": "40f60d51a751ad6bcb55",
+      "label": "Racked load",
+      "packageId": "dt.unit-load",
+      "kind": "samples",
+      "sourceId": "pt_255",
+      "params": {
+        "wrapped": true,
+        "loadId": "L-0001",
+        "courses": 3,
+        "caseColor": "#ffffff",
+        "filmColor": "#dcecf2",
+        "filmOpacity": 0.42
+      },
+      "joints": [],
+      "links": [
+        {
+          "name": "origin",
+          "offset": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "generatedPieces": [
+        "pt_255#0",
+        "pt_255#1",
+        "pt_255#2",
+        "pt_255#3",
+        "pt_255#4",
+        "pt_255#5",
+        "pt_255#6",
+        "pt_255#7",
+        "pt_255#8",
+        "pt_255#9",
+        "pt_255#10",
+        "pt_255#11",
+        "pt_255#12",
+        "pt_255#13",
+        "pt_255#14",
+        "pt_255#15"
+      ],
+      "meshes": 16,
+      "triangles": 11304,
+      "bounds": {
+        "min": [
+          -0.6100000143051147,
+          0.009999997317790874,
+          -0.5099999904632568
+        ],
+        "max": [
+          0.6130000000000007,
+          1.3449999999999998,
+          0.5099999904632568
+        ]
+      },
+      "status": "exported",
+      "file": "models/samples/dt-unit-load-40f60d51a751ad6bcb55.glb",
+      "bytes": 5076076
+    },
+    {
+      "key": "9869dba3fae2c6f56c5b",
+      "label": "Building",
+      "packageId": null,
+      "kind": "samples",
+      "sourceId": "bld_1",
+      "params": {
+        "lengthSections": 3,
+        "widthSections": 4,
+        "heightSections": 1,
+        "columnSpacing": 0,
+        "rules": [
+          {
+            "wall": "B",
+            "run": 1,
+            "gap": 1,
+            "count": 2,
+            "start": 0,
+            "doorCount": 1,
+            "trailer": true
+          },
+          {
+            "wall": "B",
+            "run": 1,
+            "gap": 1,
+            "count": 1,
+            "start": 5,
+            "doorCount": 1,
+            "trailer": true
+          },
+          {
+            "wall": "A",
+            "run": 2,
+            "gap": 0,
+            "count": 1,
+            "start": 7,
+            "doorCount": 1,
+            "trailer": true
+          },
+          {
+            "wall": "A",
+            "run": 2,
+            "gap": 0,
+            "count": 1,
+            "start": 11,
+            "doorCount": 1,
+            "trailer": true
+          },
+          {
+            "wall": "dock_door",
+            "run": 1,
+            "gap": 1,
+            "count": 1,
+            "start": 1,
+            "doorCount": 2,
+            "trailer": true
+          },
+          {
+            "wall": "dock_door",
+            "run": 1,
+            "gap": 1,
+            "count": 1,
+            "start": 3,
+            "doorCount": 2,
+            "trailer": true
+          },
+          {
+            "wall": "personnel_door",
+            "run": 1,
+            "gap": 1,
+            "count": 1,
+            "start": 8,
+            "doorCount": 1,
+            "trailer": false
+          }
+        ],
+        "floorVisible": true,
+        "wallsVisible": true,
+        "roofVisible": true,
+        "brightness": 1,
+        "backgroundColor": "#9fb1c4",
+        "openDoors": [
+          "1:0"
+        ]
+      },
+      "joints": [],
+      "links": [],
+      "generatedPieces": [],
+      "meshes": 64,
+      "triangles": 1017938,
+      "bounds": {
+        "min": [
+          -15.349999806284908,
+          -1.6275413510203363,
+          -32.26624706279486
+        ],
+        "max": [
+          15.250016212463379,
+          18.048667907714844,
+          32.26624706279486
+        ]
+      },
+      "status": "exported",
+      "file": "models/samples/building-9869dba3fae2c6f56c5b.glb",
+      "bytes": 44357700
+    }
+  ],
+  "failures": [],
+  "differences": [
+    {
+      "key": "Custom shader effect reduced to standard material:MeshStandardMaterial",
+      "kind": "Custom shader effect reduced to standard material",
+      "name": "MeshStandardMaterial"
+    },
+    {
+      "key": "Custom shader effect reduced to standard material:Floor_01",
+      "kind": "Custom shader effect reduced to standard material",
+      "name": "Floor_01"
+    }
+  ]
+}

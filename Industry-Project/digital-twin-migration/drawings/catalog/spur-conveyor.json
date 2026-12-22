@@ -1,0 +1,53 @@
+{
+ "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\spur-conveyor.npz",
+ "title": "支线皮带输送机 (spur-conveyor)",
+ "sheet": "A3",
+ "scale": "1:40",
+ "units": "mm",
+ "model_space": "1:1 (真实尺寸可直接量取)",
+ "model_size_mm": [
+  2460.78,
+  1601.1,
+  2147.0
+ ],
+ "parts": 105,
+ "tris": 3668,
+ "crease_deg": 26.0,
+ "occlusion_cell_m": 0.006835509008831448,
+ "views": {
+  "front": {
+   "visible": 152,
+   "hidden": 611,
+   "arcs": 0
+  },
+  "top": {
+   "visible": 786,
+   "hidden": 1012,
+   "arcs": 0
+  },
+  "left": {
+   "visible": 867,
+   "hidden": 982,
+   "arcs": 0
+  }
+ },
+ "dimensions_mm": {
+  "front_width": 2460.78,
+  "front_height": 2147.0,
+  "top_width": 2460.78,
+  "top_depth": 1601.1,
+  "left_depth": 1601.1,
+  "front_chain": [
+   1333.86,
+   336.19,
+   351.95,
+   351.95
+  ],
+  "left_chain": [
+   1746.0,
+   401.0
+  ],
+  "radii": []
+ },
+ "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\spur-conveyor.dxf"
+}

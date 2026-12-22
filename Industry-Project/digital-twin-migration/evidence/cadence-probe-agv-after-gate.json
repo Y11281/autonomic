@@ -1,0 +1,89 @@
+{
+  "target": "http://127.0.0.1:4174",
+  "health": {
+    "clock": 106.917,
+    "tick": 6415,
+    "dt": 0.016666666666666666,
+    "auto": true,
+    "running": true,
+    "sseClients": 0
+  },
+  "healthRate": {
+    "wallElapsedS": 2.076,
+    "simElapsedS": 2.067,
+    "rate": 0.9957,
+    "ticks": 124,
+    "tickHz": 59.73
+  },
+  "poseStream": {
+    "seconds": 12,
+    "events": 379,
+    "posePackets": 330,
+    "poseHz": 27.5,
+    "poseGapMs": {
+      "n": 329,
+      "mean": 36.4,
+      "p50": 35,
+      "p95": 50,
+      "p99": 55,
+      "min": 18,
+      "max": 57
+    },
+    "poseTickStepHistogram": {
+      "2": 268,
+      "3": 61
+    },
+    "duplicateTickPackets": 0,
+    "aggregateTickStepHistogram": {
+      "4": 1,
+      "14": 6,
+      "15": 25,
+      "16": 13,
+      "17": 2
+    },
+    "basePoses": {
+      "pt_216": {
+        "movingPackets": 4,
+        "dxyCm": {
+          "n": 4,
+          "mean": 0,
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "min": 0,
+          "max": 0
+        },
+        "dyawDeg": {
+          "n": 4,
+          "mean": 91.941,
+          "p50": 4.5,
+          "p95": 357.263,
+          "p99": 357.263,
+          "min": 3,
+          "max": 357.263
+        },
+        "speedMps": {
+          "n": 4,
+          "mean": 0,
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "min": 0,
+          "max": 0
+        },
+        "windowTrace_mm": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "windowYawDeg": [
+          4.5,
+          3,
+          3,
+          357.26
+        ]
+      }
+    }
+  }
+}

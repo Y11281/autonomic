@@ -1,0 +1,133 @@
+{
+  "generatedAt": "2026-11-21T17:41:53.697Z",
+  "base": "http://127.0.0.1:4174",
+  "seconds": 8,
+  "watch": [
+    "pt_216",
+    "pt_217"
+  ],
+  "captured": {
+    "packets": 222,
+    "spanMs": 8003,
+    "gapMs": {
+      "p50": 34,
+      "p95": 50,
+      "min": 18,
+      "max": 59
+    }
+  },
+  "playerStats": {
+    "renders": 476,
+    "interpolated": 370,
+    "exact": 106,
+    "lagMs": 39.6,
+    "simRate": 1.0478,
+    "hz": 59.6
+  },
+  "baseline_noInterpolation": {
+    "pt_216": {
+      "displayTicks": 481,
+      "drawnPoses": 221,
+      "drawHz": 27.6,
+      "travelM": 7.933,
+      "meanStepMm": 36.06,
+      "stepSdMm": 6.17,
+      "stepCv": 0.171,
+      "meanSpeedMps": 1.0111,
+      "speedP10": 1,
+      "speedP90": 1,
+      "histogramMm": {
+        "33": 184,
+        "50": 36
+      }
+    },
+    "pt_217": {
+      "displayTicks": 481,
+      "drawnPoses": 1,
+      "drawHz": 0.1,
+      "travelM": 0,
+      "meanStepMm": 0,
+      "stepSdMm": 0,
+      "stepCv": 0,
+      "meanSpeedMps": 0,
+      "speedP10": 0,
+      "speedP90": 0,
+      "histogramMm": {}
+    }
+  },
+  "withInterpolation": {
+    "pt_216": {
+      "displayTicks": 476,
+      "drawnPoses": 470,
+      "drawHz": 58.7,
+      "travelM": 7.928,
+      "meanStepMm": 16.9,
+      "stepSdMm": 2.75,
+      "stepCv": 0.163,
+      "meanSpeedMps": 1.0016,
+      "speedP10": 0.8627,
+      "speedP90": 1.109,
+      "histogramMm": {
+        "1": 1,
+        "2": 2,
+        "4": 1,
+        "7": 2,
+        "8": 1,
+        "9": 1,
+        "10": 1,
+        "11": 4,
+        "12": 5,
+        "13": 14,
+        "14": 11,
+        "15": 16,
+        "16": 66,
+        "17": 226,
+        "18": 64,
+        "19": 18,
+        "20": 11,
+        "21": 7,
+        "22": 3,
+        "23": 2,
+        "24": 1,
+        "25": 4,
+        "26": 4,
+        "27": 2,
+        "28": 1,
+        "29": 1
+      }
+    },
+    "pt_217": {
+      "displayTicks": 476,
+      "drawnPoses": 1,
+      "drawHz": 0.1,
+      "travelM": 0,
+      "meanStepMm": 0,
+      "stepSdMm": 0,
+      "stepCv": 0,
+      "meanSpeedMps": 0,
+      "speedP10": 0,
+      "speedP90": 0,
+      "histogramMm": {}
+    }
+  },
+  "integrity": {
+    "pt_216": {
+      "verbatimPacketsApplied": 100,
+      "interpolatedTicks": 376,
+      "extrapolationsOutsideAnyAdjacentPacketPair": 0,
+      "unverifiable": 0,
+      "violations": []
+    },
+    "pt_217": {
+      "verbatimPacketsApplied": 100,
+      "interpolatedTicks": 376,
+      "extrapolationsOutsideAnyAdjacentPacketPair": 0,
+      "unverifiable": 0,
+      "violations": []
+    }
+  },
+  "motionGate": {
+    "movedId": "pt_216",
+    "waitedMs": 1528
+  }
+}

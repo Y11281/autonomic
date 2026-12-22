@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<title>S11 证据数字</title>
+<style>
+  html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #07090d; }
+  body { font-family: "Microsoft YaHei", "Noto Sans SC", sans-serif; color: #e8eef6; }
+  .grid { position: absolute; inset: 0; background-image:
+    linear-gradient(rgba(120,160,200,.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(120,160,200,.055) 1px, transparent 1px);
+    background-size: 48px 48px; }
+  .vignette { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 45%, rgba(10,16,24,0) 0%, rgba(4,6,10,.92) 100%); }
+  .kicker { position: absolute; left: 128px; top: 120px; font-size: 26px; letter-spacing: .32em; color: #6f8db0; }
+  .rule { position: absolute; left: 128px; top: 176px; width: 120px; height: 2px; background: #3f6f9f; }
+  .rows { position: absolute; left: 128px; top: 258px; width: 1664px; }
+  .row { display: flex; align-items: baseline; gap: 48px; height: 200px; border-bottom: 1px solid rgba(120,160,200,.14); }
+  .label { width: 420px; font-size: 34px; color: #9db2c9; letter-spacing: .06em; }
+  .label small { display: block; font-size: 22px; color: #5f7894; letter-spacing: .1em; margin-top: 10px; }
+  .num { font-family: Consolas, "Cascadia Mono", monospace; font-size: 108px; font-weight: 700; color: #f3f8ff; min-width: 760px; text-align: right; font-variant-numeric: tabular-nums; }
+  .badge { font-size: 30px; color: #64d6a0; border: 1px solid rgba(100,214,160,.45); border-radius: 6px; padding: 10px 18px; letter-spacing: .08em; opacity: 0; }
+  .badge.on { opacity: 1; }
+  .foot { position: absolute; left: 128px; bottom: 104px; font-size: 22px; color: #58708a; letter-spacing: .08em; }
+</style>
+</head>
+<body>
+<div class="grid"></div>
+<div class="vignette"></div>
+<div class="kicker">EVIDENCE · 可复核</div>
+<div class="rule"></div>
+<div class="rows">
+  <div class="row">
+    <div class="label">九十个仿真秒<small>独立运行时差分 · 90 s</small></div>
+    <div class="num" id="n1">0</div>
+    <div class="badge" id="b1">0 失败</div>
+  </div>
+  <div class="row">
+    <div class="label">八槽效果层<small>209,656 次校验</small></div>
+    <div class="num" id="n2">0</div>
+    <div class="badge" id="b2">0 失败</div>
+  </div>
+  <div class="row">
+    <div class="label">整个故事<small>1400 s 全量差分</small></div>
+    <div class="num" id="n3">0</div>
+    <div class="badge" id="b3">0 失败</div>
+  </div>
+</div>
+<div class="foot">数值取自 evidence/ · 与 README「主要验收结果」逐项一致</div>
+<script>
+  const q = new URLSearchParams(location.search);
+  const p = Math.max(0, Math.min(1, Number(q.get('p') || 0)));
+  const ease = (t) => 1 - Math.pow(1 - t, 3);
+  const vals = [
+    [document.getElementById('n1'), 106935530, document.getElementById('b1'), 0.00, 0.46],
+    [document.getElementById('n2'), 209656, document.getElementById('b2'), 0.30, 0.78],
+    [document.getElementById('n3'), 1841432979, document.getElementById('b3'), 0.58, 1.00],
+  ];
+  const fmt = (n) => n.toLocaleString('en-US');
+  for (const [el, target, badge, a, b] of vals) {
+    const t = Math.max(0, Math.min(1, (p - a) / (b - a)));
+    el.textContent = fmt(Math.round(target * ease(t)));
+    badge.classList.toggle('on', p >= b - 0.001);
+  }
+  document.title = 'S11 p=' + p.toFixed(3);
+</script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+{
+  "schema": "digital-twin/model-bindings@1",
+  "verifiedAt": "2026-12-10T01:39:27.267Z",
+  "ok": true,
+  "pass": 5,
+  "total": 5,
+  "devices": 23,
+  "jointTotal": 86,
+  "jointBound": 86,
+  "instanceCount": 12,
+  "unresolved": [],
+  "results": [
+    {
+      "name": "设备契约非空",
+      "ok": true,
+      "detail": "23 台设备"
+    },
+    {
+      "name": "模型文件齐全",
+      "ok": true,
+      "detail": "23/23"
+    },
+    {
+      "name": "关节 link 全部命中",
+      "ok": true,
+      "detail": "86/86"
+    },
+    {
+      "name": "工厂 GLB 覆盖全部契约实例",
+      "ok": true,
+      "detail": "缺失 0/12"
+    },
+    {
+      "name": "工厂 GLB 覆盖 manifest 实例",
+      "ok": true,
+      "detail": "353/353"
+    }
+  ]
+}

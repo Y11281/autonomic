@@ -1,0 +1,1913 @@
+{
+  "schema": "digital-twin/glb-dedup-batch@1",
+  "generatedAt": "2026-11-22T16:45:06.673Z",
+  "dry": false,
+  "files": 182,
+  "verified": 101,
+  "noChange": 81,
+  "failed": 0,
+  "bytesBefore": 505907224,
+  "bytesSaved": 120011000,
+  "rows": [
+    {
+      "rel": "models/catalog/dt-agv-0963e5134965df4a8055.glb",
+      "status": "verified",
+      "bytes": 2763228,
+      "dedupedBytes": 2380000,
+      "save": 383228,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/catalog/dt-barcode-scanner-87f3ff6917579391c6d3.glb",
+      "status": "verified",
+      "bytes": 85340,
+      "dedupedBytes": 84932,
+      "save": 408,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/catalog/dt-belt-conveyor-b66f4932af8fb41c2dbc.glb",
+      "status": "verified",
+      "bytes": 1519384,
+      "dedupedBytes": 1519156,
+      "save": 228,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/catalog/dt-blade-stop-d7ddf09cddbb002ce3ba.glb",
+      "status": "no-change",
+      "bytes": 76208,
+      "save": 0
+    },
+    {
+      "rel": "models/catalog/dt-bollards-c5d56162e8bf520cf57d.glb",
+      "status": "verified",
+      "bytes": 10300,
+      "dedupedBytes": 10104,
+      "save": 196,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/catalog/dt-box-545c84dabe8f7834c8a1.glb",
+      "status": "verified",
+      "bytes": 1321324,
+      "dedupedBytes": 1321196,
+      "save": 128,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/catalog/dt-box-spawner-5f46fde953f5948f5f1d.glb",
+      "status": "no-change",
+      "bytes": 6452,
+      "save": 0
+    },
+    {
+      "rel": "models/catalog/dt-chain-transfer-d9ee7daf47a4b9bbb0e2.glb",
+      "status": "no-change",
+      "bytes": 408508,
+      "save": 0
+    },
+    {
+      "rel": "models/catalog/dt-color-sensor-a92c43a012636d5bdd54.glb",
+      "status": "no-change",
+      "bytes": 53100,
+      "save": 0
+    },
+    {
+      "rel": "models/catalog/dt-curved-conveyor-be87ac936560dde769f7.glb",
+      "status": "no-change",
+      "bytes": 1596600,
+      "save": 0
+    },
+    {
+      "rel": "models/catalog/dt-curved-roller-conveyor-5e213b62c47c9a670c91.glb",
+      "status": "no-change",
+      "bytes": 116208,
+      "save": 0
+    },
+    {
+      "rel": "models/catalog/dt-despawner-791161363e5f915845a5.glb",
+      "status": "no-change",
+      "bytes": 2340,
+      "save": 0
+    },
+    {
+      "rel": "models/catalog/dt-diffuse-sensor-09e38419cfc88dc2e42e.glb",
+      "status": "no-change",
+      "bytes": 53136,
+      "save": 0
+    },
+    {
+      "rel": "models/catalog/dt-diverter-c643b93d3de039fb8de5.glb",
+      "status": "verified",
+      "bytes": 402556,
+      "dedupedBytes": 400176,
+      "save": 2380,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/catalog/dt-drum-fdff9678f0c20adceebd.glb",
+      "status": "no-change",
+      "bytes": 22856,
+      "save": 0
+    },
+    {
+      "rel": "models/catalog/dt-fence-92fecb34a38ad3735813.glb",
+      "status": "no-change",
+      "bytes": 161196,
+      "save": 0
+    },
+    {
+      "rel": "models/catalog/dt-flex-conveyor-7a78de9d7181aa3347da.glb",
+      "status": "verified",
+      "bytes": 1035388,
+      "dedupedBytes": 235832,
+      "save": 799556,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/catalog/dt-floor-marking-26a1e00b1a7d48337f9f.glb",
+      "status": "no-change",
+      "bytes": 7288,
+      "save": 0
+    },
+    {
+      "rel": "models/catalog/dt-gantry-5f89618745f303c29d58.glb",
+      "status": "verified",
+      "bytes": 3169164,
+      "dedupedBytes": 3159064,
+      "save": 10100,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/catalog/dt-guard-rail-266b668b4be04a47cd7a.glb",
+      "status": "no-change",
+      "bytes": 4068,
+      "save": 0
+    },
+    {
+      "rel": "models/catalog/dt-ibc-tote-1082e4b42242b5ad77dd.glb",
+      "status": "no-change",
+      "bytes": 20012,
+      "save": 0
+    },
+    {
+      "rel": "models/catalog/dt-laser-sensor-03538e7dd94186e9babe.glb",
+      "status": "no-change",
+      "bytes": 74224,
+      "save": 0
+    },
+    {
+      "rel": "models/catalog/dt-light-curtain-9dde338fdd1bc62a2b7d.glb",
+      "status": "verified",
+      "bytes": 22284,
+      "dedupedBytes": 18896,
+      "save": 3388,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/catalog/dt-pallet-95652e1ee14b45b698bf.glb",
+      "status": "verified",
+      "bytes": 1634904,
+      "dedupedBytes": 1634776,
+      "save": 128,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/catalog/dt-pallet-dispenser-823544925c63c215dc75.glb",
+      "status": "verified",
+      "bytes": 412892,
+      "dedupedBytes": 411544,
+      "save": 1348,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/catalog/dt-pallet-spawner-29eb7b107e61c2cb82fc.glb",
+      "status": "no-change",
+      "bytes": 6460,
+      "save": 0
+    },
+    {
+      "rel": "models/catalog/dt-platform-9923e64653c157cf93ad.glb",
+      "status": "verified",
+      "bytes": 753992,
+      "dedupedBytes": 750872,
+      "save": 3120,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/catalog/dt-push-button-352950439a9c5b8c7bbb.glb",
+      "status": "no-change",
+      "bytes": 55216,
+      "save": 0
+    },
+    {
+      "rel": "models/catalog/dt-rack-48282fd0cef0ed0348e3.glb",
+      "status": "verified",
+      "bytes": 1240884,
+      "dedupedBytes": 1240620,
+      "save": 264,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/catalog/dt-roller-conveyor-19f1095cfdd6a0f3ab69.glb",
+      "status": "no-change",
+      "bytes": 60108,
+      "save": 0
+    },
+    {
+      "rel": "models/catalog/dt-safety-gate-1697af78e0b24bd85142.glb",
+      "status": "no-change",
+      "bytes": 93300,
+      "save": 0
+    },
+    {
+      "rel": "models/catalog/dt-shape-a0b30dfcfce0b2cf632b.glb",
+      "status": "no-change",
+      "bytes": 2204,
+      "save": 0
+    },
+    {
+      "rel": "models/catalog/dt-six-axis-robot-6ac94195d79d05163d52.glb",
+      "status": "verified",
+      "bytes": 6055516,
+      "dedupedBytes": 6055452,
+      "save": 64,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/catalog/dt-spur-conveyor-3ec16b4f414ac8f0545f.glb",
+      "status": "verified",
+      "bytes": 1579068,
+      "dedupedBytes": 1575960,
+      "save": 3108,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/catalog/dt-spur-roller-conveyor-cd8b8e6e2e84c878d30a.glb",
+      "status": "verified",
+      "bytes": 61504,
+      "dedupedBytes": 58444,
+      "save": 3060,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/catalog/dt-stack-light-49744e1270373c8a5f77.glb",
+      "status": "verified",
+      "bytes": 19228,
+      "dedupedBytes": 15372,
+      "save": 3856,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/catalog/dt-stairs-a9d9d5eb77ea0b52171a.glb",
+      "status": "verified",
+      "bytes": 440744,
+      "dedupedBytes": 440272,
+      "save": 472,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/catalog/dt-stretch-wrapper-9fd2879107abe9c5e5a1.glb",
+      "status": "verified",
+      "bytes": 203536,
+      "dedupedBytes": 203152,
+      "save": 384,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/catalog/dt-tote-20f41e6c3322b3afc8b2.glb",
+      "status": "no-change",
+      "bytes": 135440,
+      "save": 0
+    },
+    {
+      "rel": "models/catalog/dt-turntable-conveyor-56e4aba5541b07689e71.glb",
+      "status": "verified",
+      "bytes": 72696,
+      "dedupedBytes": 72368,
+      "save": 328,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/catalog/dt-unit-load-15de3640caed1f0171ce.glb",
+      "status": "verified",
+      "bytes": 5075800,
+      "dedupedBytes": 2962964,
+      "save": 2112836,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/factory.glb",
+      "status": "no-change",
+      "bytes": 69341240,
+      "save": 0
+    },
+    {
+      "rel": "models/samples/building-9869dba3fae2c6f56c5b.glb",
+      "status": "verified",
+      "bytes": 44357700,
+      "dedupedBytes": 44141332,
+      "save": 216368,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/samples/dt-roller-conveyor-465b50da82fe9ee2a364.glb",
+      "status": "no-change",
+      "bytes": 73748,
+      "save": 0
+    },
+    {
+      "rel": "models/samples/dt-six-axis-robot-7cb1e3ae84ac090a57d9.glb",
+      "status": "verified",
+      "bytes": 6055360,
+      "dedupedBytes": 6055296,
+      "save": 64,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/samples/dt-unit-load-40f60d51a751ad6bcb55.glb",
+      "status": "verified",
+      "bytes": 5076076,
+      "dedupedBytes": 2963240,
+      "save": 2112836,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/building-9869dba3fae2c6f56c5b.glb",
+      "status": "verified",
+      "bytes": 44357700,
+      "dedupedBytes": 44141332,
+      "save": 216368,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-agv-cc45c80861e641647924.glb",
+      "status": "verified",
+      "bytes": 2763460,
+      "dedupedBytes": 2380232,
+      "save": 383228,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-agv-edca006f622c28fe2f8c.glb",
+      "status": "verified",
+      "bytes": 2763448,
+      "dedupedBytes": 2380224,
+      "save": 383224,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-barcode-scanner-8e089e89011de981d95c.glb",
+      "status": "verified",
+      "bytes": 85500,
+      "dedupedBytes": 85092,
+      "save": 408,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-blade-stop-d71d726a66db2fdd044c.glb",
+      "status": "no-change",
+      "bytes": 76308,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-bollards-755eaafd8b40dae5aa62.glb",
+      "status": "verified",
+      "bytes": 9744,
+      "dedupedBytes": 9632,
+      "save": 112,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-box-spawner-3b2e11d4285dc62a970d.glb",
+      "status": "no-change",
+      "bytes": 6560,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-chain-transfer-b4c1dc61719ed6af3025.glb",
+      "status": "verified",
+      "bytes": 6500664,
+      "dedupedBytes": 5997916,
+      "save": 502748,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-chain-transfer-ccd2096db64b2040c0dd.glb",
+      "status": "no-change",
+      "bytes": 535604,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-diffuse-sensor-04d58f1a647e866089b8.glb",
+      "status": "no-change",
+      "bytes": 53336,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-diffuse-sensor-04e2eb11d0987b28f77d.glb",
+      "status": "no-change",
+      "bytes": 53240,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-diffuse-sensor-068dc00d63b5a87fc50f.glb",
+      "status": "no-change",
+      "bytes": 73496,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-diffuse-sensor-2c7f2a2cbe6b8e7b2864.glb",
+      "status": "no-change",
+      "bytes": 73552,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-diffuse-sensor-388e0ac73d71e01abe37.glb",
+      "status": "no-change",
+      "bytes": 53332,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-diffuse-sensor-4260a156a15ecbed248d.glb",
+      "status": "no-change",
+      "bytes": 53260,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-diffuse-sensor-435e9479de0b3ebe3783.glb",
+      "status": "no-change",
+      "bytes": 73556,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-diffuse-sensor-43eb16d1d1bf1c430848.glb",
+      "status": "no-change",
+      "bytes": 73468,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-diffuse-sensor-5b8ba8ee8cbaf31cc71d.glb",
+      "status": "no-change",
+      "bytes": 53320,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-diffuse-sensor-7153801a78677dc28889.glb",
+      "status": "no-change",
+      "bytes": 53316,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-diffuse-sensor-73ad845d6690f348e3b3.glb",
+      "status": "no-change",
+      "bytes": 73468,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-diffuse-sensor-85651d7991d1d9409fcf.glb",
+      "status": "no-change",
+      "bytes": 73552,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-diffuse-sensor-d5fbe348c120f421df95.glb",
+      "status": "no-change",
+      "bytes": 73468,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-diverter-a4edc01b8c59b005fbb4.glb",
+      "status": "verified",
+      "bytes": 402640,
+      "dedupedBytes": 400260,
+      "save": 2380,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-fence-1332f1ec8fe2fa195135.glb",
+      "status": "no-change",
+      "bytes": 156344,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-fence-67a8706fe3306d48a8b1.glb",
+      "status": "no-change",
+      "bytes": 60620,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-fence-684d56a06317159c4716.glb",
+      "status": "no-change",
+      "bytes": 48440,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-fence-7debc4889f2a8bfd4b2e.glb",
+      "status": "no-change",
+      "bytes": 144920,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-fence-81287ade29117670a485.glb",
+      "status": "no-change",
+      "bytes": 62196,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-fence-8626012991a092751e83.glb",
+      "status": "no-change",
+      "bytes": 41732,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-fence-8af59019b3da407fd89b.glb",
+      "status": "no-change",
+      "bytes": 81108,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-fence-ac8fb8c5ec77d2571ab9.glb",
+      "status": "no-change",
+      "bytes": 97468,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-fence-aef2d67da0855381bf4e.glb",
+      "status": "no-change",
+      "bytes": 45828,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-fence-e1b5ef033fc4b65c8752.glb",
+      "status": "no-change",
+      "bytes": 298668,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-flex-conveyor-14bde856ca0f7f2daa2b.glb",
+      "status": "verified",
+      "bytes": 1247180,
+      "dedupedBytes": 270176,
+      "save": 977004,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-floor-marking-0816baa254b48fa38e44.glb",
+      "status": "no-change",
+      "bytes": 2184,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-floor-marking-0b52f5034ff901e07976.glb",
+      "status": "no-change",
+      "bytes": 2100,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-floor-marking-1cc8c3fc258fccd5badd.glb",
+      "status": "no-change",
+      "bytes": 2228,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-floor-marking-343e862cb6b9d6bde279.glb",
+      "status": "no-change",
+      "bytes": 2396,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-floor-marking-3e34405291e2fcbdcf9a.glb",
+      "status": "verified",
+      "bytes": 3720,
+      "dedupedBytes": 3536,
+      "save": 184,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-floor-marking-6623080ed32c7bdfd6a3.glb",
+      "status": "no-change",
+      "bytes": 3848,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-floor-marking-6a5cbcd7aac3c73e4ec1.glb",
+      "status": "no-change",
+      "bytes": 2180,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-floor-marking-6b58e5788cd4c29f2317.glb",
+      "status": "no-change",
+      "bytes": 7832,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-floor-marking-873e4bb2c41f167bea2f.glb",
+      "status": "no-change",
+      "bytes": 3080,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-floor-marking-950cd895b2ad195c84fb.glb",
+      "status": "no-change",
+      "bytes": 2208,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-floor-marking-b9263aa94f9a05d30769.glb",
+      "status": "verified",
+      "bytes": 4168,
+      "dedupedBytes": 3888,
+      "save": 280,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-floor-marking-bab327a29c582a2ed183.glb",
+      "status": "no-change",
+      "bytes": 2228,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-floor-marking-d6f1031ed2afd2e75462.glb",
+      "status": "no-change",
+      "bytes": 2324,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-guard-rail-1e148b45ca482f1485a5.glb",
+      "status": "no-change",
+      "bytes": 4260,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-light-curtain-0ed717436418a574f36d.glb",
+      "status": "verified",
+      "bytes": 22392,
+      "dedupedBytes": 19004,
+      "save": 3388,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-light-curtain-5f7275213d9040304439.glb",
+      "status": "verified",
+      "bytes": 22504,
+      "dedupedBytes": 19116,
+      "save": 3388,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-light-curtain-606991f084185638f2e9.glb",
+      "status": "verified",
+      "bytes": 22340,
+      "dedupedBytes": 18952,
+      "save": 3388,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-pallet-dispenser-332133f04629894ba96d.glb",
+      "status": "verified",
+      "bytes": 413032,
+      "dedupedBytes": 411688,
+      "save": 1344,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-platform-b7935c6ddb4f43ee6c76.glb",
+      "status": "verified",
+      "bytes": 911424,
+      "dedupedBytes": 908208,
+      "save": 3216,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-push-button-144f23ef8e2aaa71fc08.glb",
+      "status": "no-change",
+      "bytes": 103436,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-push-button-3c72a677a5ee00531806.glb",
+      "status": "no-change",
+      "bytes": 55356,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-push-button-487df28cfbaeeda6cdac.glb",
+      "status": "no-change",
+      "bytes": 103532,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-push-button-95a0c543c4dd5014c10b.glb",
+      "status": "no-change",
+      "bytes": 103556,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-push-button-a1d70fcc5e66774a4344.glb",
+      "status": "no-change",
+      "bytes": 103428,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-push-button-ab65eef2641ce57e7d1e.glb",
+      "status": "no-change",
+      "bytes": 103464,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-push-button-f507741dbf0fe9102667.glb",
+      "status": "no-change",
+      "bytes": 55316,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-rack-ad2e0bb2f76897c80084.glb",
+      "status": "verified",
+      "bytes": 1793520,
+      "dedupedBytes": 1780712,
+      "save": 12808,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-rack-e0c2c8b6b43f0965de42.glb",
+      "status": "verified",
+      "bytes": 1794060,
+      "dedupedBytes": 1780980,
+      "save": 13080,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-rack-fbd5cbe69170d5f2f7d3.glb",
+      "status": "verified",
+      "bytes": 1791004,
+      "dedupedBytes": 1779456,
+      "save": 11548,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-roller-conveyor-00944ec38dd7f8ca77e2.glb",
+      "status": "no-change",
+      "bytes": 61600,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-roller-conveyor-3d03937e631c107919d5.glb",
+      "status": "no-change",
+      "bytes": 59344,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-roller-conveyor-465b50da82fe9ee2a364.glb",
+      "status": "no-change",
+      "bytes": 73748,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-roller-conveyor-5b87a2fd0bb628ce00b5.glb",
+      "status": "no-change",
+      "bytes": 60760,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-roller-conveyor-6709870a0baf7c136bf1.glb",
+      "status": "no-change",
+      "bytes": 50420,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-roller-conveyor-fbdaa83bbaca630db3ad.glb",
+      "status": "no-change",
+      "bytes": 49988,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-safety-gate-5e32c92a7767a4410c4f.glb",
+      "status": "no-change",
+      "bytes": 94212,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-shape-2f01701161f46e051a4e.glb",
+      "status": "no-change",
+      "bytes": 2484,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-shape-40e0bc85c92a820d27f9.glb",
+      "status": "no-change",
+      "bytes": 2464,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-shape-71f366769d8b90c1bd62.glb",
+      "status": "no-change",
+      "bytes": 2468,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-shape-c8b31f36ad8ca0d2b2d4.glb",
+      "status": "no-change",
+      "bytes": 2396,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-shape-ce2d3946ed8debe67110.glb",
+      "status": "no-change",
+      "bytes": 2480,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-shape-f085b573166bb9ec94e0.glb",
+      "status": "no-change",
+      "bytes": 5228,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-six-axis-robot-7cb1e3ae84ac090a57d9.glb",
+      "status": "verified",
+      "bytes": 6055360,
+      "dedupedBytes": 6055296,
+      "save": 64,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-stack-light-1206a43d1c4e59086f08.glb",
+      "status": "verified",
+      "bytes": 19300,
+      "dedupedBytes": 15444,
+      "save": 3856,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-stairs-acf6cd6ee6e94f774397.glb",
+      "status": "verified",
+      "bytes": 480384,
+      "dedupedBytes": 479748,
+      "save": 636,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-stretch-wrapper-4dbb10cee1cc44b3b4d5.glb",
+      "status": "verified",
+      "bytes": 203600,
+      "dedupedBytes": 203216,
+      "save": 384,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-turntable-conveyor-6b7a8c64639dcb0a15bc.glb",
+      "status": "verified",
+      "bytes": 72748,
+      "dedupedBytes": 72420,
+      "save": 328,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-00a03dd3f2c92fd40ddf.glb",
+      "status": "verified",
+      "bytes": 5076440,
+      "dedupedBytes": 2963604,
+      "save": 2112836,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-0195f40a36928de9cd2e.glb",
+      "status": "verified",
+      "bytes": 5076452,
+      "dedupedBytes": 2963616,
+      "save": 2112836,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-020d19a732d56c4acae3.glb",
+      "status": "no-change",
+      "bytes": 2963228,
+      "save": 0
+    },
+    {
+      "rel": "models/variants/dt-unit-load-06020d3d696d67fb6acc.glb",
+      "status": "verified",
+      "bytes": 5075996,
+      "dedupedBytes": 2963160,
+      "save": 2112836,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-0d5fcfe4ea1347798ae7.glb",
+      "status": "verified",
+      "bytes": 5075912,
+      "dedupedBytes": 2963076,
+      "save": 2112836,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-1493e234055083052a53.glb",
+      "status": "verified",
+      "bytes": 5076060,
+      "dedupedBytes": 2963228,
+      "save": 2112832,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-18c6282e2a43529d8774.glb",
+      "status": "verified",
+      "bytes": 5076028,
+      "dedupedBytes": 2963188,
+      "save": 2112840,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-19734b4fdcc5eea938fd.glb",
+      "status": "verified",
+      "bytes": 5075912,
+      "dedupedBytes": 2963076,
+      "save": 2112836,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-20a98b3d669b7b9a0657.glb",
+      "status": "verified",
+      "bytes": 5076228,
+      "dedupedBytes": 2963392,
+      "save": 2112836,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-275cd966ff8ddbcc7f33.glb",
+      "status": "verified",
+      "bytes": 5076344,
+      "dedupedBytes": 2963508,
+      "save": 2112836,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-2cb2a500353db82239be.glb",
+      "status": "verified",
+      "bytes": 5076004,
+      "dedupedBytes": 2963168,
+      "save": 2112836,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-3f26a9946be1fe2c06e5.glb",
+      "status": "verified",
+      "bytes": 5076032,
+      "dedupedBytes": 2963196,
+      "save": 2112836,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-40f60d51a751ad6bcb55.glb",
+      "status": "verified",
+      "bytes": 5076076,
+      "dedupedBytes": 2963240,
+      "save": 2112836,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-4b76f6a9c2fdf63e4c80.glb",
+      "status": "verified",
+      "bytes": 5076436,
+      "dedupedBytes": 2963600,
+      "save": 2112836,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-4b865eb1d0bf059c3164.glb",
+      "status": "verified",
+      "bytes": 5075912,
+      "dedupedBytes": 2963076,
+      "save": 2112836,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-4d5bc45204427d78f979.glb",
+      "status": "verified",
+      "bytes": 5076240,
+      "dedupedBytes": 2963404,
+      "save": 2112836,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-57d4de9ccadae5462e8e.glb",
+      "status": "verified",
+      "bytes": 5076072,
+      "dedupedBytes": 2963236,
+      "save": 2112836,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-5f8904704c79ac6fd2c6.glb",
+      "status": "verified",
+      "bytes": 5076348,
+      "dedupedBytes": 2963508,
+      "save": 2112840,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-6a577201cd97f22e11d6.glb",
+      "status": "verified",
+      "bytes": 5076432,
+      "dedupedBytes": 2963596,
+      "save": 2112836,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-6e3b468eb6f9debef4d1.glb",
+      "status": "verified",
+      "bytes": 5076016,
+      "dedupedBytes": 2963180,
+      "save": 2112836,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-74ffc0c751f9aeec91cb.glb",
+      "status": "verified",
+      "bytes": 5076492,
+      "dedupedBytes": 2963656,
+      "save": 2112836,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-7a39f012054c01cb2fff.glb",
+      "status": "verified",
+      "bytes": 5076072,
+      "dedupedBytes": 2963232,
+      "save": 2112840,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-7beb6d01ede78cf7d085.glb",
+      "status": "verified",
+      "bytes": 5076408,
+      "dedupedBytes": 2963568,
+      "save": 2112840,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-7d3d8643b262129b4a2d.glb",
+      "status": "verified",
+      "bytes": 5076016,
+      "dedupedBytes": 2963180,
+      "save": 2112836,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-7ea01946f3d1a808d9c2.glb",
+      "status": "verified",
+      "bytes": 5076060,
+      "dedupedBytes": 2963220,
+      "save": 2112840,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-8200f0728d2ff5b1b4ac.glb",
+      "status": "verified",
+      "bytes": 5076516,
+      "dedupedBytes": 2963680,
+      "save": 2112836,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-84d7f4ad900e1a636eff.glb",
+      "status": "verified",
+      "bytes": 5076348,
+      "dedupedBytes": 2963512,
+      "save": 2112836,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-8611b2b566cd8a7bc7ef.glb",
+      "status": "verified",
+      "bytes": 5076436,
+      "dedupedBytes": 2963600,
+      "save": 2112836,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-8c560c21f8ea48de4193.glb",
+      "status": "verified",
+      "bytes": 4319256,
+      "dedupedBytes": 2960892,
+      "save": 1358364,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-9424a6718f3ca323120e.glb",
+      "status": "verified",
+      "bytes": 5075996,
+      "dedupedBytes": 2963160,
+      "save": 2112836,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-9ee7a6ec70e6c94a141c.glb",
+      "status": "verified",
+      "bytes": 5076068,
+      "dedupedBytes": 2963232,
+      "save": 2112836,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-9eea42b9eb24c6c7c3cd.glb",
+      "status": "verified",
+      "bytes": 5076072,
+      "dedupedBytes": 2963236,
+      "save": 2112836,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-a0c11d137e01dbef098d.glb",
+      "status": "verified",
+      "bytes": 5076408,
+      "dedupedBytes": 2963572,
+      "save": 2112836,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-aaf22255ef09ad501485.glb",
+      "status": "verified",
+      "bytes": 5076452,
+      "dedupedBytes": 2963612,
+      "save": 2112840,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-b23b6a23bfe118dad40c.glb",
+      "status": "verified",
+      "bytes": 5076064,
+      "dedupedBytes": 2963224,
+      "save": 2112840,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-b7c837a9c4c37910bbb8.glb",
+      "status": "verified",
+      "bytes": 5076064,
+      "dedupedBytes": 2963228,
+      "save": 2112836,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-b916cf170755ce5c25da.glb",
+      "status": "verified",
+      "bytes": 5076072,
+      "dedupedBytes": 2963232,
+      "save": 2112840,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-bb011afa6313b85017bd.glb",
+      "status": "verified",
+      "bytes": 5076000,
+      "dedupedBytes": 2963160,
+      "save": 2112840,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-be68f24a3cf143b0dc84.glb",
+      "status": "verified",
+      "bytes": 5076068,
+      "dedupedBytes": 2963232,
+      "save": 2112836,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-c24b874720771293ed98.glb",
+      "status": "verified",
+      "bytes": 5076168,
+      "dedupedBytes": 2963332,
+      "save": 2112836,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-c8a49d421d1d3c641f63.glb",
+      "status": "verified",
+      "bytes": 5076228,
+      "dedupedBytes": 2963388,
+      "save": 2112840,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-cbd9d84986d5769f51ab.glb",
+      "status": "verified",
+      "bytes": 5076500,
+      "dedupedBytes": 2963664,
+      "save": 2112836,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-cea7374b52db812cb6a2.glb",
+      "status": "verified",
+      "bytes": 5076028,
+      "dedupedBytes": 2963188,
+      "save": 2112840,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-d38d04a3fbbebc161d61.glb",
+      "status": "verified",
+      "bytes": 4318952,
+      "dedupedBytes": 2960592,
+      "save": 1358360,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-d507c1e264cbede16e19.glb",
+      "status": "verified",
+      "bytes": 5076080,
+      "dedupedBytes": 2963240,
+      "save": 2112840,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-d545cec77ab43e6b304c.glb",
+      "status": "verified",
+      "bytes": 5076008,
+      "dedupedBytes": 2963172,
+      "save": 2112836,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-dda4ee4b99915850d53f.glb",
+      "status": "verified",
+      "bytes": 5076028,
+      "dedupedBytes": 2963188,
+      "save": 2112840,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-e180b3568252979b3715.glb",
+      "status": "verified",
+      "bytes": 5076084,
+      "dedupedBytes": 2963244,
+      "save": 2112840,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-e66acda13daccdf1e113.glb",
+      "status": "verified",
+      "bytes": 5076404,
+      "dedupedBytes": 2963568,
+      "save": 2112836,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-ecf6514c15abee8b4614.glb",
+      "status": "verified",
+      "bytes": 5076516,
+      "dedupedBytes": 2963676,
+      "save": 2112840,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-ed0a414ef5dfdffcbc52.glb",
+      "status": "verified",
+      "bytes": 5075996,
+      "dedupedBytes": 2963156,
+      "save": 2112840,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-ed19632a63629fa09422.glb",
+      "status": "verified",
+      "bytes": 4319192,
+      "dedupedBytes": 2960828,
+      "save": 1358364,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-efc2c7f3c605466442db.glb",
+      "status": "verified",
+      "bytes": 5076004,
+      "dedupedBytes": 2963168,
+      "save": 2112836,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-f1dcc608929347871d03.glb",
+      "status": "verified",
+      "bytes": 5076180,
+      "dedupedBytes": 2963344,
+      "save": 2112836,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    },
+    {
+      "rel": "models/variants/dt-unit-load-fe9e3f66d2a3e934db42.glb",
+      "status": "verified",
+      "bytes": 5076440,
+      "dedupedBytes": 2963600,
+      "save": 2112840,
+      "checks": {
+        "nodesIdentical": true,
+        "meshesIdentical": true,
+        "accessorPayloadsIdentical": true,
+        "materialParametersIdentical": true,
+        "materialImageContentIdentical": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,669 @@
+{
+  "schema": "digital-twin/part-package-audit@1",
+  "generatedAt": "2026-11-18T21:08:34.224Z",
+  "authorityDirectoryCount": 39,
+  "behaviorPackageCount": 38,
+  "sharedModuleDirectories": [
+    "_shared"
+  ],
+  "packages": [
+    {
+      "name": "agv",
+      "packageId": "dt.agv",
+      "behaviorSha256": "29decfb71577ad19fe3212b5c098dec2473a08ec90440c64bc07fa9a3b35ba6d",
+      "behaviorMatchesVendored": true,
+      "inScene": true,
+      "instances": 2,
+      "embeddedBehaviorMatches": true,
+      "tests": [
+        {
+          "file": "src/sim/agvBehavior.test.ts",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "name": "barcode-scanner",
+      "packageId": "dt.barcode-scanner",
+      "behaviorSha256": "1fea4d4f7081c5d7d9a9f77d02972c9412d925f30898020392d61671a193a8f0",
+      "behaviorMatchesVendored": true,
+      "inScene": true,
+      "instances": 1,
+      "embeddedBehaviorMatches": true,
+      "tests": [
+        {
+          "file": "src/sim/scanCode.test.ts",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "name": "belt-conveyor",
+      "packageId": "dt.belt-conveyor",
+      "behaviorSha256": "4684a251ce88e4739cfe2e9f17dd58200ae0f000a306641939d963d154a37ef8",
+      "behaviorMatchesVendored": true,
+      "inScene": false,
+      "instances": 0,
+      "embeddedBehaviorMatches": null,
+      "tests": [
+        {
+          "file": "src/sim/behavior.test.ts",
+          "exists": true
+        },
+        {
+          "file": "src/sim/conveyorComms.test.ts",
+          "exists": true
+        },
+        {
+          "file": "src/sim/sdkConveyorParity.test.ts",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "name": "blade-stop",
+      "packageId": "dt.blade-stop",
+      "behaviorSha256": "a9fa81ce1ad5ff8fff95164fa1261f5781b35c21612e042052a344b3feb07ac0",
+      "behaviorMatchesVendored": true,
+      "inScene": true,
+      "instances": 1,
+      "embeddedBehaviorMatches": true,
+      "tests": [
+        {
+          "file": "src/sim/diverterBehavior.test.ts",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "name": "bollards",
+      "packageId": "dt.bollards",
+      "behaviorSha256": "e1092a83604ddd10bf9ab1cd5336f640e4276cb3c41158beec63cdbd1c89fba3",
+      "behaviorMatchesVendored": true,
+      "inScene": true,
+      "instances": 3,
+      "embeddedBehaviorMatches": true,
+      "tests": [
+        {
+          "file": "src/sim/partGeometry.test.ts",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "name": "box",
+      "packageId": "dt.box",
+      "behaviorSha256": "2c3e0adff7ce530028c476167bfe2c146acab31b1b61797aac3dab1a976f1c9a",
+      "behaviorMatchesVendored": true,
+      "inScene": true,
+      "instances": 154,
+      "embeddedBehaviorMatches": true,
+      "tests": [
+        {
+          "file": "src/sim/cargoBodies.test.ts",
+          "exists": true
+        },
+        {
+          "file": "src/sim/palletLoad.test.ts",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "name": "box-spawner",
+      "packageId": "dt.box-spawner",
+      "behaviorSha256": "ba555463b18bd3d2dee1f5cba8d3c5b9274fae2c1089fa04a84c63395a9a8639",
+      "behaviorMatchesVendored": true,
+      "inScene": true,
+      "instances": 1,
+      "embeddedBehaviorMatches": true,
+      "tests": [
+        {
+          "file": "src/sim/sdkSpawnerParity.test.ts",
+          "exists": true
+        },
+        {
+          "file": "src/sim/spawnProduct.test.ts",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "name": "chain-transfer",
+      "packageId": "dt.chain-transfer",
+      "behaviorSha256": "539ccc73eaa2879fb3c0f7acdf36d2cbf97114743144c084978b9e8c2812ecb6",
+      "behaviorMatchesVendored": true,
+      "inScene": true,
+      "instances": 2,
+      "embeddedBehaviorMatches": true,
+      "tests": [
+        {
+          "file": "src/sim/chainTransferBehavior.test.ts",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "name": "color-sensor",
+      "packageId": "dt.color-sensor",
+      "behaviorSha256": "743003a6384a109c12d5dc10e4fd02b9c6abaa65a1c1d69c0274dbc6ac29ac7f",
+      "behaviorMatchesVendored": true,
+      "inScene": false,
+      "instances": 0,
+      "embeddedBehaviorMatches": null,
+      "tests": [
+        {
+          "file": "src/sim/colorSensorBehavior.test.ts",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "name": "curved-conveyor",
+      "packageId": "dt.curved-conveyor",
+      "behaviorSha256": "2279e7f70fc45d751d16c8d0144be52f85127153736c48fd4ead9580870ccee8",
+      "behaviorMatchesVendored": true,
+      "inScene": false,
+      "instances": 0,
+      "embeddedBehaviorMatches": null,
+      "tests": [
+        {
+          "file": "src/sim/partGeometry.test.ts",
+          "exists": true
+        },
+        {
+          "file": "src/sim/conveyorFrictionFidelity.test.ts",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "name": "curved-roller",
+      "packageId": "dt.curved-roller",
+      "behaviorSha256": "0186cd8e242c95126b5bca380ea69c0dd37c885a1a2b0348743f9090449cccfd",
+      "behaviorMatchesVendored": true,
+      "inScene": false,
+      "instances": 0,
+      "embeddedBehaviorMatches": null,
+      "tests": [
+        {
+          "file": "src/sim/partGeometry.test.ts",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "name": "despawner",
+      "packageId": "dt.despawner",
+      "behaviorSha256": "866ef2bbbcb093d76fcb4c927786ac4a0a9f8c5433bd0505ced8aac660f70ca3",
+      "behaviorMatchesVendored": true,
+      "inScene": false,
+      "instances": 0,
+      "embeddedBehaviorMatches": null,
+      "tests": [
+        {
+          "file": "src/sim/spawnProduct.test.ts",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "name": "diffuse-sensor",
+      "packageId": "dt.diffuse-sensor",
+      "behaviorSha256": "383579fe304caacde093f01cb26a289ad2d0b9a7653e65ff8d37d26dcf7441b0",
+      "behaviorMatchesVendored": true,
+      "inScene": true,
+      "instances": 13,
+      "embeddedBehaviorMatches": true,
+      "tests": [
+        {
+          "file": "src/sim/beamRangeParam.test.ts",
+          "exists": true
+        },
+        {
+          "file": "src/sim/sensorVariants.test.ts",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "name": "diverter",
+      "packageId": "dt.diverter",
+      "behaviorSha256": "e024135bf46d7a901d214e10d2657796931dd2c41426eb83cef4e195ac35b99a",
+      "behaviorMatchesVendored": true,
+      "inScene": true,
+      "instances": 1,
+      "embeddedBehaviorMatches": true,
+      "tests": [
+        {
+          "file": "src/sim/diverterBehavior.test.ts",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "name": "fence",
+      "packageId": "dt.fence",
+      "behaviorSha256": "b5ddd3eebb5772dfee8efbc89e06acca49b124a1a6ec47e8af17f7fffce8702a",
+      "behaviorMatchesVendored": true,
+      "inScene": true,
+      "instances": 11,
+      "embeddedBehaviorMatches": true,
+      "tests": [
+        {
+          "file": "src/sim/partSafety.test.ts",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "name": "flex-conveyor",
+      "packageId": "dt.flex-conveyor",
+      "behaviorSha256": "9a5ce2987aab9f6069a456c27a9ac8e12fbb52499c37bb11da486bf2f4b8a7dc",
+      "behaviorMatchesVendored": true,
+      "inScene": true,
+      "instances": 1,
+      "embeddedBehaviorMatches": true,
+      "tests": [
+        {
+          "file": "src/sim/flexConveyor.test.ts",
+          "exists": true
+        },
+        {
+          "file": "src/sim/flexRollers.test.ts",
+          "exists": true
+        },
+        {
+          "file": "src/sim/flexScissor.test.ts",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "name": "floor-marking",
+      "packageId": "dt.floor-marking",
+      "behaviorSha256": "c8e0d6fa342fbcfe61b53aa1af6824d04f763a488f877eed4602d48410744927",
+      "behaviorMatchesVendored": true,
+      "inScene": true,
+      "instances": 14,
+      "embeddedBehaviorMatches": true,
+      "tests": [
+        {
+          "file": "src/sim/floorMarkingSnap.test.ts",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "name": "gantry",
+      "packageId": "dt.gantry",
+      "behaviorSha256": "12c17b5eb1d8add77ad44ba5cca215e2ead72507986b5fab473e66790a5e9b45",
+      "behaviorMatchesVendored": true,
+      "inScene": false,
+      "instances": 0,
+      "embeddedBehaviorMatches": null,
+      "tests": [
+        {
+          "file": "src/sim/gantryServo.test.ts",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "name": "guardRail",
+      "packageId": "dt.guardRail",
+      "behaviorSha256": "e007201dc27f60c637b43d7d74ef5d32ab64d423d45a1a7a5d549a7210c033e3",
+      "behaviorMatchesVendored": true,
+      "inScene": false,
+      "instances": 0,
+      "embeddedBehaviorMatches": null,
+      "tests": [
+        {
+          "file": "src/sim/partSafety.test.ts",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "name": "laser-sensor",
+      "packageId": "dt.laser-sensor",
+      "behaviorSha256": "c76ce74274bb1ace284e41698a6853587582f9a5095090c464ba34ca21afae30",
+      "behaviorMatchesVendored": true,
+      "inScene": false,
+      "instances": 0,
+      "embeddedBehaviorMatches": null,
+      "tests": [
+        {
+          "file": "src/sim/beamRangeParam.test.ts",
+          "exists": true
+        },
+        {
+          "file": "src/sim/sensorVariants.test.ts",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "name": "light-curtain",
+      "packageId": "dt.light-curtain",
+      "behaviorSha256": "ee3d6f6b3ed5d5daf029c860b0a04dedc28b09c1dbc480da544f270b765c4ae6",
+      "behaviorMatchesVendored": true,
+      "inScene": true,
+      "instances": 3,
+      "embeddedBehaviorMatches": true,
+      "tests": [
+        {
+          "file": "src/sim/lightCurtain.test.ts",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "name": "pallet",
+      "packageId": "dt.pallet",
+      "behaviorSha256": "2d3287d25fa0e637824629b9861c5454233406d929378c3e2ef251ccc0366fb8",
+      "behaviorMatchesVendored": true,
+      "inScene": true,
+      "instances": 34,
+      "embeddedBehaviorMatches": true,
+      "tests": [
+        {
+          "file": "src/sim/palletLoad.test.ts",
+          "exists": true
+        },
+        {
+          "file": "src/sim/palletStack.test.ts",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "name": "pallet-dispenser",
+      "packageId": "dt.pallet-dispenser",
+      "behaviorSha256": "10dcbe9bb29fe424fa7d57a424b83fd77fc83bff8281d2a5bc1c69d4c7eaec0f",
+      "behaviorMatchesVendored": true,
+      "inScene": true,
+      "instances": 1,
+      "embeddedBehaviorMatches": true,
+      "tests": [
+        {
+          "file": "src/sim/palletDispenser.test.ts",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "name": "palletSpawner",
+      "packageId": "dt.palletSpawner",
+      "behaviorSha256": "665c4b03c9994321ea6b93c523afe4500ac59aa1784b0a6398949d594703642b",
+      "behaviorMatchesVendored": true,
+      "inScene": false,
+      "instances": 0,
+      "embeddedBehaviorMatches": null,
+      "tests": [
+        {
+          "file": "src/sim/sdkSpawnerParity.test.ts",
+          "exists": true
+        },
+        {
+          "file": "src/sim/spawnProduct.test.ts",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "name": "platform",
+      "packageId": "dt.platform",
+      "behaviorSha256": "bdce64f8615cfd845b184bbe7307889c056d04330f01e77619539876020e836e",
+      "behaviorMatchesVendored": true,
+      "inScene": true,
+      "instances": 1,
+      "embeddedBehaviorMatches": true,
+      "tests": [
+        {
+          "file": "src/sim/stairsPlatformSnap.test.ts",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "name": "push-button",
+      "packageId": "dt.push-button",
+      "behaviorSha256": "1e0cbbad263ac26fb83f62c8c52c0b178dac542f959c2a2585d8e4191084e0a8",
+      "behaviorMatchesVendored": true,
+      "inScene": true,
+      "instances": 7,
+      "embeddedBehaviorMatches": true,
+      "tests": [
+        {
+          "file": "src/sim/pushButtonLamp.test.ts",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "name": "rack",
+      "packageId": "dt.rack",
+      "behaviorSha256": "11700dc5e44111edef1c8406065ea75bc7bca2af1e5aa7738809ca9290feecdf",
+      "behaviorMatchesVendored": true,
+      "inScene": true,
+      "instances": 3,
+      "embeddedBehaviorMatches": true,
+      "tests": [
+        {
+          "file": "src/sim/partBodies.test.ts",
+          "exists": true
+        },
+        {
+          "file": "src/sim/partGeometry.test.ts",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "name": "roller-conveyor",
+      "packageId": "dt.roller-conveyor",
+      "behaviorSha256": "a3f84cbad61377ece0bb9b79bf922eb2af4ccd1ca81c06c55727d9b5f493f52d",
+      "behaviorMatchesVendored": true,
+      "inScene": true,
+      "instances": 6,
+      "embeddedBehaviorMatches": true,
+      "tests": [
+        {
+          "file": "src/sim/conveyorComms.test.ts",
+          "exists": true
+        },
+        {
+          "file": "src/sim/sdkConveyorParity.test.ts",
+          "exists": true
+        },
+        {
+          "file": "src/sim/rollerSkewBehavior.test.ts",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "name": "safety-gate",
+      "packageId": "dt.safety-gate",
+      "behaviorSha256": "660b0c881bfc9cb2f83a87d1445fcf2ef9c889ca7948e2a46f6bb7a8e63d5a2e",
+      "behaviorMatchesVendored": true,
+      "inScene": true,
+      "instances": 1,
+      "embeddedBehaviorMatches": true,
+      "tests": [
+        {
+          "file": "src/sim/partSafety.test.ts",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "name": "shape",
+      "packageId": "dt.shape",
+      "behaviorSha256": "a8eea895581db2d9fa041779d31ebfcd42abbdf080ebda307b2be0873317f65b",
+      "behaviorMatchesVendored": true,
+      "inScene": true,
+      "instances": 8,
+      "embeddedBehaviorMatches": true,
+      "tests": [
+        {
+          "file": "src/sim/partGeometry.test.ts",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "name": "six-axis-robot",
+      "packageId": "dt.six-axis-robot",
+      "behaviorSha256": "082626336853a13a267575aabaae96152ab33903313a6f68a2f3e74c8397e834",
+      "behaviorMatchesVendored": true,
+      "inScene": true,
+      "instances": 1,
+      "embeddedBehaviorMatches": true,
+      "tests": [
+        {
+          "file": "src/sim/sixAxisRobotJobs.test.ts",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "name": "spur-conveyor",
+      "packageId": "dt.spur-conveyor",
+      "behaviorSha256": "5c26b7869acf7712a49e4e42f5931a43bb639c1f7ad099040018f86a1667ebe0",
+      "behaviorMatchesVendored": true,
+      "inScene": false,
+      "instances": 0,
+      "embeddedBehaviorMatches": null,
+      "tests": [
+        {
+          "file": "src/sim/sdkConveyorParity.test.ts",
+          "exists": true
+        },
+        {
+          "file": "src/sim/spurSideMerge.test.ts",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "name": "spur-roller-conveyor",
+      "packageId": "dt.spur-roller-conveyor",
+      "behaviorSha256": "2cde2954c23c21f9c35d7ca597a2af7b1458b993faca269a1ad7f33235bd94f0",
+      "behaviorMatchesVendored": true,
+      "inScene": false,
+      "instances": 0,
+      "embeddedBehaviorMatches": null,
+      "tests": [
+        {
+          "file": "src/sim/sdkConveyorParity.test.ts",
+          "exists": true
+        },
+        {
+          "file": "src/sim/spurSideMerge.test.ts",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "name": "stack-light",
+      "packageId": "dt.stack-light",
+      "behaviorSha256": "9b4a0919f624a8b56fe87f2fe17a90a76e4d318ecebc8b4a080ccacc5a92d2c2",
+      "behaviorMatchesVendored": true,
+      "inScene": true,
+      "instances": 1,
+      "embeddedBehaviorMatches": true,
+      "tests": [
+        {
+          "file": "src/sim/stackLightBehavior.test.ts",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "name": "stairs",
+      "packageId": "dt.stairs",
+      "behaviorSha256": "064eb2911360db057583e1ab9f51f26c0edf044ad54ecc4f24d052530a8ccf6c",
+      "behaviorMatchesVendored": true,
+      "inScene": true,
+      "instances": 2,
+      "embeddedBehaviorMatches": true,
+      "tests": [
+        {
+          "file": "src/sim/stairsPlatformSnap.test.ts",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "name": "stretch-wrapper",
+      "packageId": "dt.stretch-wrapper",
+      "behaviorSha256": "4156e78e3947420f34877a837a182a030770286aaa5ffd36eae99adc6286dab3",
+      "behaviorMatchesVendored": true,
+      "inScene": true,
+      "instances": 1,
+      "embeddedBehaviorMatches": true,
+      "tests": [
+        {
+          "file": "src/sim/stretchWrapper.test.ts",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "name": "turntable-conveyor",
+      "packageId": "dt.turntable-conveyor",
+      "behaviorSha256": "deffd7e37a38b440a6d664c2105e52a39d9a2957951460e562e36fc89e74537a",
+      "behaviorMatchesVendored": true,
+      "inScene": true,
+      "instances": 1,
+      "embeddedBehaviorMatches": true,
+      "tests": [
+        {
+          "file": "src/sim/turnedDeck.test.ts",
+          "exists": true
+        },
+        {
+          "file": "src/sim/turntableEnable.test.ts",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "name": "unit-load",
+      "packageId": "dt.unit-load",
+      "behaviorSha256": "d1e51b0ed3097ae1ccdf8c051e270ee181a226cdaac4b69e11b8498218e72103",
+      "behaviorMatchesVendored": true,
+      "inScene": true,
+      "instances": 55,
+      "embeddedBehaviorMatches": true,
+      "tests": [
+        {
+          "file": "src/sim/unitLoad.test.ts",
+          "exists": true
+        }
+      ]
+    }
+  ],
+  "originalSuite": {
+    "log": "evidence/original-dt-vitest-behavior.log",
+    "complete": true,
+    "failed": false,
+    "status": "pass"
+  },
+  "gitInfrastructureException": {
+    "log": "evidence/original-dt-vitest.log",
+    "failedTests": 3,
+    "passedTests": 7034,
+    "skippedTests": 11,
+    "cause": "src/editor/lineEndings.test.ts calls git ls-files, but this workspace has no git repository by design",
+    "excludedTestNames": [
+      "no source file embeds a NUL byte",
+      "finds the files it is scanning",
+      "no file uses the figures of speech AGENTS.md bans"
+    ],
+    "evidencePreserved": true
+  },
+  "ok": true
+}

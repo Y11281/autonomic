@@ -1,0 +1,135 @@
+{
+  "api": {
+    "api/health": {
+      "status": 200,
+      "bytes": 358,
+      "schema": "digital-twin/sim-api@2"
+    },
+    "api/state": {
+      "status": 200,
+      "bytes": 17876,
+      "schema": "digital-twin/sim-state@1"
+    },
+    "api/devices": {
+      "status": 200,
+      "bytes": 3125,
+      "schema": "digital-twin/sim-devices@1"
+    },
+    "api/tags": {
+      "status": 200,
+      "bytes": 3405,
+      "schema": "digital-twin/sim-tags@1"
+    },
+    "api/metrics": {
+      "status": 200,
+      "bytes": 466,
+      "schema": "digital-twin/sim-metrics@1"
+    },
+    "api/alarms": {
+      "status": 200,
+      "bytes": 111,
+      "schema": "digital-twin/sim-alarms@1"
+    },
+    "api/frame": {
+      "status": 200,
+      "bytes": 33970,
+      "schema": "digital-twin/sim-frame@1"
+    },
+    "api/trends": {
+      "status": 200,
+      "bytes": 6359,
+      "schema": "digital-twin/sim-trends@1"
+    },
+    "api/scene": {
+      "status": 200,
+      "bytes": 289,
+      "schema": "digital-twin/scene-summary@1"
+    },
+    "api/catalog": {
+      "status": 200,
+      "bytes": 11050,
+      "schema": "digital-twin/sim-catalog@1"
+    },
+    "api/events?limit=5": {
+      "status": 200,
+      "bytes": 694,
+      "schema": "digital-twin/sim-events@1"
+    },
+    "api/not-a-route": {
+      "status": 404
+    }
+  },
+  "probe": {
+    "before": {
+      "objects": 353,
+      "drive": 12,
+      "tags": 33,
+      "active": 24,
+      "commands": 7,
+      "limits": 1,
+      "sourceMode": "接口驱动（本地仿真）",
+      "sourceLink": "接口：已连接",
+      "markers": {
+        "total": 12,
+        "counts": {
+          "idle": 9,
+          "busy": 2,
+          "limit": 1,
+          "fault": 0
+        }
+      },
+      "cargo": {
+        "tracks": 9,
+        "carts": 9,
+        "moving": 3,
+        "note": "货物流动由输送面速度推算，仅可视化，非 WMS 物料跟踪。"
+      },
+      "source": "api",
+      "frameAge": 177,
+      "status": {
+        "idle": "● 待机 9",
+        "moving": "● 运动 2",
+        "limit": "● 限位 1"
+      },
+      "events": 24,
+      "alarms": 1,
+      "chips": 12,
+      "speedBars": 4,
+      "trends": 4,
+      "diagnostics": "1,710 网格 · 2,482 GPU 实例 · 1,381 绘制 · 2,109,956 三角形 · 222.4 MB · 2.0 s · DPR 1.0 · 按需渲染",
+      "audit": "源对象 353 · 导出失败 0 · 迁移差异 4 · 静态几何查看 · 驱动契约 23 设备（场景在用 12）",
+      "banner": true,
+      "console": {
+        "note": "利用率 25% · 运行输送面 4 · 关节 45（动作 24）",
+        "state": "仿真 3416.6 s"
+      }
+    },
+    "screenMode": {
+      "on": true,
+      "pressed": "true",
+      "asideVisible": false,
+      "selectionVisible": false,
+      "analyticsH": 497,
+      "viewportW": 1920
+    }
+  },
+  "reverted": {
+    "on": false,
+    "asideVisible": true
+  },
+  "joint": {
+    "set": {
+      "value": 0.095,
+      "requested": 0.2
+    },
+    "reset": {
+      "clicked": "回静止位",
+      "value": 0
+    }
+  },
+  "errors": [],
+  "warns": [
+    "warning: THREE.WebGLProgram: Program Info Log: (210,81-129): warning X4122: sum of 0.996094 and -2.98545e-017 cannot be represented accurately in double precision\n(209,37-61): warning X4122: sum of 1 and -1.49",
+    "warning: [dt-rest] documented b4c1dc61719ed6af3025/lift pt_151 [0,0,0]"
+  ]
+}

@@ -1,0 +1,243 @@
+[
+  {
+    "view": "overview",
+    "size": "1920x1080",
+    "clipped": [],
+    "clippedCount": 0,
+    "clippedX": [],
+    "clippedXCount": 0,
+    "fontSizes": [
+      12,
+      14,
+      16,
+      20
+    ],
+    "horizontalOverflow": false,
+    "scrollWidth": 1920,
+    "innerWidth": 1920,
+    "geist": true,
+    "geistMono": true,
+    "offScale": []
+  },
+  {
+    "view": "overview",
+    "size": "1280x720",
+    "clipped": [],
+    "clippedCount": 0,
+    "clippedX": [],
+    "clippedXCount": 0,
+    "fontSizes": [
+      12,
+      14,
+      16,
+      20
+    ],
+    "horizontalOverflow": false,
+    "scrollWidth": 1280,
+    "innerWidth": 1280,
+    "geist": true,
+    "geistMono": true,
+    "offScale": []
+  },
+  {
+    "view": "overview",
+    "size": "390x844",
+    "clipped": [],
+    "clippedCount": 0,
+    "clippedX": [],
+    "clippedXCount": 0,
+    "fontSizes": [
+      12,
+      14,
+      16,
+      20
+    ],
+    "horizontalOverflow": false,
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "geist": true,
+    "geistMono": true,
+    "offScale": []
+  },
+  {
+    "view": "walk",
+    "size": "1920x1080",
+    "clipped": [],
+    "clippedCount": 0,
+    "clippedX": [],
+    "clippedXCount": 0,
+    "fontSizes": [
+      12,
+      14,
+      16,
+      20,
+      24
+    ],
+    "horizontalOverflow": false,
+    "scrollWidth": 1920,
+    "innerWidth": 1920,
+    "geist": true,
+    "geistMono": true,
+    "offScale": []
+  },
+  {
+    "view": "walk",
+    "size": "1280x720",
+    "clipped": [],
+    "clippedCount": 0,
+    "clippedX": [],
+    "clippedXCount": 0,
+    "fontSizes": [
+      12,
+      14,
+      16,
+      20,
+      24
+    ],
+    "horizontalOverflow": false,
+    "scrollWidth": 1280,
+    "innerWidth": 1280,
+    "geist": true,
+    "geistMono": true,
+    "offScale": []
+  },
+  {
+    "view": "walk",
+    "size": "390x844",
+    "clipped": [],
+    "clippedCount": 0,
+    "clippedX": [],
+    "clippedXCount": 0,
+    "fontSizes": [
+      12,
+      14,
+      16,
+      20,
+      24
+    ],
+    "horizontalOverflow": false,
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "geist": true,
+    "geistMono": true,
+    "offScale": []
+  },
+  {
+    "view": "control",
+    "size": "1920x1080",
+    "clipped": [],
+    "clippedCount": 0,
+    "clippedX": [],
+    "clippedXCount": 0,
+    "fontSizes": [
+      12,
+      14,
+      16
+    ],
+    "horizontalOverflow": false,
+    "scrollWidth": 1920,
+    "innerWidth": 1920,
+    "geist": true,
+    "geistMono": true,
+    "offScale": []
+  },
+  {
+    "view": "control",
+    "size": "1280x720",
+    "clipped": [],
+    "clippedCount": 0,
+    "clippedX": [],
+    "clippedXCount": 0,
+    "fontSizes": [
+      12,
+      14,
+      16
+    ],
+    "horizontalOverflow": false,
+    "scrollWidth": 1280,
+    "innerWidth": 1280,
+    "geist": true,
+    "geistMono": true,
+    "offScale": []
+  },
+  {
+    "view": "control",
+    "size": "390x844",
+    "clipped": [],
+    "clippedCount": 0,
+    "clippedX": [],
+    "clippedXCount": 0,
+    "fontSizes": [
+      12,
+      14,
+      16
+    ],
+    "horizontalOverflow": false,
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "geist": true,
+    "geistMono": true,
+    "offScale": []
+  },
+  {
+    "view": "datawall",
+    "size": "1920x1080",
+    "clipped": [],
+    "clippedCount": 0,
+    "clippedX": [],
+    "clippedXCount": 0,
+    "fontSizes": [
+      12,
+      14,
+      16,
+      24,
+      30
+    ],
+    "horizontalOverflow": false,
+    "scrollWidth": 1920,
+    "innerWidth": 1920,
+    "geist": true,
+    "geistMono": true,
+    "offScale": []
+  },
+  {
+    "view": "datawall",
+    "size": "1280x720",
+    "clipped": [],
+    "clippedCount": 0,
+    "clippedX": [],
+    "clippedXCount": 0,
+    "fontSizes": [
+      12,
+      14,
+      16,
+      24
+    ],
+    "horizontalOverflow": false,
+    "scrollWidth": 1280,
+    "innerWidth": 1280,
+    "geist": true,
+    "geistMono": true,
+    "offScale": []
+  },
+  {
+    "view": "datawall",
+    "size": "390x844",
+    "clipped": [],
+    "clippedCount": 0,
+    "clippedX": [],
+    "clippedXCount": 0,
+    "fontSizes": [
+      12,
+      14,
+      16,
+      24
+    ],
+    "horizontalOverflow": false,
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "geist": true,
+    "geistMono": true,
+    "offScale": []
+  }
+]

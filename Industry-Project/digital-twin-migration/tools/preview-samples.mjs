@@ -1,0 +1,1 @@
+await page.reload({waitUntil:'domcontentloaded'});await page.waitForFunction(()=>!!window.migration,null,{timeout:60000});const checks=await page.evaluate(()=>window.migration.previewSamples());return {checks};

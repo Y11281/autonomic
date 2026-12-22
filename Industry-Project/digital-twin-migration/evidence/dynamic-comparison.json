@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "createdAt": "2026-11-10",
+  "method": "Independent migrated viewer (digital-twin-migration/viewer, serve.mjs :4174) driven through its window.twin hook in a scratch Tabbit tab. Each candidate loaded as an isolated single device (auto-framed) and captured by synchronous GPU readback (renderer.render + canvas.toDataURL), because background tabs produce no compositor frames and page.screenshot/bringToFront/--foreground are unavailable under foregroundPolicy=preserve.",
+  "originalProjectSide": "Not re-run. 引擎 run-state was NOT started or operated (standing constraint). The original-project appearance/motion baseline is represented by evidence/original-scene.png plus the preserved joint/link/param semantics in data/manifest.json (23 jointed models, 145 links, PLC tags, waypoints).",
+  "captures": [
+    {
+      "package": "belt-conveyor",
+      "modelKey": "b66f4932af8fb41c2dbc",
+      "triangles": 1396,
+      "file": "evidence (Tabbit artifact) dyn-belt-conveyor.png",
+      "observed": "Flat grey belt slab on a plain white 4-leg frame with diagonal braces and light-blue side rails. NO drive motor, NO end pulleys/rollers, NO adjustable leveling feet, NO belt segmentation/texture, NO bolted brackets.",
+      "gapVsStandard": "Missing drive (gear-motor + end pulleys), feet, profile-frame detail, belt surface definition.",
+      "verdict": "rebuild"
+    },
+    {
+      "package": "chain-transfer",
+      "modelKey": "d9ee7daf47a4b9bbb0e2",
+      "triangles": 5500,
+      "file": "evidence/dyn-chain-transfer.jpg",
+      "observed": "Four parallel blue chain strands with small link detail, floating in a bounding box. NO aluminum/steel profile frame, NO legs/feet, NO main drive shaft, NO drive/idler sprockets, NO gear-motor, NO stopper cylinders, NO guide rails.",
+      "gapVsStandard": "Labeled reference (倍速链传输单元) requires 铝型材框架+地脚+主传动轴+主动/从动链轮+阻挡气缸组件+drive; nearly all absent.",
+      "verdict": "rebuild"
+    },
+    {
+      "package": "roller-conveyor",
+      "modelKey": "19f1095cfdd6a0f3ab69",
+      "triangles": 51676,
+      "file": "evidence/dyn-roller-conveyor.jpg",
+      "observed": "Individual rollers at regular pitch on a frame with legs, diagonal braces and side rails. Rollers untextured white; NO gear-motors, NO adjustable feet (small pads), NO bolted brackets.",
+      "gapVsStandard": "Structure present; missing drive/feet/fastener detail and roller material. Acceptable baseline.",
+      "verdict": "validate-only / material refine"
+    }
+  ],
+  "limitations": [
+    "Only three tiers captured live (low belt, mid chain, detailed roller); curved-conveyor/diverter fidelity inferred from triangle counts + reference images, not live close-ups.",
+    "No motion observed (static viewer); joint hierarchy taken from manifest semantics, not live animation.",
+    "GPU-readback JPEG is a review aid, not a pixel-fidelity ground truth."
+  ]
+}

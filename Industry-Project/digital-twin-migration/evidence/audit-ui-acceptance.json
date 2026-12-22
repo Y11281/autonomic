@@ -1,0 +1,294 @@
+{
+  "schema": "digital-twin/audit-ui-acceptance@1",
+  "generatedAt": "2026-11-22T19:16:01.460Z",
+  "ok": true,
+  "crashed": null,
+  "scope": "offline-loopback",
+  "note": "环回端口 + 本门临时令牌与临时台账的界面功能验证；不含现场账号体系、现场磁盘配额与真实断电，也不证明现场台账已外送。",
+  "verifiedBy": {
+    "ledger": "每一腿各写本门临时目录里的 jsonl，跑完随临时目录删除；工程根 logs/audit 不被本门写入",
+    "tokens": "本进程随机生成，写入临时文件后即删除",
+    "tls": "本门未启用 TLS（由 verify-security-baseline.mjs 的自签腿覆盖）"
+  },
+  "benignDenials": {
+    "count": 12,
+    "sample": [
+      "Failed to load resource: the server responded with a status of 400 (Bad Request)",
+      "Failed to load resource: the server responded with a status of 400 (Bad Request)",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+      "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+      "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    ]
+  },
+  "checks": [
+    {
+      "name": "audit-ui.tab-opens-panel",
+      "ok": true,
+      "detail": {
+        "meta": "0 条 · 上限 200 条",
+        "noticeText": "",
+        "noticeKind": "",
+        "noticeHidden": true,
+        "empty": "还没有写操作。这台运行时启动至今没人下发过指令，也没有人被挡在门外。",
+        "injected": 0
+      }
+    },
+    {
+      "name": "audit-ui.empty-before-first-write",
+      "ok": true,
+      "detail": {
+        "meta": "0 条 · 上限 200 条",
+        "noticeText": "",
+        "noticeKind": "",
+        "noticeHidden": true,
+        "empty": "还没有写操作。这台运行时启动至今没人下发过指令，也没有人被挡在门外。",
+        "injected": 0
+      }
+    },
+    {
+      "name": "audit-ui.success-row-fields",
+      "ok": true,
+      "detail": {
+        "ok": "true",
+        "role": "未认人",
+        "roleKind": "none",
+        "who": "anonymous",
+        "path": "POST /api/command",
+        "res": "200 OK",
+        "resOk": "true",
+        "sum": "kind=pause · 已暂停 · 请求 gate-ui-ok · 仿真 0s",
+        "kinds": [
+          "pause"
+        ],
+        "at": "2026-11-22T19:15:43.323Z"
+      }
+    },
+    {
+      "name": "audit-ui.denials-marked-and-probe-visible",
+      "ok": true,
+      "detail": {
+        "denials": [
+          "GET /api/nope-for-gate 404 NOT_FOUND",
+          "POST /api/alarms/ack 400 ALARM_NOT_FOUND",
+          "POST /api/command 400 REASON_REQUIRED"
+        ],
+        "probe": "404 NOT_FOUND"
+      }
+    },
+    {
+      "name": "audit-ui.actor-text-never-becomes-markup",
+      "ok": true,
+      "detail": {
+        "sum": "确认告警 id=gate-alarm 值班=张<img src=x onerror=1>工 · 未找到告警 gate-alarm · 仿真 0s",
+        "injected": 0
+      }
+    },
+    {
+      "name": "audit-ui.rows-newest-first",
+      "ok": true,
+      "detail": {
+        "first": "GET /api/nope-for-gate",
+        "last": "POST /api/command"
+      }
+    },
+    {
+      "name": "audit-ui.filter-keeps-only-denials",
+      "ok": true,
+      "detail": {
+        "shown": [
+          "GET /api/nope-for-gate 404 NOT_FOUND",
+          "POST /api/alarms/ack 400 ALARM_NOT_FOUND",
+          "POST /api/command 400 REASON_REQUIRED"
+        ],
+        "meta": "3 条（已过滤） · 上限 200 条"
+      }
+    },
+    {
+      "name": "audit-ui.panel-mirrors-file",
+      "ok": true,
+      "detail": {
+        "file": 4,
+        "ui": 4
+      }
+    },
+    {
+      "name": "audit-ui.unreadable-line-noticed",
+      "ok": true,
+      "detail": {
+        "meta": "4 条 · 上限 200 条",
+        "noticeText": "有 1 行读不动：台账可能被外部动过，请核对磁盘上的原始文件。",
+        "noticeKind": "warn",
+        "noticeHidden": false,
+        "empty": "",
+        "injected": 0
+      }
+    },
+    {
+      "name": "audit-ui.polling-stops-when-hidden",
+      "ok": true,
+      "detail": {
+        "before": 3,
+        "after": 3
+      }
+    },
+    {
+      "name": "audit-ui.polling-resumes-on-tab",
+      "ok": true,
+      "detail": {
+        "before": 3,
+        "after": 4
+      }
+    },
+    {
+      "name": "audit-ui.narrow-390-no-overflow",
+      "ok": true,
+      "detail": {
+        "hostOverflow": false,
+        "docOverflow": false,
+        "filter": true,
+        "refresh": true,
+        "rows": 4
+      }
+    },
+    {
+      "name": "audit-ui.locked-asks-login",
+      "ok": true,
+      "detail": {
+        "meta": "读不到",
+        "noticeText": "需要登录：这台运行时上了锁，未登录的会话读不到台账。",
+        "noticeKind": "bad",
+        "noticeHidden": false,
+        "empty": "这一屏没有可核对的台账。刷新重试，或换一个有权限的身份登录。",
+        "injected": 0
+      }
+    },
+    {
+      "name": "audit-ui.locked-hides-rows",
+      "ok": true,
+      "detail": {
+        "meta": "读不到",
+        "noticeText": "需要登录：这台运行时上了锁，未登录的会话读不到台账。",
+        "noticeKind": "bad",
+        "noticeHidden": false,
+        "empty": "这一屏没有可核对的台账。刷新重试，或换一个有权限的身份登录。",
+        "injected": 0
+      }
+    },
+    {
+      "name": "audit-ui.viewer-denied-403",
+      "ok": true,
+      "detail": {
+        "meta": "读不到",
+        "noticeText": "当前角色读不了台账：操作账本记的是人，最少要设备操作角色。",
+        "noticeKind": "bad",
+        "noticeHidden": false,
+        "empty": "这一屏没有可核对的台账。刷新重试，或换一个有权限的身份登录。",
+        "injected": 0
+      }
+    },
+    {
+      "name": "audit-ui.denial-of-ledger-is-ledgered",
+      "ok": true,
+      "detail": {
+        "ok": "false",
+        "role": "只读观察",
+        "roleKind": "viewer",
+        "who": "值守",
+        "path": "GET /api/audit",
+        "res": "403 ROLE_DENIED",
+        "resOk": "false",
+        "sum": "被拒：需要 operator 角色 · /api/audit 需要 operator 角色，当前 viewer · 仿真 0s",
+        "kinds": [],
+        "at": "2026-11-22T19:15:54.771Z"
+      }
+    },
+    {
+      "name": "audit-ui.session-rows-name-the-role",
+      "ok": true,
+      "detail": {
+        "sample": [
+          "值班员/设备操作/POST /api/command/200 OK",
+          "值班员/设备操作/POST /api/session/200 OK",
+          "anonymous/未认人/GET /api/frame/401 AUTH_REQUIRED",
+          "anonymous/未认人/GET /api/stream/401 AUTH_REQUIRED",
+          "anonymous/未认人/GET /api/health/401 AUTH_REQUIRED",
+          "anonymous/未认人/POST /api/command/401 AUTH_REQUIRED"
+        ]
+      }
+    },
+    {
+      "name": "audit-ui.operator-notice-clear",
+      "ok": true,
+      "detail": {
+        "meta": "16 条 · 上限 200 条",
+        "noticeText": "",
+        "noticeKind": "",
+        "noticeHidden": true,
+        "empty": "",
+        "injected": 0
+      }
+    },
+    {
+      "name": "audit-ui.disabled-notice",
+      "ok": true,
+      "detail": {
+        "meta": "0 条 · 上限 200 条",
+        "noticeText": "这一轮运行没开台账（启动时带了 --no-audit）：下面的写操作都不作数，真实操作没有留痕。",
+        "noticeKind": "warn",
+        "noticeHidden": false,
+        "empty": "这一轮运行没开台账，界面只能看到此刻以内的动作。",
+        "injected": 0
+      }
+    },
+    {
+      "name": "audit-ui.disabled-empty-copy",
+      "ok": true,
+      "detail": {
+        "meta": "0 条 · 上限 200 条",
+        "noticeText": "这一轮运行没开台账（启动时带了 --no-audit）：下面的写操作都不作数，真实操作没有留痕。",
+        "noticeKind": "warn",
+        "noticeHidden": false,
+        "empty": "这一轮运行没开台账，界面只能看到此刻以内的动作。",
+        "injected": 0
+      }
+    },
+    {
+      "name": "audit-ui.write-error-admitted",
+      "ok": true,
+      "detail": {
+        "written": {
+          "status": 200,
+          "code": "OK"
+        },
+        "meta": "0 条 · 上限 200 条",
+        "noticeText": "有 1 条没能写进盘（磁盘满或权限？）：这段时间的操作可能无据可查。",
+        "noticeKind": "warn",
+        "noticeHidden": false,
+        "empty": "还没有写操作。这台运行时启动至今没人下发过指令，也没有人被挡在门外。",
+        "injected": 0
+      }
+    },
+    {
+      "name": "audit-ui.broken-disk-keeps-control-alive",
+      "ok": true,
+      "detail": {
+        "health": 200,
+        "frame": 200,
+        "rows": 12
+      }
+    },
+    {
+      "name": "audit-ui.gate-ran-to-the-end",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "audit-ui.no-unexpected-console-errors",
+      "ok": true,
+      "detail": []
+    }
+  ],
+  "failures": [],
+  "logs": []
+}

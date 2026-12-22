@@ -1,0 +1,27 @@
+{
+  "note": "Authoritative screenshots are the copies delivered under digital-twin-migration/evidence/. Paths below are relative to that evidence directory. Captured in the independent viewer (http://127.0.0.1:4174/) via Tabbit; building root bld_1 hidden for the overview/side/high angles to expose interior equipment, then restored.",
+  "viewer": "http://127.0.0.1:4174/",
+  "shots": [
+    {
+      "name": "viewer-baseline.png",
+      "path": "viewer-baseline.png",
+      "view": "Source baseline camera restored (pos [-5.8239, 4.2574, 5.2643], fov 50); building visible.",
+      "compareWith": "original-scene.png"
+    },
+    {
+      "name": "viewer-overview-nobuilding.png",
+      "path": "viewer-overview-nobuilding.png",
+      "view": "Overview orbit, building hidden: conveyors, robot cell, racks, fences, platform/stairs, crosswalk, pallet stacks."
+    },
+    {
+      "name": "viewer-side.png",
+      "path": "viewer-side.png",
+      "view": "Side angle, building hidden: confirms line layout and equipment completeness."
+    },
+    {
+      "name": "viewer-high.png",
+      "path": "viewer-high.png",
+      "view": "High angle, building hidden: confirms top-down placement and no missing/duplicate instances."
+    }
+  ]
+}

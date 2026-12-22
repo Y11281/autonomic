@@ -1,0 +1,194 @@
+{
+  "checks": [
+    {
+      "name": "A1 新条件进未确认",
+      "ok": true,
+      "detail": "{\"critical\":0,\"warning\":1,\"info\":0,\"unacked\":1,\"acked\":0,\"cleared\":0}"
+    },
+    {
+      "name": "A2 审计记新增",
+      "ok": true,
+      "detail": "[\"raise\"]"
+    },
+    {
+      "name": "A3 同条件重复同步不刷历史",
+      "ok": true,
+      "detail": "[\"raise\"]"
+    },
+    {
+      "name": "A4 匿名确认被拒",
+      "ok": true,
+      "detail": "OWNER_REQUIRED"
+    },
+    {
+      "name": "A5 署名确认转已确认",
+      "ok": true,
+      "detail": "{\"critical\":0,\"warning\":1,\"info\":0,\"unacked\":0,\"acked\":1,\"cleared\":0}"
+    },
+    {
+      "name": "A6 确认人写进记录",
+      "ok": true,
+      "detail": "{\"owner\":\"值班甲\",\"at\":1795374881777,\"clock\":4,\"note\":\"\"}"
+    },
+    {
+      "name": "A7 重复确认被拒且不覆盖署名",
+      "ok": true,
+      "detail": "ALARM_ALREADY_ACKED / 值班甲"
+    },
+    {
+      "name": "A8 文本刷新保留确认与首次时间",
+      "ok": true,
+      "detail": "{\"s\":\"acked\",\"f\":{\"at\":1795374881777,\"clock\":1}}"
+    },
+    {
+      "name": "A9 条件消失进历史",
+      "ok": true,
+      "detail": "{\"critical\":0,\"warning\":0,\"info\":0,\"unacked\":0,\"acked\":0,\"cleared\":1}"
+    },
+    {
+      "name": "A10 已消失条件拒绝确认并指向历史",
+      "ok": true,
+      "detail": "ALARM_CLEARED"
+    },
+    {
+      "name": "A11 再现重新武装且累加次数",
+      "ok": true,
+      "detail": "{\"s\":\"active\",\"n\":2}"
+    },
+    {
+      "name": "A12 未确认项不能撤销",
+      "ok": true,
+      "detail": "ALARM_NOT_ACKED"
+    },
+    {
+      "name": "A13 交接班撤销确认",
+      "ok": true,
+      "detail": "{\"at\":1795374881777,\"clock\":12,\"id\":\"x:hold\",\"code\":\"DEVICE_HOLD\",\"action\":\"unack\",\"owner\":\"值班丁\",\"note\":\"撤销 值班丙 的确认\"}"
+    },
+    {
+      "name": "A14 未知 id 结构化拒绝",
+      "ok": true,
+      "detail": "ALARM_NOT_FOUND"
+    },
+    {
+      "name": "A15 历史 FIFO 淘汰不吞在场告警",
+      "ok": true,
+      "detail": "{\"present\":[\"live:hold\"],\"history\":2}"
+    },
+    {
+      "name": "B1 异常不再冲出 stepOnce",
+      "ok": true,
+      "detail": "未抛出"
+    },
+    {
+      "name": "B2 坏帧被丢弃（tick 与 clock 未前进）",
+      "ok": true,
+      "detail": "tick=0 clock=0"
+    },
+    {
+      "name": "B3 结构化落账",
+      "ok": true,
+      "detail": "{\"at\":1795374882039,\"clock\":0,\"tick\":0,\"cycleId\":0,\"name\":\"HarnessStepError\",\"message\":\"harness: 步进边界注入异常 @ pt_192\",\"stack\":[\"at file:///D:/shuziluansheng/v12.0/Industry-Project/digital-twin-migration/tools/verify-alarm-loop.mjs:84:16\"],\"instanceId\":\"pt_192\",\"streak\":1}"
+    },
+    {
+      "name": "B4 调用栈留痕",
+      "ok": true,
+      "detail": "[\"at file:///D:/shuziluansheng/v12.0/Industry-Project/digital-twin-migration/tools/verify-alarm-loop.mjs:84:16\"]"
+    },
+    {
+      "name": "B5 按实例号归因",
+      "ok": true,
+      "detail": "pt_192 / fault"
+    },
+    {
+      "name": "B6 派生出运行时步进异常告警",
+      "ok": true,
+      "detail": "{\"id\":\"world:stepError\",\"severity\":\"critical\",\"scope\":\"device\",\"device\":\"pt_192\",\"name\":\"Cell gate\",\"code\":\"RUNTIME_STEP_ERROR\",\"text\":\"HarnessStepError: harness: 步进边界注入异常 @ pt_192（tick 0 · 仿真 0.00 s · 连续 1 步 · 累计 1 次）\",\"at\":0}"
+    },
+    {
+      "name": "B7 归因设备同时进故障告警",
+      "ok": true,
+      "detail": "\"步进异常：harness: 步进边界注入异常 @ pt_192\""
+    },
+    {
+      "name": "B8 连续异常累计计数",
+      "ok": true,
+      "detail": "total=30 streak=30"
+    },
+    {
+      "name": "B9 到阈值保护性暂停",
+      "ok": true,
+      "detail": "running=false"
+    },
+    {
+      "name": "B9b 暂停后不再刷计数",
+      "ok": true,
+      "detail": "total=30 streak=30"
+    },
+    {
+      "name": "B10 快照暴露异常概览",
+      "ok": true,
+      "detail": "30/30"
+    },
+    {
+      "name": "B11 事件流带 error 级",
+      "ok": true,
+      "detail": "[\"error\",\"error\"]"
+    },
+    {
+      "name": "B12 复位后错误指针清零、历史总数保留",
+      "ok": true,
+      "detail": "{\"last\":null,\"streak\":0,\"total\":30}"
+    },
+    {
+      "name": "B13 复位后同一实例可正常步进",
+      "ok": true,
+      "detail": "tick 0 → 1"
+    },
+    {
+      "name": "C1 服务已起",
+      "ok": true,
+      "detail": "catalog /api/metrics /api/trends /api/alarms /api/alarms/ack /api/alarms/unack /api/speeds /api/scene /api/tags /api/events /api/audit /api/stream /api/command /api/batch /api/session /api/protocol/*\n"
+    },
+    {
+      "name": "C2 账本形状",
+      "ok": true,
+      "detail": "{\"critical\":0,\"warning\":0,\"info\":0,\"unacked\":0,\"acked\":0,\"cleared\":0}"
+    },
+    {
+      "name": "C3 聚合帧内告警即账本（同一份工作状态）",
+      "ok": true,
+      "detail": "{\"critical\":0,\"warning\":0,\"info\":0,\"unacked\":0,\"acked\":0,\"cleared\":0}"
+    },
+    {
+      "name": "C4 健康检查暴露步进异常与告警计数",
+      "ok": true,
+      "detail": "{\"stepErrors\":0,\"alarmCounts\":{\"critical\":0,\"warning\":0,\"info\":0,\"unacked\":0,\"acked\":0,\"cleared\":0}}"
+    },
+    {
+      "name": "C5 未知告警 400 结构化",
+      "ok": true,
+      "detail": "400 ALARM_NOT_FOUND"
+    },
+    {
+      "name": "C6 缺署名 400",
+      "ok": true,
+      "detail": 400
+    },
+    {
+      "name": "C7 非法 JSON 结构化拒绝",
+      "ok": true,
+      "detail": "400 INVALID_JSON"
+    },
+    {
+      "name": "C8 全程进程存活",
+      "ok": true,
+      "detail": "running=false"
+    }
+  ],
+  "notes": [
+    "A 段用注入时钟与合成条件行验证状态机本身；B/C 段才接触真实运行时。",
+    "B 段的异常由测试在 rt.step 边界注入，用于验证本项目的错误边界；不代表某个 behavior 在生产中抛过异常。"
+  ],
+  "failures": []
+}

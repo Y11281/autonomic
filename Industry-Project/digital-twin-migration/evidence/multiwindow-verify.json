@@ -1,0 +1,91 @@
+{
+  "schema": "digital-twin/multiwindow-verify@1",
+  "verifiedAt": "2026-11-14T18:06:00Z",
+  "buildStamp": "2026-11-14T18:02:56.348Z",
+  "method": {
+    "backend": "Tabbit Browser（用户浏览器）内自建 scratch 标签页，指向自建核验服务 http://127.0.0.1:4180（serve.mjs，忠实驱动）。未触碰用户既有页面 / 运行状态；命令只作用于核验服务的世界。",
+    "isolation": "核验服务端口 4180 与用户 4174、打包核验 4176 互不干扰；核验结束后 4180 已停止、scratch 标签已关闭。",
+    "pointerLockLimitation": "Tabbit foregroundPolicy=preserve 使自动化标签非浏览器级活动标签，requestPointerLock 抛 WrongDocumentError（环境限制，非代码缺陷）。故 walk 的移动/碰撞/台阶/跳跃/转向/俯仰限位改由确定性 Node 控制器 harness 验证（tests/pilot-controller.test.mjs，23/23），浏览器侧验证渲染/门/HUD/数据源。",
+    "extensionNoiseExcluded": "控制台 404（hybridaction/zybTrackerStatisticsAction）与 pageerror g[T] is not a function 均来自浏览器扩展（chrome-extension://…/SideBar.js），非本应用；应用自身 pageerror / 非扩展 404 均为 0。"
+  },
+  "views": {
+    "overview": {
+      "render": true,
+      "routing": "仅 overview 可见，walk/control/datawall hidden",
+      "source": "api / 接口驱动（引擎 忠实运行时） / 接口：已连接",
+      "kpis": { "objects": 353, "drive": 12, "tags": 206, "activeJoints": 17 },
+      "liveJoints": { "size": 45, "consistent": 45, "total": 45 },
+      "canvas": true,
+      "speedRows": 4,
+      "appErrors": 0,
+      "screenshot": "evidence/multiwindow/overview.png"
+    },
+    "walk": {
+      "render": true,
+      "gate": true,
+      "hud": ["wh-pos", "wh-speed", "wh-ground", "wh-dial", "wh-dir", "wh-fps", "wh-clock"],
+      "source": "api",
+      "hudClockAdvanced": true,
+      "spawnAfterFix": "-1.1, 0.0, 0.8（开阔地面，眼高 1.6）",
+      "appErrors": 0,
+      "screenshot": "evidence/multiwindow/walk-gate.png",
+      "controllerHarness": "tests/pilot-controller.test.mjs 23/23（前进 3.5m/s / 墙不穿透 / 0.3m 台阶抬升 / 0.6m 不爬 / 跳跃落回 / 重力落地 / yaw / 俯仰 ±89° 钳制 / E 交互 / 解锁清键）"
+    },
+    "control": {
+      "render": true,
+      "fleetDevices": 12,
+      "familyGroups": ["安全与门禁·1", "搬运与车辆·2", "分拣与转向·2", "码垛与包装·3", "输送与转运·4"],
+      "selected": "Cell gate (pt_192)",
+      "jointsReadOnly": true,
+      "jointInputs": 0,
+      "useCommand": "ok，计数 0→1（真实 usePart）",
+      "pauseResume": "pause→running:false；resume→running:true（核验服务世界）",
+      "search": "pallet → 3/12",
+      "globalTags": 206,
+      "appErrors": 0,
+      "screenshot": "evidence/multiwindow/control.png"
+    },
+    "datawall": {
+      "render": true,
+      "panels": 9,
+      "headKpis": { "devices": 12, "util": 8.3, "tags": 206, "alarm": 7 },
+      "kpis": { "objects": 353, "movingJoints": 19, "busy": 1, "limit": 7, "surfaces": 0, "commands": 3 },
+      "trendCards": 4,
+      "trendSvgs": 4,
+      "cargo": 1187,
+      "alarmRows": 7,
+      "eventRows": 4,
+      "appErrors": 0,
+      "screenshot": "evidence/multiwindow/datawall.png"
+    }
+  },
+  "multiWindowSync": {
+    "popout": "从 datawall 窗口菜单弹出独立 overview 窗口（?view=overview）",
+    "sseClients": 3,
+    "pauseFromPopout": "datawall 仿真时钟冻结 730.0→730.0，health.running=false",
+    "resumeFromPopout": "datawall 仿真时钟恢复 731.0→732.2，health.running=true",
+    "conclusion": "多窗口共享同一忠实后端，命令与状态实时跨窗同步",
+    "screenshot": "evidence/multiwindow/popout-overview.png"
+  },
+  "fixesAppliedThisRound": [
+    "walk 出生点修复：原向下探地从 target.y+20 命中货架顶（y=18）导致出生在货架顶；改为从 2.5m 低处探地、只接受 ≤0.4m 近地面命中并逐步后退，出生点落到开阔地面 y=0。",
+    "pilot 新增 place(spawn,yaw)（不请求锁定），walk 门后静态预览与 HUD 使用真实出生点而非世界原点；HUD 姿态未进入时显示『待进入』。",
+    "状态分布面板正名：catalog.states 按设备分组（idle/busy/limit），故『关节运行状态』→『设备运行状态』，图例『运动』→『运行中』（overview index.html / dashboard.ts / datawall.ts）。"
+  ],
+  "packageVerification": {
+    "file": "PACKAGE_VERIFICATION.json",
+    "passed": true,
+    "buildStamp": "2026-11-14T18:02:56.348Z",
+    "distFiles": 197,
+    "driverParity": {
+      "wholeCell": { "checks": 133358, "failures": 0, "maxAbsDelta": 0 },
+      "live": { "checks": 133358, "failures": 0, "maxAbsDelta": 0 },
+      "adapter": { "checks": 45008, "failures": 0, "maxAbsDelta": 4.897606804277199e-07 }
+    },
+    "faithfulJointRejected": 400
+  },
+  "unverified": [
+    "真实硬件 PLC / 现场协议地址 / 在线遥测：未验证（需现场地址表，禁止猜测地址）。",
+    "walk 指针锁定在真实前台浏览器中的手感：自动化环境不可行使，已由控制器 harness 覆盖力学逻辑。"
+  ]
+}

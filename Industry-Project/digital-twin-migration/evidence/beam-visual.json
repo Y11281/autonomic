@@ -1,0 +1,439 @@
+{
+  "base": "http://127.0.0.1:4174",
+  "generatedAt": "2026-11-21T18:20:43.153Z",
+  "seconds": 12,
+  "authority": {
+    "beamBearingInstances": 19,
+    "declaredBeams": 44,
+    "shownByParam": 25,
+    "hiddenByParam": 19,
+    "hiddenParts": [
+      "pt_2",
+      "pt_143",
+      "pt_208"
+    ],
+    "rangesM": {
+      "pt_144": 1.642,
+      "pt_152": 0.754,
+      "pt_153": 1.6345,
+      "pt_181": 0.47200000000000003,
+      "pt_193": 1.786,
+      "pt_194": 1.642,
+      "pt_195": 1.642,
+      "pt_196": 1.2839999999999994,
+      "pt_197": 1.1400000000000001,
+      "pt_198": 1.1400000000000001,
+      "pt_199": 1.5340000000000003,
+      "pt_200": 1.3900000000000001,
+      "pt_201": 1.3900000000000001,
+      "pt_211": 1.3706092262994058,
+      "pt_214": 1.3900000000000001,
+      "pt_215": 1.3900000000000001
+    }
+  },
+  "observed": {
+    "samples": 25,
+    "warmupSamplesBeforeFirstFullDraw": 1,
+    "measuredSamples": 24,
+    "counters": {
+      "parts": 19,
+      "beams": 44,
+      "visible": 25,
+      "shown": 25,
+      "hidden": 19
+    },
+    "aimWritesDuring": 25,
+    "tintFlipsTotal": 1,
+    "exactAgreeRatio": 1,
+    "exactAgree": 600,
+    "exactTotal": 600,
+    "staleExplainable": 0,
+    "unexplained": [],
+    "hitReadingBeams": {
+      "pt_215.lens": 24
+    },
+    "authorityDistancesMm": {
+      "pt_215.lens": [
+        "85"
+      ]
+    },
+    "movedBeams": [],
+    "redBeams": [
+      "pt_215.lens"
+    ],
+    "greenLengthErrors": [],
+    "redLengthErrors": [],
+    "hiddenLeaks": [],
+    "notDrawn": [],
+    "missingBindings": [],
+    "unexpected": [],
+    "lengthVariety": [],
+    "authorityLengthVaried": false,
+    "gaps": [],
+    "lastVisibleRows": [
+      {
+        "instanceId": "pt_144",
+        "link": "lens",
+        "packageId": "dt.diffuse-sensor",
+        "visible": true,
+        "shown": true,
+        "usedRangeM": 1.642,
+        "declaredRangeM": 10,
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "lengthM": 1.642,
+        "origin": [
+          -1.5,
+          1.08,
+          0.86
+        ],
+        "end": [
+          -1.5,
+          1.08,
+          -0.782
+        ],
+        "color": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "instanceId": "pt_152",
+        "link": "lens",
+        "packageId": "dt.diffuse-sensor",
+        "visible": true,
+        "shown": true,
+        "usedRangeM": 0.754,
+        "declaredRangeM": 10,
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "lengthM": 0.754,
+        "origin": [
+          3.2125,
+          1.08,
+          -0.782
+        ],
+        "end": [
+          3.2125,
+          1.08,
+          -0.028
+        ],
+        "color": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "instanceId": "pt_153",
+        "link": "lens",
+        "packageId": "dt.diffuse-sensor",
+        "visible": true,
+        "shown": true,
+        "usedRangeM": 1.6345,
+        "declaredRangeM": 10,
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "lengthM": 1.6345,
+        "origin": [
+          4.56,
+          1.275,
+          0.65
+        ],
+        "end": [
+          2.9255,
+          1.275,
+          0.65
+        ],
+        "color": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "instanceId": "pt_181",
+        "link": "lens",
+        "packageId": "dt.diffuse-sensor",
+        "visible": true,
+        "shown": true,
+        "usedRangeM": 0.47200000000000003,
+        "declaredRangeM": 10,
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "lengthM": 0.472,
+        "origin": [
+          4.6445,
+          1.07,
+          -1.745
+        ],
+        "end": [
+          4.1725,
+          1.07,
+          -1.745
+        ],
+        "color": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "instanceId": "pt_193",
+        "link": "beam1",
+        "packageId": "dt.light-curtain",
+        "visible": true,
+        "shown": true,
+        "usedRangeM": 1.786,
+        "declaredRangeM": 1.4,
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "lengthM": 1.786,
+        "origin": [
+          1.87,
+          1.1,
+          0.932
+        ],
+        "end": [
+          1.87,
+          1.1,
+          -0.854
+        ],
+        "color": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "instanceId": "pt_193",
+        "link": "beam2",
+        "packageId": "dt.light-curtain",
+        "visible": true,
+        "shown": true,
+        "usedRangeM": 1.786,
+        "declaredRangeM": 1.4,
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "lengthM": 1.786,
+        "origin": [
+          1.87,
+          1.3667,
+          0.932
+        ],
+        "end": [
+          1.87,
+          1.3667,
+          -0.854
+        ],
+        "color": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "instanceId": "pt_193",
+        "link": "beam3",
+        "packageId": "dt.light-curtain",
+        "visible": true,
+        "shown": true,
+        "usedRangeM": 1.786,
+        "declaredRangeM": 1.4,
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "lengthM": 1.786,
+        "origin": [
+          1.87,
+          1.6333,
+          0.932
+        ],
+        "end": [
+          1.87,
+          1.6333,
+          -0.854
+        ],
+        "color": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "instanceId": "pt_193",
+        "link": "beam4",
+        "packageId": "dt.light-curtain",
+        "visible": true,
+        "shown": true,
+        "usedRangeM": 1.786,
+        "declaredRangeM": 1.4,
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "lengthM": 1.786,
+        "origin": [
+          1.87,
+          1.9,
+          0.932
+        ],
+        "end": [
+          1.87,
+          1.9,
+          -0.854
+        ],
+        "color": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "pixels": {
+    "drawingBuffer": [
+      1280,
+      668
+    ],
+    "beamPixels": 1791,
+    "beamPixelsGreen": 1781,
+    "beamPixelsRed": 7,
+    "beamPixelsNeutral": 3,
+    "maxChannelDelta": 200,
+    "bank": {
+      "name": "dt-sensor-beams",
+      "isInstancedMesh": true,
+      "count": 25,
+      "visible": true,
+      "capacity": 32,
+      "depthTest": true,
+      "depthWrite": false,
+      "transparent": true,
+      "opacity": 0.85,
+      "toneMapped": false,
+      "colorSpaceNote": "instanceColor 为线性工作色",
+      "renderOrder": 10,
+      "castShadow": false,
+      "receiveShadow": false,
+      "raycastIsNoop": true,
+      "hasInstanceColor": true,
+      "frustumCulled": false,
+      "matrixAutoUpdate": false,
+      "firstInstanceColumnMajor": [
+        -0.006000000052154064,
+        0,
+        0,
+        0,
+        0,
+        0.006000000052154064,
+        0,
+        0,
+        0,
+        0,
+        -1.6419999599456787,
+        0,
+        -1.5,
+        1.0800000429153442,
+        0.039000000804662704,
+        1
+      ],
+      "firstInstanceColor": [
+        0,
+        1,
+        0
+      ],
+      "drawCalls": 663,
+      "triangles": 2300110
+    },
+    "pick": {
+      "beam": "pt_144.lens",
+      "lengthM": 1.642,
+      "color": [
+        0,
+        1,
+        0
+      ],
+      "ndcMid": [
+        -0.12627881122020004,
+        -0.4718600539158076
+      ],
+      "rect": [
+        0,
+        52,
+        1280,
+        668
+      ]
+    },
+    "radiusFromMatrix": 0.006,
+    "lengthFromMatrix": 1.642
+  },
+  "walk": {
+    "parts": 19,
+    "beams": 44,
+    "visible": 25,
+    "shownByParam": 25,
+    "hiddenByParam": 19,
+    "bankInstances": 25,
+    "bankVisible": true,
+    "gaps": []
+  },
+  "curtainFraming": {
+    "instanceId": "pt_193",
+    "beams": 4,
+    "center": [
+      1.87,
+      1.5,
+      0.039
+    ]
+  },
+  "pageErrors": [],
+  "checks": {
+    "绑定条数 == Node 侧独立声明数": true,
+    "showBeam=true 条数 == 权威参数解析结果": true,
+    "showBeam=false 条数 == 权威参数解析结果": true,
+    "可见束数 == showBeam=true 条数": true,
+    "showBeam=false 的束一条都没画": true,
+    "showBeam=true 的束全部画上": true,
+    "未命中（绿）束长度 == 量程": true,
+    "命中（红）束长度 == 权威被照距离": true,
+    "确实照到过货（存在命中读数）": true,
+    "逐样本与权威 beamHits 精确对齐（≥98% 且不一致都能用±1 样本时差解释）": true,
+    "首帧后每一束都持续在画（不闪断）": true,
+    "bank 实例数 == 可见束数": true,
+    "bank 材质不变量": true,
+    "bank 不投影 / 不可拾取 / 有逐实例色": true,
+    "bank 实例截面半径 == 权威 BEAM_RADIUS": true,
+    "关掉束层画面真的少掉这些像素（像素级证明画在画面里）": true,
+    "差分像素是权威束色（绿/红，不是杂色）": true,
+    "walk 视图同样绑定并绘制": true,
+    "零 gap（无声明了却绑不上的部件）": true,
+    "稳态束不逐帧标脏（aim 写次数 ~ 束数而非 束数×帧数）": true,
+    "部件静止时束原点不动": true,
+    "页面零报错": true
+  },
+  "failed": [],
+  "verdict": "PASS"
+}

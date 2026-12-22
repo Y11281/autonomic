@@ -1,0 +1,118 @@
+{
+  "schema": "digital-twin/drive-timeline-verification@1",
+  "verifiedAt": "2026-11-22T16:38:19.084Z",
+  "ok": true,
+  "checks": [
+    {
+      "id": "original-acceptance",
+      "ok": true,
+      "detail": "12 checks"
+    },
+    {
+      "id": "full-story-scans",
+      "ok": true,
+      "detail": "1400s"
+    },
+    {
+      "id": "copy-equivalence",
+      "ok": true,
+      "detail": "1384 files"
+    },
+    {
+      "id": "initial-count",
+      "ok": true,
+      "detail": 1053
+    },
+    {
+      "id": "initial-kinds",
+      "ok": true,
+      "detail": "964 boxes + 89 pallets"
+    },
+    {
+      "id": "later-count",
+      "ok": true,
+      "detail": "211 boxes, 0 pallets"
+    },
+    {
+      "id": "final-count",
+      "ok": true,
+      "detail": 1264
+    },
+    {
+      "id": "initial-process-movement",
+      "ok": true,
+      "detail": "20 boxes + 18 pallets"
+    },
+    {
+      "id": "rack-stock",
+      "ok": true,
+      "detail": "810 boxes + 55 pallets"
+    },
+    {
+      "id": "layer-arithmetic",
+      "ok": true,
+      "detail": "5 × 3 = 15"
+    },
+    {
+      "id": "robot-cycles",
+      "ok": true,
+      "detail": 39
+    },
+    {
+      "id": "outfeed-cycles",
+      "ok": true,
+      "detail": 14
+    },
+    {
+      "id": "rack-trips",
+      "ok": true,
+      "detail": 12
+    },
+    {
+      "id": "supply-trips",
+      "ok": true,
+      "detail": 2
+    },
+    {
+      "id": "last-cargo-first-seen",
+      "ok": true,
+      "detail": 1050.266667
+    },
+    {
+      "id": "last-device-event",
+      "ok": true,
+      "detail": 1059.066667
+    },
+    {
+      "id": "wrap-milestone",
+      "ok": true,
+      "detail": 107
+    },
+    {
+      "id": "lift-milestone",
+      "ok": true,
+      "detail": 20
+    },
+    {
+      "id": "deposit-milestone",
+      "ok": true,
+      "detail": 30
+    },
+    {
+      "id": "browser-console",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "id": "timeline-key-facts",
+      "ok": true,
+      "detail": "corrected facts present"
+    },
+    {
+      "id": "timeline-no-superseded-claims",
+      "ok": true,
+      "detail": "no superseded wording"
+    }
+  ],
+  "failures": []
+}

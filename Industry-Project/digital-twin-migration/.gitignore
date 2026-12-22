@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# 构建产物：交付版把 viewer/dist 一并提交，克隆后无需构建即可运行
+refine/**/preview/dist/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# Local runtime/cache
+.vite/
+__pycache__/
+*.pyc
+
+# Local editor settings
+.vscode/
+.idea/
+
+# 本地临时件（不进仓库）
+.cdp-*/
+.cdp-promo/
+.scratch-quarantine/
+logs/
+backups/
+_package-rehearsal/
+evidence/tmp*

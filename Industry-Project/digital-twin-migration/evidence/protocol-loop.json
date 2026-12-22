@@ -1,0 +1,110 @@
+{
+  "schema": "digital-twin/protocol-loop-acceptance@1",
+  "verifiedAt": "2026-12-10T01:39:32.751Z",
+  "peer": "loopback-sim",
+  "scope": "loopback",
+  "honesty": "对端是本机仿真从站（独立进程），证明的是传输/编码/解码/驱动链路真实，不证明现场语义正确。",
+  "port": 4199,
+  "loopHz": 20,
+  "pass": 13,
+  "total": 13,
+  "ok": true,
+  "results": [
+    {
+      "name": "对端身份 = loopback-sim",
+      "ok": true,
+      "detail": "peer=loopback-sim"
+    },
+    {
+      "name": "绑定数 = 100",
+      "ok": true,
+      "detail": "bindings=100"
+    },
+    {
+      "name": "驱动源 = decoded-readback",
+      "ok": true,
+      "detail": "driveSource=decoded-readback"
+    },
+    {
+      "name": "环在跑（有回灌）",
+      "ok": true,
+      "detail": "cycles=3 tagsRead=98"
+    },
+    {
+      "name": "读→写→读 往返成立",
+      "ok": true,
+      "detail": "ctl-start read-write-read 往返成功（回环模拟器，不算现场证据）"
+    },
+    {
+      "name": "回环对手被强制标 loopback-sim",
+      "ok": true,
+      "detail": "verifiedBy=loopback-sim"
+    },
+    {
+      "name": "控制命令经协议环下发",
+      "ok": true,
+      "detail": "code=QUEUED_TO_FIELD"
+    },
+    {
+      "name": "Start 字节落到从站寄存器",
+      "ok": true,
+      "detail": "writes 0 → 2"
+    },
+    {
+      "name": "仿真已推进（用于观察驱动帧）",
+      "ok": true,
+      "detail": "已继续"
+    },
+    {
+      "name": "画面速度跟随寄存器（解码值驱动三维）",
+      "ok": true,
+      "detail": "写入 0.777 · /api/state 读回 0.777"
+    },
+    {
+      "name": "仿真真值与线上值不一致被记账",
+      "ok": true,
+      "detail": "mismatches=3 偏差=3 tag=state.pt_206.lamp"
+    },
+    {
+      "name": "从站失联 → 驱动源变 frozen",
+      "ok": true,
+      "detail": "driveSource=frozen"
+    },
+    {
+      "name": "画面冻结（不补间、不换源）",
+      "ok": true,
+      "detail": "速度 0.777 → 0.777"
+    }
+  ],
+  "control": {
+    "code": "QUEUED_TO_FIELD",
+    "writesBefore": 0,
+    "writesAfter": 2
+  },
+  "poke": {
+    "instanceId": "pt_145",
+    "tag": "state.pt_145.speed",
+    "wrote": 0.777,
+    "seen": 0.777,
+    "followed": true,
+    "divergence": {
+      "mismatches": 3,
+      "maxAbsDelta": 3,
+      "tag": "state.pt_206.lamp"
+    }
+  },
+  "rtt": {
+    "ok": true,
+    "latencyMs": 1,
+    "verifiedBy": "loopback-sim"
+  },
+  "health": {
+    "driveSource": "decoded-readback",
+    "bindings": 100,
+    "fieldSim": {
+      "enabled": false,
+      "ready": false,
+      "endpoint": "127.0.0.1:1502"
+    }
+  }
+}

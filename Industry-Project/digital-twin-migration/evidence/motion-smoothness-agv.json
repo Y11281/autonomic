@@ -1,0 +1,93 @@
+{
+  "generatedAt": "2026-11-21T17:32:18.743Z",
+  "seconds": 4,
+  "source": "api",
+  "arrived": {
+    "poseHz": 27.2,
+    "frameHz": 4
+  },
+  "basePoseWrites": 18,
+  "pt_216": {
+    "rafFrames": 5,
+    "renderedFrames": 2,
+    "stepSamples": 1,
+    "meanSpeedMps": 1.0035,
+    "cv": 0,
+    "p10": 1.0035,
+    "p90": 1.0035,
+    "min": 1.0035,
+    "max": 1.0035,
+    "meanStepMm": 3033.33,
+    "histogramMm": {
+      "3033": 1
+    },
+    "distanceM": 3.033
+  },
+  "pt_217": {
+    "rafFrames": 5,
+    "renderedFrames": 2,
+    "stepSamples": 1,
+    "meanSpeedMps": 0,
+    "cv": 0,
+    "p10": 0,
+    "p90": 0,
+    "min": 0,
+    "max": 0,
+    "meanStepMm": 0,
+    "histogramMm": {
+      "0": 1
+    },
+    "distanceM": 0
+  },
+  "posePlayer": {
+    "before": {
+      "renders": 82,
+      "interpolated": 25,
+      "exact": 57,
+      "lagMs": 37.4,
+      "simRate": 1.0367,
+      "hz": 0.7
+    },
+    "after": {
+      "renders": 85,
+      "interpolated": 26,
+      "exact": 59,
+      "lagMs": 35.2,
+      "simRate": 1.0344,
+      "hz": 0.7
+    }
+  },
+  "simTime": 742.8,
+  "diag": {
+    "hasApplyPoses": true,
+    "rigEnabled": true,
+    "posePacketFirst": [
+      14.08748624380511,
+      0,
+      -11.536576720890542
+    ],
+    "posePacketLast": [
+      18.05408901857124,
+      0,
+      -11.559090531335649
+    ],
+    "nodePosAfterManual": [
+      917.25,
+      0,
+      917.5
+    ],
+    "aggregatePose": {
+      "pos": [
+        17.804093045371694,
+        0,
+        -11.557671593702564
+      ],
+      "yaw": 0.005675781006019388
+    },
+    "manual": true
+  },
+  "warmup": {
+    "rendersPerSec": 0.7,
+    "movedM": 1.55
+  }
+}

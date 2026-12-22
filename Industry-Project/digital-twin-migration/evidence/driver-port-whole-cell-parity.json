@@ -1,0 +1,119 @@
+{
+ "kind": "driver-port-whole-cell-parity",
+ "purpose": "Decisive acceptance gate: the VENDORED 引擎 runtime in v13 reproduces the authoritative whole-cell original effect (Layer A kinematics + Layer B signal source + Layer C cargo verdict), tick for tick, vs the 引擎-rooted reference.",
+ "generatedAt": "2026-11-15T06:22:19.718Z",
+ "method": "Vendored runtime (runtime/oip) run through createPlcDemoScene + demoProject + ladderSpec + runProjectTest + the same vendored Jolt, with the recorder copied verbatim from the reference capture. Compared event-stream-by-event-stream (grouped by key) at tolerance 1e-6, bools exact.",
+ "authority": {
+  "vendoredRuntimeRoot": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\runtime\\oip",
+  "referenceEvidence": "evidence/driver-parity-whole-cell.json",
+  "referenceGeneratedAt": "2026-11-14T15:59:03.301Z",
+  "joltVendorTgzSha256": "bfb73ebff5a582efb0e947fa3d7b2fe60fe91387c1ce252c450247bdfe2084e6",
+  "referenceJoltVendorTgzSha256": "bfb73ebff5a582efb0e947fa3d7b2fe60fe91387c1ce252c450247bdfe2084e6",
+  "shippedProgramSha256": "fdd983623c7236565d882abdc00c296d01f66c16d621bee0a33e100a32475d97",
+  "referenceShippedProgramSha256": "fdd983623c7236565d882abdc00c296d01f66c16d621bee0a33e100a32475d97"
+ },
+ "tolerance": 0.000001,
+ "deviceMotion": {
+  "keys": 109,
+  "actualEvents": 10463,
+  "expectedEvents": 10463,
+  "countFail": 0,
+  "checks": 96762,
+  "failures": 0,
+  "maxAbsDelta": 0,
+  "firstFailures": []
+ },
+ "signalTimeline": {
+  "keys": 206,
+  "actualEvents": 9118,
+  "expectedEvents": 9118,
+  "countFail": 0,
+  "checks": 36472,
+  "failures": 0,
+  "maxAbsDelta": 0,
+  "firstFailures": []
+ },
+ "cargoCount": {
+  "keys": 1,
+  "actualEvents": 31,
+  "expectedEvents": 31,
+  "countFail": 0,
+  "checks": 124,
+  "failures": 0,
+  "maxAbsDelta": 0,
+  "firstFailures": []
+ },
+ "acceptance": {
+  "vendoredOk": true,
+  "referenceOk": true,
+  "okMatch": true,
+  "checksMatch": true,
+  "vendoredChecks": [
+   {
+    "ok": true,
+    "detail": "count(box) reached ≥ 970 at t=10.03s"
+   },
+   {
+    "ok": true,
+    "detail": "count(zone [2.2125, 0.5, -3]..[5.2125, 2.5, 3]) reached ≥ 2 at t=0.02s"
+   },
+   {
+    "ok": true,
+    "detail": "RowReady reached = true at t=5.87s"
+   },
+   {
+    "ok": true,
+    "detail": "LayerReady reached = true at t=10.25s"
+   },
+   {
+    "ok": true,
+    "detail": "pose(pt_216.x) reached ≤ 15 at t=66.35s"
+   },
+   {
+    "ok": true,
+    "detail": "count(zone [-100, -5, -100]..[100, -0.25, 100]) stayed = 0 for the whole run"
+   },
+   {
+    "ok": true,
+    "detail": "Main.caseClear stayed = true for the whole run"
+   },
+   {
+    "ok": true,
+    "detail": "Main.feedClear stayed = true for the whole run"
+   },
+   {
+    "ok": true,
+    "detail": "Main.outClear stayed = true for the whole run"
+   },
+   {
+    "ok": true,
+    "detail": "CaseMuted reached = true at t=4.27s"
+   },
+   {
+    "ok": true,
+    "detail": "FeedMuted reached = true at t=8.03s"
+   },
+   {
+    "ok": true,
+    "detail": "OutMuted reached = true at t=40.18s"
+   }
+  ]
+ },
+ "crossCheck": {
+  "vendoredScans": 5399,
+  "referenceScans": 5399,
+  "vendoredShared": 153,
+  "referenceShared": 153,
+  "vendoredMismatches": 0,
+  "referenceMismatches": 0,
+  "crossMatch": true,
+  "statesMatch": true
+ },
+ "totals": {
+  "checks": 133358,
+  "failures": 0,
+  "maxAbsDelta": 0
+ },
+ "passed": true,
+ "result": "PASS - vendored runtime reproduces the whole-cell original effect (parity)"
+}

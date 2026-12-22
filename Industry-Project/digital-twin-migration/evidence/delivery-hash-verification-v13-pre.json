@@ -1,0 +1,10 @@
+{
+  "schema": "digital-twin/delivery-hash-verification@1",
+  "generatedAt": "2026-11-20T15:45:56.688Z",
+  "manifestFiles": 2448,
+  "mismatches": [],
+  "missing": [],
+  "extras": [],
+  "rootEntryMatches": true,
+  "ok": true
+}

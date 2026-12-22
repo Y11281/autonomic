@@ -1,0 +1,2521 @@
+{
+ "view": "lamps-stack",
+ "waitedMs": 2015,
+ "active": true,
+ "samples": [
+  {
+   "frame": {
+    "tick": 700,
+    "clock": 11.667,
+    "values": {
+     "pt_1": {
+      "speed": 1
+     },
+     "pt_2": {
+      "speed": 1
+     },
+     "pt_145": {
+      "diverted": true
+     },
+     "pt_149": {
+      "speed": 1
+     },
+     "pt_150": {
+      "active": true
+     },
+     "pt_151": {
+      "raised": false,
+      "speed": 0
+     },
+     "pt_159": {
+      "value": 1
+     },
+     "pt_160": {
+      "jobs": -1
+     },
+     "pt_162": {
+      "speed": 0
+     },
+     "pt_179": {
+      "raised": true,
+      "speed": 0.6000000238418579
+     },
+     "pt_192": {
+      "open": false
+     },
+     "pt_205": {
+      "speed": 0.6000000238418579
+     },
+     "pt_207": {
+      "speed": 0
+     },
+     "pt_209": {
+      "speed": 0,
+      "deckAngleDeg": 0,
+      "rollerSpeed": 0
+     },
+     "pt_210": {
+      "speed": 0
+     }
+    },
+    "conveyorSpeeds": {
+     "pt_1": 1,
+     "pt_2": 1,
+     "pt_149": 1,
+     "pt_151": 0,
+     "pt_162": 0,
+     "pt_179": 0,
+     "pt_205": 0.6000000238418579,
+     "pt_207": 0,
+     "pt_209": 0,
+     "pt_210": 0
+    },
+    "lamps": {
+     "pt_143": {
+      "scan": true,
+      "read": true
+     },
+     "pt_144": {
+      "led": false
+     },
+     "pt_145": {
+      "green": false,
+      "red": true
+     },
+     "pt_152": {
+      "led": false
+     },
+     "pt_153": {
+      "led": true
+     },
+     "pt_156": {
+      "cap": true
+     },
+     "pt_157": {
+      "cap": false
+     },
+     "pt_158": {
+      "cap": false
+     },
+     "pt_159": {
+      "seg1": true,
+      "seg2": false,
+      "seg3": false,
+      "seg4": false,
+      "seg5": false,
+      "seg6": false,
+      "seg7": false,
+      "seg8": false
+     },
+     "pt_160": {
+      "vacuumLamp": false
+     },
+     "pt_181": {
+      "led": false
+     },
+     "pt_193": {
+      "ossd": true,
+      "stop": false,
+      "muting": false
+     },
+     "pt_194": {
+      "led": false
+     },
+     "pt_195": {
+      "led": false
+     },
+     "pt_196": {
+      "ossd": true,
+      "stop": false,
+      "muting": false
+     },
+     "pt_197": {
+      "led": false
+     },
+     "pt_198": {
+      "led": false
+     },
+     "pt_199": {
+      "ossd": true,
+      "stop": false,
+      "muting": false
+     },
+     "pt_200": {
+      "led": false
+     },
+     "pt_201": {
+      "led": false
+     },
+     "pt_206": {
+      "ready": false,
+      "low": false
+     },
+     "pt_208": {
+      "beacon": false
+     },
+     "pt_211": {
+      "led": false
+     },
+     "pt_214": {
+      "led": false
+     },
+     "pt_215": {
+      "led": false
+     },
+     "pt_216": {
+      "beacon": false
+     },
+     "pt_217": {
+      "beacon": true
+     },
+     "pt_319": {
+      "cap": false
+     },
+     "pt_320": {
+      "cap": false
+     },
+     "pt_321": {
+      "cap": false
+     },
+     "pt_322": {
+      "cap": false
+     }
+    },
+    "beams": {
+     "pt_2": {
+      "lanes": 16,
+      "hits": 4,
+      "d0": 0.5
+     },
+     "pt_143": {
+      "lanes": 1,
+      "hits": 1,
+      "d0": 0.24988
+     },
+     "pt_144": {
+      "lanes": 1,
+      "hits": 0,
+      "d0": 1.642
+     },
+     "pt_152": {
+      "lanes": 1,
+      "hits": 0,
+      "d0": 0.754
+     },
+     "pt_153": {
+      "lanes": 1,
+      "hits": 1,
+      "d0": 0.26249
+     },
+     "pt_181": {
+      "lanes": 1,
+      "hits": 0,
+      "d0": 0.472
+     },
+     "pt_193": {
+      "lanes": 4,
+      "hits": 0,
+      "d0": 1.786
+     },
+     "pt_194": {
+      "lanes": 1,
+      "hits": 0,
+      "d0": 1.642
+     },
+     "pt_195": {
+      "lanes": 1,
+      "hits": 0,
+      "d0": 1.642
+     },
+     "pt_196": {
+      "lanes": 4,
+      "hits": 0,
+      "d0": 1.284
+     },
+     "pt_197": {
+      "lanes": 1,
+      "hits": 0,
+      "d0": 1.14
+     },
+     "pt_198": {
+      "lanes": 1,
+      "hits": 0,
+      "d0": 1.14
+     },
+     "pt_199": {
+      "lanes": 4,
+      "hits": 0,
+      "d0": 1.534
+     },
+     "pt_200": {
+      "lanes": 1,
+      "hits": 0,
+      "d0": 1.39
+     },
+     "pt_201": {
+      "lanes": 1,
+      "hits": 0,
+      "d0": 1.39
+     },
+     "pt_208": {
+      "lanes": 2,
+      "hits": 2,
+      "d0": 0.51849
+     },
+     "pt_211": {
+      "lanes": 1,
+      "hits": 0,
+      "d0": 1.37061
+     },
+     "pt_214": {
+      "lanes": 1,
+      "hits": 0,
+      "d0": 1.39
+     },
+     "pt_215": {
+      "lanes": 1,
+      "hits": 0,
+      "d0": 1.39
+     }
+    }
+   },
+   "probe": [
+    {
+     "partId": "pt_159",
+     "meshes": [
+      {
+       "name": "mesh_315",
+       "v": 100,
+       "c": [
+        0.0086,
+        0.0091,
+        0.011
+       ],
+       "e": [
+        0,
+        0,
+        0
+       ],
+       "ei": 1,
+       "op": 1,
+       "off": null,
+       "glow": 0
+      },
+      {
+       "name": "mesh_316",
+       "v": 100,
+       "c": [
+        0.0086,
+        0.0091,
+        0.011
+       ],
+       "e": [
+        0,
+        0,
+        0
+       ],
+       "ei": 1,
+       "op": 1,
+       "off": null,
+       "glow": 0
+      },
+      {
+       "name": "mesh_317",
+       "v": 100,
+       "c": [
+        0.0086,
+        0.0091,
+        0.011
+       ],
+       "e": [
+        0,
+        0,
+        0
+       ],
+       "ei": 1,
+       "op": 1,
+       "off": null,
+       "glow": 0
+      },
+      {
+       "name": "mesh_318",
+       "v": 100,
+       "c": [
+        0.792,
+        0.819,
+        0.933
+       ],
+       "e": [
+        0,
+        0,
+        0
+       ],
+       "ei": 1,
+       "op": 1,
+       "off": null,
+       "glow": 0
+      },
+      {
+       "name": "mesh_319",
+       "v": 100,
+       "c": [
+        0.0086,
+        0.0091,
+        0.011
+       ],
+       "e": [
+        0,
+        0,
+        0
+       ],
+       "ei": 1,
+       "op": 1,
+       "off": null,
+       "glow": 0,
+       "count": 3,
+       "m0": [
+        0.0365,
+        0,
+        0,
+        0,
+        0,
+        0.006,
+        0,
+        0,
+        0,
+        0,
+        0.0365,
+        0,
+        0,
+        0,
+        0,
+        1
+       ],
+       "ic": null
+      },
+      {
+       "name": "mesh_320",
+       "v": 100,
+       "c": [
+        0.0086,
+        0.0091,
+        0.011
+       ],
+       "e": [
+        0,
+        0,
+        0
+       ],
+       "ei": 1,
+       "op": 1,
+       "off": null,
+       "glow": 0
+      },
+      {
+       "name": "mesh_321",
+       "v": 100,
+       "c": [
+        0.0086,
+        0.0091,
+        0.011
+       ],
+       "e": [
+        0,
+        0,
+        0
+       ],
+       "ei": 1,
+       "op": 1,
+       "off": null,
+       "glow": 0
+      },
+      {
+       "name": "mesh_322",
+       "v": 83,
+       "c": [
+        0.0086,
+        0.0091,
+        0.011
+       ],
+       "e": [
+        0,
+        0,
+        0
+       ],
+       "ei": 1,
+       "op": 1,
+       "off": null,
+       "glow": 0
+      },
+      {
+       "name": "mesh_323",
+       "v": 100,
+       "c": [
+        1,
+        1,
+        1
+       ],
+       "e": [
+        0,
+        0,
+        0
+       ],
+       "ei": 1,
+       "op": 1,
+       "off": null,
+       "glow": 1,
+       "count": 8,
+       "m0": [
+        0.035,
+        0,
+        0,
+        0,
+        0,
+        0.05,
+        0,
+        0,
+        0,
+        0,
+        0.035,
+        0,
+        0,
+        0.246,
+        0,
+        1
+       ],
+       "ic": [
+        0.02315,
+        0.33716,
+        0.04231,
+        0.1381,
+        0.0864,
+        0.0189
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "frame": {
+    "tick": 820,
+    "clock": 13.667,
+    "values": {
+     "pt_1": {
+      "speed": 1
+     },
+     "pt_2": {
+      "speed": 1
+     },
+     "pt_145": {
+      "diverted": true
+     },
+     "pt_149": {
+      "speed": 1
+     },
+     "pt_150": {
+      "active": true
+     },
+     "pt_151": {
+      "raised": false,
+      "speed": 0
+     },
+     "pt_159": {
+      "value": 1
+     },
+     "pt_160": {
+      "jobs": -1
+     },
+     "pt_162": {
+      "speed": 0
+     },
+     "pt_179": {
+      "raised": false,
+      "speed": 0
+     },
+     "pt_192": {
+      "open": false
+     },
+     "pt_205": {
+      "speed": 0
+     },
+     "pt_207": {
+      "speed": 0
+     },
+     "pt_209": {
+      "speed": 0,
+      "deckAngleDeg": 0,
+      "rollerSpeed": 0
+     },
+     "pt_210": {
+      "speed": 0
+     }
+    },
+    "conveyorSpeeds": {
+     "pt_1": 1,
+     "pt_2": 1,
+     "pt_149": 1,
+     "pt_151": 0,
+     "pt_162": 0,
+     "pt_179": 0,
+     "pt_205": 0,
+     "pt_207": 0,
+     "pt_209": 0,
+     "pt_210": 0
+    },
+    "lamps": {
+     "pt_143": {
+      "scan": true,
+      "read": true
+     },
+     "pt_144": {
+      "led": false
+     },
+     "pt_145": {
+      "green": false,
+      "red": true
+     },
+     "pt_152": {
+      "led": false
+     },
+     "pt_153": {
+      "led": true
+     },
+     "pt_156": {
+      "cap": true
+     },
+     "pt_157": {
+      "cap": false
+     },
+     "pt_158": {
+      "cap": false
+     },
+     "pt_159": {
+      "seg1": true,
+      "seg2": false,
+      "seg3": false,
+      "seg4": false,
+      "seg5": false,
+      "seg6": false,
+      "seg7": false,
+      "seg8": false
+     },
+     "pt_160": {
+      "vacuumLamp": false
+     },
+     "pt_181": {
+      "led": true
+     },
+     "pt_193": {
+      "ossd": true,
+      "stop": false,
+      "muting": false
+     },
+     "pt_194": {
+      "led": false
+     },
+     "pt_195": {
+      "led": false
+     },
+     "pt_196": {
+      "ossd": true,
+      "stop": false,
+      "muting": false
+     },
+     "pt_197": {
+      "led": false
+     },
+     "pt_198": {
+      "led": false
+     },
+     "pt_199": {
+      "ossd": true,
+      "stop": false,
+      "muting": false
+     },
+     "pt_200": {
+      "led": false
+     },
+     "pt_201": {
+      "led": false
+     },
+     "pt_206": {
+      "ready": false,
+      "low": false
+     },
+     "pt_208": {
+      "beacon": false
+     },
+     "pt_211": {
+      "led": false
+     },
+     "pt_214": {
+      "led": false
+     },
+     "pt_215": {
+      "led": false
+     },
+     "pt_216": {
+      "beacon": false
+     },
+     "pt_217": {
+      "beacon": true
+     },
+     "pt_319": {
+      "cap": false
+     },
+     "pt_320": {
+      "cap": false
+     },
+     "pt_321": {
+      "cap": false
+     },
+     "pt_322": {
+      "cap": false
+     }
+    },
+    "beams": {
+     "pt_2": {
+      "lanes": 16,
+      "hits": 3,
+      "d0": 0.5
+     },
+     "pt_143": {
+      "lanes": 1,
+      "hits": 1,
+      "d0": 0.24978
+     },
+     "pt_144": {
+      "lanes": 1,
+      "hits": 0,
+      "d0": 1.642
+     },
+     "pt_152": {
+      "lanes": 1,
+      "hits": 0,
+      "d0": 0.754
+     },
+     "pt_153": {
+      "lanes": 1,
+      "hits": 1,
+      "d0": 0.26246
+     },
+     "pt_181": {
+      "lanes": 1,
+      "hits": 1,
+      "d0": 0.33545
+     },
+     "pt_193": {
+      "lanes": 4,
+      "hits": 0,
+      "d0": 1.786
+     },
+     "pt_194": {
+      "lanes": 1,
+      "hits": 0,
+      "d0": 1.642
+     },
+     "pt_195": {
+      "lanes": 1,
+      "hits": 0,
+      "d0": 1.642
+     },
+     "pt_196": {
+      "lanes": 4,
+      "hits": 0,
+      "d0": 1.284
+     },
+     "pt_197": {
+      "lanes": 1,
+      "hits": 0,
+      "d0": 1.14
+     },
+     "pt_198": {
+      "lanes": 1,
+      "hits": 0,
+      "d0": 1.14
+     },
+     "pt_199": {
+      "lanes": 4,
+      "hits": 0,
+      "d0": 1.534
+     },
+     "pt_200": {
+      "lanes": 1,
+      "hits": 0,
+      "d0": 1.39
+     },
+     "pt_201": {
+      "lanes": 1,
+      "hits": 0,
+      "d0": 1.39
+     },
+     "pt_208": {
+      "lanes": 2,
+      "hits": 2,
+      "d0": 0.56257
+     },
+     "pt_211": {
+      "lanes": 1,
+      "hits": 0,
+      "d0": 1.37061
+     },
+     "pt_214": {
+      "lanes": 1,
+      "hits": 0,
+      "d0": 1.39
+     },
+     "pt_215": {
+      "lanes": 1,
+      "hits": 0,
+      "d0": 1.39
+     }
+    }
+   },
+   "probe": [
+    {
+     "partId": "pt_159",
+     "meshes": [
+      {
+       "name": "mesh_315",
+       "v": 100,
+       "c": [
+        0.0086,
+        0.0091,
+        0.011
+       ],
+       "e": [
+        0,
+        0,
+        0
+       ],
+       "ei": 1,
+       "op": 1,
+       "off": null,
+       "glow": 0
+      },
+      {
+       "name": "mesh_316",
+       "v": 100,
+       "c": [
+        0.0086,
+        0.0091,
+        0.011
+       ],
+       "e": [
+        0,
+        0,
+        0
+       ],
+       "ei": 1,
+       "op": 1,
+       "off": null,
+       "glow": 0
+      },
+      {
+       "name": "mesh_317",
+       "v": 100,
+       "c": [
+        0.0086,
+        0.0091,
+        0.011
+       ],
+       "e": [
+        0,
+        0,
+        0
+       ],
+       "ei": 1,
+       "op": 1,
+       "off": null,
+       "glow": 0
+      },
+      {
+       "name": "mesh_318",
+       "v": 100,
+       "c": [
+        0.792,
+        0.819,
+        0.933
+       ],
+       "e": [
+        0,
+        0,
+        0
+       ],
+       "ei": 1,
+       "op": 1,
+       "off": null,
+       "glow": 0
+      },
+      {
+       "name": "mesh_319",
+       "v": 100,
+       "c": [
+        0.0086,
+        0.0091,
+        0.011
+       ],
+       "e": [
+        0,
+        0,
+        0
+       ],
+       "ei": 1,
+       "op": 1,
+       "off": null,
+       "glow": 0,
+       "count": 3,
+       "m0": [
+        0.0365,
+        0,
+        0,
+        0,
+        0,
+        0.006,
+        0,
+        0,
+        0,
+        0,
+        0.0365,
+        0,
+        0,
+        0,
+        0,
+        1
+       ],
+       "ic": null
+      },
+      {
+       "name": "mesh_320",
+       "v": 100,
+       "c": [
+        0.0086,
+        0.0091,
+        0.011
+       ],
+       "e": [
+        0,
+        0,
+        0
+       ],
+       "ei": 1,
+       "op": 1,
+       "off": null,
+       "glow": 0
+      },
+      {
+       "name": "mesh_321",
+       "v": 100,
+       "c": [
+        0.0086,
+        0.0091,
+        0.011
+       ],
+       "e": [
+        0,
+        0,
+        0
+       ],
+       "ei": 1,
+       "op": 1,
+       "off": null,
+       "glow": 0
+      },
+      {
+       "name": "mesh_322",
+       "v": 83,
+       "c": [
+        0.0086,
+        0.0091,
+        0.011
+       ],
+       "e": [
+        0,
+        0,
+        0
+       ],
+       "ei": 1,
+       "op": 1,
+       "off": null,
+       "glow": 0
+      },
+      {
+       "name": "mesh_323",
+       "v": 100,
+       "c": [
+        1,
+        1,
+        1
+       ],
+       "e": [
+        0,
+        0,
+        0
+       ],
+       "ei": 1,
+       "op": 1,
+       "off": null,
+       "glow": 1,
+       "count": 8,
+       "m0": [
+        0.035,
+        0,
+        0,
+        0,
+        0,
+        0.05,
+        0,
+        0,
+        0,
+        0,
+        0.035,
+        0,
+        0,
+        0.246,
+        0,
+        1
+       ],
+       "ic": [
+        0.02315,
+        0.33716,
+        0.04231,
+        0.1381,
+        0.0864,
+        0.0189
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "rig": {
+  "counts": {
+   "lamps": 37,
+   "banks": 2,
+   "spins": 7,
+   "scrolls": 2,
+   "beams": 32,
+   "squashes": 1,
+   "basePoses": 15
+  },
+  "gaps": [
+   "conveyorSpeeds: 本场景无 finish:roller mesh link / belt 拷贝（与 引擎 同，运动走 values）",
+   "displays: 导出 GLB 不含 textFrom 标签网格（全场景 rig.json 无 textFrom link）",
+   "copySpeeds: 帧无该通道（无 posable conveying array）",
+   "beamHits: barcode-scanner / stretch-wrapper 的指示已由 lamps 通道承担，无独立传感面靶（冗余不重复驱动）"
+  ],
+  "parts": {
+   "pt_1": {
+    "lamps": [],
+    "banks": [],
+    "spins": [
+     {
+      "key": "speed",
+      "radius": 0.024,
+      "angle": 2.67885,
+      "offset": 0.42635
+     }
+    ],
+    "scrolls": [],
+    "beams": [],
+    "squashes": [],
+    "basePose": null
+   },
+   "pt_2": {
+    "lamps": [],
+    "banks": [],
+    "spins": [],
+    "scrolls": [],
+    "beams": [
+     {
+      "name": "e0",
+      "emissive": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "name": "e1",
+      "emissive": [
+       0.444,
+       0.2365,
+       0.001
+      ]
+     },
+     {
+      "name": "e2",
+      "emissive": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "name": "e3",
+      "emissive": [
+       0.444,
+       0.2365,
+       0.001
+      ]
+     },
+     {
+      "name": "e4",
+      "emissive": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "name": "e5",
+      "emissive": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "name": "e6",
+      "emissive": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "name": "e7",
+      "emissive": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "name": "e8",
+      "emissive": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "name": "e9",
+      "emissive": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "name": "e10",
+      "emissive": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "name": "e11",
+      "emissive": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "name": "e12",
+      "emissive": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "name": "e13",
+      "emissive": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "name": "e14",
+      "emissive": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "name": "e15",
+      "emissive": [
+       0.444,
+       0.2365,
+       0.001
+      ]
+     }
+    ],
+    "squashes": [],
+    "basePose": null
+   },
+   "pt_143": {
+    "lamps": [
+     {
+      "name": "scan",
+      "on": true,
+      "color": [
+       1,
+       0.05,
+       0.03
+      ],
+      "emissive": [
+       1,
+       0.05,
+       0.03
+      ],
+      "ei": 1,
+      "opacity": 1
+     },
+     {
+      "name": "read",
+      "on": true,
+      "color": [
+       0.1,
+       1,
+       0.2
+      ],
+      "emissive": [
+       0.1,
+       1,
+       0.2
+      ],
+      "ei": 1,
+      "opacity": 1
+     }
+    ],
+    "banks": [],
+    "spins": [],
+    "scrolls": [],
+    "beams": [],
+    "squashes": [],
+    "basePose": null
+   },
+   "pt_144": {
+    "lamps": [
+     {
+      "name": "led",
+      "on": true,
+      "color": [
+       1,
+       0.35,
+       0
+      ],
+      "emissive": [
+       1,
+       0.35,
+       0
+      ],
+      "ei": 1,
+      "opacity": 1
+     }
+    ],
+    "banks": [],
+    "spins": [],
+    "scrolls": [],
+    "beams": [
+     {
+      "name": "lens",
+      "emissive": [
+       0.4,
+       0.14,
+       0
+      ]
+     }
+    ],
+    "squashes": [],
+    "basePose": null
+   },
+   "pt_145": {
+    "lamps": [
+     {
+      "name": "red",
+      "on": true,
+      "color": [
+       0.74902,
+       0.05098,
+       0.05098
+      ],
+      "emissive": [
+       0.74902,
+       0.05098,
+       0.05098
+      ],
+      "ei": 1,
+      "opacity": 1
+     },
+     {
+      "name": "green",
+      "on": false,
+      "color": [
+       0.15295,
+       0.31398,
+       0.14995
+      ],
+      "emissive": [
+       0,
+       0,
+       0
+      ],
+      "ei": 0,
+      "opacity": 1
+     }
+    ],
+    "banks": [],
+    "spins": [],
+    "scrolls": [],
+    "beams": [],
+    "squashes": [],
+    "basePose": null
+   },
+   "pt_149": {
+    "lamps": [],
+    "banks": [],
+    "spins": [
+     {
+      "key": "speed",
+      "radius": 0.024,
+      "angle": 2.67885,
+      "offset": 0.42635
+     }
+    ],
+    "scrolls": [],
+    "beams": [],
+    "squashes": [],
+    "basePose": null
+   },
+   "pt_151": {
+    "lamps": [],
+    "banks": [],
+    "spins": [],
+    "scrolls": [
+     {
+      "key": "speed",
+      "tiles": 16,
+      "offset": -0.624
+     }
+    ],
+    "beams": [],
+    "squashes": [],
+    "basePose": null
+   },
+   "pt_152": {
+    "lamps": [
+     {
+      "name": "led",
+      "on": false,
+      "color": [
+       0.02315,
+       0.02624,
+       0.03071
+      ],
+      "emissive": [
+       0,
+       0,
+       0
+      ],
+      "ei": 0,
+      "opacity": 1
+     }
+    ],
+    "banks": [],
+    "spins": [],
+    "scrolls": [],
+    "beams": [
+     {
+      "name": "lens",
+      "emissive": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "squashes": [],
+    "basePose": null
+   },
+   "pt_153": {
+    "lamps": [
+     {
+      "name": "led",
+      "on": true,
+      "color": [
+       1,
+       0.35,
+       0
+      ],
+      "emissive": [
+       1,
+       0.35,
+       0
+      ],
+      "ei": 1,
+      "opacity": 1
+     }
+    ],
+    "banks": [],
+    "spins": [],
+    "scrolls": [],
+    "beams": [
+     {
+      "name": "lens",
+      "emissive": [
+       0.4,
+       0.14,
+       0
+      ]
+     }
+    ],
+    "squashes": [],
+    "basePose": null
+   },
+   "pt_156": {
+    "lamps": [
+     {
+      "name": "cap",
+      "on": true,
+      "color": [
+       0.007,
+       0.4508,
+       0.0048
+      ],
+      "emissive": [
+       0.007,
+       0.4508,
+       0.0048
+      ],
+      "ei": 1,
+      "opacity": 1
+     }
+    ],
+    "banks": [],
+    "spins": [],
+    "scrolls": [],
+    "beams": [],
+    "squashes": [],
+    "basePose": null
+   },
+   "pt_157": {
+    "lamps": [
+     {
+      "name": "cap",
+      "on": false,
+      "color": [
+       0.0103,
+       0.0103,
+       0.0103
+      ],
+      "emissive": [
+       0,
+       0,
+       0
+      ],
+      "ei": 0,
+      "opacity": 1
+     }
+    ],
+    "banks": [],
+    "spins": [],
+    "scrolls": [],
+    "beams": [],
+    "squashes": [],
+    "basePose": null
+   },
+   "pt_158": {
+    "lamps": [
+     {
+      "name": "cap",
+      "on": false,
+      "color": [
+       0.448,
+       0.0072,
+       0.0049
+      ],
+      "emissive": [
+       0,
+       0,
+       0
+      ],
+      "ei": 0,
+      "opacity": 1
+     }
+    ],
+    "banks": [],
+    "spins": [],
+    "scrolls": [],
+    "beams": [],
+    "squashes": [],
+    "basePose": null
+   },
+   "pt_159": {
+    "lamps": [],
+    "banks": [
+     {
+      "slots": [
+       {
+        "name": "seg1",
+        "on": true,
+        "color": [
+         0.02315,
+         0.33716,
+         0.04231
+        ],
+        "glow": [
+         0.02315,
+         0.33716,
+         0.04231,
+         0.9216
+        ]
+       },
+       {
+        "name": "seg2",
+        "on": false,
+        "color": [
+         0.1381,
+         0.0864,
+         0.0189
+        ],
+        "glow": [
+         0,
+         0,
+         0,
+         1
+        ]
+       },
+       {
+        "name": "seg3",
+        "on": false,
+        "color": [
+         0.1079,
+         0.0181,
+         0.0212
+        ],
+        "glow": [
+         0,
+         0,
+         0,
+         1
+        ]
+       },
+       {
+        "name": "seg4",
+        "on": false,
+        "color": [
+         0.0167,
+         0.033,
+         0.1124
+        ],
+        "glow": [
+         0,
+         0,
+         0,
+         1
+        ]
+       },
+       {
+        "name": "seg5",
+        "on": false,
+        "color": [
+         0.1267,
+         0.1281,
+         0.1312
+        ],
+        "glow": [
+         0,
+         0,
+         0,
+         1
+        ]
+       },
+       {
+        "name": "seg6",
+        "on": false,
+        "color": [
+         0.017,
+         0.0624,
+         0.0242
+        ],
+        "glow": [
+         0,
+         0,
+         0,
+         1
+        ]
+       },
+       {
+        "name": "seg7",
+        "on": false,
+        "color": [
+         0.1381,
+         0.0864,
+         0.0189
+        ],
+        "glow": [
+         0,
+         0,
+         0,
+         1
+        ]
+       },
+       {
+        "name": "seg8",
+        "on": false,
+        "color": [
+         0.1079,
+         0.0181,
+         0.0212
+        ],
+        "glow": [
+         0,
+         0,
+         0,
+         1
+        ]
+       }
+      ]
+     }
+    ],
+    "spins": [],
+    "scrolls": [],
+    "beams": [],
+    "squashes": [],
+    "basePose": null
+   },
+   "pt_160": {
+    "lamps": [
+     {
+      "name": "vacuumLamp",
+      "on": false,
+      "color": [
+       0.03,
+       0.06,
+       0.03
+      ],
+      "emissive": [
+       0,
+       0,
+       0
+      ],
+      "ei": 0,
+      "opacity": 1
+     }
+    ],
+    "banks": [],
+    "spins": [],
+    "scrolls": [],
+    "beams": [],
+    "squashes": [
+     {
+      "signal": "vacuumLamp",
+      "cur": 0,
+      "scaleY": 1,
+      "posY": 0,
+      "anchorY": -0.0532,
+      "baseY": 0,
+      "baseScaleY": 1,
+      "frac": 0.15
+     }
+    ],
+    "basePose": null
+   },
+   "pt_162": {
+    "lamps": [],
+    "banks": [],
+    "spins": [
+     {
+      "key": "speed",
+      "radius": 0.024,
+      "angle": 0,
+      "offset": 0
+     }
+    ],
+    "scrolls": [],
+    "beams": [],
+    "squashes": [],
+    "basePose": null
+   },
+   "pt_179": {
+    "lamps": [],
+    "banks": [],
+    "spins": [],
+    "scrolls": [
+     {
+      "key": "speed",
+      "tiles": 16,
+      "offset": -0.0176
+     }
+    ],
+    "beams": [],
+    "squashes": [],
+    "basePose": null
+   },
+   "pt_181": {
+    "lamps": [
+     {
+      "name": "led",
+      "on": true,
+      "color": [
+       1,
+       0.35,
+       0
+      ],
+      "emissive": [
+       1,
+       0.35,
+       0
+      ],
+      "ei": 1,
+      "opacity": 1
+     }
+    ],
+    "banks": [],
+    "spins": [],
+    "scrolls": [],
+    "beams": [
+     {
+      "name": "lens",
+      "emissive": [
+       0.4,
+       0.14,
+       0
+      ]
+     }
+    ],
+    "squashes": [],
+    "basePose": null
+   },
+   "pt_193": {
+    "lamps": [
+     {
+      "name": "ossd",
+      "on": true,
+      "color": [
+       0.1,
+       1,
+       0.2
+      ],
+      "emissive": [
+       0.1,
+       1,
+       0.2
+      ],
+      "ei": 1,
+      "opacity": 1
+     },
+     {
+      "name": "stop",
+      "on": false,
+      "color": [
+       0.18,
+       0.18,
+       0.18
+      ],
+      "emissive": [
+       0,
+       0,
+       0
+      ],
+      "ei": 0,
+      "opacity": 1
+     },
+     {
+      "name": "muting",
+      "on": false,
+      "color": [
+       0.18,
+       0.18,
+       0.18
+      ],
+      "emissive": [
+       0,
+       0,
+       0
+      ],
+      "ei": 0,
+      "opacity": 1
+     }
+    ],
+    "banks": [],
+    "spins": [],
+    "scrolls": [],
+    "beams": [
+     {
+      "name": "windows",
+      "emissive": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "squashes": [],
+    "basePose": null
+   },
+   "pt_194": {
+    "lamps": [
+     {
+      "name": "led",
+      "on": false,
+      "color": [
+       0.02315,
+       0.02624,
+       0.03071
+      ],
+      "emissive": [
+       0,
+       0,
+       0
+      ],
+      "ei": 0,
+      "opacity": 1
+     }
+    ],
+    "banks": [],
+    "spins": [],
+    "scrolls": [],
+    "beams": [
+     {
+      "name": "lens",
+      "emissive": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "squashes": [],
+    "basePose": null
+   },
+   "pt_195": {
+    "lamps": [
+     {
+      "name": "led",
+      "on": false,
+      "color": [
+       0.02315,
+       0.02624,
+       0.03071
+      ],
+      "emissive": [
+       0,
+       0,
+       0
+      ],
+      "ei": 0,
+      "opacity": 1
+     }
+    ],
+    "banks": [],
+    "spins": [],
+    "scrolls": [],
+    "beams": [
+     {
+      "name": "lens",
+      "emissive": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "squashes": [],
+    "basePose": null
+   },
+   "pt_196": {
+    "lamps": [
+     {
+      "name": "ossd",
+      "on": true,
+      "color": [
+       0.1,
+       1,
+       0.2
+      ],
+      "emissive": [
+       0.1,
+       1,
+       0.2
+      ],
+      "ei": 1,
+      "opacity": 1
+     },
+     {
+      "name": "stop",
+      "on": false,
+      "color": [
+       0.18,
+       0.18,
+       0.18
+      ],
+      "emissive": [
+       0,
+       0,
+       0
+      ],
+      "ei": 0,
+      "opacity": 1
+     },
+     {
+      "name": "muting",
+      "on": false,
+      "color": [
+       0.18,
+       0.18,
+       0.18
+      ],
+      "emissive": [
+       0,
+       0,
+       0
+      ],
+      "ei": 0,
+      "opacity": 1
+     }
+    ],
+    "banks": [],
+    "spins": [],
+    "scrolls": [],
+    "beams": [
+     {
+      "name": "windows",
+      "emissive": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "squashes": [],
+    "basePose": null
+   },
+   "pt_197": {
+    "lamps": [
+     {
+      "name": "led",
+      "on": false,
+      "color": [
+       0.02315,
+       0.02624,
+       0.03071
+      ],
+      "emissive": [
+       0,
+       0,
+       0
+      ],
+      "ei": 0,
+      "opacity": 1
+     }
+    ],
+    "banks": [],
+    "spins": [],
+    "scrolls": [],
+    "beams": [
+     {
+      "name": "lens",
+      "emissive": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "squashes": [],
+    "basePose": null
+   },
+   "pt_198": {
+    "lamps": [
+     {
+      "name": "led",
+      "on": false,
+      "color": [
+       0.02315,
+       0.02624,
+       0.03071
+      ],
+      "emissive": [
+       0,
+       0,
+       0
+      ],
+      "ei": 0,
+      "opacity": 1
+     }
+    ],
+    "banks": [],
+    "spins": [],
+    "scrolls": [],
+    "beams": [
+     {
+      "name": "lens",
+      "emissive": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "squashes": [],
+    "basePose": null
+   },
+   "pt_199": {
+    "lamps": [
+     {
+      "name": "ossd",
+      "on": true,
+      "color": [
+       0.1,
+       1,
+       0.2
+      ],
+      "emissive": [
+       0.1,
+       1,
+       0.2
+      ],
+      "ei": 1,
+      "opacity": 1
+     },
+     {
+      "name": "stop",
+      "on": false,
+      "color": [
+       0.18,
+       0.18,
+       0.18
+      ],
+      "emissive": [
+       0,
+       0,
+       0
+      ],
+      "ei": 0,
+      "opacity": 1
+     },
+     {
+      "name": "muting",
+      "on": false,
+      "color": [
+       0.18,
+       0.18,
+       0.18
+      ],
+      "emissive": [
+       0,
+       0,
+       0
+      ],
+      "ei": 0,
+      "opacity": 1
+     }
+    ],
+    "banks": [],
+    "spins": [],
+    "scrolls": [],
+    "beams": [
+     {
+      "name": "windows",
+      "emissive": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "squashes": [],
+    "basePose": null
+   },
+   "pt_200": {
+    "lamps": [
+     {
+      "name": "led",
+      "on": false,
+      "color": [
+       0.02315,
+       0.02624,
+       0.03071
+      ],
+      "emissive": [
+       0,
+       0,
+       0
+      ],
+      "ei": 0,
+      "opacity": 1
+     }
+    ],
+    "banks": [],
+    "spins": [],
+    "scrolls": [],
+    "beams": [
+     {
+      "name": "lens",
+      "emissive": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "squashes": [],
+    "basePose": null
+   },
+   "pt_201": {
+    "lamps": [
+     {
+      "name": "led",
+      "on": false,
+      "color": [
+       0.02315,
+       0.02624,
+       0.03071
+      ],
+      "emissive": [
+       0,
+       0,
+       0
+      ],
+      "ei": 0,
+      "opacity": 1
+     }
+    ],
+    "banks": [],
+    "spins": [],
+    "scrolls": [],
+    "beams": [
+     {
+      "name": "lens",
+      "emissive": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "squashes": [],
+    "basePose": null
+   },
+   "pt_205": {
+    "lamps": [],
+    "banks": [],
+    "spins": [
+     {
+      "key": "speed",
+      "radius": 0.024,
+      "angle": 2.75401,
+      "offset": 0.43831
+     }
+    ],
+    "scrolls": [],
+    "beams": [],
+    "squashes": [],
+    "basePose": null
+   },
+   "pt_206": {
+    "lamps": [],
+    "banks": [
+     {
+      "slots": [
+       {
+        "name": "ready",
+        "on": false,
+        "color": [
+         0.0048,
+         0.0423,
+         0.0086
+        ],
+        "glow": [
+         0,
+         0,
+         0,
+         1
+        ]
+       },
+       {
+        "name": "low",
+        "on": false,
+        "color": [
+         0.0685,
+         0.0319,
+         0.0024
+        ],
+        "glow": [
+         0,
+         0,
+         0,
+         1
+        ]
+       }
+      ]
+     }
+    ],
+    "spins": [],
+    "scrolls": [],
+    "beams": [],
+    "squashes": [],
+    "basePose": null
+   },
+   "pt_207": {
+    "lamps": [],
+    "banks": [],
+    "spins": [
+     {
+      "key": "speed",
+      "radius": 0.024,
+      "angle": 0,
+      "offset": 0
+     }
+    ],
+    "scrolls": [],
+    "beams": [],
+    "squashes": [],
+    "basePose": null
+   },
+   "pt_208": {
+    "lamps": [
+     {
+      "name": "beacon",
+      "on": false,
+      "color": [
+       0.08,
+       0.035,
+       0.002
+      ],
+      "emissive": [
+       0,
+       0,
+       0
+      ],
+      "ei": 0,
+      "opacity": 1
+     }
+    ],
+    "banks": [],
+    "spins": [],
+    "scrolls": [],
+    "beams": [],
+    "squashes": [],
+    "basePose": null
+   },
+   "pt_209": {
+    "lamps": [],
+    "banks": [],
+    "spins": [
+     {
+      "key": "rollerSpeed",
+      "radius": 0.04,
+      "angle": 0,
+      "offset": 0
+     }
+    ],
+    "scrolls": [],
+    "beams": [],
+    "squashes": [],
+    "basePose": null
+   },
+   "pt_210": {
+    "lamps": [],
+    "banks": [],
+    "spins": [
+     {
+      "key": "speed",
+      "radius": 0.024,
+      "angle": 0,
+      "offset": 0
+     }
+    ],
+    "scrolls": [],
+    "beams": [],
+    "squashes": [],
+    "basePose": null
+   },
+   "pt_211": {
+    "lamps": [
+     {
+      "name": "led",
+      "on": false,
+      "color": [
+       0.02315,
+       0.02624,
+       0.03071
+      ],
+      "emissive": [
+       0,
+       0,
+       0
+      ],
+      "ei": 0,
+      "opacity": 1
+     }
+    ],
+    "banks": [],
+    "spins": [],
+    "scrolls": [],
+    "beams": [
+     {
+      "name": "lens",
+      "emissive": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "squashes": [],
+    "basePose": null
+   },
+   "pt_214": {
+    "lamps": [
+     {
+      "name": "led",
+      "on": false,
+      "color": [
+       0.02315,
+       0.02624,
+       0.03071
+      ],
+      "emissive": [
+       0,
+       0,
+       0
+      ],
+      "ei": 0,
+      "opacity": 1
+     }
+    ],
+    "banks": [],
+    "spins": [],
+    "scrolls": [],
+    "beams": [
+     {
+      "name": "lens",
+      "emissive": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "squashes": [],
+    "basePose": null
+   },
+   "pt_215": {
+    "lamps": [
+     {
+      "name": "led",
+      "on": false,
+      "color": [
+       0.02315,
+       0.02624,
+       0.03071
+      ],
+      "emissive": [
+       0,
+       0,
+       0
+      ],
+      "ei": 0,
+      "opacity": 1
+     }
+    ],
+    "banks": [],
+    "spins": [],
+    "scrolls": [],
+    "beams": [
+     {
+      "name": "lens",
+      "emissive": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "squashes": [],
+    "basePose": null
+   },
+   "pt_216": {
+    "lamps": [
+     {
+      "name": "beacon",
+      "on": false,
+      "color": [
+       0.25,
+       0.12,
+       0.02
+      ],
+      "emissive": [
+       0,
+       0,
+       0
+      ],
+      "ei": 0,
+      "opacity": 1
+     }
+    ],
+    "banks": [],
+    "spins": [],
+    "scrolls": [],
+    "beams": [],
+    "squashes": [],
+    "basePose": {
+     "pos": [
+      24.513960414518493,
+      0,
+      -11.568019792740753
+     ],
+     "yaw": 3.141592653589793
+    }
+   },
+   "pt_217": {
+    "lamps": [
+     {
+      "name": "beacon",
+      "on": true,
+      "color": [
+       1,
+       0.55,
+       0
+      ],
+      "emissive": [
+       1,
+       0.55,
+       0
+      ],
+      "ei": 1,
+      "opacity": 1
+     }
+    ],
+    "banks": [],
+    "spins": [],
+    "scrolls": [],
+    "beams": [],
+    "squashes": [],
+    "basePose": {
+     "pos": [
+      -0.6719802072592478,
+      0,
+      -5.701980207259248
+     ],
+     "yaw": 2.51327412287184
+    }
+   },
+   "pt_319": {
+    "lamps": [
+     {
+      "name": "cap",
+      "on": false,
+      "color": [
+       0.448,
+       0.0072,
+       0.0049
+      ],
+      "emissive": [
+       0,
+       0,
+       0
+      ],
+      "ei": 0,
+      "opacity": 1
+     }
+    ],
+    "banks": [],
+    "spins": [],
+    "scrolls": [],
+    "beams": [],
+    "squashes": [],
+    "basePose": null
+   },
+   "pt_320": {
+    "lamps": [
+     {
+      "name": "cap",
+      "on": false,
+      "color": [
+       0.448,
+       0.0072,
+       0.0049
+      ],
+      "emissive": [
+       0,
+       0,
+       0
+      ],
+      "ei": 0,
+      "opacity": 1
+     }
+    ],
+    "banks": [],
+    "spins": [],
+    "scrolls": [],
+    "beams": [],
+    "squashes": [],
+    "basePose": null
+   },
+   "pt_321": {
+    "lamps": [
+     {
+      "name": "cap",
+      "on": false,
+      "color": [
+       0.448,
+       0.0072,
+       0.0049
+      ],
+      "emissive": [
+       0,
+       0,
+       0
+      ],
+      "ei": 0,
+      "opacity": 1
+     }
+    ],
+    "banks": [],
+    "spins": [],
+    "scrolls": [],
+    "beams": [],
+    "squashes": [],
+    "basePose": null
+   },
+   "pt_322": {
+    "lamps": [
+     {
+      "name": "cap",
+      "on": false,
+      "color": [
+       0.448,
+       0.0072,
+       0.0049
+      ],
+      "emissive": [
+       0,
+       0,
+       0
+      ],
+      "ei": 0,
+      "opacity": 1
+     }
+    ],
+    "banks": [],
+    "spins": [],
+    "scrolls": [],
+    "beams": [],
+    "squashes": [],
+    "basePose": null
+   }
+  }
+ }
+}

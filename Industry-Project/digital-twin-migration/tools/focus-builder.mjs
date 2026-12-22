@@ -1,0 +1,1 @@
+const p=pages().find(p=>p.url().includes(':5180/'));await p.bringToFront();return {text:await p.locator('#status').innerText(),state:await p.evaluate(()=>({running:window.migration.running,error:window.migration.error,models:window.migration.output.models.length,instances:window.migration.output.instances.length,failures:window.migration.output.failures}))};

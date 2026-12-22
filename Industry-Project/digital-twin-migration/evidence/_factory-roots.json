@@ -1,0 +1,2124 @@
+{
+ "file": "models/factory.glb",
+ "partRoots": 353,
+ "roots": [
+  {
+   "partId": "bld_1",
+   "name": "bld_1",
+   "packageId": null,
+   "depth": 1
+  },
+  {
+   "partId": "grp_1",
+   "name": "grp_1",
+   "packageId": null,
+   "depth": 1
+  },
+  {
+   "partId": "pt_1",
+   "name": "pt_1",
+   "packageId": "dt.roller-conveyor",
+   "depth": 1
+  },
+  {
+   "partId": "note_1",
+   "name": "note_1",
+   "packageId": null,
+   "depth": 1
+  },
+  {
+   "partId": "grp_2",
+   "name": "grp_2",
+   "packageId": null,
+   "depth": 1
+  },
+  {
+   "partId": "pt_2",
+   "name": "pt_2",
+   "packageId": "dt.flex-conveyor",
+   "depth": 1
+  },
+  {
+   "partId": "pt_3",
+   "name": "pt_3",
+   "packageId": "dt.box-spawner",
+   "depth": 1
+  },
+  {
+   "partId": "pt_4",
+   "name": "pt_4",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_5",
+   "name": "pt_5",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_6",
+   "name": "pt_6",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_7",
+   "name": "pt_7",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_8",
+   "name": "pt_8",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "grp_3",
+   "name": "grp_3",
+   "packageId": null,
+   "depth": 1
+  },
+  {
+   "partId": "pt_9",
+   "name": "pt_9",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_10",
+   "name": "pt_10",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_11",
+   "name": "pt_11",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_12",
+   "name": "pt_12",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_13",
+   "name": "pt_13",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_14",
+   "name": "pt_14",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_15",
+   "name": "pt_15",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_16",
+   "name": "pt_16",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_17",
+   "name": "pt_17",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_18",
+   "name": "pt_18",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_19",
+   "name": "pt_19",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_20",
+   "name": "pt_20",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_21",
+   "name": "pt_21",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_22",
+   "name": "pt_22",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_23",
+   "name": "pt_23",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_24",
+   "name": "pt_24",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_25",
+   "name": "pt_25",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_26",
+   "name": "pt_26",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_27",
+   "name": "pt_27",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_28",
+   "name": "pt_28",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_29",
+   "name": "pt_29",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_30",
+   "name": "pt_30",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_31",
+   "name": "pt_31",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_32",
+   "name": "pt_32",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_33",
+   "name": "pt_33",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_34",
+   "name": "pt_34",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_35",
+   "name": "pt_35",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_36",
+   "name": "pt_36",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_37",
+   "name": "pt_37",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_38",
+   "name": "pt_38",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_39",
+   "name": "pt_39",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_40",
+   "name": "pt_40",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_41",
+   "name": "pt_41",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_42",
+   "name": "pt_42",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_43",
+   "name": "pt_43",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_44",
+   "name": "pt_44",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_45",
+   "name": "pt_45",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_46",
+   "name": "pt_46",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_47",
+   "name": "pt_47",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_48",
+   "name": "pt_48",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_49",
+   "name": "pt_49",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_50",
+   "name": "pt_50",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_51",
+   "name": "pt_51",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_52",
+   "name": "pt_52",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_53",
+   "name": "pt_53",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_54",
+   "name": "pt_54",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_55",
+   "name": "pt_55",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_56",
+   "name": "pt_56",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_57",
+   "name": "pt_57",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_58",
+   "name": "pt_58",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_59",
+   "name": "pt_59",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_60",
+   "name": "pt_60",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_61",
+   "name": "pt_61",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_62",
+   "name": "pt_62",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_63",
+   "name": "pt_63",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_64",
+   "name": "pt_64",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_65",
+   "name": "pt_65",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_66",
+   "name": "pt_66",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_67",
+   "name": "pt_67",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_68",
+   "name": "pt_68",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_69",
+   "name": "pt_69",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_70",
+   "name": "pt_70",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_71",
+   "name": "pt_71",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_72",
+   "name": "pt_72",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_73",
+   "name": "pt_73",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_74",
+   "name": "pt_74",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_75",
+   "name": "pt_75",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_76",
+   "name": "pt_76",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_77",
+   "name": "pt_77",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_78",
+   "name": "pt_78",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_79",
+   "name": "pt_79",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_80",
+   "name": "pt_80",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_81",
+   "name": "pt_81",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_82",
+   "name": "pt_82",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_83",
+   "name": "pt_83",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_84",
+   "name": "pt_84",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_85",
+   "name": "pt_85",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_86",
+   "name": "pt_86",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_87",
+   "name": "pt_87",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_88",
+   "name": "pt_88",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_89",
+   "name": "pt_89",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_90",
+   "name": "pt_90",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_91",
+   "name": "pt_91",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_92",
+   "name": "pt_92",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_93",
+   "name": "pt_93",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_94",
+   "name": "pt_94",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_95",
+   "name": "pt_95",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_96",
+   "name": "pt_96",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_97",
+   "name": "pt_97",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_98",
+   "name": "pt_98",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_99",
+   "name": "pt_99",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_100",
+   "name": "pt_100",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_101",
+   "name": "pt_101",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_102",
+   "name": "pt_102",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_103",
+   "name": "pt_103",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_104",
+   "name": "pt_104",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_105",
+   "name": "pt_105",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_106",
+   "name": "pt_106",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_107",
+   "name": "pt_107",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_108",
+   "name": "pt_108",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_109",
+   "name": "pt_109",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_110",
+   "name": "pt_110",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_111",
+   "name": "pt_111",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_112",
+   "name": "pt_112",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_113",
+   "name": "pt_113",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_114",
+   "name": "pt_114",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_115",
+   "name": "pt_115",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_116",
+   "name": "pt_116",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_117",
+   "name": "pt_117",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_118",
+   "name": "pt_118",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_119",
+   "name": "pt_119",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_120",
+   "name": "pt_120",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_121",
+   "name": "pt_121",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_122",
+   "name": "pt_122",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_123",
+   "name": "pt_123",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_124",
+   "name": "pt_124",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_125",
+   "name": "pt_125",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_126",
+   "name": "pt_126",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_127",
+   "name": "pt_127",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_128",
+   "name": "pt_128",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_129",
+   "name": "pt_129",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_130",
+   "name": "pt_130",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_131",
+   "name": "pt_131",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_132",
+   "name": "pt_132",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_133",
+   "name": "pt_133",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_134",
+   "name": "pt_134",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_135",
+   "name": "pt_135",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_136",
+   "name": "pt_136",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_137",
+   "name": "pt_137",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_138",
+   "name": "pt_138",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_139",
+   "name": "pt_139",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_140",
+   "name": "pt_140",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_141",
+   "name": "pt_141",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_142",
+   "name": "pt_142",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_143",
+   "name": "pt_143",
+   "packageId": "dt.barcode-scanner",
+   "depth": 1
+  },
+  {
+   "partId": "pt_144",
+   "name": "pt_144",
+   "packageId": "dt.diffuse-sensor",
+   "depth": 1
+  },
+  {
+   "partId": "pt_145",
+   "name": "pt_145",
+   "packageId": "dt.diverter",
+   "depth": 1
+  },
+  {
+   "partId": "pt_146",
+   "name": "pt_146",
+   "packageId": "dt.fence",
+   "depth": 1
+  },
+  {
+   "partId": "pt_147",
+   "name": "pt_147",
+   "packageId": "dt.fence",
+   "depth": 1
+  },
+  {
+   "partId": "pt_148",
+   "name": "pt_148",
+   "packageId": "dt.fence",
+   "depth": 1
+  },
+  {
+   "partId": "pt_149",
+   "name": "pt_149",
+   "packageId": "dt.roller-conveyor",
+   "depth": 1
+  },
+  {
+   "partId": "pt_150",
+   "name": "pt_150",
+   "packageId": "dt.blade-stop",
+   "depth": 1
+  },
+  {
+   "partId": "pt_151",
+   "name": "pt_151",
+   "packageId": "dt.chain-transfer",
+   "depth": 1
+  },
+  {
+   "partId": "pt_152",
+   "name": "pt_152",
+   "packageId": "dt.diffuse-sensor",
+   "depth": 1
+  },
+  {
+   "partId": "pt_153",
+   "name": "pt_153",
+   "packageId": "dt.diffuse-sensor",
+   "depth": 1
+  },
+  {
+   "partId": "pt_154",
+   "name": "pt_154",
+   "packageId": "dt.shape",
+   "depth": 1
+  },
+  {
+   "partId": "pt_155",
+   "name": "pt_155",
+   "packageId": "dt.shape",
+   "depth": 1
+  },
+  {
+   "partId": "pt_156",
+   "name": "pt_156",
+   "packageId": "dt.push-button",
+   "depth": 1
+  },
+  {
+   "partId": "pt_157",
+   "name": "pt_157",
+   "packageId": "dt.push-button",
+   "depth": 1
+  },
+  {
+   "partId": "pt_158",
+   "name": "pt_158",
+   "packageId": "dt.push-button",
+   "depth": 1
+  },
+  {
+   "partId": "pt_159",
+   "name": "pt_159",
+   "packageId": "dt.stack-light",
+   "depth": 1
+  },
+  {
+   "partId": "grp_4",
+   "name": "grp_4",
+   "packageId": null,
+   "depth": 1
+  },
+  {
+   "partId": "pt_160",
+   "name": "pt_160",
+   "packageId": "dt.six-axis-robot",
+   "depth": 1
+  },
+  {
+   "partId": "pt_161",
+   "name": "pt_161",
+   "packageId": "dt.shape",
+   "depth": 1
+  },
+  {
+   "partId": "pt_162",
+   "name": "pt_162",
+   "packageId": "dt.roller-conveyor",
+   "depth": 1
+  },
+  {
+   "partId": "pt_163",
+   "name": "pt_163",
+   "packageId": "dt.pallet",
+   "depth": 1
+  },
+  {
+   "partId": "grp_5",
+   "name": "grp_5",
+   "packageId": null,
+   "depth": 1
+  },
+  {
+   "partId": "pt_164",
+   "name": "pt_164",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_165",
+   "name": "pt_165",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_166",
+   "name": "pt_166",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_167",
+   "name": "pt_167",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_168",
+   "name": "pt_168",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_169",
+   "name": "pt_169",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_170",
+   "name": "pt_170",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_171",
+   "name": "pt_171",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_172",
+   "name": "pt_172",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_173",
+   "name": "pt_173",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_174",
+   "name": "pt_174",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_175",
+   "name": "pt_175",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_176",
+   "name": "pt_176",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_177",
+   "name": "pt_177",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_178",
+   "name": "pt_178",
+   "packageId": "dt.box",
+   "depth": 1
+  },
+  {
+   "partId": "pt_179",
+   "name": "pt_179",
+   "packageId": "dt.chain-transfer",
+   "depth": 1
+  },
+  {
+   "partId": "pt_180",
+   "name": "pt_180",
+   "packageId": "dt.shape",
+   "depth": 1
+  },
+  {
+   "partId": "pt_181",
+   "name": "pt_181",
+   "packageId": "dt.diffuse-sensor",
+   "depth": 1
+  },
+  {
+   "partId": "pt_182",
+   "name": "pt_182",
+   "packageId": "dt.shape",
+   "depth": 1
+  },
+  {
+   "partId": "pt_183",
+   "name": "pt_183",
+   "packageId": "dt.shape",
+   "depth": 1
+  },
+  {
+   "partId": "pt_184",
+   "name": "pt_184",
+   "packageId": "dt.fence",
+   "depth": 1
+  },
+  {
+   "partId": "pt_185",
+   "name": "pt_185",
+   "packageId": "dt.fence",
+   "depth": 1
+  },
+  {
+   "partId": "pt_186",
+   "name": "pt_186",
+   "packageId": "dt.fence",
+   "depth": 1
+  },
+  {
+   "partId": "pt_187",
+   "name": "pt_187",
+   "packageId": "dt.fence",
+   "depth": 1
+  },
+  {
+   "partId": "pt_188",
+   "name": "pt_188",
+   "packageId": "dt.fence",
+   "depth": 1
+  },
+  {
+   "partId": "pt_189",
+   "name": "pt_189",
+   "packageId": "dt.fence",
+   "depth": 1
+  },
+  {
+   "partId": "pt_190",
+   "name": "pt_190",
+   "packageId": "dt.fence",
+   "depth": 1
+  },
+  {
+   "partId": "pt_191",
+   "name": "pt_191",
+   "packageId": "dt.fence",
+   "depth": 1
+  },
+  {
+   "partId": "pt_192",
+   "name": "pt_192",
+   "packageId": "dt.safety-gate",
+   "depth": 1
+  },
+  {
+   "partId": "pt_193",
+   "name": "pt_193",
+   "packageId": "dt.light-curtain",
+   "depth": 1
+  },
+  {
+   "partId": "pt_194",
+   "name": "pt_194",
+   "packageId": "dt.diffuse-sensor",
+   "depth": 1
+  },
+  {
+   "partId": "pt_195",
+   "name": "pt_195",
+   "packageId": "dt.diffuse-sensor",
+   "depth": 1
+  },
+  {
+   "partId": "pt_196",
+   "name": "pt_196",
+   "packageId": "dt.light-curtain",
+   "depth": 1
+  },
+  {
+   "partId": "pt_197",
+   "name": "pt_197",
+   "packageId": "dt.diffuse-sensor",
+   "depth": 1
+  },
+  {
+   "partId": "pt_198",
+   "name": "pt_198",
+   "packageId": "dt.diffuse-sensor",
+   "depth": 1
+  },
+  {
+   "partId": "pt_199",
+   "name": "pt_199",
+   "packageId": "dt.light-curtain",
+   "depth": 1
+  },
+  {
+   "partId": "pt_200",
+   "name": "pt_200",
+   "packageId": "dt.diffuse-sensor",
+   "depth": 1
+  },
+  {
+   "partId": "pt_201",
+   "name": "pt_201",
+   "packageId": "dt.diffuse-sensor",
+   "depth": 1
+  },
+  {
+   "partId": "pt_202",
+   "name": "pt_202",
+   "packageId": "dt.floor-marking",
+   "depth": 1
+  },
+  {
+   "partId": "pt_203",
+   "name": "pt_203",
+   "packageId": "dt.floor-marking",
+   "depth": 1
+  },
+  {
+   "partId": "pt_204",
+   "name": "pt_204",
+   "packageId": "dt.floor-marking",
+   "depth": 1
+  },
+  {
+   "partId": "grp_6",
+   "name": "grp_6",
+   "packageId": null,
+   "depth": 1
+  },
+  {
+   "partId": "grp_7",
+   "name": "grp_7",
+   "packageId": null,
+   "depth": 1
+  },
+  {
+   "partId": "pt_205",
+   "name": "pt_205",
+   "packageId": "dt.roller-conveyor",
+   "depth": 1
+  },
+  {
+   "partId": "pt_206",
+   "name": "pt_206",
+   "packageId": "dt.pallet-dispenser",
+   "depth": 1
+  },
+  {
+   "partId": "grp_8",
+   "name": "grp_8",
+   "packageId": null,
+   "depth": 1
+  },
+  {
+   "partId": "pt_207",
+   "name": "pt_207",
+   "packageId": "dt.roller-conveyor",
+   "depth": 1
+  },
+  {
+   "partId": "note_2",
+   "name": "note_2",
+   "packageId": null,
+   "depth": 1
+  },
+  {
+   "partId": "pt_208",
+   "name": "pt_208",
+   "packageId": "dt.stretch-wrapper",
+   "depth": 1
+  },
+  {
+   "partId": "pt_209",
+   "name": "pt_209",
+   "packageId": "dt.turntable-conveyor",
+   "depth": 1
+  },
+  {
+   "partId": "pt_210",
+   "name": "pt_210",
+   "packageId": "dt.roller-conveyor",
+   "depth": 1
+  },
+  {
+   "partId": "pt_211",
+   "name": "pt_211",
+   "packageId": "dt.diffuse-sensor",
+   "depth": 1
+  },
+  {
+   "partId": "pt_212",
+   "name": "pt_212",
+   "packageId": "dt.shape",
+   "depth": 1
+  },
+  {
+   "partId": "pt_213",
+   "name": "pt_213",
+   "packageId": "dt.shape",
+   "depth": 1
+  },
+  {
+   "partId": "pt_214",
+   "name": "pt_214",
+   "packageId": "dt.diffuse-sensor",
+   "depth": 1
+  },
+  {
+   "partId": "pt_215",
+   "name": "pt_215",
+   "packageId": "dt.diffuse-sensor",
+   "depth": 1
+  },
+  {
+   "partId": "pt_216",
+   "name": "pt_216",
+   "packageId": "dt.agv",
+   "depth": 1
+  },
+  {
+   "partId": "pt_217",
+   "name": "pt_217",
+   "packageId": "dt.agv",
+   "depth": 1
+  },
+  {
+   "partId": "grp_9",
+   "name": "grp_9",
+   "packageId": null,
+   "depth": 1
+  },
+  {
+   "partId": "grp_10",
+   "name": "grp_10",
+   "packageId": null,
+   "depth": 1
+  },
+  {
+   "partId": "pt_218",
+   "name": "pt_218",
+   "packageId": "dt.pallet",
+   "depth": 1
+  },
+  {
+   "partId": "pt_219",
+   "name": "pt_219",
+   "packageId": "dt.pallet",
+   "depth": 1
+  },
+  {
+   "partId": "pt_220",
+   "name": "pt_220",
+   "packageId": "dt.pallet",
+   "depth": 1
+  },
+  {
+   "partId": "pt_221",
+   "name": "pt_221",
+   "packageId": "dt.pallet",
+   "depth": 1
+  },
+  {
+   "partId": "pt_222",
+   "name": "pt_222",
+   "packageId": "dt.pallet",
+   "depth": 1
+  },
+  {
+   "partId": "pt_223",
+   "name": "pt_223",
+   "packageId": "dt.pallet",
+   "depth": 1
+  },
+  {
+   "partId": "pt_224",
+   "name": "pt_224",
+   "packageId": "dt.pallet",
+   "depth": 1
+  },
+  {
+   "partId": "pt_225",
+   "name": "pt_225",
+   "packageId": "dt.pallet",
+   "depth": 1
+  },
+  {
+   "partId": "grp_11",
+   "name": "grp_11",
+   "packageId": null,
+   "depth": 1
+  },
+  {
+   "partId": "pt_226",
+   "name": "pt_226",
+   "packageId": "dt.pallet",
+   "depth": 1
+  },
+  {
+   "partId": "pt_227",
+   "name": "pt_227",
+   "packageId": "dt.pallet",
+   "depth": 1
+  },
+  {
+   "partId": "pt_228",
+   "name": "pt_228",
+   "packageId": "dt.pallet",
+   "depth": 1
+  },
+  {
+   "partId": "pt_229",
+   "name": "pt_229",
+   "packageId": "dt.pallet",
+   "depth": 1
+  },
+  {
+   "partId": "pt_230",
+   "name": "pt_230",
+   "packageId": "dt.pallet",
+   "depth": 1
+  },
+  {
+   "partId": "pt_231",
+   "name": "pt_231",
+   "packageId": "dt.pallet",
+   "depth": 1
+  },
+  {
+   "partId": "pt_232",
+   "name": "pt_232",
+   "packageId": "dt.pallet",
+   "depth": 1
+  },
+  {
+   "partId": "pt_233",
+   "name": "pt_233",
+   "packageId": "dt.pallet",
+   "depth": 1
+  },
+  {
+   "partId": "pt_234",
+   "name": "pt_234",
+   "packageId": "dt.floor-marking",
+   "depth": 1
+  },
+  {
+   "partId": "grp_12",
+   "name": "grp_12",
+   "packageId": null,
+   "depth": 1
+  },
+  {
+   "partId": "grp_13",
+   "name": "grp_13",
+   "packageId": null,
+   "depth": 1
+  },
+  {
+   "partId": "grp_14",
+   "name": "grp_14",
+   "packageId": null,
+   "depth": 1
+  },
+  {
+   "partId": "pt_235",
+   "name": "pt_235",
+   "packageId": "dt.pallet",
+   "depth": 1
+  },
+  {
+   "partId": "pt_236",
+   "name": "pt_236",
+   "packageId": "dt.pallet",
+   "depth": 1
+  },
+  {
+   "partId": "pt_237",
+   "name": "pt_237",
+   "packageId": "dt.pallet",
+   "depth": 1
+  },
+  {
+   "partId": "pt_238",
+   "name": "pt_238",
+   "packageId": "dt.pallet",
+   "depth": 1
+  },
+  {
+   "partId": "pt_239",
+   "name": "pt_239",
+   "packageId": "dt.pallet",
+   "depth": 1
+  },
+  {
+   "partId": "pt_240",
+   "name": "pt_240",
+   "packageId": "dt.pallet",
+   "depth": 1
+  },
+  {
+   "partId": "pt_241",
+   "name": "pt_241",
+   "packageId": "dt.pallet",
+   "depth": 1
+  },
+  {
+   "partId": "pt_242",
+   "name": "pt_242",
+   "packageId": "dt.pallet",
+   "depth": 1
+  },
+  {
+   "partId": "grp_15",
+   "name": "grp_15",
+   "packageId": null,
+   "depth": 1
+  },
+  {
+   "partId": "pt_243",
+   "name": "pt_243",
+   "packageId": "dt.pallet",
+   "depth": 1
+  },
+  {
+   "partId": "pt_244",
+   "name": "pt_244",
+   "packageId": "dt.pallet",
+   "depth": 1
+  },
+  {
+   "partId": "pt_245",
+   "name": "pt_245",
+   "packageId": "dt.pallet",
+   "depth": 1
+  },
+  {
+   "partId": "pt_246",
+   "name": "pt_246",
+   "packageId": "dt.pallet",
+   "depth": 1
+  },
+  {
+   "partId": "pt_247",
+   "name": "pt_247",
+   "packageId": "dt.pallet",
+   "depth": 1
+  },
+  {
+   "partId": "pt_248",
+   "name": "pt_248",
+   "packageId": "dt.pallet",
+   "depth": 1
+  },
+  {
+   "partId": "pt_249",
+   "name": "pt_249",
+   "packageId": "dt.pallet",
+   "depth": 1
+  },
+  {
+   "partId": "pt_250",
+   "name": "pt_250",
+   "packageId": "dt.pallet",
+   "depth": 1
+  },
+  {
+   "partId": "pt_251",
+   "name": "pt_251",
+   "packageId": "dt.floor-marking",
+   "depth": 1
+  },
+  {
+   "partId": "grp_16",
+   "name": "grp_16",
+   "packageId": null,
+   "depth": 1
+  },
+  {
+   "partId": "grp_17",
+   "name": "grp_17",
+   "packageId": null,
+   "depth": 1
+  },
+  {
+   "partId": "pt_252",
+   "name": "pt_252",
+   "packageId": "dt.rack",
+   "depth": 1
+  },
+  {
+   "partId": "pt_253",
+   "name": "pt_253",
+   "packageId": "dt.rack",
+   "depth": 1
+  },
+  {
+   "partId": "pt_254",
+   "name": "pt_254",
+   "packageId": "dt.rack",
+   "depth": 1
+  },
+  {
+   "partId": "pt_255",
+   "name": "pt_255",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_256",
+   "name": "pt_256",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_257",
+   "name": "pt_257",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_258",
+   "name": "pt_258",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_259",
+   "name": "pt_259",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_260",
+   "name": "pt_260",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_261",
+   "name": "pt_261",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_262",
+   "name": "pt_262",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_263",
+   "name": "pt_263",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_264",
+   "name": "pt_264",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_265",
+   "name": "pt_265",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_266",
+   "name": "pt_266",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_267",
+   "name": "pt_267",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_268",
+   "name": "pt_268",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_269",
+   "name": "pt_269",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_270",
+   "name": "pt_270",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_271",
+   "name": "pt_271",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_272",
+   "name": "pt_272",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_273",
+   "name": "pt_273",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_274",
+   "name": "pt_274",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_275",
+   "name": "pt_275",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_276",
+   "name": "pt_276",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_277",
+   "name": "pt_277",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_278",
+   "name": "pt_278",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_279",
+   "name": "pt_279",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_280",
+   "name": "pt_280",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_281",
+   "name": "pt_281",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_282",
+   "name": "pt_282",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_283",
+   "name": "pt_283",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_284",
+   "name": "pt_284",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_285",
+   "name": "pt_285",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_286",
+   "name": "pt_286",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_287",
+   "name": "pt_287",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_288",
+   "name": "pt_288",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_289",
+   "name": "pt_289",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_290",
+   "name": "pt_290",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_291",
+   "name": "pt_291",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_292",
+   "name": "pt_292",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_293",
+   "name": "pt_293",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_294",
+   "name": "pt_294",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_295",
+   "name": "pt_295",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_296",
+   "name": "pt_296",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_297",
+   "name": "pt_297",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_298",
+   "name": "pt_298",
+   "packageId": "dt.floor-marking",
+   "depth": 1
+  },
+  {
+   "partId": "grp_18",
+   "name": "grp_18",
+   "packageId": null,
+   "depth": 1
+  },
+  {
+   "partId": "pt_299",
+   "name": "pt_299",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_300",
+   "name": "pt_300",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_301",
+   "name": "pt_301",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_302",
+   "name": "pt_302",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_303",
+   "name": "pt_303",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_304",
+   "name": "pt_304",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_305",
+   "name": "pt_305",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_306",
+   "name": "pt_306",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_307",
+   "name": "pt_307",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_308",
+   "name": "pt_308",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_309",
+   "name": "pt_309",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_310",
+   "name": "pt_310",
+   "packageId": "dt.unit-load",
+   "depth": 1
+  },
+  {
+   "partId": "pt_311",
+   "name": "pt_311",
+   "packageId": "dt.floor-marking",
+   "depth": 1
+  },
+  {
+   "partId": "grp_19",
+   "name": "grp_19",
+   "packageId": null,
+   "depth": 1
+  },
+  {
+   "partId": "pt_312",
+   "name": "pt_312",
+   "packageId": "dt.floor-marking",
+   "depth": 1
+  },
+  {
+   "partId": "pt_313",
+   "name": "pt_313",
+   "packageId": "dt.floor-marking",
+   "depth": 1
+  },
+  {
+   "partId": "grp_20",
+   "name": "grp_20",
+   "packageId": null,
+   "depth": 1
+  },
+  {
+   "partId": "pt_314",
+   "name": "pt_314",
+   "packageId": "dt.platform",
+   "depth": 1
+  },
+  {
+   "partId": "pt_315",
+   "name": "pt_315",
+   "packageId": "dt.stairs",
+   "depth": 1
+  },
+  {
+   "partId": "pt_316",
+   "name": "pt_316",
+   "packageId": "dt.floor-marking",
+   "depth": 1
+  },
+  {
+   "partId": "pt_317",
+   "name": "pt_317",
+   "packageId": "dt.floor-marking",
+   "depth": 1
+  },
+  {
+   "partId": "pt_318",
+   "name": "pt_318",
+   "packageId": "dt.pallet",
+   "depth": 1
+  },
+  {
+   "partId": "pt_319",
+   "name": "pt_319",
+   "packageId": "dt.push-button",
+   "depth": 1
+  },
+  {
+   "partId": "pt_320",
+   "name": "pt_320",
+   "packageId": "dt.push-button",
+   "depth": 1
+  },
+  {
+   "partId": "pt_321",
+   "name": "pt_321",
+   "packageId": "dt.push-button",
+   "depth": 1
+  },
+  {
+   "partId": "pt_322",
+   "name": "pt_322",
+   "packageId": "dt.push-button",
+   "depth": 1
+  },
+  {
+   "partId": "pt_323",
+   "name": "pt_323",
+   "packageId": "dt.bollards",
+   "depth": 1
+  },
+  {
+   "partId": "pt_324",
+   "name": "pt_324",
+   "packageId": "dt.bollards",
+   "depth": 1
+  },
+  {
+   "partId": "pt_325",
+   "name": "pt_325",
+   "packageId": "dt.bollards",
+   "depth": 1
+  },
+  {
+   "partId": "pt_326",
+   "name": "pt_326",
+   "packageId": "dt.guard-rail",
+   "depth": 1
+  },
+  {
+   "partId": "pt_327",
+   "name": "pt_327",
+   "packageId": "dt.floor-marking",
+   "depth": 1
+  },
+  {
+   "partId": "pt_328",
+   "name": "pt_328",
+   "packageId": "dt.floor-marking",
+   "depth": 1
+  },
+  {
+   "partId": "pt_329",
+   "name": "pt_329",
+   "packageId": "dt.floor-marking",
+   "depth": 1
+  },
+  {
+   "partId": "pt_330",
+   "name": "pt_330",
+   "packageId": "dt.stairs",
+   "depth": 1
+  }
+ ]
+}

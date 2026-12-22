@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "createdAt": "2026-11-10",
+  "milestone": "缺失模型精细化重建 (refined reconstruction of in-scene low/mid-fidelity devices)",
+  "inputs": ["data/industrial-references.json", "evidence/dynamic-comparison.json", "data/manifest.json"],
+  "keyFinding": "Catalog default templates (belt-conveyor, curved-conveyor, spur-conveyor) have ZERO scene instances; the live scene uses per-instance VARIANT GLBs. Refinement must target in-scene variants, not unused templates. Rebuilding a catalog-only template would have no visual effect on the current scene.",
+  "selectionCriteria": ["present in scene (instances>0)", "clear fidelity gap vs industrial standard", "strong reference coverage", "drivable joint semantics worth preserving", "not an intentional functional proxy"],
+  "firstBatch": [
+    {
+      "package": "chain-transfer",
+      "role": "PILOT (recommended)",
+      "instances": [{"id": "pt_151", "name": "Layer former", "modelKey": "b4c1dc61719ed6af3025", "tris": 8800}, {"id": "pt_179", "name": "Pallet transfer", "modelKey": "ccd2096db64b2040c0dd", "tris": 7700}],
+      "gap": "Floating chain strands only; no profile frame, feet, drive shaft, sprockets, gear-motor, stopper cylinders, guide rails (live-confirmed).",
+      "refs": ["speed-chain-labeled", "speed-chain-double-layer"],
+      "jointConstraint": {"name": "lift", "link": "chainBank", "type": "prismatic", "axis": [0, 1, 0], "min": 0, "max": 0.095, "mustKeepNode": "chainBank"},
+      "paramsToPreserve": ["chains", "distance", "laneLength", "speed", "raised", "raiseTime", "speedTag", "speedFpmTag", "popupTag"],
+      "approach": "One parameterized procedural factory (laneLength/chains) -> bake 2 variant GLBs to exact existing bounds; keep chainBank as the lifting chain-run node.",
+      "targetTriangles": 40000
+    },
+    {
+      "package": "diverter",
+      "role": "batch-1",
+      "instances": [{"id": "pt_145", "name": "Turning plow", "modelKey": "a4edc01b8c59b005fbb4", "tris": 4184}],
+      "gap": "Low-poly plow; lacks arm/guide/drive detail.",
+      "refs": ["speed-chain-labeled"],
+      "jointConstraint": {"name": "ext3", "link": "partEnd", "type": "prismatic", "axis": [0, 0, -1], "min": 0, "max": 1.5, "mustKeepNode": "partEnd"},
+      "paramsToPreserve": ["diverted", "divertTime", "divertDistance", "standHeight", "tag"],
+      "targetTriangles": 15000
+    },
+    {
+      "package": "turntable-conveyor",
+      "role": "batch-1",
+      "instances": [{"id": "pt_209", "name": "Outfeed turntable", "modelKey": "6b7a8c64639dcb0a15bc", "tris": 12928}],
+      "gap": "Mid fidelity; rotary drive/bearing/feet detail missing.",
+      "refs": ["rotary-magazine"],
+      "jointConstraint": {"name": "rotate", "link": "deck", "type": "revolute", "axis": [0, 1, 0], "min": -3.141592653589793, "max": 3.141592653589793, "restParam": "deckAngleDeg", "mustKeepNode": "deck"},
+      "paramsToPreserve": ["width", "standHeight", "speed", "deckAngleDeg", "rotationSpeedDeg", "angleTag", "speedTag", "doneTag", "enableTag"],
+      "targetTriangles": 30000
+    }
+  ],
+  "secondWaveStatic": ["diffuse-sensor (13)", "push-button (7)", "fence (11)", "light-curtain (3)", "bollards (3)", "stack-light (1)", "barcode-scanner (1)", "guard-rail (1)", "safety-gate (1)"],
+  "excludedFromRefinement": {
+    "functionalProxies": ["floor-marking", "shape", "box-spawner", "pallet-spawner", "despawner"],
+    "alreadyDetailed": ["roller-conveyor", "six-axis-robot", "agv", "rack", "flex-conveyor"],
+    "propsOptionalLater": ["box", "pallet", "unit-load"],
+    "catalogOnlyNotInScene": ["belt-conveyor", "curved-conveyor", "spur-conveyor"]
+  },
+  "globalConstraints": {
+    "originAndBounds": "Rebuilt GLB must match the existing variant local bounds/origin exactly so the manifest instance transform (position/rotation) stays authoritative; never re-apply transforms.",
+    "units": "metre, Y-up (manifest schema).",
+    "jointPreservation": "Keep named link nodes (chainBank/partEnd/deck) and joint name/type/axis/min/max; re-attach semantics after rebuild.",
+    "instancing": "Use EXT_mesh_gpu_instancing for repeated elements (chain links, rollers, feet, bolts) to control draw calls.",
+    "materials": "MeshStandard/PhysicalMaterial PBR per industrial-references.industrialStandard.materialsPBR; no custom TSL shaders (WebGL target).",
+    "independence": "No 引擎 runtime import; factory is standalone TS -> GLB; viewer loads only local assets."
+  },
+  "budget": {
+    "tier": "standard (img2threejs <=60k tris/device)",
+    "perDeviceTargets": {"chain-transfer": 40000, "diverter": 15000, "turntable-conveyor": 30000},
+    "sceneImpact": "Current scene ~2.42M tris; batch-1 adds ~+0.1M tris (negligible). Instancing keeps draw calls low.",
+    "toolchain": "img2threejs staged passes (blockout->structure->form->material->lighting->interaction->optimization) with dimension-driven spec from industrial references; generate_threejs_factory -> standalone TS -> GLB; validate via migration validator + viewer close-ups; swap variant file in manifest slot."
+  },
+  "status": "AWAITING USER CONFIRMATION of pilot + budget before any reconstruction (task #10)."
+}

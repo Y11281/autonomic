@@ -1,0 +1,191 @@
+{
+  "schema": "digital-twin/industrial-interaction-acceptance@1",
+  "generatedAt": "2026-11-23T02:47:18.096Z",
+  "ok": true,
+  "checks": [
+    {
+      "name": "keyboard.model-tab",
+      "ok": true
+    },
+    {
+      "name": "keyboard.drive-tab",
+      "ok": true
+    },
+    {
+      "name": "sheet.collapsed-by-default",
+      "ok": true
+    },
+    {
+      "name": "sheet.keyboard-open",
+      "ok": true
+    },
+    {
+      "name": "keyboard.speed-device-pick",
+      "ok": true,
+      "detail": {
+        "speedName": "Layer former",
+        "selection": "选择详情名称Layer former对象 IDpt_151类型part组合编号dt.chain-transfer模型键b4c1dc61719ed6af3025父对象grp_1源对象—状态已显示三角面—关节数—实例序号—所属设备b4c1dc61719ed6af3025主关节lift · chainBank · prismatic · Y · 0 – 0.095"
+      }
+    },
+    {
+      "name": "filter.applied",
+      "ok": true
+    },
+    {
+      "name": "filter.escape-clears",
+      "ok": true
+    },
+    {
+      "name": "command.resume",
+      "ok": true,
+      "detail": "已继续"
+    },
+    {
+      "name": "command.pause-feedback",
+      "ok": true,
+      "detail": "已暂停"
+    },
+    {
+      "name": "command.single-step",
+      "ok": true,
+      "detail": {
+        "before": 0.4,
+        "after": 0.9
+      }
+    },
+    {
+      "name": "command.reset-new-cycle",
+      "ok": true,
+      "detail": {
+        "ok": true,
+        "schema": "digital-twin/sim-api@2",
+        "uptimeS": 708,
+        "clock": 0,
+        "tick": 0,
+        "cycleId": 9,
+        "dt": 0.016666666666666666,
+        "deviceCount": 12,
+        "auto": true,
+        "running": false,
+        "resetting": false,
+        "control": {
+          "clientId": "browser-474840d4-48d0-4484-ac76-01f5548b5665",
+          "claimedAt": 1795402033324,
+          "lastSeenAt": 1795402033989,
+          "leaseMs": 120000,
+          "expiresInMs": 119764
+        },
+        "leaseTtlMs": 120000,
+        "demoCycles": 0,
+        "demoLoop": {
+          "quietSimS": 30,
+          "minCycleSimS": 90
+        },
+        "commands": 0,
+        "stepErrors": 0,
+        "errorStreak": 0,
+        "alarmCounts": {
+          "critical": 0,
+          "warning": 0,
+          "info": 0,
+          "unacked": 0,
+          "acked": 0,
+          "cleared": 0
+        },
+        "sseClients": 1,
+        "sseBroadcasts": 2786,
+        "trendSamples": 240,
+        "dataSource": "independent-scene-runtime@1",
+        "protocolBindings": 0,
+        "protocolWriteThrough": false,
+        "runtimeState": {
+          "enabled": true,
+          "file": "D:\\shuziluansheng\\v12.0\\Industry-Project\\digital-twin-migration\\logs\\state\\runtime.json",
+          "writeErrors": 0,
+          "lastSavedAt": 1795402033928,
+          "restoredFrom": {
+            "savedAt": 1795397418786,
+            "leaseMs": 120000
+          },
+          "restoreError": null,
+          "corruptFile": null,
+          "acksQueued": 0,
+          "ackRestoreWindowMs": 30000,
+          "leaseRestored": false,
+          "restoreStats": {
+            "pending": 0,
+            "applied": 0,
+            "dropped": 0,
+            "stillWaiting": 0,
+            "closed": false,
+            "at": 0
+          }
+        },
+        "host": "127.0.0.1",
+        "note": "忠实驱动：独立场景运行包（迁移 scene + compiled PLC + behavior + Jolt），生产无 Vite SSR/editor；1400s 独立差分 1841432979 checks / 0 failures / maxAbsDelta=0。现场地址未提供前绑定表为空、verified=false。"
+      }
+    },
+    {
+      "name": "control.search",
+      "ok": true,
+      "detail": "1 / 12"
+    },
+    {
+      "name": "control.device-detail",
+      "ok": true,
+      "detail": "Palletizer"
+    },
+    {
+      "name": "control.protocol-empty-unverified",
+      "ok": true,
+      "detail": {
+        "empty": true,
+        "emptyText": "地址表为空。现场地址未提供前保持为空；禁止猜测地址。用下方表单登记真实地址后，点「往返」做真实读写校验。",
+        "meta": "0 条绑定 · 写通=关",
+        "rows": 0,
+        "writeThrough": false,
+        "verifiedBadges": 0
+      }
+    },
+    {
+      "name": "control.command-feedback",
+      "ok": true,
+      "detail": "已暂停"
+    },
+    {
+      "name": "control.clock-sync",
+      "ok": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "datawall.clock-sync",
+      "ok": true,
+      "detail": "0.0"
+    },
+    {
+      "name": "datawall.source-quality",
+      "ok": true,
+      "detail": "数据质量 live · 实时帧 · 周期 9 · tick 0 · 现场 PLC 未接入，旧帧不冒充实时"
+    },
+    {
+      "name": "walk.keyboard-enter",
+      "ok": true,
+      "detail": {
+        "gateHidden": true,
+        "look": "指针锁定"
+      }
+    },
+    {
+      "name": "walk.clock-sync",
+      "ok": true,
+      "detail": "0.0 s"
+    },
+    {
+      "name": "interactions.no-console-errors",
+      "ok": true,
+      "detail": []
+    }
+  ],
+  "failures": [],
+  "logs": []
+}

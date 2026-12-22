@@ -1,0 +1,571 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>智能仓储数字孪生 · 全厂分区布局与镜头脚本（第二版 · 真实相机路径）</title>
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#091321; --surface:#101c2b; --surface-2:#142337; --surface-3:#0b1623;
+  --line:#2a3c52; --line-soft:#1f3246;
+  --ink:#dce8f5; --muted:#8ea5bc; --faint:#6f8aa5;
+  --cyan:#55d6e8; --green:#3ed598; --amber:#f2b84b; --red:#ef7169;
+  --mono:"JetBrains Mono","Manrope",ui-monospace,Consolas,monospace;
+  --s-50:4px; --s-75:8px; --s-100:12px; --s-200:16px; --s-300:24px; --s-400:32px;
+  --r-md:8px; --r-lg:12px; --r-xl:16px;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Manrope","Microsoft YaHei",system-ui,sans-serif;overflow:hidden;text-wrap:pretty}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+button{font-family:inherit}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.stage{position:fixed;inset:0;display:grid;grid-template-columns:1fr 360px;overflow:hidden}
+
+/* ── 平面 ─────────────────────────────── */
+.plan{position:relative;overflow:hidden;background:radial-gradient(120% 90% at 50% 0%,transparent 40%,rgba(6,12,20,.5) 100%),var(--surface-3)}
+#plan-svg{width:100%;height:100%;display:block}
+.zone{stroke:var(--line);stroke-width:1.5}
+.zone-label{font-family:var(--mono);font-size:11px;fill:var(--muted);letter-spacing:.06em}
+.zone-title{font-family:"Manrope",sans-serif;font-size:15px;font-weight:600;fill:var(--ink)}
+.zone.flow{stroke:var(--cyan);stroke-dasharray:6 4}
+.rack{fill:#16293c;stroke:#3d5a74;stroke-width:1}
+.rack-lvl{stroke:#264257;stroke-width:.6;fill:none}
+.pallet{fill:#1f3a4f;stroke:#2f5570;stroke-width:.8}
+.pallet.full{fill:var(--cyan);opacity:.5}
+.conveyor{stroke:#3d5a74;stroke-width:6;stroke-linecap:round}
+.conveyor-flow{stroke:var(--cyan);stroke-width:2;stroke-linecap:round;stroke-dasharray:4 6;animation:flow 1.2s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-10}}
+.assembly{stroke:#4a6a86;stroke-width:2;fill:none}
+.agv{fill:var(--green)}
+.agv-body{fill:#1d4636;stroke:var(--green);stroke-width:1.5}
+.agv-path{fill:none;stroke:var(--green);stroke-width:1.4;stroke-dasharray:3 5;opacity:.45}
+.tour-path{fill:none;stroke:var(--cyan);stroke-width:1.2;stroke-dasharray:2 5;opacity:.35}
+.cam-pin{cursor:pointer}
+.cam-pin .pin{fill:var(--cyan);stroke:#06202a;stroke-width:2}
+.cam-pin.active .pin{fill:#fff}
+.cam-pin .fov{fill:var(--cyan);stroke:var(--cyan);stroke-width:.8;stroke-dasharray:3 3;opacity:.18}
+.cam-pin.active .fov{opacity:.22}
+.cam-pin .lbl{font-family:var(--mono);font-size:9px;fill:var(--cyan);pointer-events:none}
+.dim{stroke:#264257;stroke-width:.8;stroke-dasharray:2 3;fill:none}
+.dim-t{font-family:var(--mono);font-size:9px;fill:var(--faint)}
+
+/* ── 顶栏 / 镜头 HUD / 右栏（沿用设计令牌）────────────────── */
+.topbar{position:absolute;top:var(--s-100);left:50%;transform:translateX(-50%);z-index:30;display:flex;align-items:center;gap:var(--s-100);padding:var(--s-50) var(--s-100);background:rgba(16,28,43,.78);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:var(--r-xl);box-shadow:0 14px 40px rgba(0,0,0,.4)}
+.brand{display:flex;align-items:center;gap:var(--s-50)}
+.brand .mark{width:28px;height:28px;border-radius:8px;background:#112b39;border:1.5px solid var(--cyan);display:grid;place-items:center;color:var(--cyan);font-weight:700;font-size:12px}
+.brand .bt{display:flex;flex-direction:column;line-height:1.1}
+.brand .bt strong{font-size:14px;font-weight:600}
+.brand .bt small{font-size:10px;letter-spacing:.12em;color:var(--faint)}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:999px;font-size:11px;border:1px solid var(--line);color:var(--cyan)}
+.pill .dot{width:7px;height:7px;border-radius:50%;background:var(--cyan)}
+
+.cam-hud{position:absolute;left:var(--s-100);bottom:var(--s-100);z-index:30;padding:var(--s-100) var(--s-200);background:rgba(16,28,43,.82);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:var(--r-xl);min-width:360px;box-shadow:0 12px 34px rgba(0,0,0,.38)}
+.cam-hud .row{display:flex;align-items:center;gap:var(--s-100)}
+.cam-hud .ic{font-size:16px;color:var(--cyan)}
+.cam-hud .nm{font-size:15px;font-weight:600}
+.cam-hud .sub{margin-left:auto;font-size:11px;color:var(--muted)}
+.cam-progress{height:4px;border-radius:3px;background:#132437;overflow:hidden;margin:var(--s-75) 0}
+.cam-progress i{display:block;height:100%;width:0;background:var(--cyan)}
+.cam-controls{display:flex;gap:var(--s-50);flex-wrap:wrap;margin-top:var(--s-75);align-items:center}
+.btn{appearance:none;cursor:pointer;border-radius:var(--r-md);padding:6px 10px;border:1px solid var(--line);background:var(--surface-2);color:var(--ink);font-size:12px;transition:background .3s var(--ease),border-color .3s var(--ease)}
+.btn:hover{background:#18283c;border-color:#3a5570}
+.btn[aria-pressed="true"]{background:var(--cyan);color:#061019;border-color:transparent;font-weight:600}
+.btn.primary{background:var(--cyan);color:#061019;border-color:transparent;font-weight:600}
+.speed{display:flex;align-items:center;gap:6px;font-size:11px;color:var(--muted)}
+.speed input{width:74px;accent-color:var(--cyan)}
+.phase{margin-top:var(--s-75);font-size:11px;color:var(--faint)}
+.phase b{color:var(--cyan);font-family:var(--mono)}
+
+/* 时间轴 */
+.tour-tl{position:absolute;left:var(--s-100);right:380px;bottom:var(--s-100);z-index:29;padding:var(--s-75) var(--s-100);background:rgba(16,28,43,.7);backdrop-filter:blur(10px);border:1px solid var(--line-soft);border-radius:var(--r-lg)}
+.tour-tl .tl-row{display:flex;align-items:center;gap:8px;font-size:10px;color:var(--faint)}
+.tl-track{position:relative;height:20px;margin-top:4px}
+.tl-seg{position:absolute;top:8px;height:4px;border-radius:2px;background:#1b3049}
+.tl-seg.move{background:repeating-linear-gradient(90deg,#2a4a5e 0 3px,transparent 3px 6px)}
+.tl-stop{position:absolute;top:3px;width:14px;height:14px;border-radius:50%;background:var(--surface-2);border:1.5px solid var(--line);color:var(--muted);font-family:var(--mono);font-size:8px;display:grid;place-items:center;transform:translateX(-50%)}
+.tl-stop.done{border-color:var(--cyan);color:var(--cyan)}
+.tl-stop.now{background:var(--cyan);border-color:var(--cyan);color:#061019;font-weight:700}
+.tl-head{position:absolute;top:7px;width:6px;height:6px;border-radius:50%;background:#fff;box-shadow:0 0 0 3px rgba(85,214,232,.4);transform:translateX(-50%)}
+
+.right{background:var(--surface);border-left:1px solid var(--line);display:flex;flex-direction:column;overflow:hidden}
+.rh{padding:var(--s-200);border-bottom:1px solid var(--line-soft)}
+.rh .eyebrow{color:var(--cyan);font-size:11px;letter-spacing:.12em}
+.rh h2{margin:2px 0 0;font-size:18px;font-weight:600}
+.rb{flex:1;overflow:auto;padding:var(--s-200);display:flex;flex-direction:column;gap:var(--s-200)}
+.grp-h{font-size:11px;color:var(--faint);letter-spacing:.08em;margin-bottom:var(--s-50)}
+.zone-list{display:flex;flex-direction:column;gap:var(--s-50)}
+.zone-item{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:var(--s-75);padding:var(--s-75) var(--s-100);border:1px solid var(--line-soft);border-radius:var(--r-md);background:var(--surface-2);cursor:pointer;transition:border-color .3s var(--ease)}
+.zone-item:hover{border-color:var(--cyan)}
+.zone-item.active{border-color:var(--cyan);background:rgba(85,214,232,.08)}
+.zone-item .n{font-size:13px;font-weight:500}
+.zone-item .n small{display:block;font-size:10px;color:var(--muted);margin-top:2px}
+.zone-item .occ{font-family:var(--mono);font-size:12px;color:var(--muted);text-align:right}
+.bar{height:5px;border-radius:3px;background:#132437;overflow:hidden;margin-top:4px}
+.bar i{display:block;height:100%;background:var(--cyan)}
+.cam-list{display:flex;flex-direction:column;gap:var(--s-50)}
+.cam-item{display:grid;grid-template-columns:24px minmax(0,1fr) auto;align-items:center;gap:var(--s-75);padding:var(--s-75) var(--s-100);border:1px solid var(--line-soft);border-radius:var(--r-md);background:var(--surface-2);cursor:pointer;transition:border-color .3s var(--ease)}
+.cam-item:hover{border-color:var(--cyan)}
+.cam-item.active{border-color:var(--cyan);background:rgba(85,214,232,.08)}
+.cam-item .ic{font-size:14px;color:var(--cyan);text-align:center}
+.cam-item .n{font-size:12px}
+.cam-item .n small{display:block;font-size:10px;color:var(--muted)}
+.cam-item .dw{font-family:var(--mono);font-size:11px;color:var(--faint)}
+.rf{padding:var(--s-200);border-top:1px solid var(--line-soft);display:flex;gap:var(--s-50)}
+.rf .btn{flex:1;text-align:center}
+.cap{font-size:11px;color:var(--faint);line-height:1.5}
+.cap b{color:var(--muted)}
+.kpi-row{display:grid;grid-template-columns:1fr 1fr;gap:var(--s-50)}
+.kpi{padding:var(--s-75) var(--s-100);border:1px solid var(--line-soft);border-radius:var(--r-md);background:var(--surface-2)}
+.kpi span{display:block;font-size:10px;color:var(--faint)}
+.kpi strong{font-family:var(--mono);font-size:18px;font-weight:600;color:var(--ink)}
+.kpi.accent strong{color:var(--cyan)}
+@media (max-width:1180px){.stage{grid-template-columns:1fr 320px}.tour-tl{right:340px}}
+@media (max-width:880px){.stage{grid-template-columns:1fr}.right,.tour-tl{display:none}}
+@media (prefers-reduced-motion:reduce){.conveyor-flow{animation:none}}
+</style>
+</head>
+<body>
+<main class="stage" id="stage" aria-label="全厂分区布局与镜头脚本主场景">
+  <div class="plan" id="plan-wrap">
+    <svg id="plan-svg" viewBox="0 0 1800 1050" preserveAspectRatio="xMidYMid meet" role="img" aria-label="全厂平面：原料库、收货、立体库、码垛、总装产线、发货与 AGV 环线">
+      <rect x="20" y="20" width="1760" height="1010" fill="#0d1a2a" stroke="var(--line)" stroke-width="2"/>
+      <line class="dim" x1="20" y1="1044" x2="1780" y2="1044"/>
+      <text class="dim-t" x="900" y="1038" text-anchor="middle">全厂 144 m × 84 m（本页为分区布局与镜头脚本示意，库位/机位为设计值，未接现场遥测）</text>
+
+      <!-- 分区背景（Z0..Z6）-->
+      <rect class="zone" x="40" y="40" width="240" height="300" rx="6" fill="#101f30"/>
+      <text class="zone-label" x="56" y="62">Z0 · RAW</text>
+      <text class="zone-title" x="56" y="84">原料库</text>
+
+      <rect class="zone" x="300" y="40" width="230" height="300" rx="6" fill="#122335"/>
+      <text class="zone-label" x="316" y="62">Z1 · RECEIVING</text>
+      <text class="zone-title" x="316" y="84">收货暂存区</text>
+
+      <rect class="zone" x="550" y="40" width="470" height="300" rx="6" fill="#101f30"/>
+      <text class="zone-label" x="566" y="62">Z2 · HIGH-BAY</text>
+      <text class="zone-title" x="566" y="84">立体库高层货架区</text>
+
+      <rect class="zone" x="1040" y="40" width="250" height="300" rx="6" fill="#122335"/>
+      <text class="zone-label" x="1056" y="62">Z3 · PALLETIZING</text>
+      <text class="zone-title" x="1056" y="84">码垛 / 拆垛区</text>
+
+      <rect class="zone" x="1310" y="40" width="450" height="300" rx="6" fill="#122335"/>
+      <text class="zone-label" x="1326" y="62">Z4 · SHIPPING</text>
+      <text class="zone-title" x="1326" y="84">发货区</text>
+
+      <rect class="zone" x="40" y="360" width="1720" height="280" rx="6" fill="#0f1e2e"/>
+      <text class="zone-label" x="56" y="382">Z5 · TRANSPORT CORRIDOR</text>
+      <text class="zone-title" x="56" y="404">AGV 环线 + 主输送干线</text>
+
+      <rect class="zone" x="40" y="660" width="1720" height="350" rx="6" fill="#101f30"/>
+      <text class="zone-label" x="56" y="682">Z6 · PRODUCTION</text>
+      <text class="zone-title" x="56" y="704">总装产线（装配 / 测试 / 包装）</text>
+
+      <g id="highbay"></g>
+      <g id="stacker-rail"></g>
+      <g id="rawzone"></g>
+      <g id="receiving"></g>
+      <g id="palletizing"></g>
+      <g id="shipping"></g>
+      <g id="production"></g>
+      <g id="corridor"></g>
+      <g id="tour-overlay"></g>
+      <g id="cam-pins"></g>
+    </svg>
+  </div>
+
+  <div class="topbar">
+    <div class="brand"><span class="mark">DT</span><span class="bt"><strong>智能仓储数字孪生</strong><small>FULL-PLANT TOUR</small></span></div>
+    <span class="pill"><span class="dot"></span>全厂布局 · 镜头脚本第二版</span>
+  </div>
+
+  <!-- 镜头 HUD -->
+  <div class="cam-hud" id="cam-hud" aria-live="polite">
+    <div class="row">
+      <span class="ic">⌖</span>
+      <span class="nm" id="cam-name">原料库入口</span>
+      <span class="sub mono" id="cam-idx">1 / 8</span>
+    </div>
+    <div class="cam-progress"><i id="cam-prog"></i></div>
+    <div class="phase" id="cam-phase">当前 <b>停留</b> · 下一站 <b>收货暂存</b></div>
+    <div class="cam-controls">
+      <button class="btn" id="cam-play" aria-pressed="true">⏸ 暂停巡航</button>
+      <button class="btn" id="cam-prev" aria-label="上一机位">◀</button>
+      <button class="btn" id="cam-next" aria-label="下一机位">▶</button>
+      <button class="btn" id="cam-zoom" aria-pressed="false">🔍 推近</button>
+      <span class="speed"><label for="cam-speed">倍速</label><input type="range" id="cam-speed" min="0.5" max="3" step="0.5" value="1"><span class="mono" id="cam-speed-v">1.0×</span></span>
+    </div>
+    <div class="phase" style="margin-top:8px">镜头按物料流向巡航：<b>Z0 原料 → Z1 收货 → Z2 立体库 → Z3 码垛 → Z6 产线 → Z5 AGV → Z4 发货</b>，站间沿样条路径缓动。</div>
+  </div>
+
+  <!-- 巡航时间轴 -->
+  <div class="tour-tl" id="tour-tl" aria-hidden="true">
+    <div class="tl-row"><span>巡航时间轴</span><span class="mono" id="tl-elapsed" style="margin-left:auto">0.0 s</span></div>
+    <div class="tl-track" id="tl-track"></div>
+  </div>
+
+  <aside class="right" aria-label="分区与机位">
+    <div class="rh"><div class="eyebrow">扩大仓库 + 全厂产线</div><h2>分区布局 · 镜头脚本</h2></div>
+    <div class="rb">
+      <div>
+        <div class="grp-h">关键指标</div>
+        <div class="kpi-row">
+          <div class="kpi accent"><span>立体库库位</span><strong class="mono" id="k-slots">--</strong></div>
+          <div class="kpi"><span>库位占用</span><strong class="mono" id="k-occ">--</strong></div>
+          <div class="kpi"><span>分区数</span><strong class="mono" id="k-zones">--</strong></div>
+          <div class="kpi"><span>镜头机位</span><strong class="mono" id="k-cams">--</strong></div>
+        </div>
+      </div>
+      <div>
+        <div class="grp-h">分区（点击跳转最近机位）</div>
+        <div class="zone-list" id="zone-list"></div>
+      </div>
+      <div>
+        <div class="grp-h">镜头机位 · 停留时长 / 推近幅度</div>
+        <div class="cam-list" id="cam-list"></div>
+      </div>
+    </div>
+    <div class="rf">
+      <button class="btn" id="fit-btn">⤢ 适配全图</button>
+      <button class="btn primary" id="tour-btn">▶ 从头巡航</button>
+    </div>
+  </aside>
+</main>
+<script>
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const SVGNS='http://www.w3.org/2000/svg';
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const svg=$('#plan-svg');
+function el(tag,attrs,parent){const n=document.createElementNS(SVGNS,tag);for(const k in attrs)n.setAttribute(k,attrs[k]);if(parent)parent.appendChild(n);return n}
+
+/* ══ 几何：按物料真实流向建模 Z0→Z1→Z2→Z3→Z6→Z5→Z4 ══ */
+/* ── Z2 立体库：6 排 × 10 段 × 5 层高（扩大规模）── */
+const RACK={x0:566,y0:100,colW:42,colH:46,cols:10,rows:6,lvls:5,gapX:5,gapY:6};
+const highbay=$('#highbay');
+const slots=[];
+for(let r=0;r<RACK.rows;r++){
+  for(let c=0;c<RACK.cols;c++){
+    const x=RACK.x0+c*(RACK.colW+RACK.gapX);
+    const y=RACK.y0+r*(RACK.colH+RACK.gapY);
+    const g=el('g',{class:'rack'},highbay);
+    el('rect',{x,y,width:RACK.colW,height:RACK.colH,rx:2},g);
+    for(let l=1;l<RACK.lvls;l++){el('line',{class:'rack-lvl',x1:x,x2:x+RACK.colW,y1:y+l*(RACK.colH/RACK.lvls),y2:y+l*(RACK.colH/RACK.lvls)},g)}
+    for(let l=0;l<RACK.lvls;l++){for(let b=0;b<2;b++){
+      const pw=(RACK.colW-6)/2;
+      const px=x+3+b*(pw+2), py=y+l*(RACK.colH/RACK.lvls)+2;
+      const full=((r*10+c+l+b)%3)!==0;
+      el('rect',{class:'pallet'+(full?' full':''),x:px,y:py,width:pw,height:RACK.colH/RACK.lvls-3,rx:1},g);
+      slots.push({row:r,col:c,lvl:l,full,x:px,y:py});
+    }}
+  }
+}
+const rail=$('#stacker-rail');
+for(let a=0;a<RACK.rows;a++){
+  const ay=RACK.y0+a*(RACK.colH+RACK.gapY)+RACK.colH+RACK.gapY/2;
+  el('line',{x1:RACK.x0-4,x2:RACK.x0+RACK.cols*(RACK.colW+RACK.gapX)-RACK.gapX+4,y1:ay,y2:ay,stroke:'#3d5a74','stroke-width':2,'stroke-dasharray':'2 3'},rail);
+  if(a%2===0){const sx=RACK.x0+(a*130)%380;const st=el('rect',{class:'stacker',x:sx,y:ay-7,width:11,height:14,rx:2,fill:'#f2b84b'},rail);st.dataset.anim='stacker';}
+}
+/* ── Z0 原料库 ── */
+const raw=$('#rawzone');
+for(let r=0;r<4;r++)for(let c=0;c<2;c++){
+  const x=56+c*46,y=104+r*50,full=(r+c)%3!==0;
+  el('rect',{class:'pallet'+(full?' full':''),x,y,width:40,height:44,rx:2},raw);
+}
+el('rect',{x:56,y:312,width:210,height:20,rx:3,fill:'#1c3a4e',stroke:'#55d6e8','stroke-width':1},raw);
+el('text',{x:161,y:326,'text-anchor':'middle',fill:'#8fe6f4','font-size':9},raw).textContent='原料上料口 INFEED';
+/* ── Z1 收货暂存 ── */
+const rec=$('#receiving');
+const recSlots=[];
+for(let r=0;r<4;r++)for(let c=0;c<5;c++){
+  const x=316+c*42,y=104+r*46,full=(r+c)%4!==0;
+  el('rect',{class:'pallet'+(full?' full':''),x,y,width:36,height:40,rx:2},rec);
+  recSlots.push({full,x,y});
+}
+el('rect',{x:316,y:312,width:198,height:20,rx:3,fill:'#1c3a4e',stroke:'#55d6e8','stroke-width':1},rec);
+el('text',{x:415,y:326,'text-anchor':'middle',fill:'#8fe6f4','font-size':9},rec).textContent='收货月台 DOCK IN';
+/* ── Z3 码垛：3 台机器人 + 垛位 ── */
+const pal=$('#palletizing');
+function robot(x,y,parent){const g=el('g',{class:'robot'},parent);
+  el('circle',{cx:x,cy:y,r:15,fill:'#1c3a4e',stroke:'#55d6e8','stroke-width':1.5},g);
+  el('circle',{cx:x,cy:y,r:5.5,fill:'#55d6e8'},g);
+  el('line',{x1:x,y1:y,x2:x+20,y2:y-17,stroke:'#8fe6f4','stroke-width':3,'stroke-linecap':'round'},g);
+  el('circle',{cx:x+20,cy:y-17,r:3.2,fill:'#8fe6f4'},g);
+  return g}
+robot(1080,150,pal);robot(1160,150,pal);robot(1240,150,pal);
+for(let c=0;c<4;c++){for(let r=0;r<2;r++){el('rect',{class:'pallet full',x:1060+c*54,y:220+r*52,width:46,height:46,rx:2},pal)}}
+/* ── Z4 发货 + 月台 ── */
+const shp=$('#shipping');
+for(let r=0;r<4;r++)for(let c=0;c<4;c++){
+  const x=1326+c*52,y=104+r*52,full=(r*4+c)%3!==0;
+  el('rect',{class:'pallet'+(full?' full':''),x,y,width:46,height:46,rx:2},shp);
+}
+el('rect',{x:1326,y:312,width:418,height:20,rx:3,fill:'#1c3a4e',stroke:'#55d6e8','stroke-width':1},shp);
+el('text',{x:1535,y:326,'text-anchor':'middle',fill:'#8fe6f4','font-size':9},shp).textContent='发货月台 DOCK OUT';
+/* ── Z5 主输送干线 + AGV 环线 ── */
+const cor=$('#corridor');
+const CY=430;
+el('line',{class:'conveyor',x1:60,x2:1740,y1:CY,y2:CY},cor);
+el('line',{class:'conveyor-flow',x1:60,x2:1740,y1:CY,y2:CY},cor);
+el('path',{class:'agv-path',d:'M160,500 L1660,500 M160,500 L160,700 M1660,500 L1660,700 M160,700 L1660,700'},cor);
+/* ── Z6 总装产线：装配→测试→包装 ── */
+const prod=$('#production');
+const PL=790;
+el('line',{class:'conveyor',x1:60,x2:1740,y1:PL,y2:PL},prod);
+el('line',{class:'conveyor-flow',x1:60,x2:1740,y1:PL,y2:PL},prod);
+[['装配 ASSEMBLY',80,120],['测试 TEST',700,120],['包装 PACKING',1320,120]].forEach(([nm,sx,sw])=>{
+  el('rect',{x:sx,y:PL-56,width:sw,height:112,rx:6,fill:'none',stroke:'#2a4a5e','stroke-width':1.2,'stroke-dasharray':'4 4'},prod);
+  el('text',{x:sx+sw/2,y:PL-64,'text-anchor':'middle',fill:'var(--muted)','font-size':10},prod).textContent=nm;
+});
+for(let i=0;i<6;i++){robot(110+i*150,PL-30,prod)}
+for(let i=0;i<4;i++){el('rect',{x:730+i*46,y:PL-40,width:34,height:34,rx:3,fill:'#1c3a4e',stroke:'#55d6e8','stroke-width':1},prod)}
+robot(1360,PL-30,prod);robot(1440,PL-30,prod);robot(1520,PL-30,prod);
+/* ══ 镜头脚本：8 机位，沿物料流向真实路径巡航 ══ */
+const ZONES=[
+  {id:'Z0',name:'原料库',en:'RAW',bbox:[40,40,240,300],count:null},
+  {id:'Z1',name:'收货暂存区',en:'RECEIVING',bbox:[300,40,230,300],count:recSlots.length},
+  {id:'Z2',name:'立体库高层货架区',en:'HIGH-BAY',bbox:[550,40,470,300],count:slots.length},
+  {id:'Z3',name:'码垛 / 拆垛区',en:'PALLETIZING',bbox:[1040,40,250,300],count:12},
+  {id:'Z4',name:'发货区',en:'SHIPPING',bbox:[1310,40,450,300],count:16},
+  {id:'Z5',name:'AGV + 主输送干线',en:'TRANSPORT',bbox:[40,360,1720,280],count:null},
+  {id:'Z6',name:'总装产线',en:'PRODUCTION',bbox:[40,660,1720,350],count:null},
+];
+/* 每机位：
+   box  = 停留时的取景框（真实推近幅度，w/h 越小越近）
+   tour = 巡航顺序（按物料流向 Z0→Z1→Z2→Z3→Z6→Z5→Z4）
+   dwell= 停留时长 ms
+   move = 站间过渡时长 ms（沿样条缓动）
+   via  = 过渡途经控制点（让镜头像沿真实通道/产线扫过，而非直线跳）
+*/
+const CAMS=[
+  {id:'C1',name:'原料库入口',zone:'Z0',cx:160,cy:200,radius:110,dwell:3400,move:2600,
+   box:{x:40,y:40,w:240,h:300},via:[200,400]},
+  {id:'C2',name:'收货月台',zone:'Z1',cx:415,cy:200,radius:105,dwell:3200,move:2600,
+   box:{x:300,y:40,w:230,h:300},via:[300,400]},
+  {id:'C3',name:'立体库全景',zone:'Z2',cx:790,cy:190,radius:230,dwell:4200,move:2800,
+   box:{x:550,y:40,w:470,h:300},via:[520,400]},
+  {id:'C4',name:'堆垛机巷道特写',zone:'Z2',cx:640,cy:230,radius:95,dwell:3000,move:2200,
+   box:{x:560,y:96,w:150,h:270},via:[600,380]},
+  {id:'C5',name:'码垛机器人近景',zone:'Z3',cx:1160,cy:190,radius:115,dwell:3400,move:2600,
+   box:{x:1040,y:40,w:250,h:300},via:[1040,400]},
+  {id:'C6',name:'总装产线跟随',zone:'Z6',cx:900,cy:790,radius:200,dwell:4600,move:3000,
+   box:{x:60,y:660,w:1680,h:340},via:[900,560]},
+  {id:'C7',name:'AGV 环线',zone:'Z5',cx:900,cy:520,radius:150,dwell:3200,move:2600,
+   box:{x:120,y:370,w:1600,h:250},via:[900,480]},
+  {id:'C8',name:'发货月台',zone:'Z4',cx:1535,cy:200,radius:135,dwell:3400,move:2600,
+   box:{x:1310,y:40,w:450,h:300},via:[1540,400]},
+];
+// 巡航顺序（物料流向）
+const TOUR=[0,1,2,3,4,5,6,7]; // CAMS 索引已按流向排列
+
+/* ── 状态 ── */
+let camPtr=0;          // TOUR 中的位置
+let phase='dwell';     // 'dwell' | 'move'
+let playing=true;
+let zoomed=false;
+let camT=0;            // 当前阶段已用 ms
+let speed=1;
+const DWELL_SCALE=1, MOVE_SCALE=1;
+
+/* ── 缓动：进站减速、出站加速（真实相机手感）── */
+function easeInOut(t){return t<0.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2}
+// 三次贝塞尔：当前机位框 → 途经点 → 下一机位框
+function bez(a,c,b,t){const u=1-t;return{
+  x:u*u*a.x+2*u*t*c.x+t*t*b.x,
+  y:u*u*a.y+2*u*t*c.y+t*t*b.y,
+  w:u*u*a.w+2*u*t*c.w+t*t*b.w,
+  h:u*u*a.h+2*u*t*c.h+t*t*b.h}}
+function lerpBox(a,b,t){return{
+  x:a.x+(b.x-a.x)*t, y:a.y+(b.y-a.y)*t,
+  w:a.w+(b.w-a.w)*t, h:a.h+(b.h-a.h)*t}}
+function boxOf(c){return zoomed?boxOfZoom(c):c.box}
+// 推近幅度：以机位中心为准，框缩到 ~52%
+function boxOfZoom(c){const zc=c.box,w=zc.w*0.52,h=zc.h*0.52;return{
+  x:zc.x+(zc.w-w)/2,y:zc.y+(zc.h-h)/2,w,h}}
+function clampView(v){
+  const W=1800,H=1050;
+  let w=Math.min(v.w,W),h=Math.min(v.h,H),x=v.x,y=v.y;
+  if(w>=W)x=0;else x=Math.max(0,Math.min(W-w,x));
+  if(h>=H)y=0;else y=Math.max(0,Math.min(H-h,y));
+  return{x,y,w,h}}
+
+/* ── 机位针（平面标记）── */
+const pins=$('#cam-pins');
+CAMS.forEach((c,i)=>{
+  const g=el('g',{class:'cam-pin',tabindex:0,role:'button','aria-label':`机位 ${c.id} ${c.name}`},pins);
+  g.dataset.i=i;
+  el('circle',{class:'fov',cx:c.cx,cy:c.cy,r:c.radius},g);
+  el('circle',{class:'pin',cx:c.cx,cy:c.cy,r:9},g);
+  el('text',{x:c.cx,y:c.cy+3.5,'text-anchor':'middle','font-size':9,fill:'#06202a','font-weight':700},g).textContent=c.id;
+  g.addEventListener('click',()=>jumpTo(i));
+  g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();jumpTo(i)}});
+  c.pin=g;
+});
+/* 巡航路径叠加（平面上的虚线走向）*/
+(function tourPath(){
+  const pts=CAMS.map(c=>[c.cx,c.cy]);
+  let d=`M${pts[0][0]},${pts[0][1]}`;
+  for(let i=1;i<pts.length;i++){
+    const mid=[(pts[i-1][0]+pts[i][0])/2,(pts[i-1][1]+pts[i][1])/2];
+    d+=` Q${mid[0]},${mid[1]} ${pts[i][0]},${pts[i][1]}`;
+  }
+  el('path',{class:'tour-path',d},$('#tour-overlay'));
+})();
+/* ── 视图应用（直接设 viewBox；过渡由巡航循环逐帧驱动）── */
+const VIEW={x:0,y:0,w:1800,h:1050};
+function setView(v){
+  const c=clampView(v);
+  Object.assign(VIEW,c);
+  svg.setAttribute('viewBox',`${c.x.toFixed(1)} ${c.y.toFixed(1)} ${c.w.toFixed(1)} ${c.h.toFixed(1)}`);
+}
+function fullView(){return{x:0,y:0,w:1800,h:1050}}
+
+function curCam(){return CAMS[TOUR[camPtr]]}
+function nextPtr(){return (camPtr+1)%TOUR.length}
+function prevPtr(){return (camPtr-1+TOUR.length)%TOUR.length}
+
+/* 跳转：立即到某机位（点击机位/分区时），做一次缓动过渡 */
+let jump=null; // {from,to,via,dur,t}
+function jumpTo(camIdx){
+  playing=false; updatePlayBtn();
+  const target=CAMS[camIdx];
+  // 找到该机位在 TOUR 的位置，对齐巡航指针
+  camPtr=Math.max(0,TOUR.indexOf(camIdx));
+  phase='dwell'; camT=0;
+  jump={from:{...VIEW},to:boxOf(target),via:target.via||[(target.cx),(target.cy)],dur:900,t:0};
+}
+
+/* 巡航主循环 */
+function stepTour(dtMs){
+  if(!playing)return;
+  const dt=dtMs*speed;
+  camT+=dt;
+  if(phase==='dwell'){
+    const c=curCam();
+    const dwell=c.dwell*DWELL_SCALE;
+    if(camT>=dwell){
+      camT=0; phase='move';
+    }
+  }else{ // move
+    const c=curCam(), n=CAMS[TOUR[nextPtr()]];
+    const dur=c.move*MOVE_SCALE;
+    const t=Math.min(1,camT/dur);
+    // 缓动：贝塞尔经 via 扫过真实通道
+    const v=bez(boxOf(c),{x:(c.via?c.via[0]:n.cx),y:(c.via?c.via[1]:n.cy),w:(boxOf(c).w+n.box.w)/2,h:(boxOf(c).h+n.box.h)/2},boxOf(n),easeInOut(t));
+    setView(v);
+    if(t>=1){
+      camPtr=nextPtr(); phase='dwell'; camT=0; jump=null;
+      syncUI();
+    }
+  }
+}
+/* 跳转过渡推进 */
+function stepJump(dtMs){
+  if(!jump)return;
+  jump.t+=dtMs;
+  const t=Math.min(1,jump.t/jump.dur);
+  const v=bez(jump.from,{x:jump.via[0],y:jump.via[1],w:(jump.from.w+jump.to.w)/2,h:(jump.from.h+jump.to.h)/2},jump.to,easeInOut(t));
+  setView(v);
+  if(t>=1){jump=null;syncUI()}
+}
+
+/* ── UI 同步 ── */
+function syncUI(){
+  const c=curCam(), n=CAMS[TOUR[nextPtr()]];
+  $('#cam-name').textContent=`${c.id} ${c.name}`;
+  $('#cam-idx').textContent=`${camPtr+1} / ${CAMS.length}`;
+  $('#cam-phase').innerHTML=phase==='dwell'
+    ?`当前 <b>停留 ${c.dwell/1000}s</b> · 下一站 <b>${n.id} ${n.name}</b>`
+    :`当前 <b>过渡 ${c.move/1000}s</b> → 驶向 <b>${n.id} ${n.name}</b>`;
+  CAMS.forEach((x,j)=>x.pin.classList.toggle('active',j===TOUR[camPtr]));
+  $$('.cam-item').forEach((x,j)=>x.classList.toggle('active',j===TOUR[camPtr]));
+  $$('.zone-item').forEach(x=>x.classList.toggle('active',x.dataset.zone===c.zone));
+  buildTimeline();
+}
+function buildTimeline(){
+  const track=$('#tl-track');
+  const total=CAMS.reduce((s,c)=>s+c.dwell+c.move,0);
+  let acc=0,html='';
+  CAMS.forEach((c,i)=>{
+    const dw=c.dwell/total*100, mv=c.move/total*100;
+    const active=i===camPtr, done=i<camPtr;
+    html+=`<div class="tl-seg move" style="left:${acc}%;width:${mv}%"></div>`;
+    acc+=mv;
+    html+=`<div class="tl-stop ${active?'now':done?'done':''}" style="left:${acc+dw/2}%" title="${c.id} ${c.name} · 停留 ${(c.dwell/1000).toFixed(1)}s">${c.id.replace('C','')}</div>`;
+    html+=`<div class="tl-seg" style="left:${acc}%;width:${dw}%;${active?'background:var(--cyan)':''}"></div>`;
+    acc+=dw;
+  });
+  // 头部指示：按当前阶段进度
+  const c=curCam();
+  const segStart=CAMS.slice(0,camPtr).reduce((s,x)=>s+x.dwell+x.move,0);
+  const segLen=c.dwell+c.move;
+  let progIn=phase==='dwell'?camT/c.dwell:1+(camT/c.move);
+  const headPct=(segStart+Math.min(1,progIn)*segLen)/total*100;
+  html+=`<div class="tl-head" style="left:${Math.min(100,headPct)}%"></div>`;
+  track.innerHTML=html;
+}
+function updatePlayBtn(){
+  $('#cam-play').setAttribute('aria-pressed',String(playing));
+  $('#cam-play').textContent=playing?'⏸ 暂停巡航':'▶ 继续巡航';
+}
+
+/* ── 控件 ── */
+$('#cam-play').addEventListener('click',()=>{playing=!playing;if(playing)jump=null;updatePlayBtn()});
+$('#cam-next').addEventListener('click',()=>{const i=TOUR[nextPtr()];jumpTo(i);playing=true;updatePlayBtn();jump=null;camPtr=nextPtr();phase='dwell';camT=0;const c=curCam();setView(boxOf(c));syncUI()});
+$('#cam-prev').addEventListener('click',()=>{jump=null;camPtr=prevPtr();phase='dwell';camT=0;setView(boxOf(curCam()));syncUI()});
+$('#cam-zoom').addEventListener('click',()=>{zoomed=!zoomed;$('#cam-zoom').setAttribute('aria-pressed',String(zoomed));if(phase==='dwell')setView(boxOf(curCam()))});
+$('#fit-btn').addEventListener('click',()=>{zoomed=false;$('#cam-zoom').setAttribute('aria-pressed','false');playing=false;updatePlayBtn();setView(fullView())});
+$('#tour-btn').addEventListener('click',()=>{zoomed=false;$('#cam-zoom').setAttribute('aria-pressed','false');camPtr=0;phase='dwell';camT=0;jump=null;setView(boxOf(CAMS[0]));playing=true;updatePlayBtn();syncUI()});
+$('#cam-speed').addEventListener('input',e=>{speed=parseFloat(e.target.value);$('#cam-speed-v').textContent=speed.toFixed(1)+'×'});
+
+/* ── 右栏：分区 / 机位 ── */
+const occPct=Math.round(slots.filter(s=>s.full).length/slots.length*100);
+$('#zone-list').innerHTML=ZONES.map(z=>{
+  const n=z.count;
+  return `<div class="zone-item" data-zone="${z.id}" tabindex="0" role="button">
+    <div><div class="n">${z.id} ${z.name}<small>${z.en}</small></div>${n?`<div class="bar"><i style="width:${occPct}%"></i></div>`:''}</div>
+    <div class="occ">${n!=null?n+' 位 · '+occPct+'%':'通道/产线'}</div></div>`}).join('');
+$$('.zone-item').forEach(x=>{
+  const zone=ZONES.find(z=>z.id===x.dataset.zone);
+  const cam=CAMS.findIndex(c=>c.zone===zone.id);
+  const go=()=>{if(cam>=0){jump=null;camPtr=Math.max(0,TOUR.indexOf(cam));phase='dwell';camT=0;setView(boxOf(CAMS[cam]));syncUI()}};
+  x.addEventListener('click',go);
+  x.addEventListener('keydown',e=>{if(e.key==='Enter')go()});
+});
+$('#cam-list').innerHTML=CAMS.map((c,i)=>{
+  const zb=ZONES.find(z=>z.id===c.zone).bbox[2]||1800;
+  const zi=Math.max(0,Math.round((1-c.box.w/zb)*100));
+  return `<div class="cam-item${i===0?' active':''}" tabindex="0" role="button" data-i="${i}">
+  <span class="ic">⌖</span><span class="n">${c.id} ${c.name}<small>${c.zone} · 相对分区推近 ${zi}%</small></span><span class="dw">${(c.dwell/1000).toFixed(1)}s</span></div>`}).join('');
+$$('.cam-item').forEach(x=>{x.addEventListener('click',()=>{const i=+x.dataset.i;jumpTo(i);playing=true;updatePlayBtn()});
+  x.addEventListener('keydown',e=>{if(e.key==='Enter'){const i=+x.dataset.i;jumpTo(i);playing=true;updatePlayBtn()}})});
+
+$('#k-slots').textContent=slots.length;
+$('#k-occ').textContent=occPct+'%';
+$('#k-zones').textContent=ZONES.length;
+$('#k-cams').textContent=CAMS.length;
+
+/* ── 主循环 ── */
+let last=performance.now(), elapsed=0;
+function loop(now){
+  const dt=now-last; last=now;
+  elapsed+=dt;
+  stepTour(dt); stepJump(dt);
+  // 进度条
+  const c=curCam();
+  const span=(phase==='dwell'?c.dwell:c.move)*speed;
+  $('#cam-prog').style.width=(span?Math.min(100,camT/span*100):0)+'%';
+  $('#tl-elapsed').textContent=(elapsed/1000).toFixed(1)+' s';
+  // 时间轴头部
+  buildTimeline();
+  requestAnimationFrame(loop);
+}
+syncUI();
+setView(boxOf(CAMS[0]));
+if(!reduce){requestAnimationFrame(loop)}else{setView(boxOf(CAMS[0]))}
+if(!reduce){setInterval(()=>{$$('.stacker').forEach(st=>{const dx=(Math.random()*40-20).toFixed(1);st.setAttribute('transform',`translate(${dx},0)`)})},1400)}
+</script>
+</body>
+</html>

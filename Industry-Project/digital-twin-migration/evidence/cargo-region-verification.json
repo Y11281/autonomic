@@ -1,0 +1,29 @@
+{
+  "ok": true,
+  "initialCargoCount": 1053,
+  "after25CargoCount": 1066,
+  "initialPallet": [
+    3.7,
+    1.067,
+    -2.2
+  ],
+  "after25Pallet": [
+    3.699,
+    1.067,
+    -4.96
+  ],
+  "duplicates": {
+    "roots": 243,
+    "visible": 0,
+    "liveCargo": {
+      "tracks": 244,
+      "carts": 1066,
+      "pallets": 89,
+      "films": 56,
+      "webs": 1,
+      "moving": 0,
+      "note": "货物来自忠实驱动帧（原始 BoxFrame 的 positions/quats/halfExtents/kinds），与 引擎 同一套实例数据。"
+    }
+  },
+  "logs": []
+}

@@ -1,0 +1,2171 @@
+[
+ {
+  "key": "agv",
+  "title": "潜伏式 AGV 搬运机器人 (agv)",
+  "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\agv.npz",
+  "sheet": "A3",
+  "scale": "1:40",
+  "units": "mm",
+  "model_space": "1:1 (真实尺寸可直接量取)",
+  "model_size_mm": [
+   2757.59,
+   1259.15,
+   2796.34
+  ],
+  "parts": 11,
+  "tris": 54342,
+  "crease_deg": 26.0,
+  "occlusion_cell_m": 0.0077676117834117675,
+  "views": {
+   "front": {
+    "visible": 2035,
+    "hidden": 6224,
+    "arcs": 22
+   },
+   "top": {
+    "visible": 3198,
+    "hidden": 9646,
+    "arcs": 109
+   },
+   "left": {
+    "visible": 2835,
+    "hidden": 10942,
+    "arcs": 0
+   }
+  },
+  "dimensions_mm": {
+   "front_width": 2757.59,
+   "front_height": 2796.34,
+   "top_width": 2757.59,
+   "top_depth": 1259.15,
+   "left_depth": 1259.15,
+   "front_chain": [
+    514.83,
+    477.19,
+    432.81,
+    1332.76
+   ],
+   "left_chain": [
+    591.9,
+    378.05,
+    1359.8,
+    414.51
+   ],
+   "radii": []
+  },
+  "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\agv.dxf"
+ },
+ {
+  "key": "barcode-scanner",
+  "title": "条码扫描器 (barcode-scanner)",
+  "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\barcode-scanner.npz",
+  "sheet": "A3",
+  "scale": "1:20",
+  "units": "mm",
+  "model_space": "1:1 (真实尺寸可直接量取)",
+  "model_size_mm": [
+   1190.0,
+   220.0,
+   1656.0
+  ],
+  "parts": 6,
+  "tris": 1226,
+  "crease_deg": 26.0,
+  "occlusion_cell_m": 0.004600000050332811,
+  "views": {
+   "front": {
+    "visible": 276,
+    "hidden": 380,
+    "arcs": 0
+   },
+   "top": {
+    "visible": 300,
+    "hidden": 412,
+    "arcs": 4
+   },
+   "left": {
+    "visible": 155,
+    "hidden": 301,
+    "arcs": 0
+   }
+  },
+  "dimensions_mm": {
+   "front_width": 1190.0,
+   "front_height": 1656.0,
+   "top_width": 1190.0,
+   "top_depth": 220.0,
+   "left_depth": 220.0,
+   "front_chain": [
+    495.0,
+    200.0,
+    355.0
+   ],
+   "left_chain": [],
+   "radii": []
+  },
+  "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\barcode-scanner.dxf"
+ },
+ {
+  "key": "belt-conveyor",
+  "title": "皮带输送机 (belt-conveyor)",
+  "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\belt-conveyor.npz",
+  "sheet": "A3",
+  "scale": "1:40",
+  "units": "mm",
+  "model_space": "1:1 (真实尺寸可直接量取)",
+  "model_size_mm": [
+   4170.0,
+   1634.0,
+   2147.0
+  ],
+  "parts": 80,
+  "tris": 1392,
+  "crease_deg": 26.0,
+  "occlusion_cell_m": 0.011583333545260959,
+  "views": {
+   "front": {
+    "visible": 198,
+    "hidden": 253,
+    "arcs": 0
+   },
+   "top": {
+    "visible": 176,
+    "hidden": 426,
+    "arcs": 0
+   },
+   "left": {
+    "visible": 214,
+    "hidden": 370,
+    "arcs": 0
+   }
+  },
+  "dimensions_mm": {
+   "front_width": 4170.0,
+   "front_height": 2147.0,
+   "top_width": 4170.0,
+   "top_depth": 1634.0,
+   "left_depth": 1634.0,
+   "front_chain": [
+    846.67,
+    2476.65,
+    535.47
+   ],
+   "left_chain": [
+    1211.06,
+    534.94,
+    401.0
+   ],
+   "radii": []
+  },
+  "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\belt-conveyor.dxf"
+ },
+ {
+  "key": "blade-stop",
+  "title": "挡板式停止器 (blade-stop)",
+  "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\blade-stop.npz",
+  "sheet": "A3",
+  "scale": "1:20",
+  "units": "mm",
+  "model_space": "1:1 (真实尺寸可直接量取)",
+  "model_size_mm": [
+   180.0,
+   1524.0,
+   478.06
+  ],
+  "parts": 6,
+  "tris": 1042,
+  "crease_deg": 26.0,
+  "occlusion_cell_m": 0.004233333468437195,
+  "views": {
+   "front": {
+    "visible": 50,
+    "hidden": 272,
+    "arcs": 0
+   },
+   "top": {
+    "visible": 275,
+    "hidden": 499,
+    "arcs": 0
+   },
+   "left": {
+    "visible": 391,
+    "hidden": 537,
+    "arcs": 0
+   }
+  },
+  "dimensions_mm": {
+   "front_width": 180.0,
+   "front_height": 478.06,
+   "top_width": 180.0,
+   "top_depth": 1524.0,
+   "left_depth": 1524.0,
+   "front_chain": [],
+   "left_chain": [
+    214.95,
+    185.51
+   ],
+   "radii": []
+  },
+  "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\blade-stop.dxf"
+ },
+ {
+  "key": "bollards",
+  "title": "安全防护柱 (bollards)",
+  "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\bollards.npz",
+  "sheet": "A3",
+  "scale": "1:20",
+  "units": "mm",
+  "model_space": "1:1 (真实尺寸可直接量取)",
+  "model_size_mm": [
+   5070.0,
+   270.0,
+   900.0
+  ],
+  "parts": 30,
+  "tris": 1280,
+  "crease_deg": 26.0,
+  "occlusion_cell_m": 0.014083333810170491,
+  "views": {
+   "front": {
+    "visible": 200,
+    "hidden": 320,
+    "arcs": 0
+   },
+   "top": {
+    "visible": 380,
+    "hidden": 380,
+    "arcs": 5
+   },
+   "left": {
+    "visible": 44,
+    "hidden": 76,
+    "arcs": 0
+   }
+  },
+  "dimensions_mm": {
+   "front_width": 5070.0,
+   "front_height": 900.0,
+   "top_width": 5070.0,
+   "top_depth": 270.0,
+   "left_depth": 270.0,
+   "front_chain": [
+    195.0,
+    1005.0,
+    195.0,
+    1005.0,
+    195.0,
+    1005.0,
+    195.0,
+    1005.0
+   ],
+   "left_chain": [],
+   "radii": []
+  },
+  "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\bollards.dxf"
+ },
+ {
+  "key": "box-spawner",
+  "title": "纸箱发生器 (box-spawner)",
+  "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\box-spawner.npz",
+  "sheet": "A3",
+  "scale": "1:10",
+  "units": "mm",
+  "model_space": "1:1 (真实尺寸可直接量取)",
+  "model_size_mm": [
+   500.0,
+   500.0,
+   710.0
+  ],
+  "parts": 2,
+  "tris": 52,
+  "crease_deg": 26.0,
+  "occlusion_cell_m": 0.003,
+  "views": {
+   "front": {
+    "visible": 14,
+    "hidden": 14,
+    "arcs": 0
+   },
+   "top": {
+    "visible": 4,
+    "hidden": 24,
+    "arcs": 0
+   },
+   "left": {
+    "visible": 14,
+    "hidden": 14,
+    "arcs": 0
+   }
+  },
+  "dimensions_mm": {
+   "front_width": 500.0,
+   "front_height": 710.0,
+   "top_width": 500.0,
+   "top_depth": 500.0,
+   "left_depth": 500.0,
+   "front_chain": [
+    180.0,
+    140.0,
+    180.0
+   ],
+   "left_chain": [
+    160.0,
+    550.0
+   ],
+   "radii": []
+  },
+  "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\box-spawner.dxf"
+ },
+ {
+  "key": "box",
+  "title": "输送纸箱 (box)",
+  "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\box.npz",
+  "sheet": "A3",
+  "scale": "1:8",
+  "units": "mm",
+  "model_space": "1:1 (真实尺寸可直接量取)",
+  "model_size_mm": [
+   600.0,
+   400.0,
+   400.0
+  ],
+  "parts": 1,
+  "tris": 588,
+  "crease_deg": 26.0,
+  "occlusion_cell_m": 0.003,
+  "views": {
+   "front": {
+    "visible": 0,
+    "hidden": 0,
+    "arcs": 0
+   },
+   "top": {
+    "visible": 0,
+    "hidden": 0,
+    "arcs": 0
+   },
+   "left": {
+    "visible": 0,
+    "hidden": 0,
+    "arcs": 0
+   }
+  },
+  "dimensions_mm": {
+   "front_width": 600.0,
+   "front_height": 400.0,
+   "top_width": 600.0,
+   "top_depth": 400.0,
+   "left_depth": 400.0,
+   "front_chain": [],
+   "left_chain": [],
+   "radii": []
+  },
+  "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\box.dxf"
+ },
+ {
+  "key": "chain-transfer",
+  "title": "链条移载机 (chain-transfer)",
+  "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\chain-transfer.npz",
+  "sheet": "A3",
+  "scale": "1:20",
+  "units": "mm",
+  "model_space": "1:1 (真实尺寸可直接量取)",
+  "model_size_mm": [
+   1434.76,
+   2002.0,
+   362.09
+  ],
+  "parts": 3,
+  "tris": 5500,
+  "crease_deg": 26.0,
+  "occlusion_cell_m": 0.005561111370722452,
+  "views": {
+   "front": {
+    "visible": 620,
+    "hidden": 1015,
+    "arcs": 0
+   },
+   "top": {
+    "visible": 760,
+    "hidden": 1400,
+    "arcs": 0
+   },
+   "left": {
+    "visible": 77,
+    "hidden": 189,
+    "arcs": 0
+   }
+  },
+  "dimensions_mm": {
+   "front_width": 1434.76,
+   "front_height": 362.09,
+   "top_width": 1434.76,
+   "top_depth": 2002.0,
+   "left_depth": 2002.0,
+   "front_chain": [],
+   "left_chain": [
+    162.09,
+    174.85
+   ],
+   "radii": []
+  },
+  "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\chain-transfer.dxf"
+ },
+ {
+  "key": "color-sensor",
+  "title": "色标传感器 (color-sensor)",
+  "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\color-sensor.npz",
+  "sheet": "A3",
+  "scale": "1:3",
+  "units": "mm",
+  "model_space": "1:1 (真实尺寸可直接量取)",
+  "model_size_mm": [
+   97.0,
+   83.0,
+   230.0
+  ],
+  "parts": 6,
+  "tris": 888,
+  "crease_deg": 26.0,
+  "occlusion_cell_m": 0.003,
+  "views": {
+   "front": {
+    "visible": 131,
+    "hidden": 192,
+    "arcs": 0
+   },
+   "top": {
+    "visible": 120,
+    "hidden": 221,
+    "arcs": 5
+   },
+   "left": {
+    "visible": 138,
+    "hidden": 211,
+    "arcs": 2
+   }
+  },
+  "dimensions_mm": {
+   "front_width": 97.0,
+   "front_height": 230.0,
+   "top_width": 97.0,
+   "top_depth": 83.0,
+   "left_depth": 83.0,
+   "front_chain": [
+    28.0,
+    69.0
+   ],
+   "left_chain": [
+    70.0,
+    36.0,
+    26.0,
+    52.0,
+    34.0
+   ],
+   "radii": []
+  },
+  "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\color-sensor.dxf"
+ },
+ {
+  "key": "curved-conveyor",
+  "title": "弯道皮带输送机 (curved-conveyor)",
+  "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\curved-conveyor.npz",
+  "sheet": "A3",
+  "scale": "1:40",
+  "units": "mm",
+  "model_space": "1:1 (真实尺寸可直接量取)",
+  "model_size_mm": [
+   2469.08,
+   2469.08,
+   2147.0
+  ],
+  "parts": 5,
+  "tris": 2132,
+  "crease_deg": 26.0,
+  "occlusion_cell_m": 0.006858568617867099,
+  "views": {
+   "front": {
+    "visible": 470,
+    "hidden": 991,
+    "arcs": 0
+   },
+   "top": {
+    "visible": 233,
+    "hidden": 534,
+    "arcs": 0
+   },
+   "left": {
+    "visible": 469,
+    "hidden": 991,
+    "arcs": 0
+   }
+  },
+  "dimensions_mm": {
+   "front_width": 2469.08,
+   "front_height": 2147.0,
+   "top_width": 2469.08,
+   "top_depth": 2469.08,
+   "left_depth": 2469.08,
+   "front_chain": [],
+   "left_chain": [
+    1822.0,
+    325.0
+   ],
+   "radii": []
+  },
+  "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\curved-conveyor.dxf"
+ },
+ {
+  "key": "curved-roller-conveyor",
+  "title": "弯道滚筒输送机 (curved-roller-conveyor)",
+  "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\curved-roller-conveyor.npz",
+  "sheet": "A3",
+  "scale": "1:40",
+  "units": "mm",
+  "model_space": "1:1 (真实尺寸可直接量取)",
+  "model_size_mm": [
+   2407.72,
+   2407.72,
+   2147.0
+  ],
+  "parts": 109,
+  "tris": 26196,
+  "crease_deg": 26.0,
+  "occlusion_cell_m": 0.006688111647963524,
+  "views": {
+   "front": {
+    "visible": 1126,
+    "hidden": 8642,
+    "arcs": 14
+   },
+   "top": {
+    "visible": 1265,
+    "hidden": 4683,
+    "arcs": 0
+   },
+   "left": {
+    "visible": 1135,
+    "hidden": 8644,
+    "arcs": 14
+   }
+  },
+  "dimensions_mm": {
+   "front_width": 2407.72,
+   "front_height": 2147.0,
+   "top_width": 2407.72,
+   "top_depth": 2407.72,
+   "left_depth": 2407.72,
+   "front_chain": [
+    336.42,
+    333.17,
+    323.31,
+    376.29,
+    330.46,
+    331.68,
+    320.01
+   ],
+   "left_chain": [
+    1822.0,
+    325.0
+   ],
+   "radii": []
+  },
+  "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\curved-roller-conveyor.dxf"
+ },
+ {
+  "key": "despawner",
+  "title": "货物消除器 (despawner)",
+  "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\despawner.npz",
+  "sheet": "A3",
+  "scale": "1:25",
+  "units": "mm",
+  "model_space": "1:1 (真实尺寸可直接量取)",
+  "model_size_mm": [
+   2000.0,
+   2000.0,
+   1000.0
+  ],
+  "parts": 1,
+  "tris": 12,
+  "crease_deg": 26.0,
+  "occlusion_cell_m": 0.005555555555555556,
+  "views": {
+   "front": {
+    "visible": 4,
+    "hidden": 4,
+    "arcs": 0
+   },
+   "top": {
+    "visible": 4,
+    "hidden": 4,
+    "arcs": 0
+   },
+   "left": {
+    "visible": 4,
+    "hidden": 4,
+    "arcs": 0
+   }
+  },
+  "dimensions_mm": {
+   "front_width": 2000.0,
+   "front_height": 1000.0,
+   "top_width": 2000.0,
+   "top_depth": 2000.0,
+   "left_depth": 2000.0,
+   "front_chain": [],
+   "left_chain": [],
+   "radii": []
+  },
+  "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\despawner.dxf"
+ },
+ {
+  "key": "diffuse-sensor",
+  "title": "漫反射光电传感器 (diffuse-sensor)",
+  "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\diffuse-sensor.npz",
+  "sheet": "A3",
+  "scale": "1:3",
+  "units": "mm",
+  "model_space": "1:1 (真实尺寸可直接量取)",
+  "model_size_mm": [
+   97.0,
+   83.0,
+   230.0
+  ],
+  "parts": 6,
+  "tris": 888,
+  "crease_deg": 26.0,
+  "occlusion_cell_m": 0.003,
+  "views": {
+   "front": {
+    "visible": 131,
+    "hidden": 192,
+    "arcs": 0
+   },
+   "top": {
+    "visible": 120,
+    "hidden": 221,
+    "arcs": 5
+   },
+   "left": {
+    "visible": 138,
+    "hidden": 211,
+    "arcs": 2
+   }
+  },
+  "dimensions_mm": {
+   "front_width": 97.0,
+   "front_height": 230.0,
+   "top_width": 97.0,
+   "top_depth": 83.0,
+   "left_depth": 83.0,
+   "front_chain": [
+    28.0,
+    69.0
+   ],
+   "left_chain": [
+    70.0,
+    36.0,
+    26.0,
+    52.0,
+    34.0
+   ],
+   "radii": []
+  },
+  "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\diffuse-sensor.dxf"
+ },
+ {
+  "key": "diverter",
+  "title": "分流器 (diverter)",
+  "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\diverter.npz",
+  "sheet": "A3",
+  "scale": "1:20",
+  "units": "mm",
+  "model_space": "1:1 (真实尺寸可直接量取)",
+  "model_size_mm": [
+   694.0,
+   1352.0,
+   1044.7
+  ],
+  "parts": 13,
+  "tris": 4184,
+  "crease_deg": 26.0,
+  "occlusion_cell_m": 0.0037555553432967927,
+  "views": {
+   "front": {
+    "visible": 496,
+    "hidden": 1059,
+    "arcs": 0
+   },
+   "top": {
+    "visible": 569,
+    "hidden": 1280,
+    "arcs": 0
+   },
+   "left": {
+    "visible": 421,
+    "hidden": 1039,
+    "arcs": 0
+   }
+  },
+  "dimensions_mm": {
+   "front_width": 694.0,
+   "front_height": 1044.7,
+   "top_width": 694.0,
+   "top_depth": 1352.0,
+   "left_depth": 1352.0,
+   "front_chain": [
+    175.0,
+    205.0,
+    175.0
+   ],
+   "left_chain": [
+    624.7,
+    180.0,
+    168.0
+   ],
+   "radii": []
+  },
+  "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\diverter.dxf"
+ },
+ {
+  "key": "drum",
+  "title": "圆桶 (drum)",
+  "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\drum.npz",
+  "sheet": "A3",
+  "scale": "1:15",
+  "units": "mm",
+  "model_space": "1:1 (真实尺寸可直接量取)",
+  "model_size_mm": [
+   600.0,
+   600.0,
+   908.5
+  ],
+  "parts": 8,
+  "tris": 1664,
+  "crease_deg": 26.0,
+  "occlusion_cell_m": 0.003,
+  "views": {
+   "front": {
+    "visible": 304,
+    "hidden": 416,
+    "arcs": 0
+   },
+   "top": {
+    "visible": 160,
+    "hidden": 288,
+    "arcs": 60
+   },
+   "left": {
+    "visible": 302,
+    "hidden": 418,
+    "arcs": 0
+   }
+  },
+  "dimensions_mm": {
+   "front_width": 600.0,
+   "front_height": 908.5,
+   "top_width": 600.0,
+   "top_depth": 600.0,
+   "left_depth": 600.0,
+   "front_chain": [
+    159.6,
+    267.8,
+    154.6
+   ],
+   "left_chain": [
+    282.33,
+    293.34,
+    298.33
+   ],
+   "radii": []
+  },
+  "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\drum.dxf"
+ },
+ {
+  "key": "fence",
+  "title": "安全防护围栏 (fence)",
+  "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\fence.npz",
+  "sheet": "A3",
+  "scale": "1:20",
+  "units": "mm",
+  "model_space": "1:1 (真实尺寸可直接量取)",
+  "model_size_mm": [
+   4120.0,
+   120.0,
+   2030.0
+  ],
+  "parts": 2,
+  "tris": 2340,
+  "crease_deg": 26.0,
+  "occlusion_cell_m": 0.011444444126553006,
+  "views": {
+   "front": {
+    "visible": 408,
+    "hidden": 1116,
+    "arcs": 0
+   },
+   "top": {
+    "visible": 340,
+    "hidden": 604,
+    "arcs": 0
+   },
+   "left": {
+    "visible": 56,
+    "hidden": 194,
+    "arcs": 0
+   }
+  },
+  "dimensions_mm": {
+   "front_width": 4120.0,
+   "front_height": 2030.0,
+   "top_width": 4120.0,
+   "top_depth": null,
+   "left_depth": null,
+   "front_chain": [],
+   "left_chain": [],
+   "radii": []
+  },
+  "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\fence.dxf"
+ },
+ {
+  "key": "flex-conveyor",
+  "title": "伸缩柔性输送机 (flex-conveyor)",
+  "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\flex-conveyor.npz",
+  "sheet": "A3",
+  "scale": "1:30",
+  "units": "mm",
+  "model_space": "1:1 (真实尺寸可直接量取)",
+  "model_size_mm": [
+   8150.0,
+   820.0,
+   800.0
+  ],
+  "parts": 25,
+  "tris": 16860,
+  "crease_deg": 26.0,
+  "occlusion_cell_m": 0.02263888836734825,
+  "views": {
+   "front": {
+    "visible": 4089,
+    "hidden": 5173,
+    "arcs": 213
+   },
+   "top": {
+    "visible": 6460,
+    "hidden": 8674,
+    "arcs": 0
+   },
+   "left": {
+    "visible": 243,
+    "hidden": 385,
+    "arcs": 0
+   }
+  },
+  "dimensions_mm": {
+   "front_width": 8150.0,
+   "front_height": 800.0,
+   "top_width": 8150.0,
+   "top_depth": 820.0,
+   "left_depth": 820.0,
+   "front_chain": [
+    375.0,
+    399.82,
+    442.75,
+    442.75,
+    442.75,
+    442.75,
+    442.75,
+    442.75
+   ],
+   "left_chain": [],
+   "radii": []
+  },
+  "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\flex-conveyor.dxf"
+ },
+ {
+  "key": "floor-marking",
+  "title": "地面标线 (floor-marking)",
+  "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\floor-marking.npz",
+  "sheet": "A3",
+  "scale": "1:80",
+  "units": "mm",
+  "model_space": "1:1 (真实尺寸可直接量取)",
+  "model_size_mm": [
+   2000.0,
+   8000.0,
+   0.0
+  ],
+  "parts": 2,
+  "tris": 66,
+  "crease_deg": 26.0,
+  "occlusion_cell_m": 0.022222222222222223,
+  "views": {
+   "front": {
+    "visible": 25,
+    "hidden": 0,
+    "arcs": 0
+   },
+   "top": {
+    "visible": 101,
+    "hidden": 0,
+    "arcs": 0
+   },
+   "left": {
+    "visible": 85,
+    "hidden": 0,
+    "arcs": 0
+   }
+  },
+  "dimensions_mm": {
+   "front_width": 2000.0,
+   "front_height": null,
+   "top_width": 2000.0,
+   "top_depth": 8000.0,
+   "left_depth": 8000.0,
+   "front_chain": [],
+   "left_chain": [],
+   "radii": []
+  },
+  "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\floor-marking.dxf"
+ },
+ {
+  "key": "gantry",
+  "title": "龙门起重架 (gantry)",
+  "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\gantry.npz",
+  "sheet": "A3",
+  "scale": "1:40",
+  "units": "mm",
+  "model_space": "1:1 (真实尺寸可直接量取)",
+  "model_size_mm": [
+   4400.0,
+   2400.0,
+   1969.81
+  ],
+  "parts": 22,
+  "tris": 15024,
+  "crease_deg": 26.0,
+  "occlusion_cell_m": 0.012222222487131755,
+  "views": {
+   "front": {
+    "visible": 1384,
+    "hidden": 2725,
+    "arcs": 0
+   },
+   "top": {
+    "visible": 1916,
+    "hidden": 4119,
+    "arcs": 10
+   },
+   "left": {
+    "visible": 1801,
+    "hidden": 2852,
+    "arcs": 18
+   }
+  },
+  "dimensions_mm": {
+   "front_width": 4400.0,
+   "front_height": 1969.81,
+   "top_width": 4400.0,
+   "top_depth": 2400.0,
+   "left_depth": 2400.0,
+   "front_chain": [
+    325.01,
+    1475.99,
+    348.92,
+    1850.08,
+    325.0
+   ],
+   "left_chain": [
+    700.0,
+    363.33,
+    328.21,
+    436.33
+   ],
+   "radii": []
+  },
+  "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\gantry.dxf"
+ },
+ {
+  "key": "guard-rail",
+  "title": "防护护栏 (guard-rail)",
+  "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\guard-rail.npz",
+  "sheet": "A3",
+  "scale": "1:15",
+  "units": "mm",
+  "model_space": "1:1 (真实尺寸可直接量取)",
+  "model_size_mm": [
+   4040.0,
+   40.0,
+   1086.0
+  ],
+  "parts": 5,
+  "tris": 60,
+  "crease_deg": 26.0,
+  "occlusion_cell_m": 0.01122222211625841,
+  "views": {
+   "front": {
+    "visible": 21,
+    "hidden": 31,
+    "arcs": 0
+   },
+   "top": {
+    "visible": 20,
+    "hidden": 20,
+    "arcs": 0
+   },
+   "left": {
+    "visible": 7,
+    "hidden": 14,
+    "arcs": 0
+   }
+  },
+  "dimensions_mm": {
+   "front_width": 4040.0,
+   "front_height": 1086.0,
+   "top_width": 4040.0,
+   "top_depth": null,
+   "left_depth": null,
+   "front_chain": [],
+   "left_chain": [
+    524.0,
+    530.0
+   ],
+   "radii": []
+  },
+  "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\guard-rail.dxf"
+ },
+ {
+  "key": "ibc-tote",
+  "title": "IBC 周转箱 (ibc-tote)",
+  "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\ibc-tote.npz",
+  "sheet": "A3",
+  "scale": "1:20",
+  "units": "mm",
+  "model_space": "1:1 (真实尺寸可直接量取)",
+  "model_size_mm": [
+   1200.0,
+   1075.0,
+   1195.0
+  ],
+  "parts": 32,
+  "tris": 488,
+  "crease_deg": 26.0,
+  "occlusion_cell_m": 0.0033333334657880995,
+  "views": {
+   "front": {
+    "visible": 71,
+    "hidden": 114,
+    "arcs": 0
+   },
+   "top": {
+    "visible": 42,
+    "hidden": 106,
+    "arcs": 5
+   },
+   "left": {
+    "visible": 71,
+    "hidden": 106,
+    "arcs": 0
+   }
+  },
+  "dimensions_mm": {
+   "front_width": 1200.0,
+   "front_height": 1195.0,
+   "top_width": 1200.0,
+   "top_depth": 1075.0,
+   "left_depth": 1075.0,
+   "front_chain": [
+    525.0,
+    580.0
+   ],
+   "left_chain": [
+    175.0,
+    985.0
+   ],
+   "radii": []
+  },
+  "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\ibc-tote.dxf"
+ },
+ {
+  "key": "laser-sensor",
+  "title": "激光测距传感器 (laser-sensor)",
+  "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\laser-sensor.npz",
+  "sheet": "A3",
+  "scale": "1:2.5",
+  "units": "mm",
+  "model_space": "1:1 (真实尺寸可直接量取)",
+  "model_size_mm": [
+   115.6,
+   147.5,
+   160.0
+  ],
+  "parts": 7,
+  "tris": 1292,
+  "crease_deg": 26.0,
+  "occlusion_cell_m": 0.003,
+  "views": {
+   "front": {
+    "visible": 212,
+    "hidden": 262,
+    "arcs": 5
+   },
+   "top": {
+    "visible": 173,
+    "hidden": 298,
+    "arcs": 27
+   },
+   "left": {
+    "visible": 191,
+    "hidden": 232,
+    "arcs": 2
+   }
+  },
+  "dimensions_mm": {
+   "front_width": 115.6,
+   "front_height": 160.0,
+   "top_width": 115.6,
+   "top_depth": 147.5,
+   "left_depth": 147.5,
+   "front_chain": [
+    23.8,
+    27.0,
+    24.0,
+    23.0
+   ],
+   "left_chain": [
+    38.0,
+    97.0,
+    25.0
+   ],
+   "radii": [
+    54.97,
+    54.97
+   ]
+  },
+  "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\laser-sensor.dxf"
+ },
+ {
+  "key": "light-curtain",
+  "title": "安全光幕 (light-curtain)",
+  "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\light-curtain.npz",
+  "sheet": "A3",
+  "scale": "1:15",
+  "units": "mm",
+  "model_space": "1:1 (真实尺寸可直接量取)",
+  "model_size_mm": [
+   1566.0,
+   110.0,
+   1350.0
+  ],
+  "parts": 7,
+  "tris": 238,
+  "crease_deg": 26.0,
+  "occlusion_cell_m": 0.004349999957614475,
+  "views": {
+   "front": {
+    "visible": 43,
+    "hidden": 64,
+    "arcs": 0
+   },
+   "top": {
+    "visible": 40,
+    "hidden": 56,
+    "arcs": 7
+   },
+   "left": {
+    "visible": 25,
+    "hidden": 46,
+    "arcs": 0
+   }
+  },
+  "dimensions_mm": {
+   "front_width": 1566.0,
+   "front_height": 1350.0,
+   "top_width": 1566.0,
+   "top_depth": 110.0,
+   "left_depth": 110.0,
+   "front_chain": [],
+   "left_chain": [
+    260.0,
+    980.0
+   ],
+   "radii": []
+  },
+  "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\light-curtain.dxf"
+ },
+ {
+  "key": "pallet-dispenser",
+  "title": "托盘发放机 (pallet-dispenser)",
+  "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\pallet-dispenser.npz",
+  "sheet": "A3",
+  "scale": "1:40",
+  "units": "mm",
+  "model_space": "1:1 (真实尺寸可直接量取)",
+  "model_size_mm": [
+   2500.0,
+   1745.0,
+   3110.0
+  ],
+  "parts": 11,
+  "tris": 6284,
+  "crease_deg": 26.0,
+  "occlusion_cell_m": 0.008638888597488403,
+  "views": {
+   "front": {
+    "visible": 765,
+    "hidden": 1488,
+    "arcs": 7
+   },
+   "top": {
+    "visible": 1302,
+    "hidden": 2878,
+    "arcs": 0
+   },
+   "left": {
+    "visible": 806,
+    "hidden": 1594,
+    "arcs": 2
+   }
+  },
+  "dimensions_mm": {
+   "front_width": 2500.0,
+   "front_height": 3110.0,
+   "top_width": 2500.0,
+   "top_depth": 1745.0,
+   "left_depth": 1745.0,
+   "front_chain": [
+    390.0,
+    450.0,
+    820.0,
+    410.0,
+    430.0
+   ],
+   "left_chain": [
+    1250.0,
+    340.0,
+    1360.0
+   ],
+   "radii": []
+  },
+  "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\pallet-dispenser.dxf"
+ },
+ {
+  "key": "pallet-spawner",
+  "title": "托盘发生器 (pallet-spawner)",
+  "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\pallet-spawner.npz",
+  "sheet": "A3",
+  "scale": "1:10",
+  "units": "mm",
+  "model_space": "1:1 (真实尺寸可直接量取)",
+  "model_size_mm": [
+   500.0,
+   500.0,
+   710.0
+  ],
+  "parts": 2,
+  "tris": 52,
+  "crease_deg": 26.0,
+  "occlusion_cell_m": 0.003,
+  "views": {
+   "front": {
+    "visible": 14,
+    "hidden": 14,
+    "arcs": 0
+   },
+   "top": {
+    "visible": 4,
+    "hidden": 24,
+    "arcs": 0
+   },
+   "left": {
+    "visible": 14,
+    "hidden": 14,
+    "arcs": 0
+   }
+  },
+  "dimensions_mm": {
+   "front_width": 500.0,
+   "front_height": 710.0,
+   "top_width": 500.0,
+   "top_depth": 500.0,
+   "left_depth": 500.0,
+   "front_chain": [
+    180.0,
+    140.0,
+    180.0
+   ],
+   "left_chain": [
+    160.0,
+    550.0
+   ],
+   "radii": []
+  },
+  "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\pallet-spawner.dxf"
+ },
+ {
+  "key": "pallet",
+  "title": "钢制托盘 (pallet)",
+  "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\pallet.npz",
+  "sheet": "A3",
+  "scale": "1:10",
+  "units": "mm",
+  "model_space": "1:1 (真实尺寸可直接量取)",
+  "model_size_mm": [
+   1220.0,
+   1020.0,
+   135.0
+  ],
+  "parts": 1,
+  "tris": 2484,
+  "crease_deg": 26.0,
+  "occlusion_cell_m": 0.0033888889683617485,
+  "views": {
+   "front": {
+    "visible": 240,
+    "hidden": 240,
+    "arcs": 0
+   },
+   "top": {
+    "visible": 193,
+    "hidden": 395,
+    "arcs": 0
+   },
+   "left": {
+    "visible": 128,
+    "hidden": 128,
+    "arcs": 18
+   }
+  },
+  "dimensions_mm": {
+   "front_width": 1220.0,
+   "front_height": 135.0,
+   "top_width": 1220.0,
+   "top_depth": 1020.0,
+   "left_depth": 1020.0,
+   "front_chain": [],
+   "left_chain": [],
+   "radii": []
+  },
+  "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\pallet.dxf"
+ },
+ {
+  "key": "platform",
+  "title": "检修作业平台 (platform)",
+  "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\platform.npz",
+  "sheet": "A3",
+  "scale": "1:60",
+  "units": "mm",
+  "model_space": "1:1 (真实尺寸可直接量取)",
+  "model_size_mm": [
+   4200.0,
+   4200.0,
+   3091.0
+  ],
+  "parts": 63,
+  "tris": 7260,
+  "crease_deg": 26.0,
+  "occlusion_cell_m": 0.011666666136847602,
+  "views": {
+   "front": {
+    "visible": 240,
+    "hidden": 838,
+    "arcs": 0
+   },
+   "top": {
+    "visible": 536,
+    "hidden": 2558,
+    "arcs": 0
+   },
+   "left": {
+    "visible": 360,
+    "hidden": 820,
+    "arcs": 0
+   }
+  },
+  "dimensions_mm": {
+   "front_width": 4200.0,
+   "front_height": 3091.0,
+   "top_width": 4200.0,
+   "top_depth": 4200.0,
+   "left_depth": 4200.0,
+   "front_chain": [
+    2000.0,
+    2000.0
+   ],
+   "left_chain": [
+    1208.64,
+    635.36,
+    1247.0
+   ],
+   "radii": []
+  },
+  "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\platform.dxf"
+ },
+ {
+  "key": "push-button",
+  "title": "按钮操作盒 (push-button)",
+  "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\push-button.npz",
+  "sheet": "A3",
+  "scale": "1:1.5",
+  "units": "mm",
+  "model_space": "1:1 (真实尺寸可直接量取)",
+  "model_size_mm": [
+   102.16,
+   63.37,
+   90.0
+  ],
+  "parts": 5,
+  "tris": 716,
+  "crease_deg": 26.0,
+  "occlusion_cell_m": 0.003,
+  "views": {
+   "front": {
+    "visible": 199,
+    "hidden": 209,
+    "arcs": 19
+   },
+   "top": {
+    "visible": 111,
+    "hidden": 285,
+    "arcs": 0
+   },
+   "left": {
+    "visible": 106,
+    "hidden": 270,
+    "arcs": 0
+   }
+  },
+  "dimensions_mm": {
+   "front_width": 102.16,
+   "front_height": 90.0,
+   "top_width": 102.16,
+   "top_depth": 63.37,
+   "left_depth": 63.37,
+   "front_chain": [
+    21.61,
+    15.21,
+    28.52,
+    15.21,
+    21.61
+   ],
+   "left_chain": [
+    24.13,
+    20.7,
+    14.43,
+    20.21
+   ],
+   "radii": [
+    20.87,
+    17.42,
+    17.42
+   ]
+  },
+  "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\push-button.dxf"
+ },
+ {
+  "key": "rack",
+  "title": "仓储货架 (rack)",
+  "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\rack.npz",
+  "sheet": "A3",
+  "scale": "1:80",
+  "units": "mm",
+  "model_space": "1:1 (真实尺寸可直接量取)",
+  "model_size_mm": [
+   5503.0,
+   1184.0,
+   6558.0
+  ],
+  "parts": 22,
+  "tris": 18486,
+  "crease_deg": 26.0,
+  "occlusion_cell_m": 0.018216666910383435,
+  "views": {
+   "front": {
+    "visible": 3566,
+    "hidden": 6684,
+    "arcs": 0
+   },
+   "top": {
+    "visible": 1832,
+    "hidden": 3132,
+    "arcs": 0
+   },
+   "left": {
+    "visible": 586,
+    "hidden": 862,
+    "arcs": 0
+   }
+  },
+  "dimensions_mm": {
+   "front_width": 5503.0,
+   "front_height": 6558.0,
+   "top_width": 5503.0,
+   "top_depth": 1184.0,
+   "left_depth": 1184.0,
+   "front_chain": [
+    1321.0,
+    2870.0,
+    1219.0
+   ],
+   "left_chain": [
+    1530.0,
+    4880.0
+   ],
+   "radii": []
+  },
+  "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\rack.dxf"
+ },
+ {
+  "key": "roller-conveyor",
+  "title": "滚筒输送机 (roller-conveyor)",
+  "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\roller-conveyor.npz",
+  "sheet": "A3",
+  "scale": "1:40",
+  "units": "mm",
+  "model_space": "1:1 (真实尺寸可直接量取)",
+  "model_size_mm": [
+   4000.0,
+   1634.0,
+   2147.0
+  ],
+  "parts": 437,
+  "tris": 51676,
+  "crease_deg": 26.0,
+  "occlusion_cell_m": 0.011111111111111112,
+  "views": {
+   "front": {
+    "visible": 1009,
+    "hidden": 10711,
+    "arcs": 53
+   },
+   "top": {
+    "visible": 3763,
+    "hidden": 9788,
+    "arcs": 0
+   },
+   "left": {
+    "visible": 282,
+    "hidden": 584,
+    "arcs": 0
+   }
+  },
+  "dimensions_mm": {
+   "front_width": 4000.0,
+   "front_height": 2147.0,
+   "top_width": 4000.0,
+   "top_depth": 1634.0,
+   "left_depth": 1634.0,
+   "front_chain": [
+    761.67,
+    2476.65,
+    535.47
+   ],
+   "left_chain": [
+    1211.06,
+    534.94,
+    401.0
+   ],
+   "radii": []
+  },
+  "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\roller-conveyor.dxf"
+ },
+ {
+  "key": "safety-gate",
+  "title": "安全防护门 (safety-gate)",
+  "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\safety-gate.npz",
+  "sheet": "A3",
+  "scale": "1:20",
+  "units": "mm",
+  "model_space": "1:1 (真实尺寸可直接量取)",
+  "model_size_mm": [
+   1120.0,
+   158.0,
+   2030.0
+  ],
+  "parts": 4,
+  "tris": 1806,
+  "crease_deg": 26.0,
+  "occlusion_cell_m": 0.005638888809416029,
+  "views": {
+   "front": {
+    "visible": 316,
+    "hidden": 647,
+    "arcs": 0
+   },
+   "top": {
+    "visible": 379,
+    "hidden": 521,
+    "arcs": 0
+   },
+   "left": {
+    "visible": 210,
+    "hidden": 470,
+    "arcs": 0
+   }
+  },
+  "dimensions_mm": {
+   "front_width": 1120.0,
+   "front_height": 2030.0,
+   "top_width": 1120.0,
+   "top_depth": 158.0,
+   "left_depth": 158.0,
+   "front_chain": [
+    817.68,
+    184.64
+   ],
+   "left_chain": [],
+   "radii": []
+  },
+  "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\safety-gate.dxf"
+ },
+ {
+  "key": "shape",
+  "title": "基础几何体 (shape)",
+  "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\shape.npz",
+  "sheet": "A3",
+  "scale": "1:20",
+  "units": "mm",
+  "model_space": "1:1 (真实尺寸可直接量取)",
+  "model_size_mm": [
+   1000.0,
+   1000.0,
+   1000.0
+  ],
+  "parts": 1,
+  "tris": 12,
+  "crease_deg": 26.0,
+  "occlusion_cell_m": 0.003,
+  "views": {
+   "front": {
+    "visible": 4,
+    "hidden": 4,
+    "arcs": 0
+   },
+   "top": {
+    "visible": 4,
+    "hidden": 4,
+    "arcs": 0
+   },
+   "left": {
+    "visible": 4,
+    "hidden": 4,
+    "arcs": 0
+   }
+  },
+  "dimensions_mm": {
+   "front_width": 1000.0,
+   "front_height": 1000.0,
+   "top_width": 1000.0,
+   "top_depth": 1000.0,
+   "left_depth": 1000.0,
+   "front_chain": [],
+   "left_chain": [],
+   "radii": []
+  },
+  "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\shape.dxf"
+ },
+ {
+  "key": "six-axis-robot",
+  "title": "六轴工业机器人 (six-axis-robot)",
+  "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\six-axis-robot.npz",
+  "sheet": "A3",
+  "scale": "1:30",
+  "units": "mm",
+  "model_space": "1:1 (真实尺寸可直接量取)",
+  "model_size_mm": [
+   1686.48,
+   794.86,
+   2607.52
+  ],
+  "parts": 40,
+  "tris": 58438,
+  "crease_deg": 26.0,
+  "occlusion_cell_m": 0.007243116911397212,
+  "views": {
+   "front": {
+    "visible": 6999,
+    "hidden": 14282,
+    "arcs": 34
+   },
+   "top": {
+    "visible": 3278,
+    "hidden": 18650,
+    "arcs": 3
+   },
+   "left": {
+    "visible": 5880,
+    "hidden": 16847,
+    "arcs": 5
+   }
+  },
+  "dimensions_mm": {
+   "front_width": 1686.48,
+   "front_height": 2607.52,
+   "top_width": 1686.48,
+   "top_depth": 794.86,
+   "left_depth": 794.86,
+   "front_chain": [
+    244.79,
+    398.89,
+    369.98,
+    396.04,
+    276.78
+   ],
+   "left_chain": [
+    325.27,
+    278.42,
+    705.83,
+    398.83,
+    289.31,
+    240.91,
+    259.43
+   ],
+   "radii": [
+    162.37,
+    162.37,
+    124.57
+   ]
+  },
+  "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\six-axis-robot.dxf"
+ },
+ {
+  "key": "spur-conveyor",
+  "title": "支线皮带输送机 (spur-conveyor)",
+  "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\spur-conveyor.npz",
+  "sheet": "A3",
+  "scale": "1:40",
+  "units": "mm",
+  "model_space": "1:1 (真实尺寸可直接量取)",
+  "model_size_mm": [
+   2460.78,
+   1601.1,
+   2147.0
+  ],
+  "parts": 105,
+  "tris": 3668,
+  "crease_deg": 26.0,
+  "occlusion_cell_m": 0.006835509008831448,
+  "views": {
+   "front": {
+    "visible": 152,
+    "hidden": 611,
+    "arcs": 0
+   },
+   "top": {
+    "visible": 786,
+    "hidden": 1012,
+    "arcs": 0
+   },
+   "left": {
+    "visible": 867,
+    "hidden": 982,
+    "arcs": 0
+   }
+  },
+  "dimensions_mm": {
+   "front_width": 2460.78,
+   "front_height": 2147.0,
+   "top_width": 2460.78,
+   "top_depth": 1601.1,
+   "left_depth": 1601.1,
+   "front_chain": [
+    1333.86,
+    336.19,
+    351.95,
+    351.95
+   ],
+   "left_chain": [
+    1746.0,
+    401.0
+   ],
+   "radii": []
+  },
+  "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\spur-conveyor.dxf"
+ },
+ {
+  "key": "spur-roller-conveyor",
+  "title": "支线滚筒输送机 (spur-roller-conveyor)",
+  "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\spur-roller-conveyor.npz",
+  "sheet": "A3",
+  "scale": "1:40",
+  "units": "mm",
+  "model_space": "1:1 (真实尺寸可直接量取)",
+  "model_size_mm": [
+   2443.26,
+   1601.1,
+   2147.0
+  ],
+  "parts": 284,
+  "tris": 31408,
+  "crease_deg": 26.0,
+  "occlusion_cell_m": 0.006786835855907864,
+  "views": {
+   "front": {
+    "visible": 669,
+    "hidden": 6641,
+    "arcs": 32
+   },
+   "top": {
+    "visible": 2390,
+    "hidden": 6154,
+    "arcs": 0
+   },
+   "left": {
+    "visible": 260,
+    "hidden": 1758,
+    "arcs": 0
+   }
+  },
+  "dimensions_mm": {
+   "front_width": 2443.26,
+   "front_height": 2147.0,
+   "top_width": 2443.26,
+   "top_depth": 1601.1,
+   "left_depth": 1601.1,
+   "front_chain": [
+    328.32,
+    375.0,
+    375.0,
+    375.0,
+    375.0,
+    375.0
+   ],
+   "left_chain": [
+    1746.0,
+    401.0
+   ],
+   "radii": []
+  },
+  "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\spur-roller-conveyor.dxf"
+ },
+ {
+  "key": "stack-light",
+  "title": "三色警示灯 (stack-light)",
+  "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\stack-light.npz",
+  "sheet": "A3",
+  "scale": "1:5",
+  "units": "mm",
+  "model_space": "1:1 (真实尺寸可直接量取)",
+  "model_size_mm": [
+   100.0,
+   100.0,
+   397.0
+  ],
+  "parts": 18,
+  "tris": 1128,
+  "crease_deg": 26.0,
+  "occlusion_cell_m": 0.003,
+  "views": {
+   "front": {
+    "visible": 118,
+    "hidden": 198,
+    "arcs": 0
+   },
+   "top": {
+    "visible": 68,
+    "hidden": 96,
+    "arcs": 68
+   },
+   "left": {
+    "visible": 118,
+    "hidden": 198,
+    "arcs": 0
+   }
+  },
+  "dimensions_mm": {
+   "front_width": 100.0,
+   "front_height": 397.0,
+   "top_width": 100.0,
+   "top_depth": 100.0,
+   "left_depth": 100.0,
+   "front_chain": [],
+   "left_chain": [
+    196.0,
+    75.0,
+    50.0,
+    50.0
+   ],
+   "radii": []
+  },
+  "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\stack-light.dxf"
+ },
+ {
+  "key": "stairs",
+  "title": "检修钢梯 (stairs)",
+  "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\stairs.npz",
+  "sheet": "A3",
+  "scale": "1:40",
+  "units": "mm",
+  "model_space": "1:1 (真实尺寸可直接量取)",
+  "model_size_mm": [
+   3888.0,
+   1248.0,
+   3049.0
+  ],
+  "parts": 48,
+  "tris": 2852,
+  "crease_deg": 26.0,
+  "occlusion_cell_m": 0.010799999711000256,
+  "views": {
+   "front": {
+    "visible": 188,
+    "hidden": 585,
+    "arcs": 0
+   },
+   "top": {
+    "visible": 577,
+    "hidden": 1110,
+    "arcs": 0
+   },
+   "left": {
+    "visible": 247,
+    "hidden": 778,
+    "arcs": 0
+   }
+  },
+  "dimensions_mm": {
+   "front_width": 3888.0,
+   "front_height": 3049.0,
+   "top_width": 3888.0,
+   "top_depth": 1248.0,
+   "left_depth": 1248.0,
+   "front_chain": [
+    563.0,
+    560.0,
+    560.0,
+    560.0,
+    560.0,
+    1065.0
+   ],
+   "left_chain": [
+    356.0,
+    356.0,
+    344.5,
+    367.5,
+    356.0,
+    338.98,
+    386.43,
+    346.36
+   ],
+   "radii": []
+  },
+  "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\stairs.dxf"
+ },
+ {
+  "key": "stretch-wrapper",
+  "title": "缠绕包装机 (stretch-wrapper)",
+  "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\stretch-wrapper.npz",
+  "sheet": "A3",
+  "scale": "1:40",
+  "units": "mm",
+  "model_space": "1:1 (真实尺寸可直接量取)",
+  "model_size_mm": [
+   2496.0,
+   838.0,
+   3180.0
+  ],
+  "parts": 12,
+  "tris": 3104,
+  "crease_deg": 26.0,
+  "occlusion_cell_m": 0.008833333518770007,
+  "views": {
+   "front": {
+    "visible": 746,
+    "hidden": 1071,
+    "arcs": 0
+   },
+   "top": {
+    "visible": 521,
+    "hidden": 1118,
+    "arcs": 14
+   },
+   "left": {
+    "visible": 571,
+    "hidden": 1156,
+    "arcs": 0
+   }
+  },
+  "dimensions_mm": {
+   "front_width": 2496.0,
+   "front_height": 3180.0,
+   "top_width": 2496.0,
+   "top_depth": 838.0,
+   "left_depth": 838.0,
+   "front_chain": [
+    354.0,
+    560.0,
+    640.0,
+    340.0,
+    325.0
+   ],
+   "left_chain": [
+    650.0,
+    350.0,
+    390.0,
+    1210.0,
+    355.0
+   ],
+   "radii": []
+  },
+  "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\stretch-wrapper.dxf"
+ },
+ {
+  "key": "tote",
+  "title": "塑料周转箱 (tote)",
+  "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\tote.npz",
+  "sheet": "A3",
+  "scale": "1:6",
+  "units": "mm",
+  "model_space": "1:1 (真实尺寸可直接量取)",
+  "model_size_mm": [
+   600.0,
+   400.0,
+   320.0
+  ],
+  "parts": 1,
+  "tris": 3888,
+  "crease_deg": 26.0,
+  "occlusion_cell_m": 0.003,
+  "views": {
+   "front": {
+    "visible": 100,
+    "hidden": 258,
+    "arcs": 0
+   },
+   "top": {
+    "visible": 48,
+    "hidden": 488,
+    "arcs": 0
+   },
+   "left": {
+    "visible": 146,
+    "hidden": 232,
+    "arcs": 0
+   }
+  },
+  "dimensions_mm": {
+   "front_width": 600.0,
+   "front_height": 320.0,
+   "top_width": 600.0,
+   "top_depth": 400.0,
+   "left_depth": 400.0,
+   "front_chain": [],
+   "left_chain": [],
+   "radii": []
+  },
+  "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\tote.dxf"
+ },
+ {
+  "key": "turntable-conveyor",
+  "title": "转台输送机 (turntable-conveyor)",
+  "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\turntable-conveyor.npz",
+  "sheet": "A3",
+  "scale": "1:30",
+  "units": "mm",
+  "model_space": "1:1 (真实尺寸可直接量取)",
+  "model_size_mm": [
+   2300.36,
+   2303.74,
+   960.0
+  ],
+  "parts": 112,
+  "tris": 12956,
+  "crease_deg": 26.0,
+  "occlusion_cell_m": 0.006399287117852105,
+  "views": {
+   "front": {
+    "visible": 857,
+    "hidden": 2836,
+    "arcs": 86
+   },
+   "top": {
+    "visible": 899,
+    "hidden": 2582,
+    "arcs": 17
+   },
+   "left": {
+    "visible": 564,
+    "hidden": 1488,
+    "arcs": 2
+   }
+  },
+  "dimensions_mm": {
+   "front_width": 2300.36,
+   "front_height": 960.0,
+   "top_width": 2300.36,
+   "top_depth": 2303.74,
+   "left_depth": 2303.74,
+   "front_chain": [
+    267.36,
+    269.39,
+    260.0,
+    260.0,
+    250.61,
+    269.39,
+    260.0,
+    250.61
+   ],
+   "left_chain": [
+    365.0,
+    423.0
+   ],
+   "radii": []
+  },
+  "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\turntable-conveyor.dxf"
+ },
+ {
+  "key": "unit-load",
+  "title": "单元货物（箱垛） (unit-load)",
+  "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\unit-load.npz",
+  "sheet": "A3",
+  "scale": "1:20",
+  "units": "mm",
+  "model_space": "1:1 (真实尺寸可直接量取)",
+  "model_size_mm": [
+   1223.0,
+   1020.0,
+   1335.0
+  ],
+  "parts": 16,
+  "tris": 11304,
+  "crease_deg": 26.0,
+  "occlusion_cell_m": 0.003708333418601089,
+  "views": {
+   "front": {
+    "visible": 240,
+    "hidden": 240,
+    "arcs": 0
+   },
+   "top": {
+    "visible": 180,
+    "hidden": 378,
+    "arcs": 0
+   },
+   "left": {
+    "visible": 128,
+    "hidden": 128,
+    "arcs": 18
+   }
+  },
+  "dimensions_mm": {
+   "front_width": 1223.0,
+   "front_height": 1335.0,
+   "top_width": 1223.0,
+   "top_depth": 1020.0,
+   "left_depth": 1020.0,
+   "front_chain": [
+    423.0,
+    200.0,
+    200.0,
+    397.0
+   ],
+   "left_chain": [
+    535.0,
+    400.0,
+    400.0
+   ],
+   "radii": []
+  },
+  "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\unit-load.dxf"
+ }
+]

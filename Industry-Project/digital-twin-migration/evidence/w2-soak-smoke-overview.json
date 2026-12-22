@@ -1,0 +1,196 @@
+{
+  "schema": "digital-twin/w2-soak@1",
+  "generatedAt": "2026-11-21T14:06:06.682Z",
+  "config": {
+    "clients": 3,
+    "minutes": 1,
+    "gpu": "high",
+    "view": "overview",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "base": "http://127.0.0.1:4174"
+  },
+  "ok": false,
+  "verdict": {
+    "poseP95MaxMs": 46.1,
+    "poseMaxGapMs": 59.7,
+    "poseOver200MsTotal": 0,
+    "geometryLeakSuspected": false,
+    "pageErrors": 0
+  },
+  "criteria": {
+    "pose-p95<=33ms": false,
+    "no-geometry-leak": true,
+    "no-page-errors": true,
+    "no-pose-dropout(maxGap<1000)": true
+  },
+  "perClient": [
+    {
+      "client": 0,
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "seconds": 60,
+      "poseAvgBytes": 37943,
+      "pose": {
+        "count": 1693,
+        "hz": 28.22,
+        "p50": 33.9,
+        "p95": 46.1,
+        "p99": 51.1,
+        "max": 56.7,
+        "over200": 0
+      },
+      "frame": {
+        "count": 235,
+        "hz": 3.91,
+        "p50": 256.7,
+        "p95": 269.1,
+        "p99": 278.6,
+        "max": 281.5,
+        "over200": 233
+      },
+      "render": {
+        "count": 343,
+        "p50": 33.4,
+        "p95": 1010.3,
+        "p99": 1022.8,
+        "max": 1022.8
+      },
+      "mem": {
+        "samples": 12,
+        "geoms": {
+          "first": 539,
+          "last": 539,
+          "slopePerMin": 0
+        },
+        "tex": {
+          "first": 59,
+          "last": 59,
+          "slopePerMin": 0
+        },
+        "programs": {
+          "first": 43,
+          "last": 43,
+          "slopePerMin": 0
+        },
+        "heapMB": 57.6,
+        "heapTrend": {
+          "first": 66.6,
+          "last": 63.6,
+          "slopePerMin": -9.24
+        }
+      }
+    },
+    {
+      "client": 1,
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "seconds": 60,
+      "poseAvgBytes": 37943,
+      "pose": {
+        "count": 1694,
+        "hz": 28.22,
+        "p50": 34,
+        "p95": 46,
+        "p99": 51,
+        "max": 58.2,
+        "over200": 0
+      },
+      "frame": {
+        "count": 235,
+        "hz": 3.91,
+        "p50": 256.6,
+        "p95": 268.6,
+        "p99": 273.6,
+        "max": 281.4,
+        "over200": 233
+      },
+      "render": {
+        "count": 355,
+        "p50": 33.4,
+        "p95": 1010.3,
+        "p99": 1018.7,
+        "max": 1022.8
+      },
+      "mem": {
+        "samples": 12,
+        "geoms": {
+          "first": 539,
+          "last": 539,
+          "slopePerMin": 0
+        },
+        "tex": {
+          "first": 59,
+          "last": 59,
+          "slopePerMin": 0
+        },
+        "programs": {
+          "first": 43,
+          "last": 43,
+          "slopePerMin": 0
+        },
+        "heapMB": 53.8,
+        "heapTrend": {
+          "first": 67.9,
+          "last": 57.1,
+          "slopePerMin": -15.88
+        }
+      }
+    },
+    {
+      "client": 2,
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "seconds": 60,
+      "poseAvgBytes": 37943,
+      "pose": {
+        "count": 1693,
+        "hz": 28.23,
+        "p50": 33.9,
+        "p95": 45.7,
+        "p99": 50.6,
+        "max": 59.7,
+        "over200": 0
+      },
+      "frame": {
+        "count": 235,
+        "hz": 3.91,
+        "p50": 257.2,
+        "p95": 270.7,
+        "p99": 274.1,
+        "max": 276.6,
+        "over200": 233
+      },
+      "render": {
+        "count": 11455,
+        "p50": 4.2,
+        "p95": 12.5,
+        "p99": 16.7,
+        "max": 50.1
+      },
+      "mem": {
+        "samples": 12,
+        "geoms": {
+          "first": 539,
+          "last": 539,
+          "slopePerMin": 0
+        },
+        "tex": {
+          "first": 59,
+          "last": 59,
+          "slopePerMin": 0
+        },
+        "programs": {
+          "first": 43,
+          "last": 43,
+          "slopePerMin": 0
+        },
+        "heapMB": 57.2,
+        "heapTrend": {
+          "first": 72.9,
+          "last": 63.3,
+          "slopePerMin": -16.63
+        }
+      }
+    }
+  ]
+}

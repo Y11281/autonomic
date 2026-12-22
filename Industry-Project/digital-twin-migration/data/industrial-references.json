@@ -1,0 +1,500 @@
+{
+  "version": 1,
+  "createdAt": "2026-11-10",
+  "purpose": "Calibrate industrial-grade fidelity for the refined-reconstruction milestone. Reference folder is used to RECOGNIZE the industrial standard (structure, mechanisms, materials, proportion), NOT to copy drawings verbatim or to hunt exact matching drawings. Some references are product-specific lines unsuitable for the current generic factory scene and are excluded.",
+  "sourceFolder": "./source",
+  "principle": "adapt-not-copy",
+  "inventory": {
+    "totalFiles": 30752,
+    "viewableRaster": 884,
+    "categories": 45,
+    "duplicateFactoryExteriorRenders": 704,
+    "note": "704 of the viewable files are duplicate factory-building exterior renders (R388 two dirs x352) and carry no equipment detail; ignored for equipment calibration."
+  },
+  "calibrationImagesRead": [
+    "015--流水线生产线设备99/滚筒流水线(STP)/Untitled1.png",
+    "015--流水线生产线设备99/生产流水线/主视图.png",
+    "015--流水线生产线设备99/自动化生产线用16工位旋转料仓/自动化生产线用16工位旋转料仓（投产设备，原创）/16工位旋转料仓.png",
+    "015--流水线生产线设备99/E-013大型机器人装配流水线/001.png",
+    "015--流水线生产线设备99/车位锁倍速链组装流水线/倍速链水线/文件资料/机构说明图片/倍速链传输单元-01.JPG",
+    "015--流水线生产线设备99/12倍速链生产线（带回板机构）3D模型图纸 STEP格式/01.jpg"
+  ],
+  "industrialStandard": {
+    "framing": "Square-profile aluminum/steel extrusion frames (铝型材框架), not solid boxes. Visible profile edges/T-slots, bolted corner brackets, vertical legs at regular spacing, horizontal cross-members, diagonal bracing on tall/end frames.",
+    "feet": "Adjustable leveling feet (地脚: pad + threaded stem) under every leg; never a flat closed box base.",
+    "drive": "Cylindrical gear-motors (motor body + gearbox) on end brackets; drive shafts spanning the width; sprockets/pulleys at shaft ends; chain or belt runs. Labeled example: 倍速链主动轮/主动链轮/从动链轮/主传动轴/倍速链从动轮.",
+    "carryingSurface": "Rollers at regular pitch (roller line) OR belt slab (belt line) OR chain + pallet/工装板 carriers (speed-chain). Guide rails along both edges.",
+    "fasteners": "Visible bolts/screws at joints; pillow-block bearing blocks at shaft supports.",
+    "mechanisms": "Stopper cylinders (阻挡气缸组件), lift/顶升 units, 90-degree transfer, rotary discs with drive; double-layer speed-chain adds a lower return layer + end lift/return-plate cabinets.",
+    "sensorsElectrical": "Sensor housings (cylindrical/rectangular) on brackets with lens + cable; control cabinet/panel with red/green buttons; stack lights.",
+    "safety": "Mesh fencing / guard rails / safety gates around robot cells.",
+    "materialsPBR": {
+      "paintedSteel": "grey/teal/green/orange/yellow by function; roughness ~0.4-0.6, metalness ~0.1-0.3",
+      "anodizedAluminum": "silver; metalness ~0.8, roughness ~0.35",
+      "rubberBelt": "dark; roughness ~0.9, metalness 0",
+      "zincRollers": "green/silver; metalness ~0.6, roughness ~0.4",
+      "accent": "red motors/buttons"
+    },
+    "proportion": "Conveyor working height ~0.7-0.9 m; leg spacing ~1-1.5 m; roller pitch ~0.1-0.15 m; profile cross-section ~40-80 mm."
+  },
+  "references": [
+    {
+      "id": "roller-line",
+      "category": "滚筒流水线(STP)",
+      "paths": [
+        "015--流水线生产线设备99/滚筒流水线(STP)/Untitled1.png",
+        "015--流水线生产线设备99/滚筒流水线(STP)/Untitled2.png",
+        "015--流水线生产线设备99/滚筒流水线(STP)/Untitled3.png"
+      ],
+      "observed": [
+        "green zinc rollers at regular pitch",
+        "grey welded/profile frame",
+        "adjustable feet",
+        "curved section",
+        "red gear-motors",
+        "side guide rails"
+      ],
+      "mapsToPackages": [
+        "roller-conveyor",
+        "curved-roller-conveyor"
+      ],
+      "suitability": "reference-only",
+      "notes": "Current roller GLBs already detailed (51676 / 26196 tris). Use to VALIDATE roller pitch, feet, motor placement; not a rebuild driver."
+    },
+    {
+      "id": "belt-front-view",
+      "category": "生产流水线",
+      "paths": [
+        "015--流水线生产线设备99/生产流水线/主视图.png",
+        "015--流水线生产线设备99/生产流水线/俯视图.png",
+        "015--流水线生产线设备99/生产流水线/左视图.png",
+        "015--流水线生产线设备99/生产流水线/模型树.png"
+      ],
+      "observed": [
+        "yellow belt slab",
+        "grey profile frame",
+        "legs + feet",
+        "lift gantry",
+        "orthographic front/top/left + model tree"
+      ],
+      "mapsToPackages": [
+        "belt-conveyor",
+        "platform",
+        "stairs"
+      ],
+      "suitability": "adapt",
+      "notes": "belt-conveyor is low (1396 tris). Adapt belt surface + drive/end pulleys + frame + legs + motor; orthographic views give clean proportion. Do not copy the lift gantry into a straight belt."
+    },
+    {
+      "id": "speed-chain-labeled",
+      "category": "车位锁倍速链组装流水线",
+      "paths": [
+        "015--流水线生产线设备99/车位锁倍速链组装流水线/倍速链水线/文件资料/机构说明图片/倍速链传输单元-01.JPG",
+        "015--流水线生产线设备99/车位锁倍速链组装流水线/倍速链水线/文件资料/机构说明图片/倍速链传输单元-02.JPG",
+        "015--流水线生产线设备99/车位锁倍速链组装流水线/倍速链水线/文件资料/机构说明图片/90度传输组件.JPG",
+        "015--流水线生产线设备99/车位锁倍速链组装流水线/倍速链水线/文件资料/机构说明图片/滚筒皮带线.JPG"
+      ],
+      "observed": [
+        "labeled 倍速链主动轮/主动链轮/从动链轮/主传动轴/倍速链从动轮/地脚/铝型材框架/阻挡气缸组件",
+        "90-degree transfer",
+        "roller-belt hybrid"
+      ],
+      "mapsToPackages": [
+        "chain-transfer",
+        "diverter",
+        "spur-conveyor"
+      ],
+      "suitability": "adapt",
+      "notes": "Best mechanism vocabulary for chain-transfer (5500 tris) and diverter (4184). Adapt chain+sprockets+drive shaft+profile frame+stopper cylinder+feet; the 车位锁 product tooling itself is excluded."
+    },
+    {
+      "id": "speed-chain-double-layer",
+      "category": "12倍速链生产线（带回板机构）3D模型图纸 STEP格式",
+      "paths": [
+        "015--流水线生产线设备99/12倍速链生产线（带回板机构）3D模型图纸 STEP格式/01.jpg",
+        "015--流水线生产线设备99/12倍速链生产线（带回板机构）3D模型图纸 STEP格式/02.jpg"
+      ],
+      "observed": [
+        "upper working layer + lower return layer",
+        "pallet/工装板 carriers at regular spacing",
+        "end lift/return-plate cabinets with internal rollers",
+        "end gear-motors on brackets",
+        "profile frame + legs + feet",
+        "cross bracing"
+      ],
+      "mapsToPackages": [
+        "chain-transfer",
+        "spur-conveyor",
+        "pallet",
+        "unit-load"
+      ],
+      "suitability": "adapt",
+      "notes": "Confirms double-layer + carrier + end-lift standard. Adapt carrier/pallet detail and lift/transfer ends; do not import the whole two-line layout."
+    },
+    {
+      "id": "rotary-magazine",
+      "category": "自动化生产线用16工位旋转料仓",
+      "paths": [
+        "015--流水线生产线设备99/自动化生产线用16工位旋转料仓/自动化生产线用16工位旋转料仓（投产设备，原创）/16工位旋转料仓.png",
+        "015--流水线生产线设备99/自动化生产线用16工位旋转料仓/自动化生产线用16工位旋转料仓（投产设备，原创）/旋转料仓驱动机构.png",
+        "015--流水线生产线设备99/自动化生产线用16工位旋转料仓/自动化生产线用16工位旋转料仓（投产设备，原创）/传感器.png",
+        "015--流水线生产线设备99/自动化生产线用16工位旋转料仓/自动化生产线用16工位旋转料仓（投产设备，原创）/定位传感器.png"
+      ],
+      "observed": [
+        "teal cabinet/panel",
+        "rotary discs + rods",
+        "motor-reducer-chain/sprocket drive",
+        "sensor housings + brackets",
+        "red buttons",
+        "model tree"
+      ],
+      "mapsToPackages": [
+        "turntable-conveyor",
+        "color-sensor",
+        "diffuse-sensor",
+        "laser-sensor",
+        "barcode-scanner",
+        "push-button",
+        "stack-light"
+      ],
+      "suitability": "adapt",
+      "notes": "Rotary drive + sensor/panel vocabulary. Adapt turntable disc+bearing+drive and sensor housings/brackets/cables; the 16-station magazine layout is product-specific, excluded."
+    },
+    {
+      "id": "robot-assembly-line",
+      "category": "E-013大型机器人装配流水线",
+      "paths": [
+        "015--流水线生产线设备99/E-013大型机器人装配流水线/001.png",
+        "015--流水线生产线设备99/E-013大型机器人装配流水线/002.png",
+        "015--流水线生产线设备99/E-013大型机器人装配流水线/E-013.jpg"
+      ],
+      "observed": [
+        "orange six-axis robots",
+        "green machines",
+        "conveyors",
+        "safety fencing/guarding around cells"
+      ],
+      "mapsToPackages": [
+        "six-axis-robot",
+        "fence",
+        "guard-rail",
+        "safety-gate",
+        "light-curtain",
+        "bollards"
+      ],
+      "suitability": "reference-only",
+      "notes": "Robot GLB already detailed (58442 tris). Use for cell-guarding layout/vocabulary (fence 2340, guard-rail 60, safety-gate 1806, light-curtain 238 are low and adaptable)."
+    },
+    {
+      "id": "turn-line",
+      "category": "转弯流水线",
+      "paths": [
+        "015--流水线生产线设备99/转弯流水线/1.JPG",
+        "015--流水线生产线设备99/转弯流水线/2.JPG",
+        "015--流水线生产线设备99/转弯流水线/3.JPG"
+      ],
+      "observed": [
+        "curved conveyor section",
+        "curve radius",
+        "segmented belt/rollers",
+        "guide rails"
+      ],
+      "mapsToPackages": [
+        "curved-conveyor",
+        "curved-roller-conveyor"
+      ],
+      "suitability": "adapt",
+      "notes": "curved-conveyor is low (2132 tris). Adapt curve radius + segmented carrying surface + rails; curved-roller already detailed (26196) -> validate only."
+    },
+    {
+      "id": "conveyor-fittings",
+      "category": "【STP】【转】流水线配件",
+      "paths": [
+        "015--流水线生产线设备99/【STP】【转】流水线配件/諍芞 (1).jpg",
+        "015--流水线生产线设备99/【STP】【转】流水线配件/諍芞 (2).jpg"
+      ],
+      "observed": [
+        "standard conveyor fittings / accessories"
+      ],
+      "mapsToPackages": [
+        "belt-conveyor",
+        "roller-conveyor",
+        "chain-transfer"
+      ],
+      "suitability": "reference-only",
+      "notes": "Component-level vocabulary (brackets, feet, rails, sprockets) to reuse across conveyor rebuilds."
+    }
+  ],
+  "excluded": {
+    "reason": "Product-specific assembly/test/process lines whose geometry does not match the current generic conveyor/robot/sensor factory scene. Use only as generic structural vocabulary if ever needed; never as direct references.",
+    "categories": [
+      "三明治汉堡包生产线",
+      "卫生巾生产线",
+      "全自动化瓶装饮料生产线",
+      "不锈钢链板清洗线",
+      "中空玻璃生产线",
+      "凹面镜包装生产线",
+      "10P30离合器装配生产线3D模型图纸 Solidworks设计",
+      "12pin的USB组装生产线设备3D模型 Solidworks设计 附IGS",
+      "全自动PCB点胶测试自动流水线",
+      "创维WIFI自动化测试生产线设备",
+      "充电器测试自动流水线",
+      "变压器生产线前段整形测试分拣流水线",
+      "BTC生产线",
+      "PMS曳引机流水线总装配图",
+      "RP-22(噪音房流水线）",
+      "【STP】【转】磨床自动化流水线",
+      "全自动无心磨床流水线",
+      "全自动送料冲压生产线3D模型图纸 STEP格式",
+      "双层倍速链流水线（超详细的设计3D模型+工程图）",
+      "流水线气动升降机",
+      "皮带输送生产线3D模型图纸 PROE设计 附igs stp格式"
+    ],
+    "note": "The last three are topically relevant but contain NO viewable raster images (SolidWorks/STEP/PROE source only), so they cannot calibrate vision; listed here to record that they were checked and yielded no readable reference."
+  },
+  "packageCoverage": {
+    "belt-conveyor": {
+      "tris": 1396,
+      "tier": "low",
+      "refs": [
+        "belt-front-view",
+        "conveyor-fittings"
+      ],
+      "action": "rebuild"
+    },
+    "curved-conveyor": {
+      "tris": 2132,
+      "tier": "low",
+      "refs": [
+        "turn-line"
+      ],
+      "action": "rebuild"
+    },
+    "chain-transfer": {
+      "tris": 5500,
+      "tier": "mid",
+      "refs": [
+        "speed-chain-labeled",
+        "speed-chain-double-layer"
+      ],
+      "action": "rebuild"
+    },
+    "diverter": {
+      "tris": 4184,
+      "tier": "mid",
+      "refs": [
+        "speed-chain-labeled"
+      ],
+      "action": "rebuild"
+    },
+    "spur-conveyor": {
+      "tris": 3748,
+      "tier": "mid",
+      "refs": [
+        "speed-chain-labeled",
+        "speed-chain-double-layer"
+      ],
+      "action": "rebuild"
+    },
+    "turntable-conveyor": {
+      "tris": 12956,
+      "tier": "mid",
+      "refs": [
+        "rotary-magazine"
+      ],
+      "action": "refine"
+    },
+    "pallet": {
+      "tris": 2484,
+      "tier": "low",
+      "refs": [
+        "speed-chain-double-layer"
+      ],
+      "action": "refine"
+    },
+    "unit-load": {
+      "tris": 11304,
+      "tier": "mid",
+      "refs": [
+        "speed-chain-double-layer"
+      ],
+      "action": "refine"
+    },
+    "color-sensor": {
+      "tris": 888,
+      "tier": "low",
+      "refs": [
+        "rotary-magazine"
+      ],
+      "action": "refine"
+    },
+    "diffuse-sensor": {
+      "tris": 888,
+      "tier": "low",
+      "refs": [
+        "rotary-magazine"
+      ],
+      "action": "refine"
+    },
+    "laser-sensor": {
+      "tris": 1292,
+      "tier": "low",
+      "refs": [
+        "rotary-magazine"
+      ],
+      "action": "refine"
+    },
+    "barcode-scanner": {
+      "tris": 1226,
+      "tier": "low",
+      "refs": [
+        "rotary-magazine"
+      ],
+      "action": "refine"
+    },
+    "push-button": {
+      "tris": 718,
+      "tier": "low",
+      "refs": [
+        "rotary-magazine"
+      ],
+      "action": "refine"
+    },
+    "stack-light": {
+      "tris": 1128,
+      "tier": "low",
+      "refs": [
+        "rotary-magazine"
+      ],
+      "action": "refine"
+    },
+    "light-curtain": {
+      "tris": 238,
+      "tier": "low",
+      "refs": [
+        "robot-assembly-line"
+      ],
+      "action": "refine"
+    },
+    "fence": {
+      "tris": 2340,
+      "tier": "low",
+      "refs": [
+        "robot-assembly-line"
+      ],
+      "action": "refine"
+    },
+    "guard-rail": {
+      "tris": 60,
+      "tier": "low",
+      "refs": [
+        "robot-assembly-line"
+      ],
+      "action": "refine"
+    },
+    "safety-gate": {
+      "tris": 1806,
+      "tier": "low",
+      "refs": [
+        "robot-assembly-line"
+      ],
+      "action": "refine"
+    },
+    "bollards": {
+      "tris": 1280,
+      "tier": "low",
+      "refs": [
+        "robot-assembly-line"
+      ],
+      "action": "refine"
+    },
+    "roller-conveyor": {
+      "tris": 51676,
+      "tier": "detailed",
+      "refs": [
+        "roller-line",
+        "conveyor-fittings"
+      ],
+      "action": "validate-only"
+    },
+    "curved-roller-conveyor": {
+      "tris": 26196,
+      "tier": "detailed",
+      "refs": [
+        "roller-line",
+        "turn-line"
+      ],
+      "action": "validate-only"
+    },
+    "spur-roller-conveyor": {
+      "tris": 31408,
+      "tier": "detailed",
+      "refs": [
+        "roller-line"
+      ],
+      "action": "validate-only"
+    },
+    "flex-conveyor": {
+      "tris": 16860,
+      "tier": "detailed",
+      "refs": [],
+      "action": "validate-only"
+    },
+    "six-axis-robot": {
+      "tris": 58442,
+      "tier": "detailed",
+      "refs": [
+        "robot-assembly-line"
+      ],
+      "action": "validate-only"
+    },
+    "agv": {
+      "tris": 54342,
+      "tier": "detailed",
+      "refs": [],
+      "action": "validate-only"
+    },
+    "gantry": {
+      "tris": 15024,
+      "tier": "detailed",
+      "refs": [
+        "belt-front-view"
+      ],
+      "action": "validate-only"
+    },
+    "rack": {
+      "tris": 18486,
+      "tier": "detailed",
+      "refs": [],
+      "action": "validate-only"
+    },
+    "platform": {
+      "tris": 7260,
+      "tier": "mid",
+      "refs": [
+        "belt-front-view"
+      ],
+      "action": "refine"
+    },
+    "stairs": {
+      "tris": 2852,
+      "tier": "mid",
+      "refs": [
+        "belt-front-view"
+      ],
+      "action": "refine"
+    },
+    "stretch-wrapper": {
+      "tris": 3104,
+      "tier": "mid",
+      "refs": [],
+      "action": "refine-no-ref"
+    },
+    "pallet-dispenser": {
+      "tris": 6284,
+      "tier": "mid",
+      "refs": [],
+      "action": "refine-no-ref"
+    }
+  }
+}

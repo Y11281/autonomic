@@ -1,0 +1,46 @@
+{
+  "beforeDrag": {
+    "canvasH": 741,
+    "shareAppPct": 47.7,
+    "analyticsVar": null,
+    "stored": {
+      "h": null,
+      "c": null
+    },
+    "collapsed": false,
+    "screenMode": false
+  },
+  "afterDragUp": {
+    "canvasH": 616,
+    "shareAppPct": 39.7,
+    "analyticsVar": "384px",
+    "stored": {
+      "h": "384",
+      "c": null
+    },
+    "collapsed": false,
+    "screenMode": false
+  },
+  "afterReload": {
+    "canvasH": 616,
+    "shareAppPct": 39.7,
+    "analyticsVar": "384px",
+    "stored": {
+      "h": "384",
+      "c": null
+    },
+    "collapsed": false,
+    "screenMode": false
+  },
+  "screenCollapsed": {
+    "canvasH": 972,
+    "shareAppPct": 94.6,
+    "analyticsVar": "384px",
+    "stored": {
+      "h": "384",
+      "c": "1"
+    },
+    "collapsed": true,
+    "screenMode": true
+  }
+}

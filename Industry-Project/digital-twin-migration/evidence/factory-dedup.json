@@ -1,0 +1,17 @@
+{
+  "file": "models/factory.glb",
+  "write": true,
+  "before": {
+    "bytes": 69443220,
+    "bufferViews": 1122,
+    "images": 51,
+    "textures": 1110
+  },
+  "after": {
+    "bytes": 69341240,
+    "bufferViews": 1122,
+    "images": 51,
+    "textures": 51
+  },
+  "savedBytes": 101980
+}

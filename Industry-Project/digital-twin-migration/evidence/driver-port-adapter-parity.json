@@ -1,0 +1,66 @@
+{
+ "kind": "driver-port-adapter-parity",
+ "purpose": "Stage 3 end-to-end gate: the adapter (dt-world.ts) that serve.mjs/analytics/live.ts/dashboard consume surfaces the real 引擎 BoxFrame losslessly FOR THE CONTRACT DRIVEN INSTANCES (the 12 rig-joint devices). At every authoritative reference channel-change time for an in-scope device, the adapter device state matches the reference. joints bit-exact (full precision); lamps/basePoses/values exact; conveyorSpeeds magnitude tol 1e-6.",
+ "generatedAt": "2026-11-14T16:45:49.100Z",
+ "method": "createOipWorld(contract, manifest) stepped 90s; compared adapter device joints/lamps/pose/reports/surface against reference deviceMotion events at each event time, scoped to the contract instances. Reference events for parts outside the contract (sensors/roller-conveyors/spawners lamps/values/belts) are counted as outOfScopeEvents — a documented coverage gap for the scene-refinement phase, not a mapping error. Per-device PLC tags covered by parity-live signalTimeline + live bus count.",
+ "scope": {
+  "contractDrivenInstances": 12,
+  "note": "The 12 contract instances are exactly the 12 parts that command rig joints in the 引擎 demo cell. Other parts (cargo/static/sensors/belts) are outside the v13 drive contract; their lamps/values/conveyorSpeeds are not surfaced by the adapter and belong to scene refinement."
+ },
+ "authority": {
+  "adapter": "viewer/src/sim/dt-world.ts",
+  "liveRunner": "viewer/src/sim/dt-runtime.mjs",
+  "referenceEvidence": "evidence/driver-parity-whole-cell.json",
+  "contract": "viewer/dist/contracts/device-drive-contract.json"
+ },
+ "devices": 12,
+ "perChannel": {
+  "joints": {
+   "inScopeEventsMatched": 5920,
+   "outOfScopeEvents": 0,
+   "checks": 28949,
+   "failures": 0,
+   "maxAbsDelta": 0,
+   "firstFailures": []
+  },
+  "lamps": {
+   "inScopeEventsMatched": 136,
+   "outOfScopeEvents": 359,
+   "checks": 318,
+   "failures": 0,
+   "maxAbsDelta": 0,
+   "firstFailures": []
+  },
+  "basePoses": {
+   "inScopeEventsMatched": 2563,
+   "outOfScopeEvents": 0,
+   "checks": 15378,
+   "failures": 0,
+   "maxAbsDelta": 0,
+   "firstFailures": []
+  },
+  "values": {
+   "inScopeEventsMatched": 81,
+   "outOfScopeEvents": 262,
+   "checks": 209,
+   "failures": 0,
+   "maxAbsDelta": 0,
+   "firstFailures": []
+  },
+  "conveyorSpeeds": {
+   "inScopeEventsMatched": 154,
+   "outOfScopeEvents": 258,
+   "checks": 154,
+   "failures": 0,
+   "maxAbsDelta": 4.897606804277199e-7,
+   "firstFailures": []
+  }
+ },
+ "totals": {
+  "checks": 45008,
+  "failures": 0,
+  "maxAbsDelta": 4.897606804277199e-7
+ },
+ "passed": true,
+ "result": "PASS - adapter surfaces the real 引擎 driving effect losslessly for the contract devices (serve.mjs path faithful)"
+}

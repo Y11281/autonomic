@@ -1,0 +1,217 @@
+{
+  "schema": "digital-twin/w2-soak@1",
+  "generatedAt": "2026-11-21T15:23:02.813Z",
+  "config": {
+    "clients": 3,
+    "minutes": 5,
+    "gpu": "default",
+    "view": "overview",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "base": "http://127.0.0.1:4174"
+  },
+  "ok": true,
+  "verdict": {
+    "clientPoseP95MaxMs": 46.2,
+    "serverFanoutPose": {
+      "count": 8488,
+      "hz": 28.29,
+      "p50": 33,
+      "p95": 46,
+      "p99": 47,
+      "max": 52,
+      "avgBytes": 39319
+    },
+    "poseMaxGapMs": 62.3,
+    "poseOver200MsTotal": 0,
+    "geometryLeakSuspected": false,
+    "pageErrors": 0,
+    "clientsReported": "3/3"
+  },
+  "criteria": {
+    "all-clients-reported": true,
+    "no-geometry-leak": true,
+    "no-page-errors": true,
+    "no-pose-dropout(maxGap<1000)": true,
+    "server-fanout-pose-p95<=45ms": false,
+    "client-pose-p95<=33ms(strict-single-client-target)": false
+  },
+  "serverPose": {
+    "count": 8488,
+    "hz": 28.29,
+    "p50": 33,
+    "p95": 46,
+    "p99": 47,
+    "max": 52,
+    "avgBytes": 39319
+  },
+  "perClient": [
+    {
+      "client": 0,
+      "gpu": "ANGLE (AMD, AMD Radeon(TM) 610M (0x0000164E) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "seconds": 300.2,
+      "poseAvgBytes": 39318,
+      "pose": {
+        "count": 8489,
+        "hz": 28.29,
+        "p50": 33.6,
+        "p95": 46,
+        "p99": 50.7,
+        "max": 61.9,
+        "over200": 0
+      },
+      "frame": {
+        "count": 1167,
+        "hz": 3.89,
+        "p50": 257.4,
+        "p95": 267.2,
+        "p99": 274.5,
+        "max": 287,
+        "over200": 1165
+      },
+      "render": {
+        "count": 4327,
+        "p50": 66.8,
+        "p95": 112.8,
+        "p99": 146,
+        "max": 1035.4
+      },
+      "mem": {
+        "samples": 60,
+        "geoms": {
+          "first": 539,
+          "last": 539,
+          "slopePerMin": 0
+        },
+        "tex": {
+          "first": 59,
+          "last": 59,
+          "slopePerMin": 0
+        },
+        "programs": {
+          "first": 43,
+          "last": 43,
+          "slopePerMin": 0
+        },
+        "heapMB": 76.1,
+        "heapTrend": {
+          "first": 61.1,
+          "last": 57.5,
+          "slopePerMin": -1.28
+        }
+      }
+    },
+    {
+      "client": 1,
+      "gpu": "ANGLE (AMD, AMD Radeon(TM) 610M (0x0000164E) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "seconds": 300.2,
+      "poseAvgBytes": 39318,
+      "pose": {
+        "count": 8492,
+        "hz": 28.29,
+        "p50": 33.6,
+        "p95": 46,
+        "p99": 50.4,
+        "max": 61.1,
+        "over200": 0
+      },
+      "frame": {
+        "count": 1167,
+        "hz": 3.88,
+        "p50": 257.2,
+        "p95": 266.9,
+        "p99": 272.2,
+        "max": 277.7,
+        "over200": 1166
+      },
+      "render": {
+        "count": 4146,
+        "p50": 66.8,
+        "p95": 121.1,
+        "p99": 154.4,
+        "max": 1047.8
+      },
+      "mem": {
+        "samples": 60,
+        "geoms": {
+          "first": 539,
+          "last": 539,
+          "slopePerMin": 0
+        },
+        "tex": {
+          "first": 59,
+          "last": 59,
+          "slopePerMin": 0
+        },
+        "programs": {
+          "first": 43,
+          "last": 43,
+          "slopePerMin": 0
+        },
+        "heapMB": 59.8,
+        "heapTrend": {
+          "first": 66,
+          "last": 65.8,
+          "slopePerMin": 0.55
+        }
+      }
+    },
+    {
+      "client": 2,
+      "gpu": "ANGLE (AMD, AMD Radeon(TM) 610M (0x0000164E) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "seconds": 300.1,
+      "poseAvgBytes": 39318,
+      "pose": {
+        "count": 8489,
+        "hz": 28.29,
+        "p50": 33.6,
+        "p95": 46.2,
+        "p99": 51.4,
+        "max": 62.3,
+        "over200": 0
+      },
+      "frame": {
+        "count": 1167,
+        "hz": 3.89,
+        "p50": 257.6,
+        "p95": 267.1,
+        "p99": 272.5,
+        "max": 277.1,
+        "over200": 1165
+      },
+      "render": {
+        "count": 4246,
+        "p50": 66.8,
+        "p95": 116.9,
+        "p99": 150.3,
+        "max": 1022.7
+      },
+      "mem": {
+        "samples": 60,
+        "geoms": {
+          "first": 539,
+          "last": 539,
+          "slopePerMin": 0
+        },
+        "tex": {
+          "first": 59,
+          "last": 59,
+          "slopePerMin": 0
+        },
+        "programs": {
+          "first": 43,
+          "last": 43,
+          "slopePerMin": 0
+        },
+        "heapMB": 66.3,
+        "heapTrend": {
+          "first": 66.7,
+          "last": 69.4,
+          "slopePerMin": -0.04
+        }
+      }
+    }
+  ]
+}

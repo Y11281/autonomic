@@ -1,0 +1,263 @@
+{
+  "schema": "digital-twin/audit-journal-acceptance@1",
+  "at": "2026-11-23T01:09:28.787Z",
+  "ok": true,
+  "scope": "offline-loopback",
+  "note": "环回 + 临时令牌表下的功能验证。现场账号体系、现场网络分段、账本集中转发（syslog/SIEM）与长期留存策略不在本门覆盖范围内。",
+  "ledgerFile": "C:\\Users\\32765\\AppData\\Local\\Temp\\twin-audit-2Z3TO2\\ledger\\operations.jsonl",
+  "checks": [
+    {
+      "name": "audit.denial-401-ledgered",
+      "ok": true,
+      "detail": {
+        "status": 401,
+        "seen": [
+          "/api/audit",
+          "/api/command",
+          "/api/health"
+        ]
+      }
+    },
+    {
+      "name": "audit.ledger-read-gated-and-tried",
+      "ok": true,
+      "detail": {
+        "status": 401,
+        "code": "AUTH_REQUIRED"
+      }
+    },
+    {
+      "name": "audit.read-success-not-ledgered",
+      "ok": true,
+      "detail": [
+        "POST /api/session",
+        "POST /api/session"
+      ]
+    },
+    {
+      "name": "audit.login-ledgered",
+      "ok": true,
+      "detail": [
+        {
+          "m": "POST",
+          "ok": true,
+          "role": "viewer",
+          "summary": "登录成功 · viewer"
+        },
+        {
+          "m": "POST",
+          "ok": true,
+          "role": "operator",
+          "summary": "登录成功 · operator"
+        }
+      ]
+    },
+    {
+      "name": "audit.role-denial-ledgered",
+      "ok": true,
+      "detail": [
+        {
+          "path": "/api/batch",
+          "role": "viewer",
+          "summary": "被拒：需要 engineer 角色 · /api/batch 需要 engineer 角色，当前 viewer"
+        },
+        {
+          "path": "/api/command",
+          "role": "viewer",
+          "summary": "被拒：需要 operator 角色 · /api/command 需要 operator 角色，当前 viewer"
+        }
+      ]
+    },
+    {
+      "name": "audit.batch-kinds-visible",
+      "ok": true,
+      "detail": [
+        "resume",
+        "takeover"
+      ]
+    },
+    {
+      "name": "audit.command-success-ledgered",
+      "ok": true,
+      "detail": {
+        "status": 200
+      }
+    },
+    {
+      "name": "audit.ack-denial-ledgered",
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "code": "ALARM_NOT_FOUND"
+      }
+    },
+    {
+      "name": "audit.protocol-secret-not-ledgered",
+      "ok": true,
+      "detail": {
+        "op": 403,
+        "en": 200,
+        "hasEntry": true,
+        "leaked": false
+      }
+    },
+    {
+      "name": "audit.cross-site-denial-ledgered",
+      "ok": true,
+      "detail": {
+        "status": 403
+      }
+    },
+    {
+      "name": "audit.probe-404-ledgered",
+      "ok": true,
+      "detail": {
+        "status": 404,
+        "code": "NOT_FOUND"
+      }
+    },
+    {
+      "name": "audit.unknown-write-fails-closed",
+      "ok": true,
+      "detail": {
+        "status": 403,
+        "code": "ROLE_DENIED"
+      }
+    },
+    {
+      "name": "audit.ledger-read-role-denial",
+      "ok": true,
+      "detail": {
+        "status": 403
+      }
+    },
+    {
+      "name": "audit.signout-ledgered",
+      "ok": true,
+      "detail": [
+        "收工：撤销 值守甲 的服务端会话"
+      ]
+    },
+    {
+      "name": "journal.append-order",
+      "ok": true,
+      "detail": {
+        "first": 1795396165710,
+        "last": 1795396165985,
+        "lines": 17
+      }
+    },
+    {
+      "name": "journal.tail-newest-first",
+      "ok": true,
+      "detail": {
+        "api": 17,
+        "onDisk": 17
+      }
+    },
+    {
+      "name": "journal.summary-carries-actor-and-request",
+      "ok": true,
+      "detail": {
+        "requestIds": [
+          "gate-run-1"
+        ]
+      }
+    },
+    {
+      "name": "journal.cross-restart-append",
+      "ok": true,
+      "detail": {
+        "beforeLines": 17,
+        "afterLines": 20,
+        "prefixKept": true,
+        "waitedMs": 163
+      }
+    },
+    {
+      "name": "journal.restarted-ledger-complete",
+      "ok": true,
+      "detail": {
+        "count": 20,
+        "onDisk": 20,
+        "file": "C:\\Users\\32765\\AppData\\Local\\Temp\\twin-audit-2Z3TO2\\ledger\\operations.jsonl",
+        "pruneFile": "C:\\Users\\32765\\AppData\\Local\\Temp\\twin-audit-2Z3TO2\\ledger\\operations.pruned.jsonl",
+        "writeErrors": 0
+      }
+    },
+    {
+      "name": "audit.no-credential-bytes-on-disk",
+      "ok": true,
+      "detail": {
+        "bytes": 4906,
+        "leaked": 0
+      }
+    },
+    {
+      "name": "audit.no-audit-disables-only-the-ledger",
+      "ok": true,
+      "detail": {
+        "enabled": false,
+        "file": null,
+        "message": "审计未启用（--no-audit 或 TWIN_AUDIT 为空）：本轮操作不留痕",
+        "cmd": 200
+      }
+    },
+    {
+      "name": "journal.rotation-prune-self-declared",
+      "ok": true,
+      "detail": {
+        "generations": 2,
+        "liveLines": 8,
+        "parseOk": true
+      }
+    },
+    {
+      "name": "journal.rotation-order-preserved",
+      "ok": true,
+      "detail": {
+        "kept": 27,
+        "first": 213,
+        "last": 239
+      }
+    },
+    {
+      "name": "journal.pruned-are-the-oldest",
+      "ok": true,
+      "detail": {
+        "prunedCount": 21,
+        "surviving": [
+          22,
+          23
+        ]
+      }
+    },
+    {
+      "name": "journal.pruned-side-ledger-durable",
+      "ok": true,
+      "detail": {
+        "pruneFile": "C:\\Users\\32765\\AppData\\Local\\Temp\\twin-audit-2Z3TO2\\rotate\\rot.pruned.jsonl",
+        "declared": 21,
+        "surviving": 2
+      }
+    },
+    {
+      "name": "journal.tail-counts-unreadable",
+      "ok": true,
+      "detail": {
+        "unreadable": 1,
+        "records": 8
+      }
+    },
+    {
+      "name": "journal.write-failure-keeps-control-alive",
+      "ok": true,
+      "detail": {
+        "recordThrew": null,
+        "flushThrew": null,
+        "writeErrors": 3
+      }
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,2264 @@
+{
+  "device": "blade-stop",
+  "kind": "driver-parity-baseline",
+  "purpose": "Reference half of the same-input trajectory parity gate (handoff/DRIVE_SEMANTICS.md §3). A transplant passes only if it reproduces these per-tick outputs to <=1e-6 (bools exact).",
+  "generatedAt": "2026-11-16T17:02:05.710Z",
+  "method": "REAL 引擎 runtime (src/sim/embeddedBehavior.ts) via vite ssrLoadModule (same headless mechanism as scripts/check-part.mjs), driving the VERBATIM original part source. No hand-replicated ctx; no 引擎 source modified; no rebuild; no browser run-state.",
+  "authority": {
+    "deviceSource": {
+      "path": "examples/parts/blade-stop/behavior.ts",
+      "sha256": "a9fa81ce1ad5ff8fff95164fa1261f5781b35c21612e042052a344b3feb07ac0",
+      "bytes": 13392
+    },
+    "hostRuntime": {
+      "path": "src/sim/embeddedBehavior.ts",
+      "sha256": "8afef982c5ba7819f626eced4e7b4bfa4b7d76b260c90b2e428459866f2b1785"
+    },
+    "semanticsSpec": "handoff/DRIVE_SEMANTICS.md §2.2 + §3"
+  },
+  "sim": {
+    "hz": 60,
+    "dt": 0.016666666666666666,
+    "constants": {
+      "HOUSING_TOP": -0.12,
+      "RAISE_SECONDS": 0.15
+    }
+  },
+  "tolerance": {
+    "baselineSelfCheck": 1e-9,
+    "parityGate": 0.000001,
+    "bools": "exact"
+  },
+  "writeIsolation": {
+    "oipRoot": "D:\\shuziluansheng\\v12.0\\Industry-Project",
+    "migrationRoot": "D:\\shuziluansheng\\v12.0\\Industry-Project\\digital-twin-migration",
+    "viteCacheDir": "D:\\shuziluansheng\\v12.0\\Industry-Project\\digital-twin-migration\\tools\\driver-parity\\.vite-cache",
+    "note": "引擎 read-only; only this evidence JSON is written under migration."
+  },
+  "scenario": {
+    "phaseCount": 5,
+    "tickCount": 36
+  },
+  "phases": [
+    {
+      "id": "A",
+      "title": "default active=false: first-scan seed at 0 + Use toggle + slew up/down (dt/RAISE_SECONDS)",
+      "covers": [
+        "first-scan seed",
+        "manual Use toggle",
+        "raise slew up & down",
+        "joints.raise=(raiseHeight-restTop)*raised",
+        "no surface velocity (a stop)"
+      ],
+      "paramsOverrides": {},
+      "resolvedParams": {
+        "width": 1.524,
+        "active": false,
+        "raiseHeight": 0.04,
+        "airPressureHeight": 0.07,
+        "tag": ""
+      },
+      "ticks": [
+        {
+          "i": 0,
+          "note": "t0: raised seeds 0 (active false); joints.raise 0; active false",
+          "input": {
+            "simTime": 0,
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "forward": [
+              1,
+              0,
+              0
+            ],
+            "tags": {},
+            "driven": {},
+            "used": false
+          },
+          "output": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "tags": {},
+            "joints": {
+              "raise": 0
+            },
+            "grips": {},
+            "lamps": {},
+            "values": {
+              "active": false
+            },
+            "displays": {},
+            "subPoses": {},
+            "spawns": [],
+            "despawns": []
+          },
+          "expected": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "joints": {
+              "raise": 0
+            },
+            "values": {
+              "active": false
+            },
+            "tags": {},
+            "grips": {},
+            "lamps": {}
+          },
+          "maxAbsDelta": 0,
+          "match": true
+        },
+        {
+          "i": 1,
+          "note": "Use -> active true; raised slews up by dt/0.15=0.11111; raise=0.09*0.11111=0.01",
+          "input": {
+            "simTime": 0.016666666666666666,
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "forward": [
+              1,
+              0,
+              0
+            ],
+            "tags": {},
+            "driven": {},
+            "used": true
+          },
+          "output": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "tags": {},
+            "joints": {
+              "raise": 0.01
+            },
+            "grips": {},
+            "lamps": {},
+            "values": {
+              "active": true
+            },
+            "displays": {},
+            "subPoses": {},
+            "spawns": [],
+            "despawns": []
+          },
+          "expected": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "joints": {
+              "raise": 0.01
+            },
+            "values": {
+              "active": true
+            },
+            "tags": {},
+            "grips": {},
+            "lamps": {}
+          },
+          "maxAbsDelta": 0,
+          "match": true
+        },
+        {
+          "i": 2,
+          "note": "hold active true; raised slews to 1; raise -> 0.09",
+          "input": {
+            "simTime": 0.03333333333333333,
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "forward": [
+              1,
+              0,
+              0
+            ],
+            "tags": {},
+            "driven": {},
+            "used": false
+          },
+          "output": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "tags": {},
+            "joints": {
+              "raise": 0.02
+            },
+            "grips": {},
+            "lamps": {},
+            "values": {
+              "active": true
+            },
+            "displays": {},
+            "subPoses": {},
+            "spawns": [],
+            "despawns": []
+          },
+          "expected": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "joints": {
+              "raise": 0.02
+            },
+            "values": {
+              "active": true
+            },
+            "tags": {},
+            "grips": {},
+            "lamps": {}
+          },
+          "maxAbsDelta": 0,
+          "match": true
+        },
+        {
+          "i": 3,
+          "note": "hold active true; raised slews to 1; raise -> 0.09",
+          "input": {
+            "simTime": 0.05,
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "forward": [
+              1,
+              0,
+              0
+            ],
+            "tags": {},
+            "driven": {},
+            "used": false
+          },
+          "output": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "tags": {},
+            "joints": {
+              "raise": 0.030000000000000002
+            },
+            "grips": {},
+            "lamps": {},
+            "values": {
+              "active": true
+            },
+            "displays": {},
+            "subPoses": {},
+            "spawns": [],
+            "despawns": []
+          },
+          "expected": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "joints": {
+              "raise": 0.030000000000000002
+            },
+            "values": {
+              "active": true
+            },
+            "tags": {},
+            "grips": {},
+            "lamps": {}
+          },
+          "maxAbsDelta": 0,
+          "match": true
+        },
+        {
+          "i": 4,
+          "note": "hold active true; raised slews to 1; raise -> 0.09",
+          "input": {
+            "simTime": 0.06666666666666667,
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "forward": [
+              1,
+              0,
+              0
+            ],
+            "tags": {},
+            "driven": {},
+            "used": false
+          },
+          "output": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "tags": {},
+            "joints": {
+              "raise": 0.04
+            },
+            "grips": {},
+            "lamps": {},
+            "values": {
+              "active": true
+            },
+            "displays": {},
+            "subPoses": {},
+            "spawns": [],
+            "despawns": []
+          },
+          "expected": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "joints": {
+              "raise": 0.04
+            },
+            "values": {
+              "active": true
+            },
+            "tags": {},
+            "grips": {},
+            "lamps": {}
+          },
+          "maxAbsDelta": 0,
+          "match": true
+        },
+        {
+          "i": 5,
+          "note": "hold active true; raised slews to 1; raise -> 0.09",
+          "input": {
+            "simTime": 0.08333333333333333,
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "forward": [
+              1,
+              0,
+              0
+            ],
+            "tags": {},
+            "driven": {},
+            "used": false
+          },
+          "output": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "tags": {},
+            "joints": {
+              "raise": 0.05
+            },
+            "grips": {},
+            "lamps": {},
+            "values": {
+              "active": true
+            },
+            "displays": {},
+            "subPoses": {},
+            "spawns": [],
+            "despawns": []
+          },
+          "expected": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "joints": {
+              "raise": 0.05
+            },
+            "values": {
+              "active": true
+            },
+            "tags": {},
+            "grips": {},
+            "lamps": {}
+          },
+          "maxAbsDelta": 0,
+          "match": true
+        },
+        {
+          "i": 6,
+          "note": "hold active true; raised slews to 1; raise -> 0.09",
+          "input": {
+            "simTime": 0.09999999999999999,
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "forward": [
+              1,
+              0,
+              0
+            ],
+            "tags": {},
+            "driven": {},
+            "used": false
+          },
+          "output": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "tags": {},
+            "joints": {
+              "raise": 0.060000000000000005
+            },
+            "grips": {},
+            "lamps": {},
+            "values": {
+              "active": true
+            },
+            "displays": {},
+            "subPoses": {},
+            "spawns": [],
+            "despawns": []
+          },
+          "expected": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "joints": {
+              "raise": 0.060000000000000005
+            },
+            "values": {
+              "active": true
+            },
+            "tags": {},
+            "grips": {},
+            "lamps": {}
+          },
+          "maxAbsDelta": 0,
+          "match": true
+        },
+        {
+          "i": 7,
+          "note": "hold active true; raised slews to 1; raise -> 0.09",
+          "input": {
+            "simTime": 0.11666666666666665,
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "forward": [
+              1,
+              0,
+              0
+            ],
+            "tags": {},
+            "driven": {},
+            "used": false
+          },
+          "output": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "tags": {},
+            "joints": {
+              "raise": 0.07
+            },
+            "grips": {},
+            "lamps": {},
+            "values": {
+              "active": true
+            },
+            "displays": {},
+            "subPoses": {},
+            "spawns": [],
+            "despawns": []
+          },
+          "expected": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "joints": {
+              "raise": 0.07
+            },
+            "values": {
+              "active": true
+            },
+            "tags": {},
+            "grips": {},
+            "lamps": {}
+          },
+          "maxAbsDelta": 0,
+          "match": true
+        },
+        {
+          "i": 8,
+          "note": "hold active true; raised slews to 1; raise -> 0.09",
+          "input": {
+            "simTime": 0.13333333333333333,
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "forward": [
+              1,
+              0,
+              0
+            ],
+            "tags": {},
+            "driven": {},
+            "used": false
+          },
+          "output": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "tags": {},
+            "joints": {
+              "raise": 0.08000000000000002
+            },
+            "grips": {},
+            "lamps": {},
+            "values": {
+              "active": true
+            },
+            "displays": {},
+            "subPoses": {},
+            "spawns": [],
+            "despawns": []
+          },
+          "expected": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "joints": {
+              "raise": 0.08000000000000002
+            },
+            "values": {
+              "active": true
+            },
+            "tags": {},
+            "grips": {},
+            "lamps": {}
+          },
+          "maxAbsDelta": 0,
+          "match": true
+        },
+        {
+          "i": 9,
+          "note": "hold active true; raised slews to 1; raise -> 0.09",
+          "input": {
+            "simTime": 0.15,
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "forward": [
+              1,
+              0,
+              0
+            ],
+            "tags": {},
+            "driven": {},
+            "used": false
+          },
+          "output": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "tags": {},
+            "joints": {
+              "raise": 0.09
+            },
+            "grips": {},
+            "lamps": {},
+            "values": {
+              "active": true
+            },
+            "displays": {},
+            "subPoses": {},
+            "spawns": [],
+            "despawns": []
+          },
+          "expected": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "joints": {
+              "raise": 0.09
+            },
+            "values": {
+              "active": true
+            },
+            "tags": {},
+            "grips": {},
+            "lamps": {}
+          },
+          "maxAbsDelta": 0,
+          "match": true
+        },
+        {
+          "i": 10,
+          "note": "hold active true; raised slews to 1; raise -> 0.09",
+          "input": {
+            "simTime": 0.16666666666666666,
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "forward": [
+              1,
+              0,
+              0
+            ],
+            "tags": {},
+            "driven": {},
+            "used": false
+          },
+          "output": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "tags": {},
+            "joints": {
+              "raise": 0.09
+            },
+            "grips": {},
+            "lamps": {},
+            "values": {
+              "active": true
+            },
+            "displays": {},
+            "subPoses": {},
+            "spawns": [],
+            "despawns": []
+          },
+          "expected": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "joints": {
+              "raise": 0.09
+            },
+            "values": {
+              "active": true
+            },
+            "tags": {},
+            "grips": {},
+            "lamps": {}
+          },
+          "maxAbsDelta": 0,
+          "match": true
+        },
+        {
+          "i": 11,
+          "note": "hold active true; raised slews to 1; raise -> 0.09",
+          "input": {
+            "simTime": 0.18333333333333332,
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "forward": [
+              1,
+              0,
+              0
+            ],
+            "tags": {},
+            "driven": {},
+            "used": false
+          },
+          "output": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "tags": {},
+            "joints": {
+              "raise": 0.09
+            },
+            "grips": {},
+            "lamps": {},
+            "values": {
+              "active": true
+            },
+            "displays": {},
+            "subPoses": {},
+            "spawns": [],
+            "despawns": []
+          },
+          "expected": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "joints": {
+              "raise": 0.09
+            },
+            "values": {
+              "active": true
+            },
+            "tags": {},
+            "grips": {},
+            "lamps": {}
+          },
+          "maxAbsDelta": 0,
+          "match": true
+        },
+        {
+          "i": 12,
+          "note": "Use -> active false; raised slews down; raise falls",
+          "input": {
+            "simTime": 0.19999999999999998,
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "forward": [
+              1,
+              0,
+              0
+            ],
+            "tags": {},
+            "driven": {},
+            "used": true
+          },
+          "output": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "tags": {},
+            "joints": {
+              "raise": 0.07999999999999999
+            },
+            "grips": {},
+            "lamps": {},
+            "values": {
+              "active": false
+            },
+            "displays": {},
+            "subPoses": {},
+            "spawns": [],
+            "despawns": []
+          },
+          "expected": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "joints": {
+              "raise": 0.07999999999999999
+            },
+            "values": {
+              "active": false
+            },
+            "tags": {},
+            "grips": {},
+            "lamps": {}
+          },
+          "maxAbsDelta": 0,
+          "match": true
+        },
+        {
+          "i": 13,
+          "note": "hold active false; raised slews to 0; raise -> 0",
+          "input": {
+            "simTime": 0.21666666666666665,
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "forward": [
+              1,
+              0,
+              0
+            ],
+            "tags": {},
+            "driven": {},
+            "used": false
+          },
+          "output": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "tags": {},
+            "joints": {
+              "raise": 0.06999999999999999
+            },
+            "grips": {},
+            "lamps": {},
+            "values": {
+              "active": false
+            },
+            "displays": {},
+            "subPoses": {},
+            "spawns": [],
+            "despawns": []
+          },
+          "expected": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "joints": {
+              "raise": 0.06999999999999999
+            },
+            "values": {
+              "active": false
+            },
+            "tags": {},
+            "grips": {},
+            "lamps": {}
+          },
+          "maxAbsDelta": 0,
+          "match": true
+        },
+        {
+          "i": 14,
+          "note": "hold active false; raised slews to 0; raise -> 0",
+          "input": {
+            "simTime": 0.2333333333333333,
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "forward": [
+              1,
+              0,
+              0
+            ],
+            "tags": {},
+            "driven": {},
+            "used": false
+          },
+          "output": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "tags": {},
+            "joints": {
+              "raise": 0.059999999999999984
+            },
+            "grips": {},
+            "lamps": {},
+            "values": {
+              "active": false
+            },
+            "displays": {},
+            "subPoses": {},
+            "spawns": [],
+            "despawns": []
+          },
+          "expected": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "joints": {
+              "raise": 0.059999999999999984
+            },
+            "values": {
+              "active": false
+            },
+            "tags": {},
+            "grips": {},
+            "lamps": {}
+          },
+          "maxAbsDelta": 0,
+          "match": true
+        },
+        {
+          "i": 15,
+          "note": "hold active false; raised slews to 0; raise -> 0",
+          "input": {
+            "simTime": 0.24999999999999997,
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "forward": [
+              1,
+              0,
+              0
+            ],
+            "tags": {},
+            "driven": {},
+            "used": false
+          },
+          "output": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "tags": {},
+            "joints": {
+              "raise": 0.04999999999999998
+            },
+            "grips": {},
+            "lamps": {},
+            "values": {
+              "active": false
+            },
+            "displays": {},
+            "subPoses": {},
+            "spawns": [],
+            "despawns": []
+          },
+          "expected": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "joints": {
+              "raise": 0.04999999999999998
+            },
+            "values": {
+              "active": false
+            },
+            "tags": {},
+            "grips": {},
+            "lamps": {}
+          },
+          "maxAbsDelta": 0,
+          "match": true
+        },
+        {
+          "i": 16,
+          "note": "hold active false; raised slews to 0; raise -> 0",
+          "input": {
+            "simTime": 0.26666666666666666,
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "forward": [
+              1,
+              0,
+              0
+            ],
+            "tags": {},
+            "driven": {},
+            "used": false
+          },
+          "output": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "tags": {},
+            "joints": {
+              "raise": 0.03999999999999998
+            },
+            "grips": {},
+            "lamps": {},
+            "values": {
+              "active": false
+            },
+            "displays": {},
+            "subPoses": {},
+            "spawns": [],
+            "despawns": []
+          },
+          "expected": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "joints": {
+              "raise": 0.03999999999999998
+            },
+            "values": {
+              "active": false
+            },
+            "tags": {},
+            "grips": {},
+            "lamps": {}
+          },
+          "maxAbsDelta": 0,
+          "match": true
+        },
+        {
+          "i": 17,
+          "note": "hold active false; raised slews to 0; raise -> 0",
+          "input": {
+            "simTime": 0.2833333333333333,
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "forward": [
+              1,
+              0,
+              0
+            ],
+            "tags": {},
+            "driven": {},
+            "used": false
+          },
+          "output": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "tags": {},
+            "joints": {
+              "raise": 0.02999999999999998
+            },
+            "grips": {},
+            "lamps": {},
+            "values": {
+              "active": false
+            },
+            "displays": {},
+            "subPoses": {},
+            "spawns": [],
+            "despawns": []
+          },
+          "expected": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "joints": {
+              "raise": 0.02999999999999998
+            },
+            "values": {
+              "active": false
+            },
+            "tags": {},
+            "grips": {},
+            "lamps": {}
+          },
+          "maxAbsDelta": 0,
+          "match": true
+        },
+        {
+          "i": 18,
+          "note": "hold active false; raised slews to 0; raise -> 0",
+          "input": {
+            "simTime": 0.3,
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "forward": [
+              1,
+              0,
+              0
+            ],
+            "tags": {},
+            "driven": {},
+            "used": false
+          },
+          "output": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "tags": {},
+            "joints": {
+              "raise": 0.019999999999999983
+            },
+            "grips": {},
+            "lamps": {},
+            "values": {
+              "active": false
+            },
+            "displays": {},
+            "subPoses": {},
+            "spawns": [],
+            "despawns": []
+          },
+          "expected": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "joints": {
+              "raise": 0.019999999999999983
+            },
+            "values": {
+              "active": false
+            },
+            "tags": {},
+            "grips": {},
+            "lamps": {}
+          },
+          "maxAbsDelta": 0,
+          "match": true
+        },
+        {
+          "i": 19,
+          "note": "hold active false; raised slews to 0; raise -> 0",
+          "input": {
+            "simTime": 0.31666666666666665,
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "forward": [
+              1,
+              0,
+              0
+            ],
+            "tags": {},
+            "driven": {},
+            "used": false
+          },
+          "output": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "tags": {},
+            "joints": {
+              "raise": 0.009999999999999983
+            },
+            "grips": {},
+            "lamps": {},
+            "values": {
+              "active": false
+            },
+            "displays": {},
+            "subPoses": {},
+            "spawns": [],
+            "despawns": []
+          },
+          "expected": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "joints": {
+              "raise": 0.009999999999999983
+            },
+            "values": {
+              "active": false
+            },
+            "tags": {},
+            "grips": {},
+            "lamps": {}
+          },
+          "maxAbsDelta": 0,
+          "match": true
+        },
+        {
+          "i": 20,
+          "note": "hold active false; raised slews to 0; raise -> 0",
+          "input": {
+            "simTime": 0.3333333333333333,
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "forward": [
+              1,
+              0,
+              0
+            ],
+            "tags": {},
+            "driven": {},
+            "used": false
+          },
+          "output": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "tags": {},
+            "joints": {
+              "raise": 0
+            },
+            "grips": {},
+            "lamps": {},
+            "values": {
+              "active": false
+            },
+            "displays": {},
+            "subPoses": {},
+            "spawns": [],
+            "despawns": []
+          },
+          "expected": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "joints": {
+              "raise": 0
+            },
+            "values": {
+              "active": false
+            },
+            "tags": {},
+            "grips": {},
+            "lamps": {}
+          },
+          "maxAbsDelta": 0,
+          "match": true
+        },
+        {
+          "i": 21,
+          "note": "hold active false; raised slews to 0; raise -> 0",
+          "input": {
+            "simTime": 0.35,
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "forward": [
+              1,
+              0,
+              0
+            ],
+            "tags": {},
+            "driven": {},
+            "used": false
+          },
+          "output": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "tags": {},
+            "joints": {
+              "raise": 0
+            },
+            "grips": {},
+            "lamps": {},
+            "values": {
+              "active": false
+            },
+            "displays": {},
+            "subPoses": {},
+            "spawns": [],
+            "despawns": []
+          },
+          "expected": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "joints": {
+              "raise": 0
+            },
+            "values": {
+              "active": false
+            },
+            "tags": {},
+            "grips": {},
+            "lamps": {}
+          },
+          "maxAbsDelta": 0,
+          "match": true
+        },
+        {
+          "i": 22,
+          "note": "hold active false; raised slews to 0; raise -> 0",
+          "input": {
+            "simTime": 0.36666666666666664,
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "forward": [
+              1,
+              0,
+              0
+            ],
+            "tags": {},
+            "driven": {},
+            "used": false
+          },
+          "output": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "tags": {},
+            "joints": {
+              "raise": 0
+            },
+            "grips": {},
+            "lamps": {},
+            "values": {
+              "active": false
+            },
+            "displays": {},
+            "subPoses": {},
+            "spawns": [],
+            "despawns": []
+          },
+          "expected": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "joints": {
+              "raise": 0
+            },
+            "values": {
+              "active": false
+            },
+            "tags": {},
+            "grips": {},
+            "lamps": {}
+          },
+          "maxAbsDelta": 0,
+          "match": true
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "authored active=true: first-scan seed at full raise (no spurious slew from 0)",
+      "covers": [
+        "first-scan seed at authored active state"
+      ],
+      "paramsOverrides": {
+        "active": true
+      },
+      "resolvedParams": {
+        "width": 1.524,
+        "active": true,
+        "raiseHeight": 0.04,
+        "airPressureHeight": 0.07,
+        "tag": ""
+      },
+      "ticks": [
+        {
+          "i": 0,
+          "note": "t0: raised seeds 1 -> joints.raise=0.09 immediately (default stroke 0.04-(-0.05))",
+          "input": {
+            "simTime": 0,
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "forward": [
+              1,
+              0,
+              0
+            ],
+            "tags": {},
+            "driven": {},
+            "used": false
+          },
+          "output": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "tags": {},
+            "joints": {
+              "raise": 0.09
+            },
+            "grips": {},
+            "lamps": {},
+            "values": {
+              "active": true
+            },
+            "displays": {},
+            "subPoses": {},
+            "spawns": [],
+            "despawns": []
+          },
+          "expected": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "joints": {
+              "raise": 0.09
+            },
+            "values": {
+              "active": true
+            },
+            "tags": {},
+            "grips": {},
+            "lamps": {}
+          },
+          "maxAbsDelta": 0,
+          "match": true
+        },
+        {
+          "i": 1,
+          "note": "hold: raise stays 0.09",
+          "input": {
+            "simTime": 0.016666666666666666,
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "forward": [
+              1,
+              0,
+              0
+            ],
+            "tags": {},
+            "driven": {},
+            "used": false
+          },
+          "output": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "tags": {},
+            "joints": {
+              "raise": 0.09
+            },
+            "grips": {},
+            "lamps": {},
+            "values": {
+              "active": true
+            },
+            "displays": {},
+            "subPoses": {},
+            "spawns": [],
+            "despawns": []
+          },
+          "expected": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "joints": {
+              "raise": 0.09
+            },
+            "values": {
+              "active": true
+            },
+            "tags": {},
+            "grips": {},
+            "lamps": {}
+          },
+          "maxAbsDelta": 0,
+          "match": true
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "tag ownership handoff (auto gate) + bumpless + program-detach hold + hand Use after detach",
+      "covers": [
+        "tagDriven true/false",
+        "auto overwrites hand",
+        "hand press refused while owned",
+        "program-detach hold",
+        "hand Use after detach"
+      ],
+      "paramsOverrides": {
+        "tag": "Raise",
+        "active": false
+      },
+      "resolvedParams": {
+        "width": 1.524,
+        "active": false,
+        "raiseHeight": 0.04,
+        "airPressureHeight": 0.07,
+        "tag": "Raise"
+      },
+      "ticks": [
+        {
+          "i": 0,
+          "note": "not owned -> manual active false; raise 0",
+          "input": {
+            "simTime": 0,
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "forward": [
+              1,
+              0,
+              0
+            ],
+            "tags": {
+              "Raise": false
+            },
+            "driven": {},
+            "used": false
+          },
+          "output": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "tags": {},
+            "joints": {
+              "raise": 0
+            },
+            "grips": {},
+            "lamps": {},
+            "values": {
+              "active": false
+            },
+            "displays": {},
+            "subPoses": {},
+            "spawns": [],
+            "despawns": []
+          },
+          "expected": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "joints": {
+              "raise": 0
+            },
+            "values": {
+              "active": false
+            },
+            "tags": {},
+            "grips": {},
+            "lamps": {}
+          },
+          "maxAbsDelta": 0,
+          "match": true
+        },
+        {
+          "i": 1,
+          "note": "owned + true -> active true; slew up",
+          "input": {
+            "simTime": 0.016666666666666666,
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "forward": [
+              1,
+              0,
+              0
+            ],
+            "tags": {
+              "Raise": true
+            },
+            "driven": {
+              "Raise": true
+            },
+            "used": false
+          },
+          "output": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "tags": {},
+            "joints": {
+              "raise": 0.01
+            },
+            "grips": {},
+            "lamps": {},
+            "values": {
+              "active": true
+            },
+            "displays": {},
+            "subPoses": {},
+            "spawns": [],
+            "despawns": []
+          },
+          "expected": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "joints": {
+              "raise": 0.01
+            },
+            "values": {
+              "active": true
+            },
+            "tags": {},
+            "grips": {},
+            "lamps": {}
+          },
+          "maxAbsDelta": 0,
+          "match": true
+        },
+        {
+          "i": 2,
+          "note": "hand press while owned -> auto wins, active stays true",
+          "input": {
+            "simTime": 0.03333333333333333,
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "forward": [
+              1,
+              0,
+              0
+            ],
+            "tags": {
+              "Raise": true
+            },
+            "driven": {
+              "Raise": true
+            },
+            "used": true
+          },
+          "output": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "tags": {},
+            "joints": {
+              "raise": 0.02
+            },
+            "grips": {},
+            "lamps": {},
+            "values": {
+              "active": true
+            },
+            "displays": {},
+            "subPoses": {},
+            "spawns": [],
+            "despawns": []
+          },
+          "expected": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "joints": {
+              "raise": 0.02
+            },
+            "values": {
+              "active": true
+            },
+            "tags": {},
+            "grips": {},
+            "lamps": {}
+          },
+          "maxAbsDelta": 0,
+          "match": true
+        },
+        {
+          "i": 3,
+          "note": "program commands false -> active false; slew down",
+          "input": {
+            "simTime": 0.05,
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "forward": [
+              1,
+              0,
+              0
+            ],
+            "tags": {
+              "Raise": false
+            },
+            "driven": {
+              "Raise": true
+            },
+            "used": false
+          },
+          "output": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "tags": {},
+            "joints": {
+              "raise": 0.01
+            },
+            "grips": {},
+            "lamps": {},
+            "values": {
+              "active": false
+            },
+            "displays": {},
+            "subPoses": {},
+            "spawns": [],
+            "despawns": []
+          },
+          "expected": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "joints": {
+              "raise": 0.01
+            },
+            "values": {
+              "active": false
+            },
+            "tags": {},
+            "grips": {},
+            "lamps": {}
+          },
+          "maxAbsDelta": 0,
+          "match": true
+        },
+        {
+          "i": 4,
+          "note": "DETACHED (value true, not owned) -> holds last commanded false",
+          "input": {
+            "simTime": 0.06666666666666667,
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "forward": [
+              1,
+              0,
+              0
+            ],
+            "tags": {
+              "Raise": true
+            },
+            "driven": {},
+            "used": false
+          },
+          "output": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "tags": {},
+            "joints": {
+              "raise": 0
+            },
+            "grips": {},
+            "lamps": {},
+            "values": {
+              "active": false
+            },
+            "displays": {},
+            "subPoses": {},
+            "spawns": [],
+            "despawns": []
+          },
+          "expected": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "joints": {
+              "raise": 0
+            },
+            "values": {
+              "active": false
+            },
+            "tags": {},
+            "grips": {},
+            "lamps": {}
+          },
+          "maxAbsDelta": 0,
+          "match": true
+        },
+        {
+          "i": 5,
+          "note": "hand Use after detach -> active flips false->true",
+          "input": {
+            "simTime": 0.08333333333333333,
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "forward": [
+              1,
+              0,
+              0
+            ],
+            "tags": {
+              "Raise": true
+            },
+            "driven": {},
+            "used": true
+          },
+          "output": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "tags": {},
+            "joints": {
+              "raise": 0.01
+            },
+            "grips": {},
+            "lamps": {},
+            "values": {
+              "active": true
+            },
+            "displays": {},
+            "subPoses": {},
+            "spawns": [],
+            "despawns": []
+          },
+          "expected": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "joints": {
+              "raise": 0.01
+            },
+            "values": {
+              "active": true
+            },
+            "tags": {},
+            "grips": {},
+            "lamps": {}
+          },
+          "maxAbsDelta": 0,
+          "match": true
+        },
+        {
+          "i": 6,
+          "note": "not owned, no Use -> holds active true",
+          "input": {
+            "simTime": 0.09999999999999999,
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "forward": [
+              1,
+              0,
+              0
+            ],
+            "tags": {
+              "Raise": false
+            },
+            "driven": {},
+            "used": false
+          },
+          "output": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "tags": {},
+            "joints": {
+              "raise": 0.02
+            },
+            "grips": {},
+            "lamps": {},
+            "values": {
+              "active": true
+            },
+            "displays": {},
+            "subPoses": {},
+            "spawns": [],
+            "despawns": []
+          },
+          "expected": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "joints": {
+              "raise": 0.02
+            },
+            "values": {
+              "active": true
+            },
+            "tags": {},
+            "grips": {},
+            "lamps": {}
+          },
+          "maxAbsDelta": 0,
+          "match": true
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "non-default raiseHeight=0.06: stroke scales (raiseHeight-restTop), seeded full on first scan",
+      "covers": [
+        "raiseHeight scales stroke",
+        "restTop=airPressureHeight+HOUSING_TOP"
+      ],
+      "paramsOverrides": {
+        "active": true,
+        "raiseHeight": 0.06
+      },
+      "resolvedParams": {
+        "width": 1.524,
+        "active": true,
+        "raiseHeight": 0.06,
+        "airPressureHeight": 0.07,
+        "tag": ""
+      },
+      "ticks": [
+        {
+          "i": 0,
+          "note": "t0: stroke=0.06-(-0.05)=0.11; raised seeds 1 -> raise 0.11",
+          "input": {
+            "simTime": 0,
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "forward": [
+              1,
+              0,
+              0
+            ],
+            "tags": {},
+            "driven": {},
+            "used": false
+          },
+          "output": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "tags": {},
+            "joints": {
+              "raise": 0.10999999999999999
+            },
+            "grips": {},
+            "lamps": {},
+            "values": {
+              "active": true
+            },
+            "displays": {},
+            "subPoses": {},
+            "spawns": [],
+            "despawns": []
+          },
+          "expected": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "joints": {
+              "raise": 0.10999999999999999
+            },
+            "values": {
+              "active": true
+            },
+            "tags": {},
+            "grips": {},
+            "lamps": {}
+          },
+          "maxAbsDelta": 0,
+          "match": true
+        },
+        {
+          "i": 1,
+          "note": "hold: raise 0.11",
+          "input": {
+            "simTime": 0.016666666666666666,
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "forward": [
+              1,
+              0,
+              0
+            ],
+            "tags": {},
+            "driven": {},
+            "used": false
+          },
+          "output": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "tags": {},
+            "joints": {
+              "raise": 0.10999999999999999
+            },
+            "grips": {},
+            "lamps": {},
+            "values": {
+              "active": true
+            },
+            "displays": {},
+            "subPoses": {},
+            "spawns": [],
+            "despawns": []
+          },
+          "expected": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "joints": {
+              "raise": 0.10999999999999999
+            },
+            "values": {
+              "active": true
+            },
+            "tags": {},
+            "grips": {},
+            "lamps": {}
+          },
+          "maxAbsDelta": 0,
+          "match": true
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "non-default airPressureHeight=0.10: shifts REST (restTop=-0.02), stroke=0.06 at default raiseHeight",
+      "covers": [
+        "airPressureHeight shifts rest position not stroke concept",
+        "restTop recompute"
+      ],
+      "paramsOverrides": {
+        "active": true,
+        "airPressureHeight": 0.1
+      },
+      "resolvedParams": {
+        "width": 1.524,
+        "active": true,
+        "raiseHeight": 0.04,
+        "airPressureHeight": 0.1,
+        "tag": ""
+      },
+      "ticks": [
+        {
+          "i": 0,
+          "note": "t0: restTop=0.10-0.12=-0.02; stroke=0.04-(-0.02)=0.06; raise 0.06",
+          "input": {
+            "simTime": 0,
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "forward": [
+              1,
+              0,
+              0
+            ],
+            "tags": {},
+            "driven": {},
+            "used": false
+          },
+          "output": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "tags": {},
+            "joints": {
+              "raise": 0.05999999999999999
+            },
+            "grips": {},
+            "lamps": {},
+            "values": {
+              "active": true
+            },
+            "displays": {},
+            "subPoses": {},
+            "spawns": [],
+            "despawns": []
+          },
+          "expected": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "joints": {
+              "raise": 0.05999999999999999
+            },
+            "values": {
+              "active": true
+            },
+            "tags": {},
+            "grips": {},
+            "lamps": {}
+          },
+          "maxAbsDelta": 0,
+          "match": true
+        },
+        {
+          "i": 1,
+          "note": "hold: raise 0.06",
+          "input": {
+            "simTime": 0.016666666666666666,
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "forward": [
+              1,
+              0,
+              0
+            ],
+            "tags": {},
+            "driven": {},
+            "used": false
+          },
+          "output": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "tags": {},
+            "joints": {
+              "raise": 0.05999999999999999
+            },
+            "grips": {},
+            "lamps": {},
+            "values": {
+              "active": true
+            },
+            "displays": {},
+            "subPoses": {},
+            "spawns": [],
+            "despawns": []
+          },
+          "expected": {
+            "surfaceVelocity": [
+              0,
+              0,
+              0
+            ],
+            "joints": {
+              "raise": 0.05999999999999999
+            },
+            "values": {
+              "active": true
+            },
+            "tags": {},
+            "grips": {},
+            "lamps": {}
+          },
+          "maxAbsDelta": 0,
+          "match": true
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "checks": 396,
+    "maxAbsDelta": 0,
+    "failures": [],
+    "passed": true
+  }
+}

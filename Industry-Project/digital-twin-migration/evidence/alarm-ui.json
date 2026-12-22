@@ -1,0 +1,126 @@
+{
+  "checks": [
+    {
+      "name": "U0 演练服务已起",
+      "ok": true,
+      "detail": "catalog /api/metrics /api/trends /api/alarms /api/alarms/ack /api/alarms/unack /api/speeds /api/scene /api/tags /api/events /api/audit /api/stream /api/command /api/batch /api/session /api/protocol/*\n"
+    },
+    {
+      "name": "U1 常驻徽标亮起（critical）",
+      "ok": true,
+      "detail": "alarm-chip critical"
+    },
+    {
+      "name": "U2 徽标计数为未确认条数",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "name": "U3 面板行来自真实结构化异常",
+      "ok": true,
+      "detail": "故障忠实驱动运行时 · Error: DT_DRILL: 测试在运行时边界注入的步进异常 @ 第 70 帧（tick 40 · 仿真 0.67 s · 连续 30 步 · 累计 30 次）未确认"
+    },
+    {
+      "name": "U4 面板行标出未确认",
+      "ok": true,
+      "detail": "未确认"
+    },
+    {
+      "name": "U5 审计展开后可见新增动作",
+      "ok": true,
+      "detail": "03:15:32新增RUNTIME_STEP_ERROR · Error: DT_DRILL: 测试在运行时边界注入的步进异常 @ 第 44 帧（tick 40 · 仿真 0.67 s · 连续 4 步 · 累计 4 次）"
+    },
+    {
+      "name": "U6 审计标题带条数",
+      "ok": true,
+      "detail": "审计 1"
+    },
+    {
+      "name": "U7 空署名不发请求（前端先挡）",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "U8 空署名给出内联具体提示",
+      "ok": true,
+      "detail": "确认必须署名：先在告警栏上方填写值班员。"
+    },
+    {
+      "name": "U9 焦点回到署名输入框",
+      "ok": true,
+      "detail": "ctl-alarm-owner"
+    },
+    {
+      "name": "U10 确认请求带署名 POST 到 /api/alarms/ack",
+      "ok": true,
+      "detail": "{\"id\":\"world:stepError\",\"owner\":\"值班甲\"}"
+    },
+    {
+      "name": "U11 行状态换成已确认并显示确认人",
+      "ok": true,
+      "detail": "已确认 值班甲"
+    },
+    {
+      "name": "U12 按钮改为撤销",
+      "ok": true,
+      "detail": "撤销"
+    },
+    {
+      "name": "U13 控制台审计可见确认与撤销口径",
+      "ok": true,
+      "detail": "确认值班甲 · RUNTIME_STEP_ERROR · Error: DT_DRILL: 测试在运行时边界注入的步进异常 @ 第 70 帧（tick 40 · 仿真 0.67 s · 连续 30 步 · 累计 30 次）新增RUNTIME_STEP_ERROR · Error:"
+    },
+    {
+      "name": "U14 确认状态由服务端账本持有（刷新后仍在）",
+      "ok": true,
+      "detail": "reload 后仍为 acked"
+    },
+    {
+      "name": "U15 值班员署名本机留存",
+      "ok": true,
+      "detail": "值班甲"
+    },
+    {
+      "name": "U16 撤销走 /api/alarms/unack",
+      "ok": true,
+      "detail": "http://127.0.0.1:4185/api/alarms/unack"
+    },
+    {
+      "name": "U17 撤销后重回未确认",
+      "ok": true,
+      "detail": "acked rows=0"
+    },
+    {
+      "name": "U18 值班墙同时报在场与未确认",
+      "ok": true,
+      "detail": "1（未确认 1）"
+    },
+    {
+      "name": "U19 墙上的行标出确认状态",
+      "ok": true,
+      "detail": "故障忠实驱动运行时 · Error: DT_DRILL: 测试在运行时边界注入的步进异常 @ 第 70 帧（tick 40 · 仿真 0.67 s · 连续 30 步 · 累计 30 次）未确认"
+    },
+    {
+      "name": "U20 界面动作写进同一份服务端账本",
+      "ok": true,
+      "detail": "{\"critical\":1,\"warning\":0,\"info\":0,\"unacked\":1,\"acked\":0,\"cleared\":0}"
+    },
+    {
+      "name": "U21 确认动作进事件流",
+      "ok": true,
+      "detail": "[\"action\",\"action\"]"
+    },
+    {
+      "name": "U22 保护性暂停已生效且进程存活",
+      "ok": true,
+      "detail": "{\"running\":false,\"stepErrors\":30}"
+    },
+    {
+      "name": "U23 全程无页面脚本错误",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "failures": [],
+  "serverLogTail": "[sim] 忠实驱动已加载 12 个可驱动实例（独立场景运行包，无 Vite SSR/editor），运行=on · 租约 120s\n[protocol] 地址表 0 条绑定，writeThrough=false（D:\\shuziluansheng\\v12.0\\Industry-Project\\digital-twin-migration\\data\\field-addresses.json）\n独立迁移查看器：http://127.0.0.1:4185 （静态 viewer/dist + 本地模拟驱动接口 /api/*）\n[security] 鉴权=关（匿名可执行 /api/command，仅适用于环回开发） · TLS=关 · 绑定=127.0.0.1（环回）\n[audit] 操作账本=关闭（--no-audit：本轮写操作不留痕，只可用于自动化门）\n[state] 运行状态=关闭（--no-state：重启后控制权与确认全部归零） · 重启接手=未启用\n[api] /api/health /api/state /api/frame /api/devices /api/catalog /api/metrics /api/trends /api/alarms /api/alarms/ack /api/alarms/unack /api/speeds /api/scene /api/tags /api/events /api/audit /api/stream /api/command /api/batch /api/session /api/protocol/*\n"
+}

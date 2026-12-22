@@ -1,0 +1,173 @@
+{
+  "schema": "digital-twin/auth-ui-acceptance@1",
+  "generatedAt": "2026-11-22T19:16:09.726Z",
+  "ok": true,
+  "scope": "offline-loopback",
+  "note": "环回端口 + 本门临时令牌的功能验证；不含现场账号体系、现场证书链与真实网络分段。",
+  "verifiedBy": {
+    "tokens": "本进程随机生成，写入临时文件后即删除",
+    "tls": "本门未启用 TLS（由 verify-security-baseline.mjs 的自签腿覆盖）"
+  },
+  "benignDenials": {
+    "count": 10,
+    "sample": [
+      "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+      "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+      "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+      "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+      "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+      "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    ]
+  },
+  "checks": [
+    {
+      "name": "unlocked.no-login-offer",
+      "ok": true,
+      "detail": {
+        "boxHidden": true,
+        "toggleHidden": true
+      }
+    },
+    {
+      "name": "unlocked.pill-still-connected",
+      "ok": true,
+      "detail": "接口：已连接"
+    },
+    {
+      "name": "locked.login-offered",
+      "ok": true,
+      "detail": "登录 ▾"
+    },
+    {
+      "name": "locked.pill-says-login",
+      "ok": true,
+      "detail": {
+        "text": "接口：需要登录",
+        "title": "未授权：HTTP 401：会话未登录或已过期，重新登录即可恢复；保留旧帧并标记陈旧",
+        "locked": true,
+        "rows": 0
+      }
+    },
+    {
+      "name": "locked.no-data-before-login",
+      "ok": true,
+      "detail": {
+        "text": "接口：需要登录",
+        "title": "未授权：HTTP 401：会话未登录或已过期，重新登录即可恢复；保留旧帧并标记陈旧",
+        "locked": true,
+        "rows": 0
+      }
+    },
+    {
+      "name": "locked.panel-opens",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "auth.empty-token-inline-error",
+      "ok": true,
+      "detail": "令牌不能为空。"
+    },
+    {
+      "name": "auth.bad-token-denied",
+      "ok": true,
+      "detail": {
+        "error": "令牌无效或缺失",
+        "submit": "进入"
+      }
+    },
+    {
+      "name": "auth.bad-token-leaves-locked",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "auth.escape-closes-panel",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "session.viewer-label",
+      "ok": true,
+      "detail": "值守 · 只读观察"
+    },
+    {
+      "name": "session.cookie-httponly-samesite",
+      "ok": true,
+      "detail": {
+        "httpOnly": true,
+        "sameSite": "Strict",
+        "valueStoredInPage": null
+      }
+    },
+    {
+      "name": "session.token-never-persisted",
+      "ok": true,
+      "detail": {
+        "dump": ""
+      }
+    },
+    {
+      "name": "signout.back-to-locked",
+      "ok": true,
+      "detail": {
+        "toggleHidden": false,
+        "roleHidden": true,
+        "roleText": "",
+        "errorText": ""
+      }
+    },
+    {
+      "name": "signout.cookie-cleared",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "signout.revoked-cookie-denied",
+      "ok": true,
+      "detail": {
+        "status": 401
+      }
+    },
+    {
+      "name": "session.operator-label",
+      "ok": true,
+      "detail": "值班员 · 设备操作"
+    },
+    {
+      "name": "session.frames-after-login",
+      "ok": true,
+      "detail": {
+        "rows": 12,
+        "pill": {
+          "text": "接口：已连接",
+          "locked": false
+        }
+      }
+    },
+    {
+      "name": "auth.narrow-390-session-visible",
+      "ok": true,
+      "detail": {
+        "overflow": false,
+        "roleVisible": true,
+        "outVisible": true,
+        "roleWidth": 104
+      }
+    },
+    {
+      "name": "session.reissued-cookie-reads",
+      "ok": true,
+      "detail": {
+        "status": 200
+      }
+    },
+    {
+      "name": "auth-ui.no-unexpected-console-errors",
+      "ok": true,
+      "detail": []
+    }
+  ],
+  "failures": [],
+  "logs": []
+}

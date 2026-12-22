@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<title>S13 落版</title>
+<style>
+  html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #05070a; }
+  body { font-family: "Microsoft YaHei", "Noto Sans SC", sans-serif; color: #eef3f9; }
+  .halo { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 42%, rgba(30,52,78,.55) 0%, rgba(5,7,10,0) 62%); }
+  .wire { position: absolute; inset: 0; opacity: .18; background-image:
+    linear-gradient(rgba(90,130,170,.5) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(90,130,170,.5) 1px, transparent 1px);
+    background-size: 64px 64px;
+    mask-image: radial-gradient(ellipse at 50% 45%, rgba(0,0,0,.9) 0%, rgba(0,0,0,0) 68%);
+    -webkit-mask-image: radial-gradient(ellipse at 50% 45%, rgba(0,0,0,.9) 0%, rgba(0,0,0,0) 68%); }
+  .title { position: absolute; left: 0; right: 0; top: 436px; text-align: center; font-size: 76px; font-weight: 700; letter-spacing: .12em; }
+  .line { position: absolute; left: 50%; top: 560px; width: 220px; height: 2px; margin-left: -110px; background: #4d7fae; }
+  .sub { position: absolute; left: 0; right: 0; top: 610px; text-align: center; font-size: 30px; color: #a9bfd6; letter-spacing: .08em; }
+  .foot { position: absolute; left: 0; right: 0; bottom: 120px; text-align: center; font-size: 22px; color: #5d7691; letter-spacing: .14em; }
+</style>
+</head>
+<body>
+<div class="halo"></div>
+<div class="wire"></div>
+<div class="title">智能仓储数字孪生系统</div>
+<div class="line"></div>
+<div class="sub">工业级忠实仿真初版</div>
+<div class="foot">仿真驱动演示 · 现场 PLC 未接入</div>
+</body>
+</html>

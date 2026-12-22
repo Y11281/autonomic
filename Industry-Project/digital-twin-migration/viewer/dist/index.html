@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#070d17" />
+  <title>智能仓储数字孪生 · 工业控制中心</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23112b39'/%3E%3Crect x='1.5' y='1.5' width='29' height='29' rx='6' fill='none' stroke='%2355d6e8' stroke-width='1.4'/%3E%3Cpath d='M9 10h5.6a6 6 0 0 1 0 12H9z' fill='none' stroke='%2379dae9' stroke-width='2'/%3E%3Cpath d='M19 10h4.4M19 16h4.4M19 22h4.4' stroke='%233ed598' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <script type="module" crossorigin src="./assets/index-UttPuGHi.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DSncxMXI.css">
+  <meta name="dt-build" content="2026-12-10T09:47:01.127Z" />
+</head>
+<body>
+  <a class="skip-link" href="#viewport">跳到三维场景</a>
+  <!-- ── 共享顶栏：品牌 · 视图页签 · 窗口管理 · 数据源 · 时钟 ─────────────────── -->
+  <div id="appbar" role="banner">
+    <div class="ab-brand"><span class="ab-mark">DT</span><div class="ab-title"><strong>智能仓储数字孪生</strong><small>INDUSTRIAL CONTROL CENTER</small></div></div>
+    <nav class="ab-views" role="tablist" aria-label="控制中心视图">
+      <button class="ab-view" role="tab" data-view-tab="overview" aria-selected="true"><span class="ab-ico">◫</span>总览驾驶舱</button>
+      <button class="ab-view" role="tab" data-view-tab="walk" aria-selected="false"><span class="ab-ico">⌖</span>第一人称巡检</button>
+      <button class="ab-view" role="tab" data-view-tab="control" aria-selected="false"><span class="ab-ico">⚙</span>设备管控</button>
+      <button class="ab-view" role="tab" data-view-tab="datawall" aria-selected="false"><span class="ab-ico">▦</span>数据大屏</button>
+    </nav>
+    <div class="ab-right">
+      <div class="ab-win">
+        <button id="window-menu-btn" aria-haspopup="true" aria-expanded="false" title="把任一视图弹出为独立浏览器窗口（共享同一忠实后端，实时同步）">窗口 ▾</button>
+        <div id="window-menu" class="ab-menu" role="menu" hidden></div>
+      </div>
+      <div class="ab-auth" id="auth-box" hidden>
+        <button type="button" class="ab-auth-btn" id="auth-toggle" aria-haspopup="true" aria-expanded="false" aria-controls="auth-panel" hidden title="该运行时启用了访问控制：登录以后才按角色读数与下发指令">登录 ▾</button>
+        <span class="status-pill sim" id="auth-role" hidden></span>
+        <button type="button" class="ab-auth-btn quiet" id="auth-signout" hidden title="交班：立刻作废本浏览器持有的会话">收工</button>
+        <form class="ab-auth-panel" id="auth-panel" hidden>
+          <label class="ab-auth-label" for="auth-token">访问令牌</label>
+          <input id="auth-token" type="password" autocomplete="off" spellcheck="false" placeholder="由运行时令牌表签发">
+          <button type="submit" class="ab-auth-submit" id="auth-submit">进入</button>
+          <p class="ab-auth-hint" id="auth-hint">令牌只用于这一次握手，之后浏览器持有 HttpOnly 会话 Cookie。三维数据流走 EventSource，带不了自定义请求头，这一步省不掉。</p>
+          <p class="ab-auth-error" id="auth-error" role="alert" hidden></p>
+        </form>
+      </div>
+      <div class="source-status" aria-label="数据源状态"><span class="status-pill sim" id="source-mode">独立运行时 · 连接中</span><span class="status-pill offline" id="source-link">接口：探测中</span></div>
+      <span class="ab-clock" id="appbar-clock">--:--:--</span>
+    </div>
+  </div>
+
+  <div id="views">
+    <!-- ── 视图 1：总览驾驶舱（三维场景 + 资源导航 + 设备详情 + 遥测大屏）───────── -->
+    <section id="view-overview" class="view" data-view="overview">
+      <div id="app">
+        <aside>
+          <div class="section-heading"><h1>场景资源</h1><span id="resource-count">—</span></div>
+          <div class="tabs" role="tablist" aria-label="资源类别" id="resource-tabs">
+            <button id="instances-tab" role="tab" aria-selected="true">场景对象</button>
+            <button id="models-tab" role="tab" aria-selected="false">模型目录</button>
+            <button id="drive-tab" role="tab" aria-selected="false">驱动关节</button>
+          </div>
+          <label class="search"><span>搜索</span><input id="search" type="search" placeholder="名称、ID、类型或包编号" autocomplete="off" /></label>
+          <p id="list-hint" class="muted">点击选择对象，双击定位。</p>
+          <div id="filter-banner" class="filter-banner" hidden></div>
+          <div id="resource-list" role="list" aria-label="资源列表" aria-describedby="list-hint"></div>
+        </aside>
+        <main id="viewport" aria-label="三维场景">
+          <div class="viewport-tools">
+            <span id="view-label">准备加载真实场景</span>
+            <!-- 常驻告警 annunciator：告警面板在可收起的数据舱里，收起时必须仍看得见有几条告警。 -->
+            <button id="alarm-chip" class="alarm-chip" type="button" title="展开数据舱并定位到告警面板">
+              <span class="ping" aria-hidden="true"></span><span>告警</span><strong class="n" id="alarm-chip-count">0</strong>
+            </button>
+            <button id="panel-toggle" aria-pressed="true" title="展开/收起左侧场景资源面板（快捷键 B）">场景面板</button>
+            <button id="overview" title="框选整个工厂">全景</button>
+            <button id="reset" title="回到导出原始视角">原视角</button>
+            <button id="catalog" title="切换到单设备模型目录">模型目录</button>
+            <button id="screen-mode" aria-pressed="false" title="收起左右栏，把三维与数据大屏铺满（快捷键 F）">大屏模式</button>
+            <label><input id="hide-building" type="checkbox" /> 隐藏建筑</label>
+            <label title="按输送面速度显示流动箱体（可视化，非 WMS 跟踪）"><input id="show-cargo" type="checkbox" checked /> 货物流动</label>
+            <button id="focus" disabled>定位选中</button>
+          </div>
+          <div id="message" role="status" aria-live="polite">正在读取 data/manifest.json…</div>
+          <div class="viewport-bottom"><span>左键旋转 · 右键平移 · 滚轮缩放 · 点击选中设备</span><span>B 场景面板 · C 数据舱 · F 大屏</span></div>
+          <!-- 设备热点浮层：由设备包围盒顶面锚点投影跟随，只读展示真实名称与当前状态，不拦截指针。 -->
+          <div id="hotspot-tip" class="hotspot-tip" role="tooltip" aria-hidden="true"></div>
+        </main>
+        <section id="selection" aria-label="设备详情"><h2>选择详情</h2><p class="muted">点击场景中的设备查看信息；在“驱动关节”页签中查看契约关节。</p></section>
+        <button id="selection-close" type="button" aria-label="关闭设备详情" aria-controls="selection">×</button>
+        <section id="analytics" aria-label="数字孪生数据大屏">
+          <div id="analytics-split" class="analytics-split" role="separator" aria-orientation="horizontal" aria-label="拖动调整数据舱高度" tabindex="0">
+            <button id="analytics-collapse" type="button" title="收起数据舱（快捷键 C），把空间让给三维产线"><span class="chev">▾</span><span id="analytics-collapse-label">收起数据舱</span></button>
+          </div>
+          <article class="analytics-panel speed-panel">
+            <div class="panel-heading"><div><h2>输送速度</h2><small>实测 m/s · 设定来自实例参数</small></div><button id="speed-table-toggle" class="text-button">数据表</button></div>
+            <div id="speed-bars" class="speed-bars"></div>
+            <div id="speed-table" class="table-wrap" hidden></div>
+          </article>
+          <article class="analytics-panel status-panel">
+            <div class="panel-heading"><div><h2>设备运行状态</h2><small>忠实驱动 · 非现场遥测</small></div><span class="badge local">SIM</span></div>
+            <div class="status-distribution" aria-label="设备状态分布"><i id="status-idle-bar"></i><i id="status-moving-bar"></i><i id="status-limit-bar"></i></div>
+            <div class="status-legend"><span id="status-idle">● 待机 —</span><span id="status-moving">● 运行中 —</span><span id="status-limit">● 限位 —</span></div>
+            <div class="honesty-note" title="几何与参数来自真实迁移；动作由 独立场景忠实运行时产生（parity 通过）；真实协议绑定与在线遥测尚未验证。"><strong>数据源边界</strong><p>几何真实 · 驱动忠实 · 协议未验证</p></div>
+          </article>
+          <article class="analytics-panel trends-panel">
+            <div class="panel-heading"><div><h2>运行趋势</h2><small>500 ms 采样</small></div><span id="trend-window" class="badge local">—</span></div>
+            <div id="trend-charts" class="trend-charts"></div>
+          </article>
+          <article class="analytics-panel hierarchy-panel">
+            <div class="panel-heading"><div><h2>多层分类</h2><small>设备族 / 工艺区 / 运行状态</small></div><button id="filter-clear" class="text-button">清除筛选</button></div>
+            <div id="hierarchy" class="hierarchy"></div>
+          </article>
+          <article class="analytics-panel alarms-panel">
+            <div class="panel-heading"><div><h2>告警</h2><small>故障 / 抱闸 / 限位 / 运行时异常</small></div><div class="alarm-head-tools"><span id="alarm-count" class="alarm-count">0</span><button id="alarm-audit-toggle" class="text-button" type="button" aria-expanded="false" aria-controls="alarm-audit">审计</button></div></div>
+            <ul id="sim-alarms" class="alarm-list"></ul>
+            <ol id="alarm-audit" class="alarm-audit" hidden></ol>
+          </article>
+          <article class="analytics-panel events-panel">
+            <div class="panel-heading"><div><h2>仿真事件</h2><small>操作审计</small></div><span class="live-dot">LIVE</span></div>
+            <ol id="sim-events" aria-live="polite"></ol>
+          </article>
+        </section>
+        <!-- 常驻 HUD 条：KPI · 仿真控制 · 数据舱开关。数据舱收起时它仍在，三维不被任何实时数据长期占用。 -->
+        <div id="hud-strip" class="hud-strip">
+          <div class="kpi-grid kpi-strip-grid">
+            <article class="kpi-card"><span>真实场景对象</span><strong id="kpi-objects">—</strong><small>manifest 实例</small></article>
+            <article class="kpi-card"><span>可驱动设备</span><strong id="kpi-drive">—</strong><small>场景在用契约</small></article>
+            <article class="kpi-card"><span>PLC 标签</span><strong id="kpi-tags">—</strong><small>tag 表</small></article>
+            <article class="kpi-card accent"><span>活动关节</span><strong id="kpi-active">0</strong><small id="sim-state">仿真待机</small></article>
+            <article class="kpi-card"><span>已执行指令</span><strong id="kpi-commands">0</strong><small>命令计数</small></article>
+            <article class="kpi-card warning"><span>限位事件</span><strong id="kpi-limits">0</strong><small>限位规则</small></article>
+          </div>
+          <article class="console-panel" aria-label="仿真控制">
+            <div class="console-head"><span class="console-title">仿真控制</span><span id="sim-run-state" class="badge local">—</span></div>
+            <div class="console-actions" id="sim-actions">
+              <button type="button" data-action="line-start" title="按 PLC 原始时序启动线体（Stop/Guard 置位 → Start 脉冲）">启动线体</button>
+              <button type="button" data-action="line-stop" title="撤销 Stop 位，运行锁存复位">停止线体</button>
+              <button type="button" data-action="pause" title="暂停仿真推进">暂停</button>
+              <button type="button" data-action="resume" title="继续仿真推进">继续</button>
+              <button type="button" data-action="step" title="推进 0.5 s">单步</button>
+              <button type="button" data-action="auto-on" title="开启模拟 PLC 自动程序">自动开</button>
+              <button type="button" data-action="auto-off" title="关闭自动程序，仅保留手动指令">自动关</button>
+              <button type="button" data-action="reset" title="复位所有设备与关节，并按原始时序重新启动">复位</button>
+            </div>
+            <p class="console-note" id="console-note">启停走控制字：环启用时经从站寄存器回灌 PLC，不写入任何现场设备。</p>
+          </article>
+          <button id="sheet-toggle" type="button" class="sheet-toggle" aria-expanded="false" aria-controls="analytics" title="展开/收起数据舱（快捷键 C）"><span class="chev">▴</span><span id="sheet-toggle-label">展开数据舱</span></button>
+        </div>
+        <footer><span id="diagnostics">等待模型</span><span id="audit">真实迁移几何 · 忠实驱动 · 无外部服务 · metre / Y ↑ · WebGL</span></footer>
+      </div>
+    </section>
+
+    <!-- ── 视图 2：第一人称巡检漫游（沉浸式走厂）────────────────────────────── -->
+    <section id="view-walk" class="view" data-view="walk" hidden>
+      <div id="walk-stage"></div>
+      <div id="walk-hud" aria-hidden="true"></div>
+      <div id="walk-gate">
+        <div class="walk-gate-card">
+          <h2>第一人称巡检漫游</h2>
+          <p>以真人视角走入工厂车间：WASD 移动 · 鼠标转向 · 靠近设备按 <b>E</b> 查看 · <b>Esc</b> 退出。碰撞与台阶按真实几何计算，设备动作由忠实驱动实时呈现。</p>
+          <button id="walk-enter" type="button" disabled>点击进入巡检（锁定鼠标）</button>
+          <p class="walk-gate-note">首选指针锁定鼠标转向；若浏览器拒绝锁定，自动降级为按住左键拖拽转向（Esc 退出）。几何来自真实迁移，驱动来自 独立场景忠实运行时。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 视图 3：设备管控 SCADA 台 ───────────────────────────────────────── -->
+    <section id="view-control" class="view" data-view="control" hidden>
+      <div id="control-root"></div>
+    </section>
+
+    <!-- ── 视图 4：数据大屏值班墙 ─────────────────────────────────────────── -->
+    <section id="view-datawall" class="view" data-view="datawall" hidden>
+      <div id="datawall-root"></div>
+    </section>
+  </div>
+
+</body>
+</html>

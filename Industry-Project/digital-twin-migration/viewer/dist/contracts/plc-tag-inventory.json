@@ -1,0 +1,525 @@
+{
+  "schema": "digital-twin/plc-tag-inventory@1",
+  "generatedFrom": "data/manifest.json (instance params, verbatim)",
+  "generatedAt": "2026-11-12T14:14:25.826484+00:00",
+  "note": "Tag names/counts are verified from the manifest. 'semantic' and 'suggestedDirection' are interpretations to be confirmed by the protocol analyst. No protocol addresses are asserted here.",
+  "distinctTagCount": 43,
+  "tags": [
+    {
+      "tag": "RackCmd",
+      "paramField": "commandTag",
+      "packageId": "dt.agv",
+      "count": 1,
+      "exampleInstance": {
+        "id": "pt_216",
+        "name": "Rack truck"
+      },
+      "semantic": "robot / job command",
+      "suggestedDirection": "write (command) - suggested"
+    },
+    {
+      "tag": "SupplyCmd",
+      "paramField": "commandTag",
+      "packageId": "dt.agv",
+      "count": 1,
+      "exampleInstance": {
+        "id": "pt_217",
+        "name": "Supply truck"
+      },
+      "semantic": "robot / job command",
+      "suggestedDirection": "write (command) - suggested"
+    },
+    {
+      "tag": "RackIdle",
+      "paramField": "doneTag",
+      "packageId": "dt.agv",
+      "count": 1,
+      "exampleInstance": {
+        "id": "pt_216",
+        "name": "Rack truck"
+      },
+      "semantic": "operation-done feedback",
+      "suggestedDirection": "read (feedback) - suggested"
+    },
+    {
+      "tag": "SupplyIdle",
+      "paramField": "doneTag",
+      "packageId": "dt.agv",
+      "count": 1,
+      "exampleInstance": {
+        "id": "pt_217",
+        "name": "Supply truck"
+      },
+      "semantic": "operation-done feedback",
+      "suggestedDirection": "read (feedback) - suggested"
+    },
+    {
+      "tag": "RackExec",
+      "paramField": "executeTag",
+      "packageId": "dt.agv",
+      "count": 1,
+      "exampleInstance": {
+        "id": "pt_216",
+        "name": "Rack truck"
+      },
+      "semantic": "robot / job execute",
+      "suggestedDirection": "write (command) - suggested"
+    },
+    {
+      "tag": "SupplyExec",
+      "paramField": "executeTag",
+      "packageId": "dt.agv",
+      "count": 1,
+      "exampleInstance": {
+        "id": "pt_217",
+        "name": "Supply truck"
+      },
+      "semantic": "robot / job execute",
+      "suggestedDirection": "write (command) - suggested"
+    },
+    {
+      "tag": "RackFork",
+      "paramField": "forkTag",
+      "packageId": "dt.agv",
+      "count": 1,
+      "exampleInstance": {
+        "id": "pt_216",
+        "name": "Rack truck"
+      },
+      "semantic": "fork extend command",
+      "suggestedDirection": "write (command) - suggested"
+    },
+    {
+      "tag": "SupplyFork",
+      "paramField": "forkTag",
+      "packageId": "dt.agv",
+      "count": 1,
+      "exampleInstance": {
+        "id": "pt_217",
+        "name": "Supply truck"
+      },
+      "semantic": "fork extend command",
+      "suggestedDirection": "write (command) - suggested"
+    },
+    {
+      "tag": "LoadFlex",
+      "paramField": "runTag",
+      "packageId": "dt.box-spawner",
+      "count": 1,
+      "exampleInstance": {
+        "id": "pt_3",
+        "name": "Case source"
+      },
+      "semantic": "run command",
+      "suggestedDirection": "write (command) - suggested"
+    },
+    {
+      "tag": "PalletLift",
+      "paramField": "popupTag",
+      "packageId": "dt.chain-transfer",
+      "count": 1,
+      "exampleInstance": {
+        "id": "pt_179",
+        "name": "Pallet transfer"
+      },
+      "semantic": "lift / raise (popup) command",
+      "suggestedDirection": "write (command) - suggested"
+    },
+    {
+      "tag": "Shift",
+      "paramField": "popupTag",
+      "packageId": "dt.chain-transfer",
+      "count": 1,
+      "exampleInstance": {
+        "id": "pt_151",
+        "name": "Layer former"
+      },
+      "semantic": "lift / raise (popup) command",
+      "suggestedDirection": "write (command) - suggested"
+    },
+    {
+      "tag": "PalletXfer",
+      "paramField": "speedTag",
+      "packageId": "dt.chain-transfer",
+      "count": 1,
+      "exampleInstance": {
+        "id": "pt_179",
+        "name": "Pallet transfer"
+      },
+      "semantic": "line / chain speed command (scalar)",
+      "suggestedDirection": "write (command) - suggested"
+    },
+    {
+      "tag": "ShiftSpeed",
+      "paramField": "speedTag",
+      "packageId": "dt.chain-transfer",
+      "count": 1,
+      "exampleInstance": {
+        "id": "pt_151",
+        "name": "Layer former"
+      },
+      "semantic": "line / chain speed command (scalar)",
+      "suggestedDirection": "write (command) - suggested"
+    },
+    {
+      "tag": "FlexFull",
+      "paramField": "fullTag",
+      "packageId": "dt.flex-conveyor",
+      "count": 1,
+      "exampleInstance": {
+        "id": "pt_2",
+        "name": "Trailer flex"
+      },
+      "semantic": "buffer-full feedback",
+      "suggestedDirection": "read (feedback) - suggested"
+    },
+    {
+      "tag": "SpawnRun",
+      "paramField": "releaseTag",
+      "packageId": "dt.flex-conveyor",
+      "count": 1,
+      "exampleInstance": {
+        "id": "pt_2",
+        "name": "Trailer flex"
+      },
+      "semantic": "release / let-go command",
+      "suggestedDirection": "write (command) - suggested"
+    },
+    {
+      "tag": "FlexRun",
+      "paramField": "runTag",
+      "packageId": "dt.flex-conveyor",
+      "count": 1,
+      "exampleInstance": {
+        "id": "pt_2",
+        "name": "Trailer flex"
+      },
+      "semantic": "run command",
+      "suggestedDirection": "write (command) - suggested"
+    },
+    {
+      "tag": "CaseMuted",
+      "paramField": "mutingLampTag",
+      "packageId": "dt.light-curtain",
+      "count": 1,
+      "exampleInstance": {
+        "id": "pt_193",
+        "name": "Case infeed curtain"
+      },
+      "semantic": "safety muting lamp",
+      "suggestedDirection": "write (command) - suggested"
+    },
+    {
+      "tag": "FeedMuted",
+      "paramField": "mutingLampTag",
+      "packageId": "dt.light-curtain",
+      "count": 1,
+      "exampleInstance": {
+        "id": "pt_196",
+        "name": "Pallet infeed curtain"
+      },
+      "semantic": "safety muting lamp",
+      "suggestedDirection": "write (command) - suggested"
+    },
+    {
+      "tag": "OutMuted",
+      "paramField": "mutingLampTag",
+      "packageId": "dt.light-curtain",
+      "count": 1,
+      "exampleInstance": {
+        "id": "pt_199",
+        "name": "Outfeed curtain"
+      },
+      "semantic": "safety muting lamp",
+      "suggestedDirection": "write (command) - suggested"
+    },
+    {
+      "tag": "PalletReady",
+      "paramField": "bayTag",
+      "packageId": "dt.pallet-dispenser",
+      "count": 1,
+      "exampleInstance": {
+        "id": "pt_206",
+        "name": "Pallet dispenser"
+      },
+      "semantic": "bay selection",
+      "suggestedDirection": "write (command) - suggested"
+    },
+    {
+      "tag": "DispBusy",
+      "paramField": "busyTag",
+      "packageId": "dt.pallet-dispenser",
+      "count": 1,
+      "exampleInstance": {
+        "id": "pt_206",
+        "name": "Pallet dispenser"
+      },
+      "semantic": "busy feedback",
+      "suggestedDirection": "read (feedback) - suggested"
+    },
+    {
+      "tag": "PalletDispense",
+      "paramField": "dispenseTag",
+      "packageId": "dt.pallet-dispenser",
+      "count": 1,
+      "exampleInstance": {
+        "id": "pt_206",
+        "name": "Pallet dispenser"
+      },
+      "semantic": "dispense command",
+      "suggestedDirection": "write (command) - suggested"
+    },
+    {
+      "tag": "CycleEnable",
+      "paramField": "enableTag",
+      "packageId": "dt.pallet-dispenser",
+      "count": 1,
+      "exampleInstance": {
+        "id": "pt_206",
+        "name": "Pallet dispenser"
+      },
+      "semantic": "enable / servo-on",
+      "suggestedDirection": "write (command) - suggested"
+    },
+    {
+      "tag": "MagLevel",
+      "paramField": "levelTag",
+      "packageId": "dt.pallet-dispenser",
+      "count": 1,
+      "exampleInstance": {
+        "id": "pt_206",
+        "name": "Pallet dispenser"
+      },
+      "semantic": "level feedback",
+      "suggestedDirection": "read (feedback) - suggested"
+    },
+    {
+      "tag": "StartLamp",
+      "paramField": "lampTag",
+      "packageId": "dt.push-button",
+      "count": 1,
+      "exampleInstance": {
+        "id": "pt_156",
+        "name": "Start"
+      },
+      "semantic": "stack-light / lamp output",
+      "suggestedDirection": "write (command) - suggested"
+    },
+    {
+      "tag": "DeckRun",
+      "paramField": "speedTag",
+      "packageId": "dt.roller-conveyor",
+      "count": 1,
+      "exampleInstance": {
+        "id": "pt_162",
+        "name": "Build deck"
+      },
+      "semantic": "line / chain speed command (scalar)",
+      "suggestedDirection": "write (command) - suggested"
+    },
+    {
+      "tag": "Infeed",
+      "paramField": "speedTag",
+      "packageId": "dt.roller-conveyor",
+      "count": 1,
+      "exampleInstance": {
+        "id": "pt_1",
+        "name": "Infeed"
+      },
+      "semantic": "line / chain speed command (scalar)",
+      "suggestedDirection": "write (command) - suggested"
+    },
+    {
+      "tag": "Lane",
+      "paramField": "speedTag",
+      "packageId": "dt.roller-conveyor",
+      "count": 1,
+      "exampleInstance": {
+        "id": "pt_210",
+        "name": "Staging lane"
+      },
+      "semantic": "line / chain speed command (scalar)",
+      "suggestedDirection": "write (command) - suggested"
+    },
+    {
+      "tag": "PalletInfeed",
+      "paramField": "speedTag",
+      "packageId": "dt.roller-conveyor",
+      "count": 1,
+      "exampleInstance": {
+        "id": "pt_205",
+        "name": "Pallet infeed"
+      },
+      "semantic": "line / chain speed command (scalar)",
+      "suggestedDirection": "write (command) - suggested"
+    },
+    {
+      "tag": "PalletOut",
+      "paramField": "speedTag",
+      "packageId": "dt.roller-conveyor",
+      "count": 1,
+      "exampleInstance": {
+        "id": "pt_207",
+        "name": "Outfeed conveyor"
+      },
+      "semantic": "line / chain speed command (scalar)",
+      "suggestedDirection": "write (command) - suggested"
+    },
+    {
+      "tag": "RowForm",
+      "paramField": "speedTag",
+      "packageId": "dt.roller-conveyor",
+      "count": 1,
+      "exampleInstance": {
+        "id": "pt_149",
+        "name": "Row former"
+      },
+      "semantic": "line / chain speed command (scalar)",
+      "suggestedDirection": "write (command) - suggested"
+    },
+    {
+      "tag": "ArmCmd",
+      "paramField": "commandTag",
+      "packageId": "dt.six-axis-robot",
+      "count": 1,
+      "exampleInstance": {
+        "id": "pt_160",
+        "name": "Palletizer"
+      },
+      "semantic": "robot / job command",
+      "suggestedDirection": "write (command) - suggested"
+    },
+    {
+      "tag": "ArmIdle",
+      "paramField": "doneTag",
+      "packageId": "dt.six-axis-robot",
+      "count": 1,
+      "exampleInstance": {
+        "id": "pt_160",
+        "name": "Palletizer"
+      },
+      "semantic": "operation-done feedback",
+      "suggestedDirection": "read (feedback) - suggested"
+    },
+    {
+      "tag": "ArmEnable",
+      "paramField": "enableTag",
+      "packageId": "dt.six-axis-robot",
+      "count": 1,
+      "exampleInstance": {
+        "id": "pt_160",
+        "name": "Palletizer"
+      },
+      "semantic": "enable / servo-on",
+      "suggestedDirection": "write (command) - suggested"
+    },
+    {
+      "tag": "ArmExec",
+      "paramField": "executeTag",
+      "packageId": "dt.six-axis-robot",
+      "count": 1,
+      "exampleInstance": {
+        "id": "pt_160",
+        "name": "Palletizer"
+      },
+      "semantic": "robot / job execute",
+      "suggestedDirection": "write (command) - suggested"
+    },
+    {
+      "tag": "WrapDone",
+      "paramField": "doneTag",
+      "packageId": "dt.stretch-wrapper",
+      "count": 1,
+      "exampleInstance": {
+        "id": "pt_208",
+        "name": "Stretch wrapper"
+      },
+      "semantic": "operation-done feedback",
+      "suggestedDirection": "read (feedback) - suggested"
+    },
+    {
+      "tag": "CycleEnable",
+      "paramField": "enableTag",
+      "packageId": "dt.stretch-wrapper",
+      "count": 1,
+      "exampleInstance": {
+        "id": "pt_208",
+        "name": "Stretch wrapper"
+      },
+      "semantic": "enable / servo-on",
+      "suggestedDirection": "write (command) - suggested"
+    },
+    {
+      "tag": "WrapInPos",
+      "paramField": "inPositionTag",
+      "packageId": "dt.stretch-wrapper",
+      "count": 1,
+      "exampleInstance": {
+        "id": "pt_208",
+        "name": "Stretch wrapper"
+      },
+      "semantic": "in-position feedback",
+      "suggestedDirection": "read (feedback) - suggested"
+    },
+    {
+      "tag": "WrapStart",
+      "paramField": "startTag",
+      "packageId": "dt.stretch-wrapper",
+      "count": 1,
+      "exampleInstance": {
+        "id": "pt_208",
+        "name": "Stretch wrapper"
+      },
+      "semantic": "start command",
+      "suggestedDirection": "write (command) - suggested"
+    },
+    {
+      "tag": "TurnCmd",
+      "paramField": "angleTag",
+      "packageId": "dt.turntable-conveyor",
+      "count": 1,
+      "exampleInstance": {
+        "id": "pt_209",
+        "name": "Outfeed turntable"
+      },
+      "semantic": "turntable angle (command or feedback - confirm)",
+      "suggestedDirection": "read/write - confirm"
+    },
+    {
+      "tag": "TurnDone",
+      "paramField": "doneTag",
+      "packageId": "dt.turntable-conveyor",
+      "count": 1,
+      "exampleInstance": {
+        "id": "pt_209",
+        "name": "Outfeed turntable"
+      },
+      "semantic": "operation-done feedback",
+      "suggestedDirection": "read (feedback) - suggested"
+    },
+    {
+      "tag": "CycleEnable",
+      "paramField": "enableTag",
+      "packageId": "dt.turntable-conveyor",
+      "count": 1,
+      "exampleInstance": {
+        "id": "pt_209",
+        "name": "Outfeed turntable"
+      },
+      "semantic": "enable / servo-on",
+      "suggestedDirection": "write (command) - suggested"
+    },
+    {
+      "tag": "TurnRun",
+      "paramField": "speedTag",
+      "packageId": "dt.turntable-conveyor",
+      "count": 1,
+      "exampleInstance": {
+        "id": "pt_209",
+        "name": "Outfeed turntable"
+      },
+      "semantic": "line / chain speed command (scalar)",
+      "suggestedDirection": "write (command) - suggested"
+    }
+  ]
+}

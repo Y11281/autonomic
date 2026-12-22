@@ -1,0 +1,45 @@
+{
+ "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\floor-marking.npz",
+ "title": "地面标线 (floor-marking)",
+ "sheet": "A3",
+ "scale": "1:80",
+ "units": "mm",
+ "model_space": "1:1 (真实尺寸可直接量取)",
+ "model_size_mm": [
+  2000.0,
+  8000.0,
+  0.0
+ ],
+ "parts": 2,
+ "tris": 66,
+ "crease_deg": 26.0,
+ "occlusion_cell_m": 0.022222222222222223,
+ "views": {
+  "front": {
+   "visible": 25,
+   "hidden": 0,
+   "arcs": 0
+  },
+  "top": {
+   "visible": 101,
+   "hidden": 0,
+   "arcs": 0
+  },
+  "left": {
+   "visible": 85,
+   "hidden": 0,
+   "arcs": 0
+  }
+ },
+ "dimensions_mm": {
+  "front_width": 2000.0,
+  "front_height": null,
+  "top_width": 2000.0,
+  "top_depth": 8000.0,
+  "left_depth": 8000.0,
+  "front_chain": [],
+  "left_chain": [],
+  "radii": []
+ },
+ "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\floor-marking.dxf"
+}

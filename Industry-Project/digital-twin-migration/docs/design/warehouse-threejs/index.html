@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>智能仓储数字孪生 · 全厂 Three.js 场景</title>
+<style>
+:root{color-scheme:dark;--bg:#091321;--surface:#101c2b;--surface-2:#142337;--line:#2a3c52;--ink:#dce8f5;--muted:#8ea5bc;--faint:#6f8aa5;--cyan:#55d6e8;--green:#3ed598;--amber:#f2b84b;--mono:"JetBrains Mono",ui-monospace,Consolas,monospace}
+*{box-sizing:border-box}html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Manrope","Microsoft YaHei",system-ui,sans-serif;overflow:hidden}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+#app{position:fixed;inset:0}#app canvas{display:block;width:100%;height:100%}
+.topbar{position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:20;display:flex;align-items:center;gap:12px;padding:6px 14px;background:rgba(16,28,43,.82);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:16px;box-shadow:0 14px 40px rgba(0,0,0,.4)}
+.brand{display:flex;align-items:center;gap:8px}
+.brand .mark{width:28px;height:28px;border-radius:8px;background:#112b39;border:1.5px solid var(--cyan);display:grid;place-items:center;color:var(--cyan);font-weight:700;font-size:12px}
+.brand strong{font-size:14px;font-weight:600}.brand small{display:block;font-size:10px;letter-spacing:.12em;color:var(--faint)}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:999px;font-size:11px;border:1px solid var(--line);color:var(--cyan)}
+.pill .dot{width:7px;height:7px;border-radius:50%;background:var(--cyan)}
+.cam-hud{position:fixed;left:16px;bottom:16px;z-index:20;padding:14px 18px;background:rgba(16,28,43,.86);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:16px;min-width:340px;box-shadow:0 12px 34px rgba(0,0,0,.4);font-family:var(--mono)}
+.cam-hud .row{display:flex;align-items:center;gap:10px}
+.cam-hud .nm{font-size:15px;font-weight:600;font-family:"Manrope","Microsoft YaHei",sans-serif}
+.cam-hud .sub{margin-left:auto;font-size:11px;color:var(--muted)}
+.cam-progress{height:4px;border-radius:3px;background:#132437;overflow:hidden;margin:10px 0}
+.cam-progress i{display:block;height:100%;width:0;background:var(--cyan)}
+.phase{font-size:11px;color:var(--faint)}.phase b{color:var(--cyan)}
+.cam-controls{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px;align-items:center}
+.btn{appearance:none;cursor:pointer;border-radius:8px;padding:6px 10px;border:1px solid var(--line);background:var(--surface-2);color:var(--ink);font-size:12px}
+.btn:hover{background:#18283c;border-color:#3a5570}
+.btn[aria-pressed="true"]{background:var(--cyan);color:#061019;border-color:transparent;font-weight:600}
+.speed{display:flex;align-items:center;gap:6px;font-size:11px;color:var(--muted)}
+.speed input{width:70px;accent-color:var(--cyan)}
+.legend{position:fixed;right:16px;bottom:16px;z-index:20;padding:12px 16px;background:rgba(16,28,43,.86);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:16px;font-size:11px;color:var(--muted);max-width:250px}
+.legend .lg-t{color:var(--cyan);letter-spacing:.1em;margin-bottom:8px}
+.legend .li{display:flex;align-items:center;gap:8px;margin:4px 0}
+.legend .sw{width:14px;height:14px;border-radius:3px;flex:none}
+.hint{margin-top:8px;color:var(--faint);font-size:10px;line-height:1.5}
+#loading{position:fixed;inset:0;display:grid;place-items:center;background:var(--bg);z-index:50;transition:opacity .6s;font-family:var(--mono);color:var(--cyan);font-size:14px}
+</style>
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"}}
+</script>
+</head>
+<body>
+<div id="app"></div>
+<div id="loading">载入 Three.js 运行时…</div>
+<div class="topbar">
+<div class="brand"><span class="mark">DT</span><span><strong>智能仓储数字孪生</strong><small>FULL-PLANT 3D</small></span></div>
+<span class="pill"><span class="dot"></span>全厂场景 · 144×84 m</span>
+</div>
+<div class="cam-hud" aria-live="polite">
+<div class="row"><span class="nm" id="cam-name">原料库入口</span><span class="sub" id="cam-idx">1 / 8</span></div>
+<div class="cam-progress"><i id="cam-prog"></i></div>
+<div class="phase" id="cam-phase">当前 <b>停留</b></div>
+<div class="cam-controls">
+<button class="btn" id="cam-play" aria-pressed="true">⏸ 暂停巡航</button>
+<button class="btn" id="cam-prev" aria-label="上一机位">◀</button>
+<button class="btn" id="cam-next" aria-label="下一机位">▶</button>
+<span class="speed"><label for="cam-speed">倍速</label><input type="range" id="cam-speed" min="0.5" max="3" step="0.5" value="1"><span class="mono" id="cam-speed-v">1.0×</span></span>
+</div>
+<div class="phase" style="margin-top:8px">按物料流向巡航 <b>Z0→Z1→Z2→Z3→Z6→Z5→Z4</b>；鼠标拖拽旋转 / 滚轮缩放。</div>
+</div>
+<div class="legend">
+<div class="lg-t">分区与设备</div>
+<div class="li"><span class="sw" style="background:#3a5a78"></span>Z0 原料库</div>
+<div class="li"><span class="sw" style="background:#55d6e8"></span>Z2 立体库（600 库位）</div>
+<div class="li"><span class="sw" style="background:#f2b84b"></span>Z3 码垛机器人</div>
+<div class="li"><span class="sw" style="background:#3ed598"></span>Z5 AGV 环线</div>
+<div class="li"><span class="sw" style="background:#8fe6f4"></span>Z6 总装产线</div>
+<div class="hint">数据为设计示意值，未接现场遥测。立体库 6 排×10 段×5 层×2 位=600。</div>
+</div>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+// ---------- 基础场景 ----------
+const app = document.getElementById('app');
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+renderer.setSize(window.innerWidth, window.innerHeight);
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.1;
+app.appendChild(renderer.domElement);
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x091321);
+scene.fog = new THREE.Fog(0x091321, 180, 420);
+
+const camera = new THREE.PerspectiveCamera(48, window.innerWidth / window.innerHeight, 0.5, 900);
+camera.position.set(0, 95, 120);
+
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.enableDamping = true;
+controls.dampingFactor = 0.06;
+controls.maxPolarAngle = Math.PI * 0.47;
+controls.minDistance = 6;
+controls.maxDistance = 300;
+controls.target.set(0, 0, 0);
+
+// ---------- 灯光 ----------
+scene.add(new THREE.HemisphereLight(0xbcd8ff, 0x1a2530, 0.75));
+const sun = new THREE.DirectionalLight(0xfff3df, 1.35);
+sun.position.set(70, 110, 60);
+sun.castShadow = true;
+sun.shadow.mapSize.set(2048, 2048);
+const sc = sun.shadow.camera; sc.left = -90; sc.right = 90; sc.top = 90; sc.bottom = -90; sc.far = 300;
+sun.shadow.bias = -0.0004;
+scene.add(sun);
+const fill = new THREE.DirectionalLight(0x7fb8e0, 0.45); fill.position.set(-60, 50, -40); scene.add(fill);
+
+// ---------- 材质 ----------
+const MAT = (color, o = {}) => new THREE.MeshStandardMaterial({ color, roughness: 0.62, metalness: 0.25, ...o });
+const CM = {
+  wall: MAT(0x22344a, { roughness: 0.85, metalness: 0.05 }),
+  f0: MAT(0x1c2c3c, { roughness: 0.9, metalness: 0.02 }),
+  f1: MAT(0x1e3244, { roughness: 0.9, metalness: 0.02 }),
+  f2: MAT(0x17263a, { roughness: 0.85, metalness: 0.05 }),
+  f3: MAT(0x242e3c, { roughness: 0.9, metalness: 0.02 }),
+  f4: MAT(0x1b2836, { roughness: 0.9, metalness: 0.02 }),
+  f5: MAT(0x172a3a, { roughness: 0.9, metalness: 0.02 }),
+  f6: MAT(0x1a2a3e, { roughness: 0.85, metalness: 0.08 }),
+  frame: MAT(0x2f4864, { roughness: 0.45, metalness: 0.55 }),
+  beam: MAT(0x3a5a78, { roughness: 0.5, metalness: 0.5 }),
+  shelf: MAT(0x2b4258, { roughness: 0.55, metalness: 0.45 }),
+  tote: MAT(0x8fe6f4, { roughness: 0.4, metalness: 0.05 }),
+  robot: MAT(0xf2b84b, { roughness: 0.4, metalness: 0.35 }),
+  agv: MAT(0x3ed598, { roughness: 0.4, metalness: 0.3 }),
+  prod: MAT(0x55d6e8, { roughness: 0.4, metalness: 0.3 }),
+  conv: MAT(0x34506c, { roughness: 0.5, metalness: 0.5 }),
+  accent: MAT(0x55d6e8, { roughness: 0.35, metalness: 0.4 }),
+  dark: MAT(0x0f1c2b, { roughness: 0.7, metalness: 0.2 }),
+};
+const BOX = (w, h, d, m) => new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m);
+const place = (m, x, y, z, p = scene, cast = true) => { m.position.set(x, y, z); m.castShadow = cast; m.receiveShadow = true; p.add(m); return m; };
+
+function label(text, x, y, z) {
+  const cv = document.createElement('canvas'); cv.width = 512; cv.height = 128;
+  const cx = cv.getContext('2d');
+  cx.fillStyle = 'rgba(9,19,33,0.55)'; cx.fillRect(0, 0, 512, 128);
+  cx.strokeStyle = 'rgba(85,214,232,0.6)'; cx.lineWidth = 3; cx.strokeRect(3, 3, 506, 122);
+  cx.fillStyle = '#dce8f5'; cx.font = 'bold 60px Manrope, Microsoft YaHei, sans-serif';
+  cx.textAlign = 'center'; cx.textBaseline = 'middle'; cx.fillText(text, 256, 66);
+  const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: new THREE.CanvasTexture(cv), transparent: true, depthWrite: false }));
+  sp.scale.set(26, 6.5, 1); sp.position.set(x, y, z); scene.add(sp); return sp;
+}
+
+// ---------- 地形 144 x 84 ----------
+place(BOX(144, 0.4, 84, CM.dark), 0, -0.2, 0, scene, false);
+const ZONES = [
+  { id: 'Z0', nm: '原料库', cx: -56, cz: 0, w: 34, d: 76, fm: CM.f0 },
+  { id: 'Z1', nm: '暂存缓冲', cx: -18, cz: 0, w: 14, d: 76, fm: CM.f1 },
+  { id: 'Z2', nm: '立体库', cx: 6, cz: 0, w: 28, d: 76, fm: CM.f2 },
+  { id: 'Z3', nm: '码垛', cx: 30, cz: 26, w: 18, d: 18, fm: CM.f3 },
+  { id: 'Z4', nm: '成品发货', cx: 54, cz: -22, w: 24, d: 18, fm: CM.f4 },
+  { id: 'Z5', nm: 'AGV 环线', cx: 36, cz: -14, w: 18, d: 34, fm: CM.f5 },
+  { id: 'Z6', nm: '总装产线', cx: 32, cz: -32, w: 30, d: 14, fm: CM.f6 },
+];
+for (const z of ZONES) {
+  place(BOX(z.w, 0.06, z.d, z.fm), z.cx, 0.01, z.cz, scene, false);
+  const edge = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.PlaneGeometry(z.w, z.d)), new THREE.LineBasicMaterial({ color: 0x55d6e8, transparent: true, opacity: 0.35 }));
+  edge.rotation.x = -Math.PI / 2; edge.position.set(z.cx, 0.06, z.cz); scene.add(edge);
+}
+
+// ---------- 外墙 ----------
+const WH = 8, TH = 0.6;
+place(BOX(144, WH, TH, CM.wall), 0, WH / 2, -42);
+place(BOX(TH, WH, 84, CM.wall), -72, WH / 2, 0);
+place(BOX(TH, WH, 84, CM.wall), 72, WH / 2, 0);
+place(BOX(144, WH, TH, CM.wall), 0, WH / 2, 42);
+for (const [x, z] of [[-56, -42], [54, -42], [0, 42], [54, 42]]) {
+  const w = z < 0 ? 1 : -1;
+  place(BOX(6, 4, 0.4, CM.accent), x, 2, z + w * 0.35);
+  place(BOX(6, 0.5, 4, CM.frame), x, 0.25, z + w * 2.5);
+}
+
+// ---------- Z0 原料库货架 ----------
+for (let i = 0; i < 8; i++) for (let j = 0; j < 3; j++) {
+  const x = -67 + i * 3, z = -32 + j * 30;
+  place(BOX(1.8, 5, 18, CM.shelf), x, 2.5, z);
+  for (let k = 0; k < 6; k++) if ((i + j + k) % 3) place(BOX(1.4, 0.7, 2.2, CM.tote), x, 0.9 + k * 0.72, z - 7 + k * 2.6);
+}
+
+// ---------- Z1 暂存缓冲 ----------
+for (let i = 0; i < 5; i++) {
+  place(BOX(8, 0.6, 1.6, CM.conv), -18, 0.5, -28 + i * 14);
+  for (let k = 0; k < 4; k++) if ((i + k) % 2) place(BOX(1.6, 1, 1.2, CM.tote), -21 + k * 2, 1.3, -28 + i * 14);
+}
+
+// ---------- Z2 立体库 600 库位 ----------
+place(BOX(26, 12, 76, CM.beam), 6, 6, 0);
+for (let i = 0; i < 7; i++) place(BOX(0.25, 12, 76, CM.frame), -6 + i * 4, 6, 0);
+for (let i = 0; i < 3; i++) place(BOX(26, 0.25, 76, CM.frame), 6, 3.5 + i * 3.5, 0);
+for (let p = 0; p < 6; p++) for (let seg = 0; seg < 10; seg++) {
+  const x = -7 + p * 2.4, z = -34 + seg * 7.4;
+  for (let lvl = 0; lvl < 5; lvl++) for (let b = 0; b < 2; b++) {
+    if ((p * 10 + seg * 5 + lvl + b) % 4) continue;
+    place(BOX(0.8, 0.5, 1.1, CM.tote), x, 1 + lvl * 2.2, z - 1.6 + b * 3.2, scene, false);
+  }
+}
+const SRM = place(BOX(1.4, 10, 2, CM.accent), 1.4, 5, 0);
+const SRMCAR = place(BOX(3, 1, 2.4, CM.prod), 1.4, 10, 0);
+
+// ---------- Z3 码垛机器人 ----------
+for (let i = 0; i < 2; i++) {
+  const bx = 27 + i * 6, bz = 26;
+  place(BOX(3, 0.4, 3, CM.frame), bx, 0.2, bz);
+  place(BOX(0.8, 0.8, 0.8, CM.robot), bx, 0.8, bz);
+  place(BOX(0.5, 0.5, 2.6, CM.robot), bx, 1.2, bz + 1);
+  place(BOX(0.6, 0.6, 0.6, CM.dark), bx, 1.2, bz + 2.3);
+  for (let k = 0; k < 4; k++) place(BOX(1.6, 0.5, 1.6, CM.tote), bx + (k % 2) * 1.8 - 0.9, 0.45 + Math.floor(k / 2) * 0.55, bz - 5);
+}
+
+// ---------- Z5 AGV 环线 ----------
+const ring = [[30, -26], [42, -26], [42, -4], [30, -4]];
+const agvPath = [];
+for (let i = 0; i < ring.length; i++) {
+  const [ax, az] = ring[i], [bx, bz] = ring[(i + 1) % ring.length];
+  const L = Math.hypot(bx - ax, bz - az), steps = Math.round(L);
+  for (let s = 0; s <= steps; s++) agvPath.push([ax + (bx - ax) * s / steps, az + (bz - az) * s / steps]);
+  const mid = BOX(Math.abs(bx - ax) || 0.5, 0.05, Math.abs(bz - az) || 0.5, CM.accent);
+  place(mid, (ax + bx) / 2, 0.06, (az + bz) / 2, scene, false);
+}
+const agvs = [];
+for (let i = 0; i < 4; i++) { const a = place(BOX(1.6, 0.7, 2.2, CM.agv), 30, 0.4, -26); a.userData.off = i * agvPath.length / 4; agvs.push(a); }
+
+// ---------- Z6 总装产线 ----------
+for (let i = 0; i < 12; i++) place(BOX(1.6, 0.6, 12, CM.conv), 19 + i * 1.9, 0.5, -32);
+for (let i = 0; i < 6; i++) {
+  const px = 20 + i * 2.4;
+  place(BOX(0.6, 3, 0.6, CM.frame), px, 1.8, -26);
+  place(BOX(0.5, 0.5, 3, CM.prod), px, 3.3, -32);
+}
+
+// ---------- Z4 成品发货 ----------
+for (let i = 0; i < 4; i++) for (let k = 0; k < 5; k++) place(BOX(2, 1.2, 1.4, CM.tote), 46 + k * 2.4, 0.7, -30 + i * 5);
+
+label('Z0 原料库', -56, 10, 0); label('Z2 立体库', 6, 15, 0);
+label('Z3 码垛', 30, 8, 26); label('Z6 总装产线', 32, 8, -32);
+label('Z5 AGV 环线', 36, 7, -14); label('Z4 成品发货', 54, 7, -22);
+
+// ---------- 巡航机位（按物料流向）----------
+const CAMS = [
+  { nm: '原料库入口', tgt: [-56, 0, 0], pos: [-40, 45, 55] },
+  { nm: '暂存缓冲', tgt: [-18, 0, 0], pos: [-6, 38, 42] },
+  { nm: '立体库', tgt: [6, 6, 0], pos: [30, 40, 45] },
+  { nm: '码垛机器人', tgt: [30, 1, 26], pos: [50, 22, 52] },
+  { nm: '总装产线', tgt: [32, 1, -32], pos: [62, 20, -10] },
+  { nm: 'AGV 环线', tgt: [36, 0, -14], pos: [22, 22, -34] },
+  { nm: '成品发货', tgt: [54, 0, -22], pos: [80, 20, 4] },
+  { nm: '全厂俯瞰', tgt: [0, 0, 0], pos: [0, 150, 130] },
+];
+let cur = 0, tt0 = 0, paused = false, speed = 1;
+const from = new THREE.Vector3(), toP = new THREE.Vector3(), fromT = new THREE.Vector3(), toT = new THREE.Vector3();
+const els = {
+  nm: document.getElementById('cam-name'), idx: document.getElementById('cam-idx'),
+  prog: document.getElementById('cam-prog'), ph: document.getElementById('cam-phase'),
+  play: document.getElementById('cam-play'), prev: document.getElementById('cam-prev'),
+  next: document.getElementById('cam-next'),
+  sp: document.getElementById('cam-speed'), spv: document.getElementById('cam-speed-v'),
+};
+function go(i) {
+  cur = (i + CAMS.length) % CAMS.length; tt0 = 0;
+  const c = CAMS[cur];
+  from.copy(camera.position); fromT.copy(controls.target);
+  toP.set(...c.pos); toT.set(...c.tgt);
+  els.nm.textContent = c.nm; els.idx.textContent = (cur + 1) + ' / ' + CAMS.length;
+}
+els.play.onclick = () => { paused = !paused; els.play.setAttribute('aria-pressed', String(!paused)); els.play.textContent = paused ? '▶ 播放巡航' : '⏸ 暂停巡航'; };
+els.prev.onclick = () => go(cur - 1);
+els.next.onclick = () => go(cur + 1);
+els.sp.oninput = () => { speed = parseFloat(els.sp.value); els.spv.textContent = speed.toFixed(1) + '×'; };
+window.addEventListener('keydown', (e) => { if (e.key === 'ArrowRight') go(cur + 1); if (e.key === 'ArrowLeft') go(cur - 1); if (e.key === ' ') { e.preventDefault(); els.play.click(); } });
+
+go(0);
+const clock = new THREE.Clock();
+function tick() {
+  requestAnimationFrame(tick);
+  const dt = clock.getDelta();
+  controls.update();
+  if (!paused) {
+    tt0 += dt * speed * 0.22;
+    const e = tt0 < 0.5 ? 2 * tt0 * tt0 : 1 - Math.pow(-2 * tt0 + 2, 2) / 2;
+    const tt = Math.min(e, 1);
+    camera.position.lerpVectors(from, toP, tt);
+    controls.target.lerpVectors(fromT, toT, tt);
+    els.prog.style.width = (tt * 100) + '%';
+    els.ph.innerHTML = '当前 <b>' + (tt < 1 ? '飞往' : '停留') + '</b>';
+    if (tt0 >= 1.6) go(cur + 1);
+  }
+  const ti = clock.elapsedTime;
+  SRM.position.y = 5 + Math.sin(ti * 0.8) * 3.5;
+  SRMCAR.position.y = SRM.position.y + 4.5;
+  SRMCAR.position.z = Math.sin(ti * 0.4) * 30;
+  for (const a of agvs) {
+    const idx = (Math.floor(ti * 2 + a.userData.off)) % agvPath.length;
+    const [x, z] = agvPath[idx]; a.position.set(x, 0.4, z);
+  }
+  renderer.render(scene, camera);
+}
+tick();
+window.addEventListener('resize', () => { camera.aspect = window.innerWidth / window.innerHeight; camera.updateProjectionMatrix(); renderer.setSize(window.innerWidth, window.innerHeight); });
+const ld = document.getElementById('loading'); ld.style.opacity = '0'; setTimeout(() => ld.remove(), 650);
+</script>
+</body>
+</html>

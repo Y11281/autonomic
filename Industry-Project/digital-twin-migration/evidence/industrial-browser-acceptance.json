@@ -1,0 +1,393 @@
+{
+  "schema": "digital-twin/industrial-browser-acceptance@1",
+  "generatedAt": "2026-11-23T02:45:38.020Z",
+  "ok": true,
+  "checks": [
+    {
+      "name": "overview.independent-source",
+      "ok": true,
+      "detail": "api"
+    },
+    {
+      "name": "overview.cargo-matrices",
+      "ok": true,
+      "detail": {
+        "build": "2026-11-23T02:43:00.829Z",
+        "source": "api",
+        "cargoCount": 1053,
+        "rawCount": 1053,
+        "checkedCargo": 1053,
+        "checkedDressings": 55,
+        "filmCount": 55,
+        "maxMatrixDelta": 9.155273446026513e-7,
+        "maxFilmDelta": 8.392333974427402e-7,
+        "invalidNumbers": 0,
+        "cargoSummary": {
+          "tracks": 0,
+          "carts": 1053,
+          "pallets": 89,
+          "films": 55,
+          "webs": 0,
+          "moving": 0,
+          "note": "货物来自忠实驱动帧（原始 BoxFrame 的 positions/quats/halfExtents/kinds），与 引擎 同一套实例数据。"
+        },
+        "dynamicCargoRoots": 243,
+        "visibleDynamicCargoRoots": 0,
+        "refined": {
+          "meshes": 102,
+          "chainBank": true,
+          "deck": true
+        },
+        "sevenLane": {
+          "meshes": 3,
+          "chainBank": true
+        },
+        "gpu": {
+          "vendor": "Google Inc. (NVIDIA)",
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        },
+        "render": {
+          "calls": 1421,
+          "triangles": 4719970
+        }
+      }
+    },
+    {
+      "name": "overview.no-duplicate-static-cargo",
+      "ok": true,
+      "detail": {
+        "dynamicCargoRoots": 243,
+        "visibleDynamicCargoRoots": 0,
+        "liveCargo": 1053,
+        "rawCount": 1053
+      }
+    },
+    {
+      "name": "overview.dressing-matrices",
+      "ok": true,
+      "detail": {
+        "checked": 55,
+        "count": 55,
+        "delta": 8.392333974427402e-7
+      }
+    },
+    {
+      "name": "overview.chain-refinement",
+      "ok": true,
+      "detail": {
+        "refined": {
+          "meshes": 102,
+          "chainBank": true,
+          "deck": true
+        },
+        "sevenLane": {
+          "meshes": 3,
+          "chainBank": true
+        }
+      }
+    },
+    {
+      "name": "overview.running-label",
+      "ok": true,
+      "detail": {
+        "label": "PLC 驱动运行中",
+        "healthRunning": true
+      }
+    },
+    {
+      "name": "overview.paused-label",
+      "ok": true,
+      "detail": "已暂停"
+    },
+    {
+      "name": "performance.median",
+      "ok": true,
+      "detail": {
+        "samples": 600,
+        "medianFps": 238.09523809519686,
+        "onePercentLowFps": 80,
+        "medianFrameMs": 4.200000000000728,
+        "p95FrameMs": 8.400000000000546,
+        "p99FrameMs": 12.5,
+        "worstFrameMs": 16.699999999999818,
+        "outliersOver50ms": 0,
+        "memoryBefore": 178127653,
+        "memoryAfter": 176996880,
+        "render": {
+          "calls": 659,
+          "triangles": 2296762
+        },
+        "gpu": {
+          "vendor": "Google Inc. (NVIDIA)",
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        },
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "build": "2026-11-23T02:43:00.829Z"
+      }
+    },
+    {
+      "name": "performance.one-percent-low",
+      "ok": true,
+      "detail": {
+        "samples": 600,
+        "medianFps": 238.09523809519686,
+        "onePercentLowFps": 80,
+        "medianFrameMs": 4.200000000000728,
+        "p95FrameMs": 8.400000000000546,
+        "p99FrameMs": 12.5,
+        "worstFrameMs": 16.699999999999818,
+        "outliersOver50ms": 0,
+        "memoryBefore": 178127653,
+        "memoryAfter": 176996880,
+        "render": {
+          "calls": 659,
+          "triangles": 2296762
+        },
+        "gpu": {
+          "vendor": "Google Inc. (NVIDIA)",
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        },
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "build": "2026-11-23T02:43:00.829Z"
+      }
+    },
+    {
+      "name": "control.live-contract",
+      "ok": true,
+      "detail": {
+        "build": "2026-11-23T02:43:00.829Z",
+        "source": "接口：已连接",
+        "mode": "接口驱动（独立忠实运行时）",
+        "canvas": false,
+        "bodyText": "跳到三维场景\nDT\n智能仓储数字孪生\nINDUSTRIAL CONTROL CENTER\n◫\n总览驾驶舱\n⌖\n第一人称巡检\n⚙\n设备管控\n▦\n数据大屏\n窗口 ▾\n接口驱动（独立忠实运行时）\n接口：已连接\n10:45:32\n设备管控 · SCADA\n暂停\n继续\n单步 0.5s\n自动开\n自动关\n复位\n12\n设备\n3\n活动\n25\n当帧活动%\n206\n标签\n0\n告警\n0.4\n仿真s\n控制权：空闲 · 租约 120s\n设备矩阵\n12 / 12\n⌕\nCell gate\noip.safety-gate · pt_192\n待机\n搬运与车辆 · 2\nRack truck\noip.agv · pt_216\n待机\nSupply truck\noip.agv · pt_217\n待机\n分拣与转向 · 2\nRow stop\noip.blade-stop · pt_150\n待机\nTurning plow\noip.diverter · pt_145\n待机\n码垛与包装 · 3\nPallet dispenser\noip.pallet-dispenser · pt_206\n运行中\nPalletizer\noip.six-axis-robot · pt_160\n待机\nStretch wrapper\noip.stretch-wrapper · pt_208\n待机\n输送与转运 · 4\nLayer former\noip.chain-transfer · pt_151\n待机\nOutfeed turntable\noip.turntable-conveyor · pt_209\n运行中\nPallet transfer\noip.chain-transfer · pt_179\n待机\nTrailer flex\noip.flex-conveyor · pt_2\n运行中\n设备详情\n未选择\n设备详情\n协议绑定 / 现场地址表\n操作审计\n从左侧设备矩阵选择一台设备\n查看关节监视、灯、上报值、实例参数与忠实指令\n告警\n0（未确认 0）\n值班员\n审计 0\n无告警：未收到真实故障、保持或指令截断信号。\nPLC 标签（全局）\n206\n标签\t值\t写入方\nArmCmd\t0\tplc\nArmEnable\ttrue\tplc\nArmExec\tfalse\tplc\nArmIdle\ttrue\tplc\nBoxAtEye\tfalse\tplc\nCaseCurtain\t"
+      }
+    },
+    {
+      "name": "control.build-match",
+      "ok": true,
+      "detail": {
+        "actual": "2026-11-23T02:43:00.829Z",
+        "expected": "2026-11-23T02:43:00.829Z"
+      }
+    },
+    {
+      "name": "datawall.live-contract",
+      "ok": true,
+      "detail": {
+        "build": "2026-11-23T02:43:00.829Z",
+        "source": "接口：已连接",
+        "mode": "接口驱动（独立忠实运行时）",
+        "canvas": false,
+        "bodyText": "跳到三维场景\nDT\n智能仓储数字孪生\nINDUSTRIAL CONTROL CENTER\n◫\n总览驾驶舱\n⌖\n第一人称巡检\n⚙\n设备管控\n▦\n数据大屏\n窗口 ▾\n接口驱动（独立忠实运行时）\n接口：已连接\n10:45:33\n智能仓储数字孪生 · 值班墙\nINDUSTRIAL DIGITAL TWIN · OPERATIONS WALL\n12\n可驱动设备\n25\n当帧活动 %\n206\nPLC 标签\n0\n告警总数\n场景主导\n10:45:33\n真实场景对象\n353\n活动关节\n1\n活动设备\n3\n限位关节\n10\n运行输送面\n2\n已执行指令\n8\n输送速度\n实测 m/s · 条按实测画\nLayer former\n0.00 / 1.00\nTrailer flex\n1.00 / 1.00\nPallet transfer\n0.00 / 0.60\nOutfeed turntable\n0.40 / 0.40\n设备运行状态\n忠实驱动\n待机\n3\n运行中\n2\n限位\n7\n45\n关节总数\n12\n设备总数\n0.4\n仿真时钟 s\n运行趋势\n120 点 · 500 ms\n活动设备\n3\n活动关节\n1\n限位关节\n10\nPLC 标签\n206\n多层分类\n设备族 / 工艺区 / 状态\n按设备族\n安全与门禁1\n搬运与车辆2\n分拣与转向2\n码垛与包装3\n输送与转运4\n按工艺区\n车间通用2\n出库区1\n入库区2\n生产区7\n按运行状态\n运行中2\n待机3\n限位7\n实时货物\nJolt 物理刚体\n1054\n当前场内货物总数\n来自真实 BoxFrame.count\n设备相位分布\n待机9\n运行中3\n告警\n0（未确认 0）\n无告警：未收到真实故障、保持或指令截断信号。\n仿真事件\n10:45:28\n仿真暂停\n10:45:28\n仿真继续\n10:45:28\n仿真暂停\n10:45:28\n仿真继续\n10:45:24\n仿真暂停\n10:45:24\n仿真复位：周期 7 首帧已就绪，所有设备回到静止位\n场景资产\n真实迁移\n数据质量 live · 实时帧 · 周期 7 · tick 26 · 现场 PLC 未接入，旧帧不冒充实时"
+      }
+    },
+    {
+      "name": "datawall.build-match",
+      "ok": true,
+      "detail": {
+        "actual": "2026-11-23T02:43:00.829Z",
+        "expected": "2026-11-23T02:43:00.829Z"
+      }
+    },
+    {
+      "name": "walk.live-contract",
+      "ok": true,
+      "detail": {
+        "build": "2026-11-23T02:43:00.829Z",
+        "source": "接口：已连接",
+        "mode": "接口驱动（独立忠实运行时）",
+        "canvas": true,
+        "bodyText": "跳到三维场景\nDT\n智能仓储数字孪生\nINDUSTRIAL CONTROL CENTER\n◫\n总览驾驶舱\n⌖\n第一人称巡检\n⚙\n设备管控\n▦\n数据大屏\n窗口 ▾\n接口驱动（独立忠实运行时）\n接口：已连接\n10:45:36\n巡检状态\n位置 (m)\n-1.1, 0.0, 0.8\n速度\n0.0 m/s\n姿态\n待进入\n转向\n待进入\n仿真时钟\n0.4 s\n渲染\n0 fps\n47°\n东北 NE\nWASD 移动 · Shift 跑 · Space 跳 · 鼠标转向 · E 查看设备 · Esc 退出\n第一人称巡检漫游\n\n以真人视角走入工厂车间：WASD 移动 · 鼠标转向 · 靠近设备按 E 查看 · Esc 退出。碰撞与台阶按真实几何计算，设备动作由忠实驱动实时呈现。\n\n点击进入巡检（锁定鼠标）\n\n首选指针锁定鼠标转向；若浏览器拒绝锁定，自动降级为按住左键拖拽转向（Esc 退出）。几何来自真实迁移，驱动来自 独立场景忠实运行时。",
+        "dynamicRoots": 243,
+        "visibleDynamicRoots": 0,
+        "dynamicCollisionBoxes": 0,
+        "liveCargo": 1054
+      }
+    },
+    {
+      "name": "walk.build-match",
+      "ok": true,
+      "detail": {
+        "actual": "2026-11-23T02:43:00.829Z",
+        "expected": "2026-11-23T02:43:00.829Z"
+      }
+    },
+    {
+      "name": "walk.no-duplicate-cargo-or-colliders",
+      "ok": true,
+      "detail": {
+        "build": "2026-11-23T02:43:00.829Z",
+        "source": "接口：已连接",
+        "mode": "接口驱动（独立忠实运行时）",
+        "canvas": true,
+        "bodyText": "跳到三维场景\nDT\n智能仓储数字孪生\nINDUSTRIAL CONTROL CENTER\n◫\n总览驾驶舱\n⌖\n第一人称巡检\n⚙\n设备管控\n▦\n数据大屏\n窗口 ▾\n接口驱动（独立忠实运行时）\n接口：已连接\n10:45:36\n巡检状态\n位置 (m)\n-1.1, 0.0, 0.8\n速度\n0.0 m/s\n姿态\n待进入\n转向\n待进入\n仿真时钟\n0.4 s\n渲染\n0 fps\n47°\n东北 NE\nWASD 移动 · Shift 跑 · Space 跳 · 鼠标转向 · E 查看设备 · Esc 退出\n第一人称巡检漫游\n\n以真人视角走入工厂车间：WASD 移动 · 鼠标转向 · 靠近设备按 E 查看 · Esc 退出。碰撞与台阶按真实几何计算，设备动作由忠实驱动实时呈现。\n\n点击进入巡检（锁定鼠标）\n\n首选指针锁定鼠标转向；若浏览器拒绝锁定，自动降级为按住左键拖拽转向（Esc 退出）。几何来自真实迁移，驱动来自 独立场景忠实运行时。",
+        "dynamicRoots": 243,
+        "visibleDynamicRoots": 0,
+        "dynamicCollisionBoxes": 0,
+        "liveCargo": 1054
+      }
+    },
+    {
+      "name": "lease.ui-idle",
+      "ok": true,
+      "detail": {
+        "health": null,
+        "ttl": 120000,
+        "bar": {
+          "text": "控制权：空闲 · 租约 120s",
+          "cls": "ctl-lease-state",
+          "reason": false,
+          "takeover": false,
+          "release": false,
+          "flash": "未选择"
+        }
+      }
+    },
+    {
+      "name": "lease.ui-remote-holder",
+      "ok": true,
+      "detail": {
+        "text": "控制权：gate-remote · 剩余 120s",
+        "cls": "ctl-lease-state other",
+        "reason": true,
+        "takeover": true,
+        "release": false,
+        "flash": "未选择"
+      }
+    },
+    {
+      "name": "lease.ui-reason-required",
+      "ok": true,
+      "detail": {
+        "text": "控制权：gate-remote · 剩余 119s",
+        "cls": "ctl-lease-state other",
+        "reason": true,
+        "takeover": true,
+        "release": false,
+        "flash": "接管必须写明原因：交接班要知道是谁接的手。"
+      }
+    },
+    {
+      "name": "lease.ui-takeover-mine",
+      "ok": true,
+      "detail": {
+        "text": "控制权：本机 · 剩余 120s · 心跳自动续期",
+        "cls": "ctl-lease-state mine",
+        "reason": false,
+        "takeover": false,
+        "release": true,
+        "flash": "控制权已从 gate-remote 接管"
+      }
+    },
+    {
+      "name": "lease.ui-release-returns-control",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "browser.no-errors",
+      "ok": true,
+      "detail": []
+    }
+  ],
+  "failures": [],
+  "views": {
+    "overview": {
+      "build": "2026-11-23T02:43:00.829Z",
+      "source": "api",
+      "cargoCount": 1053,
+      "rawCount": 1053,
+      "checkedCargo": 1053,
+      "checkedDressings": 55,
+      "filmCount": 55,
+      "maxMatrixDelta": 9.155273446026513e-7,
+      "maxFilmDelta": 8.392333974427402e-7,
+      "invalidNumbers": 0,
+      "cargoSummary": {
+        "tracks": 0,
+        "carts": 1053,
+        "pallets": 89,
+        "films": 55,
+        "webs": 0,
+        "moving": 0,
+        "note": "货物来自忠实驱动帧（原始 BoxFrame 的 positions/quats/halfExtents/kinds），与 引擎 同一套实例数据。"
+      },
+      "dynamicCargoRoots": 243,
+      "visibleDynamicCargoRoots": 0,
+      "refined": {
+        "meshes": 102,
+        "chainBank": true,
+        "deck": true
+      },
+      "sevenLane": {
+        "meshes": 3,
+        "chainBank": true
+      },
+      "gpu": {
+        "vendor": "Google Inc. (NVIDIA)",
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "render": {
+        "calls": 1421,
+        "triangles": 4719970
+      }
+    },
+    "control": {
+      "build": "2026-11-23T02:43:00.829Z",
+      "source": "接口：已连接",
+      "mode": "接口驱动（独立忠实运行时）",
+      "canvas": false,
+      "bodyText": "跳到三维场景\nDT\n智能仓储数字孪生\nINDUSTRIAL CONTROL CENTER\n◫\n总览驾驶舱\n⌖\n第一人称巡检\n⚙\n设备管控\n▦\n数据大屏\n窗口 ▾\n接口驱动（独立忠实运行时）\n接口：已连接\n10:45:32\n设备管控 · SCADA\n暂停\n继续\n单步 0.5s\n自动开\n自动关\n复位\n12\n设备\n3\n活动\n25\n当帧活动%\n206\n标签\n0\n告警\n0.4\n仿真s\n控制权：空闲 · 租约 120s\n设备矩阵\n12 / 12\n⌕\nCell gate\noip.safety-gate · pt_192\n待机\n搬运与车辆 · 2\nRack truck\noip.agv · pt_216\n待机\nSupply truck\noip.agv · pt_217\n待机\n分拣与转向 · 2\nRow stop\noip.blade-stop · pt_150\n待机\nTurning plow\noip.diverter · pt_145\n待机\n码垛与包装 · 3\nPallet dispenser\noip.pallet-dispenser · pt_206\n运行中\nPalletizer\noip.six-axis-robot · pt_160\n待机\nStretch wrapper\noip.stretch-wrapper · pt_208\n待机\n输送与转运 · 4\nLayer former\noip.chain-transfer · pt_151\n待机\nOutfeed turntable\noip.turntable-conveyor · pt_209\n运行中\nPallet transfer\noip.chain-transfer · pt_179\n待机\nTrailer flex\noip.flex-conveyor · pt_2\n运行中\n设备详情\n未选择\n设备详情\n协议绑定 / 现场地址表\n操作审计\n从左侧设备矩阵选择一台设备\n查看关节监视、灯、上报值、实例参数与忠实指令\n告警\n0（未确认 0）\n值班员\n审计 0\n无告警：未收到真实故障、保持或指令截断信号。\nPLC 标签（全局）\n206\n标签\t值\t写入方\nArmCmd\t0\tplc\nArmEnable\ttrue\tplc\nArmExec\tfalse\tplc\nArmIdle\ttrue\tplc\nBoxAtEye\tfalse\tplc\nCaseCurtain\t"
+    },
+    "datawall": {
+      "build": "2026-11-23T02:43:00.829Z",
+      "source": "接口：已连接",
+      "mode": "接口驱动（独立忠实运行时）",
+      "canvas": false,
+      "bodyText": "跳到三维场景\nDT\n智能仓储数字孪生\nINDUSTRIAL CONTROL CENTER\n◫\n总览驾驶舱\n⌖\n第一人称巡检\n⚙\n设备管控\n▦\n数据大屏\n窗口 ▾\n接口驱动（独立忠实运行时）\n接口：已连接\n10:45:33\n智能仓储数字孪生 · 值班墙\nINDUSTRIAL DIGITAL TWIN · OPERATIONS WALL\n12\n可驱动设备\n25\n当帧活动 %\n206\nPLC 标签\n0\n告警总数\n场景主导\n10:45:33\n真实场景对象\n353\n活动关节\n1\n活动设备\n3\n限位关节\n10\n运行输送面\n2\n已执行指令\n8\n输送速度\n实测 m/s · 条按实测画\nLayer former\n0.00 / 1.00\nTrailer flex\n1.00 / 1.00\nPallet transfer\n0.00 / 0.60\nOutfeed turntable\n0.40 / 0.40\n设备运行状态\n忠实驱动\n待机\n3\n运行中\n2\n限位\n7\n45\n关节总数\n12\n设备总数\n0.4\n仿真时钟 s\n运行趋势\n120 点 · 500 ms\n活动设备\n3\n活动关节\n1\n限位关节\n10\nPLC 标签\n206\n多层分类\n设备族 / 工艺区 / 状态\n按设备族\n安全与门禁1\n搬运与车辆2\n分拣与转向2\n码垛与包装3\n输送与转运4\n按工艺区\n车间通用2\n出库区1\n入库区2\n生产区7\n按运行状态\n运行中2\n待机3\n限位7\n实时货物\nJolt 物理刚体\n1054\n当前场内货物总数\n来自真实 BoxFrame.count\n设备相位分布\n待机9\n运行中3\n告警\n0（未确认 0）\n无告警：未收到真实故障、保持或指令截断信号。\n仿真事件\n10:45:28\n仿真暂停\n10:45:28\n仿真继续\n10:45:28\n仿真暂停\n10:45:28\n仿真继续\n10:45:24\n仿真暂停\n10:45:24\n仿真复位：周期 7 首帧已就绪，所有设备回到静止位\n场景资产\n真实迁移\n数据质量 live · 实时帧 · 周期 7 · tick 26 · 现场 PLC 未接入，旧帧不冒充实时"
+    },
+    "walk": {
+      "build": "2026-11-23T02:43:00.829Z",
+      "source": "接口：已连接",
+      "mode": "接口驱动（独立忠实运行时）",
+      "canvas": true,
+      "bodyText": "跳到三维场景\nDT\n智能仓储数字孪生\nINDUSTRIAL CONTROL CENTER\n◫\n总览驾驶舱\n⌖\n第一人称巡检\n⚙\n设备管控\n▦\n数据大屏\n窗口 ▾\n接口驱动（独立忠实运行时）\n接口：已连接\n10:45:36\n巡检状态\n位置 (m)\n-1.1, 0.0, 0.8\n速度\n0.0 m/s\n姿态\n待进入\n转向\n待进入\n仿真时钟\n0.4 s\n渲染\n0 fps\n47°\n东北 NE\nWASD 移动 · Shift 跑 · Space 跳 · 鼠标转向 · E 查看设备 · Esc 退出\n第一人称巡检漫游\n\n以真人视角走入工厂车间：WASD 移动 · 鼠标转向 · 靠近设备按 E 查看 · Esc 退出。碰撞与台阶按真实几何计算，设备动作由忠实驱动实时呈现。\n\n点击进入巡检（锁定鼠标）\n\n首选指针锁定鼠标转向；若浏览器拒绝锁定，自动降级为按住左键拖拽转向（Esc 退出）。几何来自真实迁移，驱动来自 独立场景忠实运行时。",
+      "dynamicRoots": 243,
+      "visibleDynamicRoots": 0,
+      "dynamicCollisionBoxes": 0,
+      "liveCargo": 1054
+    }
+  },
+  "performance": {
+    "samples": 600,
+    "medianFps": 238.09523809519686,
+    "onePercentLowFps": 80,
+    "medianFrameMs": 4.200000000000728,
+    "p95FrameMs": 8.400000000000546,
+    "p99FrameMs": 12.5,
+    "worstFrameMs": 16.699999999999818,
+    "outliersOver50ms": 0,
+    "memoryBefore": 178127653,
+    "memoryAfter": 176996880,
+    "render": {
+      "calls": 659,
+      "triangles": 2296762
+    },
+    "gpu": {
+      "vendor": "Google Inc. (NVIDIA)",
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "build": "2026-11-23T02:43:00.829Z"
+  },
+  "logs": []
+}

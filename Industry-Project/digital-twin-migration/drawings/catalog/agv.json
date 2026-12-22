@@ -1,0 +1,55 @@
+{
+ "source_geometry": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\.cad-work\\geom\\catalog\\agv.npz",
+ "title": "潜伏式 AGV 搬运机器人 (agv)",
+ "sheet": "A3",
+ "scale": "1:40",
+ "units": "mm",
+ "model_space": "1:1 (真实尺寸可直接量取)",
+ "model_size_mm": [
+  2757.59,
+  1259.15,
+  2796.34
+ ],
+ "parts": 11,
+ "tris": 54342,
+ "crease_deg": 26.0,
+ "occlusion_cell_m": 0.0077676117834117675,
+ "views": {
+  "front": {
+   "visible": 2035,
+   "hidden": 6224,
+   "arcs": 22
+  },
+  "top": {
+   "visible": 3198,
+   "hidden": 9646,
+   "arcs": 109
+  },
+  "left": {
+   "visible": 2835,
+   "hidden": 10942,
+   "arcs": 0
+  }
+ },
+ "dimensions_mm": {
+  "front_width": 2757.59,
+  "front_height": 2796.34,
+  "top_width": 2757.59,
+  "top_depth": 1259.15,
+  "left_depth": 1259.15,
+  "front_chain": [
+   514.83,
+   477.19,
+   432.81,
+   1332.76
+  ],
+  "left_chain": [
+   591.9,
+   378.05,
+   1359.8,
+   414.51
+  ],
+  "radii": []
+ },
+ "dxf": "D:\\shuziluansheng\\v13\\Industry-Project\\digital-twin-migration\\drawings\\catalog\\agv.dxf"
+}

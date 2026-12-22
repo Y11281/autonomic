@@ -1,0 +1,66 @@
+{
+  "schema": "digital-twin/independent-build-verification@1",
+  "verifiedAt": "2026-11-19T02:09:32.297Z",
+  "ok": true,
+  "imports": [
+    "node:crypto",
+    "node:fs/promises",
+    "node:path",
+    "node:url",
+    "jolt-physics"
+  ],
+  "checks": [
+    {
+      "id": "vite-ssr-loader",
+      "ok": true,
+      "detail": "/ssrLoadModule|createServer\\s*\\(/"
+    },
+    {
+      "id": "editor-demo-factory",
+      "ok": true,
+      "detail": "/createPlcDemoScene|demoAcceptance/"
+    },
+    {
+      "id": "editor-module-path",
+      "ok": true,
+      "detail": "/runtime\\/oip\\/src\\/editor|\\/src\\/editor\\//"
+    },
+    {
+      "id": "vite-production-import",
+      "ok": true,
+      "detail": "/from\\s+['\"]vite['\"]|import\\(['\"]vite['\"]\\)/"
+    },
+    {
+      "id": "external-runtime-dependencies",
+      "ok": true,
+      "detail": [
+        "node:crypto",
+        "node:fs/promises",
+        "node:path",
+        "node:url",
+        "jolt-physics"
+      ]
+    },
+    {
+      "id": "server-uses-independent-bundle",
+      "ok": true,
+      "detail": "no oracle or legacy world import"
+    },
+    {
+      "id": "jolt-version-pinned",
+      "ok": true,
+      "detail": "file:../runtime/vendor/jolt-physics-1.1.0-oip.9.tgz"
+    },
+    {
+      "id": "full-story-parity",
+      "ok": true,
+      "detail": "1841432979 checks"
+    },
+    {
+      "id": "runtime-meta",
+      "ok": true,
+      "detail": "independent-scene-runtime@1"
+    }
+  ],
+  "failures": []
+}

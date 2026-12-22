@@ -1,0 +1,26 @@
+ACTION_RESULT {"actionResult":{"clock":132.35,"bp":{"pt_216":{"pos":[24.45890796987338,0,-11.568272822659354],"yaw":3.141592653589793},"pt_217":{"pos":[-0.6719802072592478,0,-5.601980207259248],"yaw":-1.5707963267948983}},"nzSpeeds":[["pt_1",1],["pt_149",1],["pt_210",0.4000000059604645]],"nzSpeedCount":3,"cargoCount":1091,"cargoMoved":true,"before":{"source":"api","frameAge":242,"rigCounts":{"lamps":37,"banks":2,"spins":7,"scrolls":2,"beams":32,"squashes":1,"basePoses":2},"cargo":{"tracks":244,"carts":1091,"pallets":89,"films":57,"moving":0,"note":"货物来自忠实驱动帧（原始 BoxFrame 的 positions/quats/halfExtents/kinds），与 引擎 同一套实例数据。"},"cargoVisible":true,"agv":{"pt_216":{"rootLocal":[0,0,0],"rootRotY":0,"wrapperLocal":[24.4589,0,-11.5683],"wrapperRotY":3.1416,"wrapperWorld":[24.4589,0,-11.5683],"bpWant":{"pos":[24.4589,0,-11.5683],"yaw":3.1416},"poseOk":true,"rootIdentity":true},"pt_217":{"rootLocal":[0,0,0],"rootRotY":0,"wrapperLocal":[-0.672,0,-5.602],"wrapperRotY":-1.5708,"wrapperWorld":[-0.672,0,-5.602],"bpWant":{"pos":[-0.672,0,-5.602],"yaw":-1.5708},"poseOk":true,"rootIdentity":true}},"spins":[["pt_1","speed",158.25,0.31551],["pt_149","speed",158.25,0.31551],["pt_162","speed",0,0],["pt_205","speed",0,0],["pt_207","speed",3.48333,0.8021],["pt_209","rollerSpeed",4.79,0.47906],["pt_210","speed",38.4,0.0576]],"scrolls":[["pt_151","speed",0],["pt_179","speed",0]],"lampsLit":["pt_143:scan","pt_145:green","pt_156:cap","pt_181:led","pt_193:ossd","pt_196:ossd","pt_199:ossd","pt_211:led"]},"after":{"source":"api","frameAge":201,"rigCounts":{"lamps":37,"banks":2,"spins":7,"scrolls":2,"beams":32,"squashes":1,"basePoses":2},"cargo":{"tracks":244,"carts":1091,"pallets":89,"films":57,"moving":0,"note":"货物来自忠实驱动帧（原始 BoxFrame 的 positions/quats/halfExtents/kinds），与 引擎 同一套实例数据。"},"cargoVisible":true,"agv":{"pt_216":{"rootLocal":[0,0,0],"rootRotY":0,"wrapperLocal":[24.4589,0,-11.5683],"wrapperRotY":3.1416,"wrapperWorld":[24.4589,0,-11.5683],"bpWant":{"pos":[24.4589,0,-11.5683],"yaw":3.1416},"poseOk":true,"rootIdentity":true},"pt_217":{"rootLocal":[0,0,0],"rootRotY":0,"wrapperLocal":[-0.672,0,-5.602],"wrapperRotY":-1.5708,"wrapperWorld":[-0.672,0,-5.602],"bpWant":{"pos":[-0.672,0,-5.602],"yaw":-1.5708},"poseOk":true,"rootIdentity":true}},"spins":[["pt_1","speed",264.45833,0.18577],["pt_149","speed",264.45833,0.18577],["pt_162","speed",0,0],["pt_205","speed",0,0],["pt_207","speed",3.48333,0.8021],["pt_209","rollerSpeed",30.28,0.20792],["pt_210","speed",80.88333,0.60571]],"scrolls":[["pt_151","speed",0],["pt_179","speed",0]],"lampsLit":["pt_143:scan","pt_145:green","pt_152:led","pt_156:cap","pt_181:led","pt_193:ossd","pt_196:ossd","pt_199:ossd"]}},"after":{"selection":"选择详情\n名称\n未选择\n对象 ID\n—\n类型\n—\n组合编号\n—\n模型键\n—\n父对象\n—\n源对象\n—\n状态\n—\n三角面\n—\n关节数\n—\n实例序号\n—"}}
+{
+  "target": "http://127.0.0.1:4174/",
+  "outFile": "evidence/twin-after-round.png",
+  "elapsedMs": 45457,
+  "state": {
+    "diag": "1,710 网格 · 2,482 GPU 实例 · 1,257 绘制 · 2,009,612 三角形 · 1,124 资源 · 81.4ms",
+    "message": null,
+    "messageIsError": false,
+    "audit": "接口 digital-twin/sim-api@2 · 设备 12",
+    "count": "353 / 353",
+    "items": 353,
+    "firstItems": [
+      "Buildingbuilding · 无包编号",
+      "Layer-forming linegroup · 无包编号",
+      "Infeedpart · dt.roller-conveyor"
+    ],
+    "drive": {
+      "devices": 23,
+      "inScene": 12
+    },
+    "visibleMeshes": 1710,
+    "hasModel": true
+  },
+  "consoleLines": []
+}

@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<title>智能仓储数字孪生系统</title>
+<style>
+  :root{
+    --cream:#F6F3EC; --paper:#FBF9F4; --ink:#1D1B19; --ink2:#55524C; --muted:#8E8A82;
+    --clay:#D97757; --clay-deep:#B35C3F; --line:rgba(29,27,25,.10);
+    --mono:"SF Mono",Consolas,"Cascadia Mono",monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%;background:#E7E3DA;overflow:hidden;color:var(--ink);
+    font-family:"Segoe UI","Microsoft YaHei UI","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+  .stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform-origin:center center;
+    background:var(--cream);overflow:hidden;box-shadow:0 30px 90px rgba(29,27,25,.16)}
+  .vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 38%,rgba(255,255,255,.55) 0%,rgba(255,255,255,0) 55%,rgba(214,208,196,.35) 100%)}
+  .foot{position:absolute;left:88px;bottom:54px;font-size:17px;color:var(--muted);letter-spacing:.02em}
+  .pageno{position:absolute;right:88px;bottom:54px;font:400 16px/1 var(--mono);color:var(--muted)}
+
+  .slide{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .5s ease,transform .5s ease}
+  .slide.active{opacity:1;visibility:visible}
+  .stage .slide:not(.active){transform:translateY(10px)}
+
+  /* P01 */
+  #hero{position:absolute;inset:0}
+  .glow{position:absolute;right:-260px;top:-300px;width:1200px;height:1200px;border-radius:50%;pointer-events:none;
+    background:radial-gradient(circle,rgba(217,119,87,.22) 0%,rgba(217,119,87,.06) 42%,rgba(217,119,87,0) 66%)}
+  .cover-left{position:absolute;left:112px;top:142px;width:880px}
+  .cover-kicker{font:500 19px/1 var(--mono);letter-spacing:.38em;color:var(--ink2);text-transform:uppercase}
+  .cover-title{margin-top:36px;font-size:112px;font-weight:600;letter-spacing:-.02em;line-height:1.04}
+  .cover-title span{display:inline-block;opacity:0;transform:translateY(20px);animation:rise .9s cubic-bezier(.22,.61,.36,1) forwards}
+  @keyframes rise{to{opacity:1;transform:none}}
+  .cover-sub{margin-top:34px;font-size:30px;font-weight:300;color:var(--ink2);line-height:1.55}
+  .cover-rule{margin-top:36px;width:0;height:2px;background:var(--clay);animation:draw 1.2s .55s cubic-bezier(.22,.61,.36,1) forwards}
+  @keyframes draw{to{width:280px}}
+  .facts{position:absolute;left:112px;bottom:118px;display:flex;align-items:center;gap:24px;
+    font:400 17px/1 var(--mono);color:var(--muted);letter-spacing:.04em}
+  .facts b{color:var(--ink);font-weight:600}
+  .facts i{width:1px;height:14px;background:var(--line);display:block}
+
+  /* 通用标题 */
+  .t-wrap{position:absolute;left:120px;top:110px}
+  .t-wrap h2{font-size:64px;font-weight:600;letter-spacing:-.01em;line-height:1.12}
+  .t-wrap p{margin-top:16px;font-size:26px;font-weight:300;color:var(--ink2);max-width:1100px}
+
+  /* P02 */
+  .big-nums{position:absolute;left:120px;right:120px;top:330px}
+  .row{display:flex;align-items:baseline;justify-content:space-between;padding:34px 0;border-bottom:1px solid var(--line)}
+  .row:first-child{border-top:1px solid var(--line)}
+  .row .n{font-size:132px;font-weight:300;letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:.9}
+  .row .u{font-size:24px;color:var(--ink2);margin-left:14px;font-weight:300}
+  .row .c{text-align:right;font-size:20px;color:var(--muted);letter-spacing:.04em;max-width:520px;line-height:1.6}
+
+  /* P03 */
+  .stmts{position:absolute;left:120px;right:120px;top:300px}
+  .stmt{padding:38px 0;border-top:1px solid var(--line);opacity:0;transform:translateY(12px);transition:opacity .6s ease,transform .6s ease}
+  .stmt:nth-child(3){border-bottom:1px solid var(--line)}
+  .slide.active .stmt{opacity:1;transform:none}
+  .stmt:nth-child(1){transition-delay:.05s}.stmt:nth-child(2){transition-delay:.2s}.stmt:nth-child(3){transition-delay:.35s}
+  .stmt h3{font-size:42px;font-weight:500;letter-spacing:-.01em}
+  .stmt p{margin-top:14px;font-size:24px;font-weight:300;color:var(--ink2);max-width:1280px;line-height:1.6}
+  .stmt .bar{display:inline-block;width:56px;height:3px;background:var(--clay);margin-right:22px;vertical-align:12px}
+
+  /* P04 */
+  #p04 svg{position:absolute;inset:0}
+  .center-node{position:absolute;left:50%;top:560px;transform:translate(-50%,-50%);width:420px;padding:34px 38px;
+    background:var(--paper);border:1px solid var(--line);border-radius:18px;box-shadow:0 18px 50px rgba(90,72,54,.12);text-align:center}
+  .center-node .k{font-size:16px;letter-spacing:.24em;color:var(--muted)}
+  .center-node .v{margin-top:12px;font-size:34px;font-weight:600}
+  .center-node .d{margin-top:8px;font-size:18px;color:var(--ink2);font-weight:300}
+  .vc{position:absolute;width:300px;padding:24px 26px;background:var(--paper);border:1px solid var(--line);border-radius:16px;
+    box-shadow:0 12px 36px rgba(90,72,54,.10)}
+  .vc .k{font-size:14px;letter-spacing:.2em;color:var(--clay-deep)}
+  .vc .t{margin-top:10px;font-size:26px;font-weight:600}
+  .vc .d{margin-top:6px;font-size:17px;color:var(--ink2);font-weight:300}
+  .v1{left:300px;top:250px}.v2{right:300px;top:250px}.v3{left:300px;top:740px}.v4{right:300px;top:740px}
+  .arch-cap{position:absolute;left:0;right:0;bottom:132px;text-align:center;font:400 18px/1 var(--mono);color:var(--muted);letter-spacing:.06em}
+
+  /* P05 */
+  .win{position:absolute;left:300px;top:236px;width:1320px;border-radius:16px;overflow:hidden;
+    box-shadow:0 40px 110px rgba(60,44,30,.26),0 0 0 1px rgba(29,27,25,.08);background:#0b0f14}
+  .win .bar{height:38px;background:#151a20;display:flex;align-items:center;gap:8px;padding:0 16px}
+  .win .bar i{width:10px;height:10px;border-radius:50%;background:#3a424c;display:block}
+  .win img{display:block;width:100%}
+  .hot{position:absolute;font-size:18px;color:var(--ink);display:flex;align-items:center;gap:10px;
+    background:rgba(251,249,244,.94);border:1px solid var(--line);border-radius:999px;padding:9px 16px 9px 12px;
+    box-shadow:0 8px 24px rgba(60,44,30,.18)}
+  .hot i{width:10px;height:10px;border-radius:50%;background:var(--clay);box-shadow:0 0 0 5px rgba(217,119,87,.16)}
+  .hot-a{left:120px;top:430px}.hot-b{right:120px;top:660px}.hot-c{right:150px;bottom:262px}
+  /* P06 时间轴 */
+  .tl{position:absolute;left:120px;right:120px;top:430px;height:300px}
+  .tl-line{position:absolute;left:0;right:0;top:150px;height:1px;background:var(--line-strong)}
+  .tl-fill{position:absolute;left:0;top:148px;height:3px;background:var(--clay);width:0;transition:width 1.9s cubic-bezier(.22,.61,.36,1)}
+  .cargo{position:absolute;top:136px;left:0;width:30px;height:30px;border-radius:6px;background:var(--clay);
+    box-shadow:0 12px 26px rgba(217,119,87,.38);animation:travel 9s linear infinite}
+  @keyframes travel{0%{left:0}100%{left:calc(100% - 30px)}}
+  .beat{position:absolute;top:92px;transform:translateX(-50%);text-align:center;width:170px}
+  .beat .bt{font:500 17px/1 var(--mono);color:var(--ink)}
+  .beat .tick{width:1px;height:46px;background:var(--line-strong);margin:10px auto}
+  .beat .bv{font-size:15px;color:var(--muted);letter-spacing:.02em}
+
+  /* 大数字与图卡 */
+  .metric{position:absolute;left:120px;top:320px}
+  .metric .big{font:300 168px/.9 var(--mono);letter-spacing:-.04em}
+  .metric .cap{margin-top:12px;font-size:22px;color:var(--ink2)}
+  .metric-row{position:absolute;left:120px;top:650px;display:flex;gap:86px}
+  .mr .v{font:600 38px/1 var(--mono)}
+  .mr .l{margin-top:8px;font-size:16px;color:var(--muted);letter-spacing:.02em}
+  .shot{position:absolute;border-radius:14px;overflow:hidden;border:1px solid var(--line);box-shadow:0 26px 70px rgba(60,44,30,.20)}
+  .shot img{display:block;width:100%}
+  .shot .tag{position:absolute;left:16px;bottom:14px;padding:8px 12px;border-radius:8px;background:rgba(251,249,244,.94);
+    font:400 15px/1 var(--mono);color:var(--ink)}
+  .shot-a{right:110px;top:250px;width:800px}
+  .shot-b{left:120px;top:300px;width:640px}
+  .shot-c{right:140px;top:300px;width:640px}
+
+  /* P10 证据 */
+  .ev{position:absolute;left:120px;right:120px;top:300px}
+  .ev-row{display:flex;align-items:baseline;justify-content:space-between;padding:26px 0;border-bottom:1px solid var(--line)}
+  .ev-row .n{font:300 90px/1 var(--mono);letter-spacing:-.03em}
+  .ev-row .cap{text-align:right;font-size:18px;color:var(--muted);line-height:1.7}
+  .chip{display:inline-block;margin-left:20px;padding:6px 14px;border:1px solid rgba(217,119,87,.42);border-radius:999px;
+    font:400 16px/1 var(--mono);color:var(--clay-deep)}
+
+  /* P11 条形 */
+  .bars{position:absolute;left:120px;top:410px;width:800px}
+  .bar{position:relative;height:40px;background:#EAE3D7;margin:32px 0;border-radius:6px}
+  .bar i{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--clay);border-radius:6px;transition:width 1.35s cubic-bezier(.22,.61,.36,1)}
+  .bar b{position:absolute;left:calc(100% + 18px);top:2px;font:600 24px/1 var(--mono)}
+
+  /* P12 时间条 */
+  .strips{position:absolute;left:180px;right:180px;top:370px;display:flex;gap:44px}
+  .strip{flex:1;padding:28px 30px;background:var(--paper);border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 50px rgba(60,44,30,.14)}
+  .strip .lab{font:400 15px/1 var(--mono);color:var(--muted);letter-spacing:.08em}
+  .strip .clock{margin-top:16px;font:600 70px/1 var(--mono)}
+  .strip .st{margin-top:14px;font-size:16px;color:var(--ink2)}
+  .strip.stale{border-color:rgba(217,119,87,.55)}
+  .strip.stale .st{color:var(--clay-deep)}
+
+  /* P13 边界 */
+  .bounds{position:absolute;left:120px;top:296px;width:1180px}
+  .bound{display:flex;gap:30px;padding:24px 0;border-top:1px solid var(--line)}
+  .bound .k{width:52px;font:400 18px/1 var(--mono);color:var(--clay-deep)}
+  .bound .v{font-size:29px;font-weight:600}
+  .bound .d{margin-top:8px;font-size:18px;color:var(--muted)}
+
+  /* P14 步骤 */
+  .steps{position:absolute;left:120px;right:120px;top:440px}
+  .steps .line{position:absolute;left:0;right:0;top:6px;height:1px;background:var(--line-strong)}
+  .steps .row{display:flex;justify-content:space-between;position:relative}
+  .step{width:172px}
+  .step .dot{width:12px;height:12px;border-radius:50%;background:#CFC7B9;margin-bottom:18px}
+  .step.on .dot{background:var(--clay);box-shadow:0 0 0 6px rgba(217,119,87,.18)}
+  .step .t{font-size:20px;font-weight:600}
+  .step .d{margin-top:6px;font-size:15px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="stage" id="stage">
+  <div class="vig"></div>
+
+  <!-- P01 -->
+  <section class="slide active" id="p01">
+    <canvas id="hero" width="1920" height="1080"></canvas>
+    <div class="glow" data-depth="20"></div>
+    <div class="cover-left">
+      <div class="cover-kicker">WareTwin · 智能仓储数字孪生系统</div>
+      <div class="cover-title" id="coverTitle" data-depth="30">能被复核的仿真</div>
+      <div class="cover-sub" data-depth="18">一个世界，四种用法；<br/>一件货，走完一座工厂。</div>
+      <div class="cover-rule" data-depth="10"></div>
+    </div>
+    <div class="facts" data-depth="12">
+      <span><b>353</b> 场景实例</span><i></i>
+      <span><b>1,053</b> 件首帧货物</span><i></i>
+      <span><b>18.4 亿</b> 次独立校验</span><i></i>
+      <span>0 失败</span>
+    </div>
+    <div class="foot">仿真驱动演示 · 现场 PLC 未接入</div>
+    <div class="pageno">01</div>
+  </section>
+
+  <!-- P02 -->
+  <section class="slide" id="p02">
+    <div class="t-wrap"><h2>三个数，先看规模</h2><p>同一套资产、同一条工艺、同一批校验。</p></div>
+    <div class="big-nums">
+      <div class="row"><div><span class="n" data-count="353">0</span><span class="u">个实例</span></div><div class="c">整厂场景实例<br/>data/manifest.json</div></div>
+      <div class="row"><div><span class="n" data-count="1053">0</span><span class="u">件货物</span></div><div class="c">首帧场内货物 · 964 箱 + 89 托<br/>drive-timeline-verification</div></div>
+      <div class="row"><div><span class="n" data-count="1841432979">0</span><span class="u">次校验</span></div><div class="c">全故事独立差分 · 0 失败<br/>independent-build-verification</div></div>
+    </div>
+    <div class="foot">智能仓储数字孪生系统</div><div class="pageno">02</div>
+  </section>
+
+  <!-- P03 -->
+  <section class="slide" id="p03">
+    <div class="t-wrap"><h2>评审会上的三个追问</h2><p>好看的演示过不了第二轮——除非每一问都有答案。</p></div>
+    <div class="stmts">
+      <div class="stmt"><h3><span class="bar"></span>它真的在跑吗？</h3><p>内置 PLC 与 behavior 驱动，暂停、单步、复位都可复现；不是一张会动的图。</p></div>
+      <div class="stmt"><h3><span class="bar"></span>数字从哪来？</h3><p>三条独立校验链——90 秒、八槽效果层、全故事，全部 0 失败。</p></div>
+      <div class="stmt"><h3><span class="bar"></span>边界在哪？</h3><p>现场 PLC 未接入、不替代安全 PLC、没有 WMS/OEE；先说清不做什么。</p></div>
+    </div>
+    <div class="foot">每一问的答案，后面都有一页专门讲。</div><div class="pageno">03</div>
+  </section>
+
+  <!-- P04 -->
+  <section class="slide" id="p04">
+    <div class="t-wrap"><h2>一个世界，四种用法</h2><p>总览、巡检、管控、大屏共享同一后端世界与同一帧契约。</p></div>
+    <svg width="1920" height="1080" viewBox="0 0 1920 1080">
+      <g stroke="#D97757" stroke-width="1.2" fill="none" opacity=".5" stroke-dasharray="5 7">
+        <path class="draw" d="M752 528 C 690 470, 660 400, 606 348"/>
+        <path class="draw" d="M1168 528 C 1230 470, 1260 400, 1314 348"/>
+        <path class="draw" d="M752 596 C 690 660, 660 730, 606 782"/>
+        <path class="draw" d="M1168 596 C 1230 660, 1260 730, 1314 782"/>
+      </g>
+    </svg>
+    <div class="center-node" data-depth="10">
+      <div class="k">SINGLE WORLD</div>
+      <div class="v">同一后端世界</div>
+      <div class="d">compiled PLC · behavior · 场景包</div>
+    </div>
+    <div class="vc v1" data-depth="22"><div class="k">VIEW 01</div><div class="t">总览驾驶舱</div><div class="d">全厂资产与实时状态</div></div>
+    <div class="vc v2" data-depth="16"><div class="k">VIEW 02</div><div class="t">第一人称巡检</div><div class="d">1.6 m 眼高 · 真实碰撞</div></div>
+    <div class="vc v3" data-depth="16"><div class="k">VIEW 03</div><div class="t">设备管控</div><div class="d">契约关节与手动动作</div></div>
+    <div class="vc v4" data-depth="22"><div class="k">VIEW 04</div><div class="t">数据大屏</div><div class="d">KPI 聚合与值班墙</div></div>
+    <div class="arch-cap">30 Hz 位姿包 · 4 Hz 聚合帧 · 同一帧契约 · 切换视图不重连</div>
+    <div class="foot">智能仓储数字孪生系统</div><div class="pageno">04</div>
+  </section>
+
+  <!-- P05 -->
+  <section class="slide" id="p05">
+    <div class="t-wrap"><h2>总览驾驶舱：一张图看全厂</h2><p>资源列表、设备详情、数据舱与实时数据源，都在同一屏里。</p></div>
+    <div class="win">
+      <div class="bar"><i></i><i></i><i></i></div>
+      <img src="assets/overview.png" alt="总览驾驶舱" />
+    </div>
+    <div class="hot hot-a"><i></i>资源列表 · 353 实例</div>
+    <div class="hot hot-b"><i></i>数据舱 · KPI 聚合</div>
+    <div class="hot hot-c"><i></i>数据源 · 独立运行时</div>
+    <div class="foot">智能仓储数字孪生系统</div><div class="pageno">05</div>
+  </section>
+
+  <!-- P06 -->
+  <section class="slide" id="p06">
+    <div class="t-wrap"><h2 data-depth="14">一件货的旅程</h2><p data-depth="9">0 → 109.58 s：首趟上架的完整节拍，全部由内置 PLC 驱动。</p></div>
+    <div class="tl" data-depth="6">
+      <div class="tl-line"></div>
+      <div class="tl-fill"></div>
+      <div class="cargo"></div>
+      <div class="beat" style="left:21.9%"><div class="bt">23.98 s</div><div class="tick"></div><div class="bv">首次整层拾取</div></div>
+      <div class="beat" style="left:44.6%"><div class="bt">48.83 s</div><div class="tick"></div><div class="bv">转盘开始转向</div></div>
+      <div class="beat" style="left:51.9%"><div class="bt">56.85 s</div><div class="tick"></div><div class="bv">上架叉车出发</div></div>
+      <div class="beat" style="left:86.3%"><div class="bt">94.53 s</div><div class="tick"></div><div class="bv">降叉放托完成</div></div>
+      <div class="beat" style="left:97%"><div class="bt">109.58 s</div><div class="tick"></div><div class="bv">回到 home</div></div>
+    </div>
+    <div class="foot">节拍取自 DRIVE_TIMELINE.md 与 reference-story-timeline.json</div><div class="pageno">06</div>
+  </section>
+
+  <!-- P07 -->
+  <section class="slide" id="p07">
+    <div class="t-wrap"><h2>排层 与 码垛</h2><p>两箱直行、三箱转向，五箱一层；三层成托。</p></div>
+    <div class="metric" data-depth="18"><div class="big" data-count="5">0</div><div class="cap">箱 / 层</div></div>
+    <div class="metric-row" data-depth="12">
+      <div class="mr"><div class="v">15</div><div class="l">箱 / 托（5 × 3 层）</div></div>
+      <div class="mr"><div class="v" data-count="39">0</div><div class="l">次整层拾取 · 全故事</div></div>
+    </div>
+    <div class="shot shot-a" data-depth="14"><img src="assets/layer.png" alt="排层" /><div class="tag">SIM 20.0 → 24.0 · 0.5×</div></div>
+    <div class="foot">智能仓储数字孪生系统</div><div class="pageno">07</div>
+  </section>
+
+  <!-- P08 -->
+  <section class="slide" id="p08">
+    <div class="t-wrap"><h2>缠膜 与 转盘</h2><p>一托货裹成一件单元载荷，再转 90° 进缓存线。</p></div>
+    <div class="shot shot-b" data-depth="16"><img src="assets/wrap.png" alt="缠膜" /><div class="tag">SIM 6.93 → 20.93 · 2×</div></div>
+    <div class="shot shot-c" data-depth="10"><img src="assets/turn.png" alt="转盘" /><div class="tag">SIM 48.83 → 55.83 · 1:1</div></div>
+    <div class="metric-row" style="top:712px">
+      <div class="mr"><div class="v">18 rpm</div><div class="l">膜架转速</div></div>
+      <div class="mr"><div class="v">60%</div><div class="l">重叠率</div></div>
+      <div class="mr"><div class="v">−90°</div><div class="l">转盘到位 50.83 s</div></div>
+    </div>
+    <div class="foot">智能仓储数字孪生系统</div><div class="pageno">08</div>
+  </section>
+
+  <!-- P09 -->
+  <section class="slide" id="p09">
+    <div class="t-wrap"><h2>上架 与 储位</h2><p>叉车十二趟，十二个储位；以 Step 30 放托为完成。</p></div>
+    <div class="shot shot-a" data-depth="12"><img src="assets/rack.png" alt="上架" /><div class="tag">SIM 74.50 / 80.03 / 94.53 / 109.58</div></div>
+    <div class="metric-row">
+      <div class="mr"><div class="v">12 趟</div><div class="l">首趟 56.85 → 109.58 s</div></div>
+      <div class="mr"><div class="v">12</div><div class="l">个储位，全部填充</div></div>
+      <div class="mr"><div class="v">93.88 → 94.53</div><div class="l">放托完成窗口</div></div>
+    </div>
+    <div class="foot">智能仓储数字孪生系统</div><div class="pageno">09</div>
+  </section>
+
+  <!-- P10 -->
+  <section class="slide" id="p10">
+    <div class="t-wrap"><h2>证据一：校验</h2><p>三条独立差分链，全部 0 失败。</p></div>
+    <div class="ev">
+      <div class="ev-row"><div><span class="n" data-count="106935530">0</span><span class="chip">0 失败</span></div><div class="cap">90 个仿真秒 · 逐 tick 差分<br/>parity-independent-runtime</div></div>
+      <div class="ev-row"><div><span class="n" data-count="209656">0</span><span class="chip">0 失败</span></div><div class="cap">八槽效果层<br/>parity-rig-appliers</div></div>
+      <div class="ev-row"><div><span class="n" data-count="1841432979">0</span><span class="chip">0 失败</span></div><div class="cap">全故事 1400 s<br/>independent-build-verification</div></div>
+    </div>
+    <div class="foot">三个数字对应三份 evidence 文件，可逐条复跑</div><div class="pageno">10</div>
+  </section>
+
+  <!-- P11 -->
+  <section class="slide" id="p11">
+    <div class="t-wrap"><h2>证据二：几何</h2><p>整厂无损去重，几何与层级不变。</p></div>
+    <div class="bars">
+      <div class="bar"><i data-w="100"></i><b>239.7 MB</b></div>
+      <div class="bar"><i data-w="28.9"></i><b>69.3 MB</b></div>
+    </div>
+    <div class="metric-row" style="top:700px">
+      <div class="mr"><div class="v">97</div><div class="l">可视链节</div></div>
+      <div class="mr"><div class="v">0.0001 m</div><div class="l">最大几何差</div></div>
+      <div class="mr"><div class="v">0</div><div class="l">缺失链节</div></div>
+    </div>
+    <div class="foot">factory-dedup-verification · matched-playwright-summary</div><div class="pageno">11</div>
+  </section>
+
+  <!-- P12 -->
+  <section class="slide" id="p12">
+    <div class="t-wrap"><h2>证据三：断线诚实</h2><p>停服后保留最后一帧，只标过期，不补假数据。</p></div>
+    <div class="strips">
+      <div class="strip" data-depth="16"><div class="lab">停服前 · 60.0 s</div><div class="clock">60.0</div><div class="st">数据源：live</div></div>
+      <div class="strip" data-depth="11"><div class="lab">停服前 · 62.0 s</div><div class="clock">62.0</div><div class="st">数据源：live</div></div>
+      <div class="strip stale" data-depth="6"><div class="lab">停服后 · stale</div><div class="clock">62.0</div><div class="st">冻结在最后状态 · 不启动替代仿真</div></div>
+    </div>
+    <div class="foot">fault-recovery-acceptance：offlineClock 0 / frozenClock 0</div><div class="pageno">12</div>
+  </section>
+
+  <!-- P13 -->
+  <section class="slide" id="p13">
+    <div class="t-wrap"><h2>边界：它不做什么</h2><p>先说清不做什么，才谈得上可信。</p></div>
+    <div class="bounds">
+      <div class="bound"><div class="k">01</div><div><div class="v">未接入现场 PLC</div><div class="d">演示由内置 PLC 与 behavior 驱动，不是实时生产系统。</div></div></div>
+      <div class="bound"><div class="k">02</div><div><div class="v">不替代安全 PLC</div><div class="d">未做功能安全评估，不能承担人员监护或联锁职责。</div></div></div>
+      <div class="bound"><div class="k">03</div><div><div class="v">没有 WMS / OEE / 预测性维护</div><div class="d">这些不在初版范围内，也不会在画面里冒充。</div></div></div>
+      <div class="bound"><div class="k">04</div><div><div class="v">不是照片级渲染</div><div class="d">忠实于几何与节拍，不追求影视级材质。</div></div></div>
+    </div>
+    <div class="foot">智能仓储数字孪生系统</div><div class="pageno">13</div>
+  </section>
+
+  <!-- P14 -->
+  <section class="slide" id="p14">
+    <div class="t-wrap"><h2>下一步</h2><p>第 0 步技术验证已通过：单帧 0.53 s、逐帧可复现。</p></div>
+    <div class="steps">
+      <div class="line"></div>
+      <div class="row">
+        <div class="step on"><div class="dot"></div><div class="t">M0 技术验证</div><div class="d">实拍一个镜头，定单帧成本</div></div>
+        <div class="step"><div class="dot"></div><div class="t">M1 三维镜采集</div><div class="d">S01–S09、S12 逐帧</div></div>
+        <div class="step"><div class="dot"></div><div class="t">M2 巡检与拼屏</div><div class="d">S10 实录、S09 四宫格</div></div>
+        <div class="step"><div class="dot"></div><div class="t">M3 包装页</div><div class="d">S11 / S13 / S03 放大层</div></div>
+        <div class="step"><div class="dot"></div><div class="t">M4 剪辑与声音</div><div class="d">字幕、旁白、混音</div></div>
+        <div class="step"><div class="dot"></div><div class="t">M5 合成验收</div><div class="d">ffprobe / 响度 / 抽帧</div></div>
+      </div>
+    </div>
+    <div class="foot">约一次演示 · 现场 PLC 接入是下一步的合作前提</div><div class="pageno">14</div>
+  </section>
+</div>
+
+<script type="module">
+/* ── 舞台缩放 ── */
+function fit(){
+  const s = Math.min(innerWidth/1920, innerHeight/1080);
+  document.getElementById('stage').style.transform = 'translate(-50%,-50%) scale(' + s + ')';
+}
+addEventListener('resize', fit); fit();
+
+/* ── 翻页 ── */
+const slides = [...document.querySelectorAll('.slide')];
+let idx = 0;
+function show(i){
+  idx = Math.max(0, Math.min(slides.length-1, i));
+  slides.forEach((s,k)=>s.classList.toggle('active', k===idx));
+  animateSlide(slides[idx]);
+}
+addEventListener('keydown', e=>{
+  if (e.key === 'ArrowRight' || e.key === 'ArrowDown' || e.key === ' ') show(idx+1);
+  if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') show(idx-1);
+  if (e.key.toLowerCase() === 'f') document.documentElement.requestFullscreen?.();
+});
+let wheelLock = 0;
+addEventListener('wheel', e=>{
+  const t = Date.now(); if (t - wheelLock < 800) return;
+  if (Math.abs(e.deltaY) < 24) return;
+  wheelLock = t; show(idx + (e.deltaY > 0 ? 1 : -1));
+}, {passive:true});
+addEventListener('click', e=>{ if (e.clientX > innerWidth * 0.62) show(idx+1); else if (e.clientX < innerWidth * 0.38) show(idx-1); });
+
+/* ── 封面标题逐字上浮 ── */
+{
+  const el = document.getElementById('coverTitle');
+  if (el){
+    const text = el.textContent.trim();
+    el.textContent = '';
+    [...text].forEach((ch, i) => {
+      const s = document.createElement('span');
+      s.textContent = ch;
+      s.style.animationDelay = (0.12 + i * 0.055) + 's';
+      el.appendChild(s);
+    });
+  }
+}
+
+/* ── 视差（克制：只给标题与画面小位移） ── */
+addEventListener('pointermove', e=>{
+  const nx = (e.clientX/innerWidth - .5), ny = (e.clientY/innerHeight - .5);
+  for (const el of slides[idx].querySelectorAll('[data-depth]')){
+    const d = Number(el.dataset.depth)||0;
+    el.style.transform = 'translate3d(' + (-nx*d) + 'px,' + (-ny*d*0.6) + 'px,0)';
+  }
+});
+
+/* ── 进页动效：数字 / 时间轴 / 条形 ── */
+function animateSlide(el){
+  if (!el) return;
+  for (const n of el.querySelectorAll('[data-count]')){
+    if (n.dataset.done) continue;
+    n.dataset.done = '1';
+    const target = Number(n.dataset.count), t0 = performance.now(), dur = 1100;
+    const tick = now=>{
+      const p = Math.min(1,(now-t0)/dur), e = 1-Math.pow(1-p,3);
+      n.textContent = Math.round(target*e).toLocaleString('en-US');
+      if (p < 1) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  }
+  const fill = el.querySelector('.tl-fill');
+  if (fill) setTimeout(()=>{ fill.style.width = '100%'; }, 60);
+  for (const bar of el.querySelectorAll('.bar i')){
+    const w = bar.dataset.w || '0';
+    setTimeout(()=>{ bar.style.width = w + '%'; }, 80);
+  }
+}
+animateSlide(slides[0]);
+
+/* ── P01 3D：奶油底上的等轴测产线 ── */
+let THREE = null;
+try { THREE = await import('./assets/three.module.js'); } catch (err) { console.warn('three 未加载', err); }
+
+if (THREE){
+  const canvas = document.getElementById('hero');
+  const renderer = new THREE.WebGLRenderer({canvas, antialias:true, alpha:true});
+  renderer.setPixelRatio(1); renderer.setSize(1920,1080,false); renderer.setClearColor(0x000000,0);
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(34, 16/9, 1, 600);
+  camera.position.set(36, 28, 44); camera.lookAt(-8, 1.6, 0);
+  scene.fog = new THREE.Fog(0xF6F3EC, 58, 150);
+  scene.add(new THREE.HemisphereLight(0xfff8ee, 0xe6ded2, 1.55));
+  const d1 = new THREE.DirectionalLight(0xffffff, 1.2); d1.position.set(22,34,18); scene.add(d1);
+  const d2 = new THREE.DirectionalLight(0xffddc2, .65); d2.position.set(-28,16,-24); scene.add(d2);
+
+  const shell = new THREE.MeshLambertMaterial({color:0xfffdf9});
+  const grey  = new THREE.MeshLambertMaterial({color:0xefe9df});
+  const clay  = new THREE.MeshLambertMaterial({color:0xd97757});
+  const edge  = new THREE.LineBasicMaterial({color:0xb35c3f, transparent:true, opacity:.35});
+
+  const world = new THREE.Group(); scene.add(world);
+  world.scale.setScalar(0.78); world.position.y = -1.6;
+
+  // 柔和落影：径向渐变贴图铺在地坪下
+  function shadowTex(){
+    const c = document.createElement('canvas'); c.width = c.height = 256;
+    const g = c.getContext('2d');
+    const rg = g.createRadialGradient(128,128,8,128,128,126);
+    rg.addColorStop(0,'rgba(88,68,50,0.34)'); rg.addColorStop(1,'rgba(88,68,50,0)');
+    g.fillStyle = rg; g.fillRect(0,0,256,256);
+    return new THREE.CanvasTexture(c);
+  }
+  const sp = new THREE.Mesh(new THREE.PlaneGeometry(34,22),
+    new THREE.MeshBasicMaterial({ map: shadowTex(), transparent:true, depthWrite:false }));
+  sp.rotation.x = -Math.PI/2; sp.position.set(-1, 0.02, 0); world.add(sp);
+  function W(w,h,d,x,y,z,mat){
+    const m = new THREE.Mesh(new THREE.BoxGeometry(w,h,d), mat||shell); m.position.set(x,y,z); world.add(m);
+    const e = new THREE.LineSegments(new THREE.EdgesGeometry(m.geometry), edge); e.position.copy(m.position); world.add(e);
+  }
+  for (const z of [-7, 5]){
+    for (const x of [-9,-5,-1,3]){ W(.16,7.2,.16,x,3.6,z); W(.16,7.2,.16,x,3.6,z+3.1); }
+    for (let lv=0; lv<3; lv++){
+      W(12.2,.1,3.1,-3,1.5+lv*2.25,z+1.55,grey);
+      for (let i=0;i<5;i++) if ((lv+i)%3!==1) W(1.45,1.15,1.85,-8.3+i*2.45,2.25+lv*2.25,z+1.55);
+    }
+  }
+  W(14.6,.22,1.5,4.6,1.0,-1.2,grey);
+  for (let i=0;i<15;i++) W(.07,.05,1.42,-2+i*.92,1.12,-1.2,shell);
+  W(2.1,.45,2.1,9.6,.22,-1.2,grey);
+  W(.65,2.1,.65,9.6,1.5,-1.2);
+  W(2.4,.55,.65,10.5,2.45,-1.2);
+  W(.5,.5,.5,11.4,1.9,-1.2,clay);
+  W(1.5,.16,1.5,12.3,.5,-1.2,grey);
+  W(1.4,1.05,1.4,12.3,1.12,-1.2,clay);
+  const grid = new THREE.GridHelper(64,32,0xd8cfc2,0xe8e0d5); grid.position.y=0; world.add(grid);
+
+  let rot = 0; const clock = new THREE.Clock();
+  (function loop(){
+    const dt = clock.getDelta(); rot += dt * 0.04;
+    const t = clock.elapsedTime;
+    world.rotation.y = rot;
+    camera.position.x = 36 + Math.sin(t * 0.12) * 2.2;
+    camera.position.y = 28 + Math.cos(t * 0.09) * 1.2;
+    camera.lookAt(-8, 1.6, 0);
+    renderer.render(scene, camera);
+    requestAnimationFrame(loop);
+  })();
+}
+</script>
+</body>
+</html>

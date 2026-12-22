@@ -1,0 +1,56 @@
+{
+  "bounds": {
+    "min": [
+      -0.5823793090879917,
+      -0.3622000024557114,
+      -0.8019999861717224
+    ],
+    "max": [
+      0.5823793090879917,
+      0.00004999999873689376,
+      0.8019999861717224
+    ]
+  },
+  "boundsDeltaVsVariant": {
+    "max": [
+      3e-8,
+      0.000159,
+      0
+    ],
+    "min": [
+      -3e-8,
+      -1e-8,
+      0
+    ]
+  },
+  "jointChainBank": {
+    "method": "exact",
+    "name": "chainBank"
+  },
+  "jointDeck": {
+    "method": "exact",
+    "name": "deck"
+  },
+  "deckOffset": [
+    0,
+    -0.03,
+    0
+  ],
+  "deckParent": "chainBank",
+  "lift": [
+    {
+      "name": "lift",
+      "link": "chainBank",
+      "type": "prismatic",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "min": 0,
+      "max": 0.095
+    }
+  ],
+  "meshes": 103,
+  "triangles": 10192
+}

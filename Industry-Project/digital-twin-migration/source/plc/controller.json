@@ -1,0 +1,19 @@
+{
+  "stScanMs": 10,
+  "controller": {
+    "tasks": [
+      {
+        "name": "MainTask",
+        "intervalMs": 10,
+        "priority": 10
+      }
+    ],
+    "programs": [
+      {
+        "name": "Main",
+        "type": "Palletizer",
+        "task": "MainTask"
+      }
+    ]
+  }
+}

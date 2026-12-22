@@ -1,0 +1,135 @@
+{
+  "default": {
+    "size": {
+      "width": 1920,
+      "height": 1080
+    },
+    "canvas": {
+      "w": 1272,
+      "h": 741,
+      "area": 942314
+    },
+    "viewport": {
+      "id": "viewport",
+      "w": 1272,
+      "h": 741,
+      "area": 942314,
+      "top": 52,
+      "left": 292
+    },
+    "analytics": {
+      "id": "analytics",
+      "w": 1920,
+      "h": 259,
+      "area": 497640,
+      "top": 793,
+      "left": 0
+    },
+    "selection": {
+      "id": "selection",
+      "w": 356,
+      "h": 741,
+      "area": 263729,
+      "top": 52,
+      "left": 1564
+    },
+    "left": {
+      "w": 292,
+      "h": 741
+    },
+    "screenMode": false,
+    "collapsed": false,
+    "analyticsVar": null,
+    "shareOfAppPct": 47.7,
+    "shareOfWindowPct": 45.4
+  },
+  "collapseButtonFound": true,
+  "collapsed": {
+    "size": {
+      "width": 1920,
+      "height": 1080
+    },
+    "canvas": {
+      "w": 1272,
+      "h": 970,
+      "area": 1233840
+    },
+    "viewport": {
+      "id": "viewport",
+      "w": 1272,
+      "h": 970,
+      "area": 1233840,
+      "top": 52,
+      "left": 292
+    },
+    "analytics": {
+      "id": "analytics",
+      "w": 1920,
+      "h": 30,
+      "area": 57600,
+      "top": 1022,
+      "left": 0
+    },
+    "selection": {
+      "id": "selection",
+      "w": 356,
+      "h": 970,
+      "area": 345320,
+      "top": 52,
+      "left": 1564
+    },
+    "left": {
+      "w": 292,
+      "h": 970
+    },
+    "screenMode": false,
+    "collapsed": true,
+    "analyticsVar": null,
+    "shareOfAppPct": 62.5,
+    "shareOfWindowPct": 59.5
+  },
+  "screenMode": {
+    "size": {
+      "width": 1920,
+      "height": 1080
+    },
+    "canvas": {
+      "w": 1920,
+      "h": 743,
+      "area": 1426200
+    },
+    "viewport": {
+      "id": "viewport",
+      "w": 1920,
+      "h": 743,
+      "area": 1426200,
+      "top": 52,
+      "left": 0
+    },
+    "analytics": {
+      "id": "analytics",
+      "w": 1920,
+      "h": 259,
+      "area": 497640,
+      "top": 795,
+      "left": 0
+    },
+    "selection": {
+      "id": "selection",
+      "w": 0,
+      "h": 0,
+      "area": 0,
+      "top": 0,
+      "left": 0
+    },
+    "left": {
+      "w": 0,
+      "h": 0
+    },
+    "screenMode": true,
+    "collapsed": false,
+    "analyticsVar": null,
+    "shareOfAppPct": 72.3,
+    "shareOfWindowPct": 68.8
+  }
+}

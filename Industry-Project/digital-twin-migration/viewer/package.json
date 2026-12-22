@@ -1,0 +1,32 @@
+{
+  "name": "digital-twin-migration-viewer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.6"
+  },
+  "scripts": {
+    "check": "tsc --noEmit",
+    "build": "npm run check && node build.mjs",
+    "build:code": "npm run check && node build.mjs --code-only",
+    "start": "node serve.mjs",
+    "preview": "node serve.mjs",
+    "dev": "npm run build && node serve.mjs",
+    "verify:docs": "node ../tools/verify-docs.mjs"
+  },
+  "dependencies": {
+    "jolt-physics": "file:../runtime/vendor/jolt-physics-1.1.0-dt.9.tgz",
+    "three": "0.186.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.5",
+    "@types/three": "0.186.0",
+    "playwright": "^1.60.0",
+    "typescript": "6.0.3",
+    "vite": "^8.3.8"
+  },
+  "optionalDependencies": {
+    "node-opcua": "^2.187.27"
+  }
+}

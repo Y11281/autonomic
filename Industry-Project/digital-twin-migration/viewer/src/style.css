@@ -1,0 +1,368 @@
+:root{color-scheme:dark;font-family:var(--cc-sans,"Geist","PingFang SC","Microsoft YaHei",system-ui,sans-serif);color:#dce8f5;background:#091321;font-synthesis:none;--surface:#101c2b;--surface-2:#142337;--line:#2a3c52;--ink:#dce8f5;--muted:#8ea5bc;--cyan:#55d6e8;--blue:#3987e5;--green:#3ed598;--amber:#f2b84b;--red:#ef7169}
+*{box-sizing:border-box}
+body{margin:0;background:#091321;font-family:var(--cc-sans,"Geist","PingFang SC","Microsoft YaHei",system-ui,sans-serif)}
+button,input{font:inherit}
+button{background:#192c42;border:1px solid #344b65;color:var(--ink);cursor:pointer}
+button:hover{background:#27425e;border-color:#4e7698}
+button:focus-visible,input:focus-visible{outline:2px solid #6bd2e5;outline-offset:2px}
+button.active{background:#1d5667;border-color:#61d4e7}
+h1,h2,p{margin:0}
+h1{font-size:var(--text-sm);line-height:var(--lh-sm);font-weight:600;letter-spacing:.04em}
+h2{font-size:var(--text-xs);line-height:var(--lh-xs);font-weight:600}
+#app{height:100%;display:grid;grid-template-columns:292px minmax(360px,1fr) 356px;grid-template-rows:minmax(0,1fr) var(--analytics-h, clamp(200px,24vh,280px)) 28px;overflow:hidden}
+.brand{display:flex;align-items:center;gap:var(--s-100);flex-shrink:0}
+.brand-mark{display:grid;place-items:center;width:38px;height:38px;border:1px solid #4eabc0;border-radius:var(--r-lg);color:#79dae9;font-weight:600;font-size:var(--text-sm);line-height:var(--lh-sm);letter-spacing:.02em;background:#17364a}
+.brand strong{font-size:var(--text-base);line-height:var(--lh-base);font-weight:600;letter-spacing:.08em}
+.brand small{display:block;margin-top:var(--s-25);font-size:var(--text-xs);line-height:var(--lh-xs);color:#829ab3;letter-spacing:.1em}
+nav{display:flex;gap:var(--s-75)}
+.source-status{display:flex;gap:var(--s-75)}
+.status-pill,.badge{display:inline-flex;align-items:center;gap:var(--s-50);border-radius:var(--r-full);padding:var(--s-25) var(--s-75);font-size:var(--text-xs);line-height:var(--lh-xs);font-weight:500;white-space:nowrap}
+/* 自己声明了 display 的类会盖掉 UA 的 [hidden]{display:none}：不补这一条，hidden 属性只是让它变成一枚空胶囊。 */
+.status-pill[hidden],.badge[hidden]{display:none}
+.status-pill.sim,.badge.local{color:#70e1ee;border:1px solid #2f7b89;background:#123e49}
+.status-pill.offline{color:#a3b2c1;border:1px solid #3b4a5c;background:#1a2634}
+/* 上锁与掉线要一眼分开：琥珀色是「等人来登录」，灰色才是「机器没在跑」。 */
+.status-pill.locked{color:#f7cf83;border:1px solid #7a5b1f;background:#2b2110}
+aside{display:flex;min-height:0;flex-direction:column;background:#101c2b;border:1px solid var(--line);padding:var(--s-100) var(--s-100) 0}
+.section-heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:var(--s-100)}
+#resource-count{font-size:var(--text-xs);line-height:var(--lh-xs);color:#91a5ba}
+.tabs{display:flex;border-bottom:1px solid #34465d;margin-bottom:var(--s-100)}
+.tabs button{flex:1;border:0;border-radius:0;background:none;color:#92a6bd;padding:var(--s-75) var(--s-50)}
+.tabs [aria-selected=true]{color:#7cd6e5;border-bottom:2px solid #7cd6e5;background:#173041}
+.search{display:flex;align-items:center;background:#0b1725;border:1px solid #34465d;border-radius:var(--r-md);padding:0 var(--s-75);gap:var(--s-75);font-size:var(--text-xs);line-height:var(--lh-xs);color:#92a6bd}
+.search input{width:100%;min-width:0;background:none;color:#dfebf7;border:0;padding:var(--s-75) 0}
+/* 焦点环画在外层容器上：输入框本身去环，避免整块搜索条出现两层描边。 */
+.search input:focus{outline:none}
+.search:focus-within{outline:var(--ring);outline-offset:2px}
+.muted{font-size:var(--text-xs);line-height:var(--lh-xs);color:#93a6bb}
+#list-hint{padding:var(--s-75) 0}
+/* 当前筛选条：chip 在大屏里，左侧列表必须自证"为什么被收窄" */
+.filter-banner{display:flex;align-items:center;gap:var(--s-50);justify-content:space-between;margin:0 0 var(--s-75);padding:var(--s-50) var(--s-75);border:1px solid #2f5570;background:#12304099;color:#a9d8e4;font-size:var(--text-xs);line-height:var(--lh-xs);border-radius:var(--r-sm)}
+.filter-banner span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.filter-banner[hidden]{display:none}
+.filter-banner .text-button{padding:var(--s-25) var(--s-50);flex:none}
+#resource-list{overflow:auto;flex:1;min-height:70px;padding-bottom:var(--s-100);scrollbar-width:thin;scrollbar-color:#35506b transparent}
+.resource{display:block;text-align:left;width:100%;padding:var(--s-75) var(--s-100);margin-bottom:var(--s-50);background:#142438;border-color:transparent;border-radius:var(--r-sm)}
+.resource.active{background:#1b4053;border-color:#4e9db4;box-shadow:inset 2px 0 #62d5e8}
+.resource strong{display:block;font-size:var(--text-xs);line-height:var(--lh-xs);font-weight:500;overflow-wrap:anywhere}
+.resource small{display:block;font-size:var(--text-xs);line-height:var(--lh-xs);font-weight:400;color:#8fa7bc;margin-top:var(--s-25);overflow-wrap:anywhere}
+.resource.unavailable{opacity:.65}
+#selection{min-height:0;overflow:auto;padding:var(--s-200);background:#101d2c;border:1px solid var(--line);scrollbar-width:thin}
+/* 大屏模式：值班挂墙时只留三维与数据舱，左右栏收起（不销毁，切回即恢复）。
+   必须显式指定 grid-column/row：aside 与 #selection 一旦 display:none 退出占位，
+   自动排布会把 #viewport 塞进第 1 列（宽 0），三维画布随之塌成 0 宽。 */
+#app.screen-mode{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) var(--analytics-h, clamp(200px,24vh,280px)) 26px}
+#app.screen-mode aside,#app.screen-mode #selection{display:none}
+#app.screen-mode #viewport{grid-column:1;grid-row:1}
+#app.screen-mode #analytics{grid-column:1;grid-row:2;grid-template-rows:repeat(2,minmax(0,1fr))}
+#app.screen-mode footer{grid-column:1;grid-row:3}
+#screen-mode[aria-pressed=true]{background:#1d5667;border-color:#61d4e7;color:#bbf1fa}
+dl{margin:0;font-size:var(--text-xs);line-height:var(--lh-xs);display:grid;grid-template-columns:84px minmax(0,1fr);gap:var(--s-50) var(--s-100)}
+dt{color:#829bb4}
+dd{margin:0;overflow-wrap:anywhere;color:#d3e0ed;font-family:var(--cc-mono);font-variant-numeric:tabular-nums}
+#viewport{position:relative;min-width:0;min-height:0;overflow:hidden;background:#111e2e}
+canvas{display:block;width:100%;height:100%;touch-action:none}
+.viewport-tools{position:absolute;z-index:2;left:var(--s-200);right:var(--s-200);top:var(--s-200);display:flex;align-items:center;gap:var(--s-75);pointer-events:none;flex-wrap:wrap}
+.viewport-tools>*{pointer-events:auto}
+.viewport-tools>span{margin-right:auto;background:#0e1b2cdd;border:1px solid #344b65;padding:var(--s-50) var(--s-75);border-radius:var(--r-md);font-size:var(--text-xs);line-height:var(--lh-xs);max-width:58%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.viewport-tools label{background:#0e1b2cdd;border:1px solid #344b65;padding:var(--s-50) var(--s-75);border-radius:var(--r-md);font-size:var(--text-xs);line-height:var(--lh-xs);white-space:nowrap}
+.viewport-tools button{background:#0e1b2cdd;padding:var(--s-50) var(--s-75)}
+input[type=checkbox]{accent-color:#6ed6e7;vertical-align:middle}
+#message{position:absolute;z-index:3;left:50%;top:50%;transform:translate(-50%,-50%);background:#0d1a2bef;border:1px solid #3b526b;border-radius:var(--r-xl);padding:var(--s-200) var(--s-300);max-width:85%;font-size:var(--text-sm);line-height:var(--lh-sm);white-space:pre-wrap;overflow-wrap:anywhere}
+#message.error{border-color:#b87662;color:#ffcfbb}
+#message[hidden]{display:none}
+.viewport-bottom{position:absolute;bottom:var(--s-100);right:var(--s-100);display:flex;gap:var(--s-100);justify-content:flex-end;align-items:center;max-width:calc(100% - 320px);padding:var(--s-25) var(--s-75);border-radius:var(--r-md);background:#08131fb8;color:#a8bed3;font-size:var(--text-xs);line-height:var(--lh-xs);pointer-events:none}
+/* 操作提示贴右下角：左下角被仿真控制浮层占用，两者不能再抢同一行。 */
+.viewport-bottom span{white-space:nowrap}
+footer{grid-column:1/-1;display:flex;justify-content:space-between;gap:var(--s-100);align-items:center;padding:0 var(--s-200);background:#0c1724;border-top:1px solid var(--line);font-size:var(--text-xs);line-height:var(--lh-xs);color:#829ab2}
+#audit{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+/* ── 数据大屏：6 列 × 2 行固定版式，保证 1920×1080 与 1600×900 都不出现滚动 ── */
+#analytics{position:relative;grid-column:1/-1;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:var(--s-100);padding:var(--s-200) var(--s-100) var(--s-100);background:#0b1623;border-top:1px solid var(--line);min-height:0}
+/* 底部数据舱与三维之间的拖拽分隔条：拖动改 --analytics-h（悬停高亮），点按钮折叠/展开。 */
+.analytics-split{position:absolute;top:-5px;left:0;right:0;height:10px;display:flex;align-items:center;justify-content:center;cursor:row-resize;touch-action:none;z-index:6}
+.analytics-split::before{content:"";position:absolute;left:0;right:0;top:4px;height:2px;background:#2b4a63;transition:background var(--dur-fast) var(--ease-base)}
+.analytics-split:hover::before,.analytics-split.dragging::before{background:#5cc7dd}
+.analytics-split button{position:relative;width:120px;border:1px solid #2b4a63;border-radius:var(--r-full);background:#0e1a28;color:#8fb0c6;font-size:var(--text-xs);line-height:var(--lh-xs);letter-spacing:.06em;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:var(--s-50);padding:var(--s-25) var(--s-75)}
+.analytics-split button:hover{border-color:#5cc7dd;color:#cdeef7}
+.analytics-split button .chev{display:inline-block;transition:transform var(--dur-fast) var(--ease-base)}
+#app.analytics-collapsed .analytics-split button .chev{transform:rotate(180deg)}
+/* 折叠态：数据舱收成顶部一条，三维随之占满剩余高度；面板体隐藏但 DOM 保留，展开即复原。 */
+#app.analytics-collapsed{grid-template-rows:minmax(0,1fr) var(--analytics-strip, 30px) 28px}
+#app.analytics-collapsed #analytics{padding:0;overflow:hidden;border-top-width:0}
+#app.analytics-collapsed .kpi-grid,#app.analytics-collapsed .analytics-panel{display:none}
+#app.screen-mode.analytics-collapsed{grid-template-rows:minmax(0,1fr) var(--analytics-strip, 30px) 26px}
+.analytics-panel{min-width:0;min-height:0;overflow:hidden;display:flex;flex-direction:column;padding:var(--s-100);border:1px solid #263b50;border-radius:var(--r-md);background:#12202f}
+.analytics-panel>.panel-heading~*{min-height:0}
+.panel-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:var(--s-100);margin-bottom:var(--s-100);flex:none}
+.panel-heading h2{margin:0;font-size:var(--text-xs);line-height:var(--lh-xs)}
+.panel-heading small{display:block;margin-top:var(--s-25);font-size:var(--text-xs);line-height:var(--lh-xs);color:#8299b2}
+.text-button{padding:var(--s-25) var(--s-75);font-size:var(--text-xs);line-height:var(--lh-xs);background:transparent;border-color:#33485f;color:#8fc8da}
+.text-button:hover{background:#173040}
+
+.kpi-grid{grid-column:1/span 2;grid-row:1/span 2;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(3,minmax(0,1fr));gap:var(--s-100);min-height:0}
+.kpi-card{position:relative;display:flex;flex-direction:column;justify-content:center;padding:var(--s-100);border:1px solid #263b50;border-radius:var(--r-md);background:#142438;overflow:hidden}
+.kpi-card:before{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:#3987e5}
+.kpi-card.accent:before{background:#55d6e8}
+.kpi-card.warning:before{background:#f2b84b}
+.kpi-card span{font-size:var(--text-xs);line-height:var(--lh-xs);color:#9db3c9;letter-spacing:.04em}
+.kpi-card strong{font-size:var(--text-2xl);line-height:var(--lh-2xl);margin:var(--s-25) 0 var(--s-25);font-weight:600;letter-spacing:.02em;font-variant-numeric:tabular-nums}
+.kpi-card.accent strong{color:#8ceaf6}
+.kpi-card.warning strong{color:#f7cf83}
+.kpi-card small{font-size:var(--text-xs);line-height:var(--lh-xs);color:#7d95ab}
+.speed-panel{grid-column:3;grid-row:1}
+.status-panel{grid-column:4;grid-row:1}
+.trends-panel{grid-column:5;grid-row:1}
+.alarms-panel{grid-column:6;grid-row:1}
+.hierarchy-panel{grid-column:3/span 2;grid-row:2}
+.events-panel{grid-column:5/span 2;grid-row:2}
+
+.speed-bars{display:flex;flex-direction:column;gap:var(--s-75);overflow:auto;flex:1;min-height:0}
+.speed-row{display:grid;grid-template-columns:minmax(96px,.9fr) minmax(40px,1fr) 62px;align-items:center;gap:var(--s-75);font-size:var(--text-xs);line-height:var(--lh-xs);cursor:pointer}
+.speed-row:hover span{color:#8ceaf6}
+.speed-row>span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#b8c8d9}
+.speed-row output{text-align:right;color:#a9bed1;font-variant-numeric:tabular-nums}
+.speed-track{height:5px;border-radius:var(--r-sm);background:#1e3145;overflow:hidden}
+/* 数据驱动的长度用 scaleX 表达：动画只走 transform，不逐帧触发布局。 */
+.speed-track i{display:block;height:100%;width:100%;transform-origin:left center;background:#3987e5;transition:transform var(--dur-fast) var(--ease-base)}
+.table-wrap{overflow:auto;flex:1;min-height:0;font-size:var(--text-xs);line-height:var(--lh-xs)}
+.table-wrap table{width:100%;border-collapse:collapse}
+.table-wrap th,.table-wrap td{text-align:left;padding:var(--s-50) var(--s-75);border-bottom:1px solid #263b50;white-space:nowrap}
+.table-wrap th{color:#8ea5bc;font-weight:500;position:sticky;top:0;background:#0e1a28}
+
+.status-distribution{display:flex;height:9px;gap:var(--s-25);margin:var(--s-50) 0 var(--s-100);border-radius:var(--r-sm);overflow:hidden;background:#1c2d40;flex:none}
+/* 三段占比条是"部分—整体"关系，用 width 表示份额本身，不做补间动画。 */
+.status-distribution i{display:block}
+#status-idle-bar{background:#3987e5;width:100%}
+#status-moving-bar{background:#3ed598;width:0}
+#status-limit-bar{background:#f2b84b;width:0}
+/* 三个状态并排一行：竖直排列在 122px 高的面板里会挤掉数据源说明 */
+.status-legend{display:flex;flex-direction:row;flex-wrap:wrap;gap:var(--s-50) var(--s-100);font-size:var(--text-xs);line-height:var(--lh-xs);color:#b8c9d8;flex:none}
+.status-legend span{white-space:nowrap}
+/* 单行边界声明：多行会把 122px 高面板里的正文挤没，完整句子放 title */
+.honesty-note{margin-top:auto;padding-top:var(--s-75);border-top:1px solid #263b50;display:flex;align-items:baseline;gap:var(--s-75);min-width:0;flex:none;flex-wrap:wrap}
+.honesty-note strong{font-size:var(--text-xs);line-height:var(--lh-xs);color:#8fc8da;white-space:nowrap;flex:none}
+.honesty-note p{margin:0;font-size:var(--text-xs);line-height:var(--lh-xs);color:#8aa0b6;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.live-dot{font-size:var(--text-xs);line-height:var(--lh-xs);color:#6ed6e7;letter-spacing:.1em}
+
+/* 趋势 */
+.trend-charts{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(2,minmax(52px,auto));gap:var(--s-75)}
+.trend-card{display:flex;flex-direction:column;justify-content:space-between;padding:var(--s-75);border:1px solid #233749;border-radius:var(--r-md);background:#0d1a28;min-width:0;min-height:0;overflow:hidden}
+.trend-head{display:flex;align-items:baseline;justify-content:space-between;gap:var(--s-75)}
+.trend-head span{font-size:var(--text-xs);line-height:var(--lh-xs);color:#93a9be;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.trend-head b{font-size:var(--text-xs);line-height:var(--lh-xs);color:#cfe6f4;font-variant-numeric:tabular-nums;font-family:var(--cc-mono)}
+.trend-card svg{display:block;width:100%;height:26px;flex:none}
+.trend-charts>.muted{grid-column:1/-1;align-self:center;text-align:center}
+
+/* 仿真控制：浮在视口左下，不占大屏格子（大屏格子留给只读指标） */
+.console-panel{position:absolute;z-index:2;left:var(--s-200);bottom:var(--s-400);width:264px;margin:0;padding:var(--s-100);border:1px solid #2f4a61;border-radius:var(--r-lg);background:#0b1826f2}
+.console-head{display:flex;align-items:center;justify-content:space-between;gap:var(--s-100);margin-bottom:var(--s-75)}
+.console-title{font-size:var(--text-xs);line-height:var(--lh-xs);font-weight:600;color:#a8ccd8;letter-spacing:.06em}
+.console-actions{display:flex;flex-wrap:wrap;gap:var(--s-50)}
+.console-actions button{padding:var(--s-50) var(--s-75);background:#152a3d;border-color:#33506a}
+.console-actions button:hover{background:#1d3d55}
+.console-note{margin-top:var(--s-75);font-size:var(--text-xs);line-height:var(--lh-xs);color:#869cb2}
+
+/* 多层分类 */
+.hierarchy{flex:1;min-height:0;overflow:auto;display:flex;flex-direction:column;gap:var(--s-100)}
+.hierarchy-groups{display:flex;flex-direction:column;gap:var(--s-100)}
+.hierarchy-group h3{margin:0 0 var(--s-75);font-size:var(--text-xs);line-height:var(--lh-xs);font-weight:500;color:#8299b2;letter-spacing:.06em}
+.hierarchy-chips{display:flex;flex-wrap:wrap;gap:var(--s-50)}
+.chip{padding:var(--s-50) var(--s-75);font-size:var(--text-xs);line-height:var(--lh-xs);border-radius:var(--r-full);background:#142438;border-color:#2c4358;color:#aec4d6}
+.chip:hover{background:#1d3b52;border-color:#4a7f99}
+.chip.active{background:#1d5667;border-color:#61d4e7;color:#d6f6fb}
+
+/* 告警 */
+.alarm-count{font-size:var(--text-xs);line-height:var(--lh-xs);font-weight:600;color:#f2b84b;font-variant-numeric:tabular-nums;font-family:var(--cc-mono)}
+.alarm-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:var(--s-50);overflow:auto;flex:1;min-height:0}
+.alarm-list li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:var(--s-75);padding:var(--s-50) var(--s-75);border-radius:var(--r-sm);background:#0d1a28;font-size:var(--text-xs);line-height:var(--lh-xs);cursor:pointer;color:#b9cada}
+.alarm-list li:hover{background:#16324a}
+.alarm-list b{font-weight:600;text-align:center;border-radius:var(--r-sm);font-size:var(--text-xs);line-height:var(--lh-xs)}
+.alarm-critical b{background:#4a1f1c;color:#ffb0a4}
+.alarm-warning b{background:#443214;color:#f7cf83}
+.alarm-info b{background:#163246;color:#9ed2e6}
+.alarm-list li.alarm-empty{cursor:default;color:#7991aa;grid-template-columns:1fr}
+.alarm-list li.alarm-empty:hover{background:#0d1a28}
+/* 告警工作状态（W3 账本）：确认是值班员的动作，面板要能看出这条还欠一个签名。 */
+.alarm-head-tools{display:flex;align-items:center;gap:var(--s-75)}
+.alarm-state{grid-column:2;font-family:var(--cc-mono);font-variant-numeric:tabular-nums;color:#f7cf83}
+.alarm-acked{background:#0b1725}
+.alarm-acked .alarm-state{color:#63c9a6}
+.alarm-audit{list-style:none;margin:var(--s-75) 0 0;padding:0;display:flex;flex-direction:column;gap:2px;max-height:38%;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#35506b transparent}
+.alarm-audit li{display:grid;grid-template-columns:64px 48px minmax(0,1fr);gap:var(--s-50);padding:2px var(--s-50);font-size:var(--text-xs);line-height:var(--lh-xs);color:#9fb4c7;border-radius:var(--r-sm)}
+.alarm-audit li:nth-child(odd){background:#0b1725}
+.alarm-audit time{font-family:var(--cc-mono);font-variant-numeric:tabular-nums;color:#6f8aa5}
+.alarm-audit b{font-weight:600;text-align:center;border-radius:var(--r-sm)}
+.alarm-audit b[data-action="ack"],.alarm-audit b[data-action="unack"]{background:#163246;color:#9ed2e6}
+.alarm-audit b[data-action="raise"],.alarm-audit b[data-action="rearm"]{background:#443214;color:#f7cf83}
+.alarm-audit b[data-action="clear"]{background:#123328;color:#63c9a6}
+.alarm-audit b[data-action="reject"]{background:#4a1f1c;color:#ffb0a4}
+.alarm-audit li.alarm-empty{color:#7991aa;grid-template-columns:1fr}
+
+/* 事件 */
+#sim-events{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:var(--s-75);overflow:auto;flex:1;min-height:0}
+#sim-events li{display:grid;grid-template-columns:52px 1fr;gap:var(--s-75);padding-bottom:var(--s-75);border-bottom:1px solid #1f3246;font-size:var(--text-xs);line-height:var(--lh-xs)}
+#sim-events time{color:#6f8da8;font-variant-numeric:tabular-nums;font-family:var(--cc-mono)}
+#sim-events span{color:#b9cada;overflow-wrap:anywhere}
+
+/* 关节手动控制（P2 取证依赖：行结构、strong 文本、number input、按钮顺序都不能改） */
+.joint-list{list-style:none;margin:0 0 var(--s-200);padding:0;display:flex;flex-direction:column;gap:var(--s-75)}
+.joint-list li{background:#0d1927;border:1px solid #30465f;border-radius:var(--r-md);padding:var(--s-100)}
+.joint-list strong{display:block;font-size:var(--text-xs);line-height:var(--lh-xs);font-weight:500;color:#8ee4f3;overflow-wrap:anywhere}
+.joint-list small{display:block;margin-top:var(--s-50);font-size:var(--text-xs);line-height:var(--lh-xs);color:#93a6bb;overflow-wrap:anywhere}
+.sim-controls{margin:var(--s-200) 0;padding:var(--s-100);border:1px solid #2d5265;border-radius:var(--r-lg);background:#112b39}
+.badge.local{padding:var(--s-25) var(--s-50);font-size:var(--text-xs);line-height:var(--lh-xs)}
+.joint-control{display:grid;grid-template-columns:minmax(0,1fr) 78px;gap:var(--s-75);margin-bottom:var(--s-100);padding-bottom:var(--s-100);border-bottom:1px solid #254052}
+.joint-control-head{grid-column:1/-1;display:flex;justify-content:space-between;gap:var(--s-100);align-items:center}
+.joint-control-head strong{font-size:var(--text-xs);line-height:var(--lh-xs);color:#bce4ec;overflow-wrap:anywhere}
+.joint-control-head output{font-size:var(--text-xs);line-height:var(--lh-xs);color:#77e2ed;font-variant-numeric:tabular-nums;font-family:var(--cc-mono)}
+.joint-control input[type=range]{grid-column:1/-1;width:100%;accent-color:#55d6e8;height:4px}
+.joint-control input[type=number]{width:78px;background:#0b1826;border:1px solid #36536a;border-radius:var(--r-sm);color:#d5e7f2;padding:var(--s-50) var(--s-75);font-size:var(--text-xs);line-height:var(--lh-xs)}
+.joint-control .joint-meta{grid-column:1/-1;font-size:var(--text-xs);line-height:var(--lh-xs);color:#7d95ab;overflow-wrap:anywhere}
+.joint-actions{display:flex;gap:var(--s-50);justify-content:flex-end}
+.joint-actions button{padding:var(--s-50) var(--s-75)}
+.notice{padding:var(--s-75) var(--s-100);border:1px solid #2b4a63;background:#112437;color:#8fa9bf;font-size:var(--text-xs);line-height:var(--lh-xs);border-radius:var(--r-md)}
+.notice.warning{border-color:#7a5d24;color:#e5c88e}
+
+/* 1500 以下：仍保持 6 列 × 2 行，只收窄栏宽与内边距，避免把面板压成一条缝 */
+@media(max-width:1500px){#app{grid-template-columns:262px minmax(320px,1fr) 320px;grid-template-rows:minmax(0,1fr) var(--analytics-h, clamp(220px,28vh,300px)) 28px}#analytics{gap:var(--s-75);padding:var(--s-200) var(--s-75) var(--s-75)}.analytics-panel{padding:var(--s-75) var(--s-100)}.kpi-card{padding:var(--s-75)}.kpi-card strong{font-size:var(--text-xl);line-height:var(--lh-xl)}.console-panel{width:248px}}
+/* 1250 以下：大屏改为可纵向滚动，面板不再被压扁，多层分类也不隐藏 */
+@media(max-width:1250px){.console-panel{width:236px;padding:var(--s-75)}#app{grid-template-columns:228px minmax(280px,1fr) 268px;grid-template-rows:minmax(0,1fr) var(--analytics-h, 300px) 28px}#analytics{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:152px 152px 176px 200px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#35506b transparent}.kpi-grid{grid-column:1/span 2;grid-row:1/span 2}.speed-panel{grid-column:3;grid-row:1}.status-panel{grid-column:3;grid-row:2}.trends-panel{grid-column:1;grid-row:3}.alarms-panel{grid-column:2;grid-row:3}.hierarchy-panel{grid-column:3;grid-row:3}.events-panel{grid-column:1/span 3;grid-row:4}.source-status{display:none}h1{font-size:var(--text-xs);line-height:var(--lh-xs)}.brand strong{font-size:var(--text-sm);line-height:var(--lh-sm)}}
+@media(max-width:900px){#app{grid-template-columns:200px minmax(260px,1fr) 270px}header{padding:0 var(--s-100)}.brand strong{font-size:var(--text-xs);line-height:var(--lh-xs)}nav button{padding:var(--s-50) var(--s-75);font-size:var(--text-xs);line-height:var(--lh-xs)}#analytics{gap:var(--s-75);padding:var(--s-75)}.speed-row{grid-template-columns:minmax(96px,1fr) minmax(40px,1fr) 56px}}
+@media(max-width:650px){#view-overview{overflow-y:auto;overscroll-behavior:contain}#app{height:auto;min-height:100%;display:flex;flex-direction:column}header{flex-wrap:wrap;gap:var(--s-75);padding:var(--s-75) var(--s-100)}nav{width:100%}nav button{flex:1}aside{height:310px;flex:none}#viewport{height:58vh;min-height:420px;flex:none}#selection{max-height:none;overflow:visible}#analytics{display:grid;grid-template-columns:1fr;grid-template-rows:none;padding:var(--s-75)}.kpi-grid,.speed-panel,.status-panel,.trends-panel,.alarms-panel,.hierarchy-panel,.events-panel{grid-column:1;grid-row:auto}
+.console-panel{position:static;width:auto;left:auto;bottom:auto;order:2}.kpi-grid{height:210px}.analytics-panel{min-height:150px;max-height:240px}.viewport-tools{left:var(--s-100);right:var(--s-100);top:var(--s-100);flex-wrap:wrap}.viewport-tools>span{max-width:100%;width:100%}.viewport-bottom{left:var(--s-100);font-size:var(--text-xs);line-height:var(--lh-xs)}footer{min-height:36px;padding:var(--s-50) var(--s-75)}#audit{display:none}}
+
+/* ══ 流水线优先驾驶舱（2026-11-22）══════════════════════════════════════════
+   三维产线铺满整个视图；资源导航、设备详情、数据舱全部改为浮在场景之上的图层，
+   实时数据不再长期占屏：常驻的只有底部一条 KPI，其余按需展开。
+   只重排层叠与定位，所有数据绑定 id 原样保留（dashboard.ts 用 getElementById 取值）。 */
+#app{position:relative;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr);
+  --ov-top:var(--s-200);--ov-gap:var(--s-100);--ov-panel-w:288px;--ov-drawer-w:352px;--ov-strip-h:112px;--ov-foot-h:28px;
+  /* 数据舱展开时要容得下 2×3 面板：30vh 在 720 投影上只有 216px，六块面板全被压成半截。 */
+  --analytics-h:clamp(300px,44vh,430px);
+  --ov-strip-b:calc(var(--ov-foot-h) + var(--ov-gap));
+  --ov-bar:calc(var(--ov-foot-h) + var(--ov-strip-h) + var(--ov-gap) * 2)}
+#app>*{grid-area:1/1;min-width:0;min-height:0}
+#viewport{position:relative;z-index:0}
+#app #analytics,#app.screen-mode #analytics,#app.analytics-collapsed #analytics,#app.screen-mode.analytics-collapsed #analytics{grid-area:1/1}
+#app footer,#app.screen-mode footer,#app.analytics-collapsed footer{grid-area:1/1;align-self:end;justify-self:stretch;height:var(--ov-foot-h)}
+#app,#app.screen-mode,#app.analytics-collapsed,#app.screen-mode.analytics-collapsed{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr)}
+/* 工具条给浮层让位：面板与抽屉占住的左右两侧不再压住场景标签和视图按钮。 */
+#app .viewport-tools{padding-left:calc(var(--ov-panel-w) + var(--ov-gap))}
+#app.panel-hidden .viewport-tools{padding-left:0}
+#app.selection-open .viewport-tools{padding-right:calc(var(--ov-drawer-w) + var(--ov-gap))}
+
+/* 左：场景资源面板（默认展开，可收起让位给产线） */
+#app aside{z-index:20;justify-self:start;align-self:stretch;position:relative;width:var(--ov-panel-w);
+  margin:var(--ov-top) var(--ov-gap) var(--ov-bar) var(--ov-gap);background:#0e1a29f0;
+  border:1px solid var(--line);border-radius:var(--r-xl);box-shadow:0 18px 46px #00000059;backdrop-filter:blur(10px);
+  transition:transform var(--dur-base) var(--ease-base),opacity var(--dur-fast) var(--ease-base),visibility 0s 0s}
+#app.panel-hidden aside{transform:translateX(calc(-100% - var(--ov-gap) * 2));opacity:0;visibility:hidden;pointer-events:none;
+  transition:transform var(--dur-base) var(--ease-base),opacity var(--dur-fast) var(--ease-base),visibility 0s var(--dur-base)}
+#panel-toggle[aria-pressed=true]{background:#1d5667;border-color:#61d4e7;color:#bbf1fa}
+
+/* 右：设备详情抽屉（选中设备即滑出，可关闭） */
+#app #selection{z-index:26;justify-self:end;align-self:stretch;width:var(--ov-drawer-w);
+  margin:var(--ov-top) var(--ov-gap) var(--ov-bar) var(--ov-gap);background:#0e1a29f7;
+  border:1px solid var(--line);border-radius:var(--r-xl);box-shadow:0 18px 46px #00000059;backdrop-filter:blur(10px);
+  transform:translateX(calc(100% + var(--ov-gap) * 2));opacity:0;visibility:hidden;pointer-events:none;
+  transition:transform var(--dur-base) var(--ease-base),opacity var(--dur-fast) var(--ease-base),visibility 0s var(--dur-base)}
+#app.selection-open #selection{transform:none;opacity:1;visibility:visible;pointer-events:auto;transition:transform var(--dur-base) var(--ease-base),opacity var(--dur-fast) var(--ease-base),visibility 0s 0s}
+#selection-close{z-index:27;position:absolute;top:calc(var(--ov-top) + var(--s-75));right:calc(var(--ov-gap) + var(--s-75));
+  width:28px;height:28px;padding:0;line-height:1;border-radius:var(--r-lg);background:#152a3d;border-color:#33506a;
+  opacity:0;visibility:hidden;pointer-events:none;transition:opacity var(--dur-fast) var(--ease-base),background var(--dur-fast) var(--ease-base),visibility 0s var(--dur-fast)}
+#app.selection-open #selection-close{opacity:1;visibility:visible;pointer-events:auto;transition-delay:0s}
+
+/* 底：可收起的数据舱（六面板，收起时整体移出画外） */
+#app #analytics{z-index:22;justify-self:stretch;align-self:end;position:relative;height:var(--analytics-h, clamp(220px,30vh,330px));max-height:min(54vh,460px);
+  grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(184px,auto));padding:var(--s-100);
+  overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#35506b transparent;
+  margin:0 var(--ov-gap) var(--ov-bar) calc(var(--ov-gap) * 2 + var(--ov-panel-w));
+  background:#0b1623f2;border:1px solid var(--line);border-radius:var(--r-xl);box-shadow:0 -12px 40px #00000059;backdrop-filter:blur(10px);
+  transform:translateY(calc(var(--ov-bar) + 100% + var(--ov-gap) * 2));opacity:0;visibility:hidden;pointer-events:none;
+  transition:transform var(--dur-base) var(--ease-base),opacity var(--dur-fast) var(--ease-base),visibility 0s var(--dur-base)}
+#app:not(.analytics-collapsed) #analytics{transform:none;opacity:1;visibility:visible;pointer-events:auto;transition:transform var(--dur-base) var(--ease-base),opacity var(--dur-fast) var(--ease-base),visibility 0s 0s}
+#app.panel-hidden #analytics{margin-left:var(--ov-gap)}
+#app.selection-open #analytics{margin-right:calc(var(--ov-gap) * 2 + var(--ov-drawer-w))}
+/* 六面板原本按 6 列版式逐格定位；数据舱改成 3×2 后必须交回自动排布，否则左半区空掉。 */
+#app #analytics>.analytics-panel{grid-column:auto;grid-row:auto}
+#app .search span{flex:none;white-space:nowrap}
+#app.analytics-collapsed #analytics{padding:var(--s-100);overflow:hidden}
+#app:not(.analytics-collapsed) .viewport-bottom{opacity:0}
+.analytics-split{border-radius:var(--r-xl) var(--r-xl) 0 0}
+
+/* 常驻 HUD 条：KPI · 仿真控制 · 数据舱开关 */
+#hud-strip{z-index:28;align-self:end;justify-self:stretch;display:flex;align-items:stretch;gap:var(--ov-gap);
+  height:var(--ov-strip-h);margin:0 var(--ov-gap) var(--ov-strip-b)}
+#app .hud-strip .kpi-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:minmax(0,1fr);gap:var(--ov-gap);flex:1 1 auto;min-width:0}
+#app.analytics-collapsed .hud-strip .kpi-grid{display:grid}
+.hud-strip .kpi-card{padding:var(--s-50) var(--s-100);background:#142438}
+.hud-strip .kpi-card strong{font-size:var(--text-xl);line-height:var(--lh-xl)}
+.hud-strip .kpi-card small{font-size:var(--text-xs);line-height:var(--lh-xs)}
+.hud-strip .console-panel{position:static;left:auto;bottom:auto;width:268px;flex:none;margin:0;padding:var(--s-75) var(--s-100);overflow:hidden;
+  background:#0b1826;border:1px solid #2f4a61;border-radius:var(--r-xl);backdrop-filter:blur(10px)}
+.hud-strip .console-head{margin-bottom:var(--s-50)}
+.hud-strip .console-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s-50)}
+.hud-strip .console-actions button{padding:var(--s-25) var(--s-50)}
+.hud-strip .console-note{margin-top:var(--s-50);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sheet-toggle{flex:none;width:120px;display:flex;align-items:center;justify-content:center;gap:var(--s-50);border-radius:var(--r-xl);
+  background:#12303f;border-color:#2f7f93;color:#a5e6f4;font-size:var(--text-xs);line-height:var(--lh-xs)}
+.sheet-toggle:hover{background:#1a4457;border-color:#61d4e7}
+.sheet-toggle .chev{display:inline-block;transition:transform var(--dur-base) var(--ease-base)}
+#app:not(.analytics-collapsed) .sheet-toggle .chev{transform:rotate(180deg)}
+
+/* 平面化背景（去掉面板渐变） */
+#analytics .analytics-panel,.hud-strip .kpi-card{background:#12202f}
+.sim-controls{background:#112b39}
+
+/* 跳转链接：键盘用户直达场景 */
+.skip-link{position:fixed;z-index:80;top:var(--s-100);left:var(--s-100);padding:var(--s-75) var(--s-100);border-radius:var(--r-lg);
+  background:#123a4a;border:1px solid #2f7f93;color:#aef0fa;font-size:var(--text-xs);line-height:var(--lh-xs);text-decoration:none;
+  transform:translateY(-200%);transition:transform var(--dur-fast) var(--ease-base)}
+.skip-link:focus{transform:none}
+
+@media(max-width:1250px){
+  #app{--ov-panel-w:250px;--ov-drawer-w:312px;--ov-strip-h:96px}
+  .hud-strip .kpi-grid{overflow-x:auto;grid-auto-flow:column;grid-auto-columns:minmax(120px,1fr);grid-template-columns:none}
+  .hud-strip .console-note{display:none}
+  #app #analytics{margin-left:var(--ov-gap);grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(3,minmax(184px,auto));overflow-y:auto}
+}
+@media(max-width:900px){
+  #app{--ov-panel-w:214px;--ov-drawer-w:280px;--ov-strip-h:92px}
+  #app #analytics{margin-right:var(--ov-gap)}
+  .hud-strip .console-panel{width:214px}
+}
+@media(max-width:1500px){
+  /* 1280 档：抽屉再宽也不该把 3×2 数据舱压到 620px（趋势卡会缩成 41px）——让不透明抽屉盖在舱上，舱保持原宽并可纵向滚动。 */
+  #app.selection-open #analytics{margin-right:var(--ov-gap)}
+}
+@media(prefers-reduced-motion:reduce){
+  #app aside,#app #selection,#app #analytics,.sheet-toggle .chev{transition:opacity var(--dur-fast) var(--ease-base)}
+  #app.panel-hidden aside,#app #selection,#app.analytics-collapsed #analytics,#app:not(.analytics-collapsed) #analytics,#app.selection-open #selection{transform:none}
+}
+/* 手机宽度（≤650）：浮层让位边距与 6 列 KPI 是为宽屏设计的，纵向堆叠后只会把内容压成 24px 一格。 */
+@media(max-width:650px){
+  #app aside,#app #selection,#app #analytics{margin-left:0;margin-right:0;margin-bottom:var(--s-75)}
+  /* 纵向堆叠后 align-self:end 的含义从「贴底」变成了「贴右」，浮层会缩到内容宽度并吊在右边。 */
+  #app #selection,#app #analytics,#app footer{align-self:stretch;justify-self:stretch;width:auto}
+  /* 宽屏让位浮层的 margin 调整在手机上会把数据舱压到 86px：抽屉与面板已改为进出文档流，不再需要让位。 */
+  #app.selection-open #analytics,#app.panel-hidden #analytics,#app.selection-open aside,#app.panel-hidden aside{margin-left:0;margin-right:0}
+  #app .viewport-tools{padding-left:0;padding-right:0}
+  #app.selection-open .viewport-tools{padding-right:0}
+  /* 数据舱在手机上按内容取高、面板纵向逐块排：宽屏的 240px 上限会把六块面板全部裁成半截。 */
+  #app #analytics{grid-template-columns:minmax(0,1fr);grid-auto-rows:max-content;height:auto;max-height:none;overflow:visible;padding:var(--s-75)}
+  #app #analytics>.analytics-panel{min-height:0;max-height:none;overflow:visible}
+  #app .trend-charts{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(72px,auto));flex:none}
+  #app .speed-row{grid-template-columns:minmax(96px,1.1fr) minmax(44px,1fr) 62px}
+  /* 面板与抽屉在手机上进出文档流：靠 transform 挪出画会留下一段 144px 的空档。 */
+  #app #selection{display:none}
+  #app.selection-open #selection{display:block;transform:none;opacity:1;visibility:visible;pointer-events:auto;width:auto}
+  /* 数据舱在手机上按展开/收起进出文档流：平移出画后继续占位会在页面上留一段空白。 */
+  #app.analytics-collapsed #analytics{display:none}
+  #app:not(.analytics-collapsed) #analytics{margin-top:var(--s-75)}
+  #app #hud-strip{flex-direction:column;align-items:stretch;align-self:stretch;height:auto}
+  /* 操作提示条的 max-width 是给宽屏让位面板用的，手机上会把整句挤到画外左侧。 */
+  .viewport-bottom{left:var(--s-100);right:var(--s-100);max-width:none;justify-content:flex-start;flex-wrap:wrap;gap:var(--s-50) var(--s-100)}
+  #app .hud-strip .kpi-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(3,minmax(52px,auto));flex:none;height:auto}
+  #app .hud-strip .console-panel{width:auto}
+}

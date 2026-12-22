@@ -1,0 +1,2391 @@
+{
+  "schemaVersion": 1,
+  "hashAlgorithm": "sha256",
+  "sourcePathBase": "repository root (parent of digital-twin-migration)",
+  "archivePathBase": "digital-twin-migration",
+  "sourceRoots": [
+    "public/models",
+    "public/part-assets",
+    "public/textures",
+    "assets/building-bake",
+    "examples/parts",
+    "libraries/containers"
+  ],
+  "policy": {
+    "included": "All regular files in the six source trees; relative paths retained.",
+    "excluded": [
+      "node_modules directories"
+    ],
+    "excludedDirectories": [],
+    "symlinks": "Error; never follow outside the local source trees.",
+    "packageDefinition": "JS/TS/JSON files under examples/parts and libraries/containers; all other package files are also copied."
+  },
+  "licensing": {
+    "status": "unverified",
+    "statement": "Archiving does not grant rights. Missing notices are recorded, not replaced or inferred. Found notices do not establish coverage of every asset.",
+    "searchScope": "Every archived source directory and its ancestors through the repository root; no node_modules or unrelated trees.",
+    "discovered": [],
+    "checks": [
+      {
+        "directory": ".",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "assets",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "assets/building-bake",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "examples",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "examples/parts",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "examples/parts/_shared",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "examples/parts/agv",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "examples/parts/barcode-scanner",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "examples/parts/belt-conveyor",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "examples/parts/blade-stop",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "examples/parts/bollards",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "examples/parts/box",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "examples/parts/box-spawner",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "examples/parts/chain-transfer",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "examples/parts/color-sensor",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "examples/parts/curved-conveyor",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "examples/parts/curved-roller",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "examples/parts/despawner",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "examples/parts/diffuse-sensor",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "examples/parts/diverter",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "examples/parts/fence",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "examples/parts/flex-conveyor",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "examples/parts/floor-marking",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "examples/parts/gantry",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "examples/parts/guardRail",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "examples/parts/laser-sensor",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "examples/parts/light-curtain",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "examples/parts/pallet",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "examples/parts/pallet-dispenser",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "examples/parts/palletSpawner",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "examples/parts/platform",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "examples/parts/push-button",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "examples/parts/rack",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "examples/parts/roller-conveyor",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "examples/parts/safety-gate",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "examples/parts/shape",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "examples/parts/six-axis-robot",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "examples/parts/spur-conveyor",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "examples/parts/spur-roller-conveyor",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "examples/parts/stack-light",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "examples/parts/stairs",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "examples/parts/stretch-wrapper",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "examples/parts/turntable-conveyor",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "examples/parts/unit-load",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "libraries",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "libraries/containers",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "libraries/containers/drum",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "libraries/containers/ibc-tote",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "libraries/containers/tote",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "public",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "public/models",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "public/models/building",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "public/models/building/lightmaps",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "public/models/building/textures",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "public/models/dockDoor",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "public/models/dockDoor/textures",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "public/models/gantry",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "public/models/sixaxis",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "public/part-assets",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      },
+      {
+        "directory": "public/textures",
+        "LICENSE": {
+          "status": "missing",
+          "paths": []
+        },
+        "THIRD_PARTY_NOTICES": {
+          "status": "missing",
+          "paths": []
+        }
+      }
+    ]
+  },
+  "summary": {
+    "files": 211,
+    "bytes": 46346318,
+    "counts": {
+      "GLB": 27,
+      "texture": 60,
+      "package-definition": 119,
+      "other": 5
+    }
+  },
+  "assets": [
+    {
+      "path": "source/raw/assets/building-bake/Personnel_Door.glb",
+      "source": "assets/building-bake/Personnel_Door.glb",
+      "sourceRoot": "assets/building-bake",
+      "category": "GLB",
+      "hash": "b8d4f426276f6370e1d08da892324991a1159df337bb57596dc68e105b7ed6f6",
+      "bytes": 299552
+    },
+    {
+      "path": "source/raw/assets/building-bake/Wall_A.glb",
+      "source": "assets/building-bake/Wall_A.glb",
+      "sourceRoot": "assets/building-bake",
+      "category": "GLB",
+      "hash": "1aa928c205a48ca76070bc824d8782e2c8d6b45fc9a3023f112bbf2e77f03203",
+      "bytes": 1047396
+    },
+    {
+      "path": "source/raw/assets/building-bake/Wall_B.glb",
+      "source": "assets/building-bake/Wall_B.glb",
+      "sourceRoot": "assets/building-bake",
+      "category": "GLB",
+      "hash": "6aef26e0b4d558686de114c8edabdfaf442a32845a3264b51a78bddf3daa7ba0",
+      "bytes": 1088588
+    },
+    {
+      "path": "source/raw/assets/building-bake/Wall_C.glb",
+      "source": "assets/building-bake/Wall_C.glb",
+      "sourceRoot": "assets/building-bake",
+      "category": "GLB",
+      "hash": "5a1bf9b9320fe2881011abd0e9708eec7920fb58d8165ec3f3c9d190ad2879ea",
+      "bytes": 95332
+    },
+    {
+      "path": "source/raw/assets/building-bake/Wall_D.glb",
+      "source": "assets/building-bake/Wall_D.glb",
+      "sourceRoot": "assets/building-bake",
+      "category": "GLB",
+      "hash": "fc3263a667ea9ca90fd40ab807b3eba7565bc87856d57b85586c17afa4b483ce",
+      "bytes": 179496
+    },
+    {
+      "path": "source/raw/assets/building-bake/stamp.json",
+      "source": "assets/building-bake/stamp.json",
+      "sourceRoot": "assets/building-bake",
+      "category": "other",
+      "hash": "369ed6a7ed9edf6df7d07d670cdc686e0ada2a72711f89c8bc8e4815509d30ee",
+      "bytes": 1751
+    },
+    {
+      "path": "source/raw/examples/parts/_shared/conveyorDrive.js",
+      "source": "examples/parts/_shared/conveyorDrive.js",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "33a9bdd8b3060b51e3eeadb67198d088cf5e08872267f70e2b7cea40aee0b335",
+      "bytes": 8720
+    },
+    {
+      "path": "source/raw/examples/parts/_shared/conveyorFriction.js",
+      "source": "examples/parts/_shared/conveyorFriction.js",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "068fa10be5091b3710a361aff783820b0286238863cdcda0442e0782f270ea14",
+      "bytes": 954
+    },
+    {
+      "path": "source/raw/examples/parts/_shared/conveyorUnits.js",
+      "source": "examples/parts/_shared/conveyorUnits.js",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "ef9b516402bb86400ea8dbca19fbc82cbe0d10ccfda95768201adb482d15bbe7",
+      "bytes": 2888
+    },
+    {
+      "path": "source/raw/examples/parts/_shared/guardArc.js",
+      "source": "examples/parts/_shared/guardArc.js",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "d41a66975481d56f99b75e92e55085b967c1de10f74c5a1ee3f87e93fc2c978b",
+      "bytes": 2889
+    },
+    {
+      "path": "source/raw/examples/parts/_shared/guardGaps.js",
+      "source": "examples/parts/_shared/guardGaps.js",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "e5d3e07b67d900567c630f56219bc5f6632e54045d4f4bb135c51a7f960addfa",
+      "bytes": 1712
+    },
+    {
+      "path": "source/raw/examples/parts/_shared/guardHolePanel.js",
+      "source": "examples/parts/_shared/guardHolePanel.js",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "9f00aec77cd9d465259cd3923a964957914776277ab9a2fabc36e1c59652c2ed",
+      "bytes": 2211
+    },
+    {
+      "path": "source/raw/examples/parts/_shared/guardMitre.js",
+      "source": "examples/parts/_shared/guardMitre.js",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "2a4f64edde04e8087af972f281c5a6c641bc1df6f2c0c94b946859bca2fcdedf",
+      "bytes": 5876
+    },
+    {
+      "path": "source/raw/examples/parts/_shared/hardware.js",
+      "source": "examples/parts/_shared/hardware.js",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "5f02ce1447b25d2dbe9d1d4154f145f6773c6747b0e3414ca6cd6cff148d4028",
+      "bytes": 7551
+    },
+    {
+      "path": "source/raw/examples/parts/_shared/legs.js",
+      "source": "examples/parts/_shared/legs.js",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "c41ee5cc36c9d9a11d2a1581febc978847d5147cbe05f0dccc33461095fd20bd",
+      "bytes": 5366
+    },
+    {
+      "path": "source/raw/examples/parts/_shared/rollerBed.js",
+      "source": "examples/parts/_shared/rollerBed.js",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "b96e1f938a39dd8063536f98c57a6f04520c4c8fdebf6a7db3ce688e9738d478",
+      "bytes": 10090
+    },
+    {
+      "path": "source/raw/examples/parts/_shared/rollerFrame.js",
+      "source": "examples/parts/_shared/rollerFrame.js",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "b8eb98987efadbae529815fd3057e7c3aacf85c13b2e79bad44f1541500587e7",
+      "bytes": 1650
+    },
+    {
+      "path": "source/raw/examples/parts/_shared/sensorOutlines.js",
+      "source": "examples/parts/_shared/sensorOutlines.js",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "7b0c15df17acf9c57b6404fe5faa2da241914108ec15f379cb23c8a83bd040ff",
+      "bytes": 781
+    },
+    {
+      "path": "source/raw/examples/parts/_shared/sensorPhotoeye.js",
+      "source": "examples/parts/_shared/sensorPhotoeye.js",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "3960fdf0921e76c847969ea7dc17e2e2501cbbdd54fe758b176ed8a754b4cedf",
+      "bytes": 7640
+    },
+    {
+      "path": "source/raw/examples/parts/agv/behavior.ts",
+      "source": "examples/parts/agv/behavior.ts",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "29decfb71577ad19fe3212b5c098dec2473a08ec90440c64bc07fa9a3b35ba6d",
+      "bytes": 15576
+    },
+    {
+      "path": "source/raw/examples/parts/agv/part.js",
+      "source": "examples/parts/agv/part.js",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "132d7333cc5ab398bc78d4e04cd5cae42ac6e070c545896e96aff9af553761e5",
+      "bytes": 25259
+    },
+    {
+      "path": "source/raw/examples/parts/agv/rig.json",
+      "source": "examples/parts/agv/rig.json",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "b1b07b592ef57680c9d3c202de9c18273ff4db04a04ee1427fced93e5861b044",
+      "bytes": 8069
+    },
+    {
+      "path": "source/raw/examples/parts/barcode-scanner/behavior.ts",
+      "source": "examples/parts/barcode-scanner/behavior.ts",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "1fea4d4f7081c5d7d9a9f77d02972c9412d925f30898020392d61671a193a8f0",
+      "bytes": 10870
+    },
+    {
+      "path": "source/raw/examples/parts/barcode-scanner/rig.json",
+      "source": "examples/parts/barcode-scanner/rig.json",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "0a04a763049e1b0c0e45d8c055659368460ca9077ac70adcfc3b2532293d6e23",
+      "bytes": 1565
+    },
+    {
+      "path": "source/raw/examples/parts/belt-conveyor/behavior.ts",
+      "source": "examples/parts/belt-conveyor/behavior.ts",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "4684a251ce88e4739cfe2e9f17dd58200ae0f000a306641939d963d154a37ef8",
+      "bytes": 73416
+    },
+    {
+      "path": "source/raw/examples/parts/belt-conveyor/part.js",
+      "source": "examples/parts/belt-conveyor/part.js",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "5322ecd3e9023c63990234158d0868083b200c0a9758c420069e48b8ad4cbcfc",
+      "bytes": 53450
+    },
+    {
+      "path": "source/raw/examples/parts/belt-conveyor/rig.json",
+      "source": "examples/parts/belt-conveyor/rig.json",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "db1b5a38b276d37d87d23039ba1d595f50a90314357d3dbc4e7f67f6fe22b73e",
+      "bytes": 370
+    },
+    {
+      "path": "source/raw/examples/parts/blade-stop/behavior.ts",
+      "source": "examples/parts/blade-stop/behavior.ts",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "a9fa81ce1ad5ff8fff95164fa1261f5781b35c21612e042052a344b3feb07ac0",
+      "bytes": 13392
+    },
+    {
+      "path": "source/raw/examples/parts/blade-stop/part.js",
+      "source": "examples/parts/blade-stop/part.js",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "f7e267ec6f89e665e179c5854ea45e062eedad9d964b660a15e50c3d83f1aadf",
+      "bytes": 16192
+    },
+    {
+      "path": "source/raw/examples/parts/blade-stop/rig.json",
+      "source": "examples/parts/blade-stop/rig.json",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "347bfb84c3627dbc36c6430e6965db5bec15c4dd69d6d9299ebc439f3ded82dd",
+      "bytes": 2733
+    },
+    {
+      "path": "source/raw/examples/parts/bollards/behavior.ts",
+      "source": "examples/parts/bollards/behavior.ts",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "e1092a83604ddd10bf9ab1cd5336f640e4276cb3c41158beec63cdbd1c89fba3",
+      "bytes": 5553
+    },
+    {
+      "path": "source/raw/examples/parts/bollards/rig.json",
+      "source": "examples/parts/bollards/rig.json",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "f4429a2909cceaf613336c179b5460998ab3d4a15bb76a041872f1ed89756c2b",
+      "bytes": 225
+    },
+    {
+      "path": "source/raw/examples/parts/box-spawner/behavior.ts",
+      "source": "examples/parts/box-spawner/behavior.ts",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "ba555463b18bd3d2dee1f5cba8d3c5b9274fae2c1089fa04a84c63395a9a8639",
+      "bytes": 13141
+    },
+    {
+      "path": "source/raw/examples/parts/box-spawner/rig.json",
+      "source": "examples/parts/box-spawner/rig.json",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "0c3fb3af9c4be7caa21180d33f2be80c3ed222e5f02bad15f0c66e28852082cf",
+      "bytes": 1164
+    },
+    {
+      "path": "source/raw/examples/parts/box/behavior.ts",
+      "source": "examples/parts/box/behavior.ts",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "2c3e0adff7ce530028c476167bfe2c146acab31b1b61797aac3dab1a976f1c9a",
+      "bytes": 1641
+    },
+    {
+      "path": "source/raw/examples/parts/box/rig.json",
+      "source": "examples/parts/box/rig.json",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "0f01e6a122eafdb8bf17b07bd09411760b0c6278c6cd57236f8ebc5c98f43812",
+      "bytes": 230
+    },
+    {
+      "path": "source/raw/examples/parts/chain-transfer/behavior.ts",
+      "source": "examples/parts/chain-transfer/behavior.ts",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "539ccc73eaa2879fb3c0f7acdf36d2cbf97114743144c084978b9e8c2812ecb6",
+      "bytes": 18862
+    },
+    {
+      "path": "source/raw/examples/parts/chain-transfer/part.js",
+      "source": "examples/parts/chain-transfer/part.js",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "16b1ff87870cc2c9ee051690866e95e94dd76b77447509291f3435675a1185ba",
+      "bytes": 21191
+    },
+    {
+      "path": "source/raw/examples/parts/chain-transfer/rig.json",
+      "source": "examples/parts/chain-transfer/rig.json",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "534d6990bd74afe91b8117a446bb16a2da991ae66fcbd57db85a635ec5eb2d90",
+      "bytes": 2186
+    },
+    {
+      "path": "source/raw/examples/parts/color-sensor/behavior.ts",
+      "source": "examples/parts/color-sensor/behavior.ts",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "743003a6384a109c12d5dc10e4fd02b9c6abaa65a1c1d69c0274dbc6ac29ac7f",
+      "bytes": 11591
+    },
+    {
+      "path": "source/raw/examples/parts/color-sensor/part.js",
+      "source": "examples/parts/color-sensor/part.js",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "d8bc2c60b8e51872863db0787f49a926ea93f6d162ffe99ace48c5c56a31ad4b",
+      "bytes": 6123
+    },
+    {
+      "path": "source/raw/examples/parts/color-sensor/rig.json",
+      "source": "examples/parts/color-sensor/rig.json",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "5f331328c6738b8d57ae1a4a9e4744e679545ec7220f388c2b0fd864078bfa6d",
+      "bytes": 2064
+    },
+    {
+      "path": "source/raw/examples/parts/curved-conveyor/behavior.ts",
+      "source": "examples/parts/curved-conveyor/behavior.ts",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "2279e7f70fc45d751d16c8d0144be52f85127153736c48fd4ead9580870ccee8",
+      "bytes": 37767
+    },
+    {
+      "path": "source/raw/examples/parts/curved-conveyor/part.js",
+      "source": "examples/parts/curved-conveyor/part.js",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "769732ac79623ba625444d5c9d9c0b41708a7fb00e63f57b4c1d7a971a3c7a0a",
+      "bytes": 19700
+    },
+    {
+      "path": "source/raw/examples/parts/curved-conveyor/rig.json",
+      "source": "examples/parts/curved-conveyor/rig.json",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "e125419d2eee90e1b4e5a0cb6b2ed82acf02e0031fa551fe071aef8c9d78ae2c",
+      "bytes": 413
+    },
+    {
+      "path": "source/raw/examples/parts/curved-roller/behavior.ts",
+      "source": "examples/parts/curved-roller/behavior.ts",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "0186cd8e242c95126b5bca380ea69c0dd37c885a1a2b0348743f9090449cccfd",
+      "bytes": 46860
+    },
+    {
+      "path": "source/raw/examples/parts/curved-roller/part.js",
+      "source": "examples/parts/curved-roller/part.js",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "dab0d93eac80eb222949d7bea48e7a03fdfb8d0d609d31f52f22827f18352191",
+      "bytes": 18741
+    },
+    {
+      "path": "source/raw/examples/parts/curved-roller/rig.json",
+      "source": "examples/parts/curved-roller/rig.json",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "4a3745f4d9bce4e0277e6b95b08a65b99696cbf193b25ff625709a1a74ebf7f0",
+      "bytes": 424
+    },
+    {
+      "path": "source/raw/examples/parts/despawner/behavior.ts",
+      "source": "examples/parts/despawner/behavior.ts",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "866ef2bbbcb093d76fcb4c927786ac4a0a9f8c5433bd0505ced8aac660f70ca3",
+      "bytes": 3870
+    },
+    {
+      "path": "source/raw/examples/parts/despawner/rig.json",
+      "source": "examples/parts/despawner/rig.json",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "7f2958fc5a1ebf6919a6d9d16de76f62c2e0e856e3630756ed359a75df28be45",
+      "bytes": 2078
+    },
+    {
+      "path": "source/raw/examples/parts/diffuse-sensor/behavior.ts",
+      "source": "examples/parts/diffuse-sensor/behavior.ts",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "383579fe304caacde093f01cb26a289ad2d0b9a7653e65ff8d37d26dcf7441b0",
+      "bytes": 13752
+    },
+    {
+      "path": "source/raw/examples/parts/diffuse-sensor/part.js",
+      "source": "examples/parts/diffuse-sensor/part.js",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "ed252cfd5295cd8ea923419c96c59214350d1c3caaf95d07f960cf04145876ff",
+      "bytes": 8960
+    },
+    {
+      "path": "source/raw/examples/parts/diffuse-sensor/rig.json",
+      "source": "examples/parts/diffuse-sensor/rig.json",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "e3cc4afe0aae1c3f7603efd872eb950b7f538850a8d50422862022bcddb84a4a",
+      "bytes": 2239
+    },
+    {
+      "path": "source/raw/examples/parts/diverter/behavior.ts",
+      "source": "examples/parts/diverter/behavior.ts",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "e024135bf46d7a901d214e10d2657796931dd2c41426eb83cef4e195ac35b99a",
+      "bytes": 21102
+    },
+    {
+      "path": "source/raw/examples/parts/diverter/rig.json",
+      "source": "examples/parts/diverter/rig.json",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "744e72a79970ac17ddd2304c626036adb07bb25abe9037b6e79316d3760e8330",
+      "bytes": 2568
+    },
+    {
+      "path": "source/raw/examples/parts/fence/behavior.ts",
+      "source": "examples/parts/fence/behavior.ts",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "b5ddd3eebb5772dfee8efbc89e06acca49b124a1a6ec47e8af17f7fffce8702a",
+      "bytes": 10716
+    },
+    {
+      "path": "source/raw/examples/parts/fence/part.js",
+      "source": "examples/parts/fence/part.js",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "b200a59c36ce4f231d27334ea0ee9d21cd0ae1d5ba2f62cfcd8a22b09ed12140",
+      "bytes": 8670
+    },
+    {
+      "path": "source/raw/examples/parts/fence/rig.json",
+      "source": "examples/parts/fence/rig.json",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "a052f298ad55e88348cf060f1faf65471e9e1f9d5ca649251812cd98f7e1b40c",
+      "bytes": 1421
+    },
+    {
+      "path": "source/raw/examples/parts/flex-conveyor/behavior.ts",
+      "source": "examples/parts/flex-conveyor/behavior.ts",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "9a5ce2987aab9f6069a456c27a9ac8e12fbb52499c37bb11da486bf2f4b8a7dc",
+      "bytes": 26481
+    },
+    {
+      "path": "source/raw/examples/parts/flex-conveyor/part.js",
+      "source": "examples/parts/flex-conveyor/part.js",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "7c41024d7329f3f19daedbf100976718b1622153ffd4b633d5441a7d29243f4e",
+      "bytes": 28219
+    },
+    {
+      "path": "source/raw/examples/parts/flex-conveyor/rig.json",
+      "source": "examples/parts/flex-conveyor/rig.json",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "a217ce19454d23118031e0078f7f7f5bcaccd281230149397af12bf5bf5ccc9f",
+      "bytes": 57105
+    },
+    {
+      "path": "source/raw/examples/parts/floor-marking/behavior.ts",
+      "source": "examples/parts/floor-marking/behavior.ts",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "c8e0d6fa342fbcfe61b53aa1af6824d04f763a488f877eed4602d48410744927",
+      "bytes": 8163
+    },
+    {
+      "path": "source/raw/examples/parts/floor-marking/rig.json",
+      "source": "examples/parts/floor-marking/rig.json",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "5b0123772574865d08c1142505d673ac858c4886f9693719777717846755747e",
+      "bytes": 377
+    },
+    {
+      "path": "source/raw/examples/parts/gantry/behavior.ts",
+      "source": "examples/parts/gantry/behavior.ts",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "12c17b5eb1d8add77ad44ba5cca215e2ead72507986b5fab473e66790a5e9b45",
+      "bytes": 14900
+    },
+    {
+      "path": "source/raw/examples/parts/gantry/part.js",
+      "source": "examples/parts/gantry/part.js",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "975548f1c9d2807b8246e75a1484dc122fc554a7c405846a0621fcebc8740756",
+      "bytes": 23574
+    },
+    {
+      "path": "source/raw/examples/parts/gantry/rig.json",
+      "source": "examples/parts/gantry/rig.json",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "6e6289c00485d16c78ec38e8da056bd0272c9fdd67f4e00594256fb74212ded0",
+      "bytes": 17797
+    },
+    {
+      "path": "source/raw/examples/parts/guardRail/behavior.ts",
+      "source": "examples/parts/guardRail/behavior.ts",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "e007201dc27f60c637b43d7d74ef5d32ab64d423d45a1a7a5d549a7210c033e3",
+      "bytes": 1205
+    },
+    {
+      "path": "source/raw/examples/parts/guardRail/rig.json",
+      "source": "examples/parts/guardRail/rig.json",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "9cacc1bb9e8f02e3a22a2b13daa63479a2b2699a45136aa94b70a31ce68b4e4b",
+      "bytes": 2519
+    },
+    {
+      "path": "source/raw/examples/parts/laser-sensor/behavior.ts",
+      "source": "examples/parts/laser-sensor/behavior.ts",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "c76ce74274bb1ace284e41698a6853587582f9a5095090c464ba34ca21afae30",
+      "bytes": 6326
+    },
+    {
+      "path": "source/raw/examples/parts/laser-sensor/part.js",
+      "source": "examples/parts/laser-sensor/part.js",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "87a6cb608a4778d652125e01a6269f6eb471217d65533800d9a3fac490f799b7",
+      "bytes": 8455
+    },
+    {
+      "path": "source/raw/examples/parts/laser-sensor/rig.json",
+      "source": "examples/parts/laser-sensor/rig.json",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "1ad30a09fd35c34e110136bc70cf014b8f95d1982839e004658467a6aa06fb36",
+      "bytes": 2216
+    },
+    {
+      "path": "source/raw/examples/parts/light-curtain/behavior.ts",
+      "source": "examples/parts/light-curtain/behavior.ts",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "ee3d6f6b3ed5d5daf029c860b0a04dedc28b09c1dbc480da544f270b765c4ae6",
+      "bytes": 6060
+    },
+    {
+      "path": "source/raw/examples/parts/light-curtain/rig.json",
+      "source": "examples/parts/light-curtain/rig.json",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "882fe7cc3c0b75f443cd81d2cf93b12a87dc2a15d0575094b63ebdb723a530d7",
+      "bytes": 2210
+    },
+    {
+      "path": "source/raw/examples/parts/pallet-dispenser/behavior.ts",
+      "source": "examples/parts/pallet-dispenser/behavior.ts",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "10dcbe9bb29fe424fa7d57a424b83fd77fc83bff8281d2a5bc1c69d4c7eaec0f",
+      "bytes": 39453
+    },
+    {
+      "path": "source/raw/examples/parts/pallet-dispenser/part.js",
+      "source": "examples/parts/pallet-dispenser/part.js",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "aa8ae66086cff4d90788e779af0de2034d0ad9736c393d8afddfa625e1f24266",
+      "bytes": 41076
+    },
+    {
+      "path": "source/raw/examples/parts/pallet-dispenser/rig.json",
+      "source": "examples/parts/pallet-dispenser/rig.json",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "d3bc57ad8586a662657a5166f1b86d3a8432dbb92178b70d3c9cf8b36b73e2c1",
+      "bytes": 9143
+    },
+    {
+      "path": "source/raw/examples/parts/pallet/behavior.ts",
+      "source": "examples/parts/pallet/behavior.ts",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "2d3287d25fa0e637824629b9861c5454233406d929378c3e2ef251ccc0366fb8",
+      "bytes": 1448
+    },
+    {
+      "path": "source/raw/examples/parts/pallet/rig.json",
+      "source": "examples/parts/pallet/rig.json",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "b4590eadac95c592418fe9bac73fe49fc2710202e9dfb3180c69ae8feaa83b43",
+      "bytes": 243
+    },
+    {
+      "path": "source/raw/examples/parts/palletSpawner/behavior.ts",
+      "source": "examples/parts/palletSpawner/behavior.ts",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "665c4b03c9994321ea6b93c523afe4500ac59aa1784b0a6398949d594703642b",
+      "bytes": 7123
+    },
+    {
+      "path": "source/raw/examples/parts/palletSpawner/rig.json",
+      "source": "examples/parts/palletSpawner/rig.json",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "e2fdb9e365f42937c133f1e2cd6bb6cd9725afceebe5df74c04432c5f87fc6e9",
+      "bytes": 1174
+    },
+    {
+      "path": "source/raw/examples/parts/platform/behavior.ts",
+      "source": "examples/parts/platform/behavior.ts",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "bdce64f8615cfd845b184bbe7307889c056d04330f01e77619539876020e836e",
+      "bytes": 15528
+    },
+    {
+      "path": "source/raw/examples/parts/platform/part.js",
+      "source": "examples/parts/platform/part.js",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "3ea2186a651fee9ce65dc005abb2d761481eb4991c711777a6150aca7849643e",
+      "bytes": 19207
+    },
+    {
+      "path": "source/raw/examples/parts/platform/rig.json",
+      "source": "examples/parts/platform/rig.json",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "bf3e2ed0d91345f457af81913ecf5909e6c05f0258791b9c3f10dafbde4fb071",
+      "bytes": 30130
+    },
+    {
+      "path": "source/raw/examples/parts/push-button/behavior.ts",
+      "source": "examples/parts/push-button/behavior.ts",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "1e0cbbad263ac26fb83f62c8c52c0b178dac542f959c2a2585d8e4191084e0a8",
+      "bytes": 18877
+    },
+    {
+      "path": "source/raw/examples/parts/push-button/part.js",
+      "source": "examples/parts/push-button/part.js",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "3d4881f63b562b5c05c04a87eaa30814d48bf482e4780540c8cf52d20c5afe04",
+      "bytes": 22425
+    },
+    {
+      "path": "source/raw/examples/parts/push-button/rig.json",
+      "source": "examples/parts/push-button/rig.json",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "a8020f9931ce46f4e85aa3faf24d9515c77599d532e8890c5fc9000f3713f89f",
+      "bytes": 1821
+    },
+    {
+      "path": "source/raw/examples/parts/rack/behavior.ts",
+      "source": "examples/parts/rack/behavior.ts",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "11700dc5e44111edef1c8406065ea75bc7bca2af1e5aa7738809ca9290feecdf",
+      "bytes": 27665
+    },
+    {
+      "path": "source/raw/examples/parts/rack/part.js",
+      "source": "examples/parts/rack/part.js",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "5337b7e022341bebf1cf8d789580401c7281705db14cd4f53dc6c64924defb8b",
+      "bytes": 29104
+    },
+    {
+      "path": "source/raw/examples/parts/rack/rig.json",
+      "source": "examples/parts/rack/rig.json",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "8a1f305e3276aa2ef2702d83bf765047140353193523b0370fafeaf136814fe2",
+      "bytes": 11311
+    },
+    {
+      "path": "source/raw/examples/parts/roller-conveyor/behavior.ts",
+      "source": "examples/parts/roller-conveyor/behavior.ts",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "a3f84cbad61377ece0bb9b79bf922eb2af4ccd1ca81c06c55727d9b5f493f52d",
+      "bytes": 36744
+    },
+    {
+      "path": "source/raw/examples/parts/roller-conveyor/part.js",
+      "source": "examples/parts/roller-conveyor/part.js",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "9b5b4510d5f4a03634826ad829d667702c64eef0f3d1ab63f8f3241abd144157",
+      "bytes": 23983
+    },
+    {
+      "path": "source/raw/examples/parts/roller-conveyor/rig.json",
+      "source": "examples/parts/roller-conveyor/rig.json",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "1152015ee09f34b4cfc349d3cb95d968fe034008224eba7cb22b482accc96a42",
+      "bytes": 8038
+    },
+    {
+      "path": "source/raw/examples/parts/safety-gate/behavior.ts",
+      "source": "examples/parts/safety-gate/behavior.ts",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "660b0c881bfc9cb2f83a87d1445fcf2ef9c889ca7948e2a46f6bb7a8e63d5a2e",
+      "bytes": 16174
+    },
+    {
+      "path": "source/raw/examples/parts/safety-gate/part.js",
+      "source": "examples/parts/safety-gate/part.js",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "c746826384fb13da34a092446c64de6ce7c46aaf7a8b2a482b622f2d39653a8a",
+      "bytes": 15212
+    },
+    {
+      "path": "source/raw/examples/parts/safety-gate/rig.json",
+      "source": "examples/parts/safety-gate/rig.json",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "91c5f3fb490d659c81e811db5f8e27510e8d2e04df9d51c0ff68d616076f0ab4",
+      "bytes": 2499
+    },
+    {
+      "path": "source/raw/examples/parts/shape/behavior.ts",
+      "source": "examples/parts/shape/behavior.ts",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "a8eea895581db2d9fa041779d31ebfcd42abbdf080ebda307b2be0873317f65b",
+      "bytes": 8145
+    },
+    {
+      "path": "source/raw/examples/parts/shape/rig.json",
+      "source": "examples/parts/shape/rig.json",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "d097d3642eb0c8669975ebc82bb1ad9de82e2f1f52111a43b9c4e110b7e243c8",
+      "bytes": 204
+    },
+    {
+      "path": "source/raw/examples/parts/six-axis-robot/README.md",
+      "source": "examples/parts/six-axis-robot/README.md",
+      "sourceRoot": "examples/parts",
+      "category": "other",
+      "hash": "980e86a0c1846e8ae064512f1fc6885cacea85a7eccfe17c99b9d5e6c4717af3",
+      "bytes": 4134
+    },
+    {
+      "path": "source/raw/examples/parts/six-axis-robot/behavior.ts",
+      "source": "examples/parts/six-axis-robot/behavior.ts",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "082626336853a13a267575aabaae96152ab33903313a6f68a2f3e74c8397e834",
+      "bytes": 28456
+    },
+    {
+      "path": "source/raw/examples/parts/six-axis-robot/part.js",
+      "source": "examples/parts/six-axis-robot/part.js",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "1d8c317ef479f146d64e059b45b4dfce0b5519b8639424cde8fe8f4eaf4577b4",
+      "bytes": 38402
+    },
+    {
+      "path": "source/raw/examples/parts/six-axis-robot/rig.json",
+      "source": "examples/parts/six-axis-robot/rig.json",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "181a9496d73e1cfbfa98a5bd63d47fc166eaf09fe10bc8358eac8f9505ee4b81",
+      "bytes": 9751
+    },
+    {
+      "path": "source/raw/examples/parts/spur-conveyor/behavior.ts",
+      "source": "examples/parts/spur-conveyor/behavior.ts",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "5c26b7869acf7712a49e4e42f5931a43bb639c1f7ad099040018f86a1667ebe0",
+      "bytes": 55378
+    },
+    {
+      "path": "source/raw/examples/parts/spur-conveyor/part.js",
+      "source": "examples/parts/spur-conveyor/part.js",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "ea098c99980a3d1218051025dac4dc77171f6d0d0571477b2035749214fad352",
+      "bytes": 32941
+    },
+    {
+      "path": "source/raw/examples/parts/spur-conveyor/rig.json",
+      "source": "examples/parts/spur-conveyor/rig.json",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "a7b2ba882588916aae2f9228e95824ab3c3ba1682875b6aac2f3db6b56d530ad",
+      "bytes": 391
+    },
+    {
+      "path": "source/raw/examples/parts/spur-roller-conveyor/behavior.ts",
+      "source": "examples/parts/spur-roller-conveyor/behavior.ts",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "2cde2954c23c21f9c35d7ca597a2af7b1458b993faca269a1ad7f33235bd94f0",
+      "bytes": 57318
+    },
+    {
+      "path": "source/raw/examples/parts/spur-roller-conveyor/part.js",
+      "source": "examples/parts/spur-roller-conveyor/part.js",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "3fa97a17334b780016cbe01ace221e300a2883d3c5b9830fc0889fc2eff3713a",
+      "bytes": 24902
+    },
+    {
+      "path": "source/raw/examples/parts/spur-roller-conveyor/rig.json",
+      "source": "examples/parts/spur-roller-conveyor/rig.json",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "49f4fde78c42b3c0ebacdb32957dc1522dbdcba7a2fc039356a29413747b2031",
+      "bytes": 556
+    },
+    {
+      "path": "source/raw/examples/parts/stack-light/behavior.ts",
+      "source": "examples/parts/stack-light/behavior.ts",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "9b4a0919f624a8b56fe87f2fe17a90a76e4d318ecebc8b4a080ccacc5a92d2c2",
+      "bytes": 4496
+    },
+    {
+      "path": "source/raw/examples/parts/stack-light/part.js",
+      "source": "examples/parts/stack-light/part.js",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "ab3291230231e66660c897dcd3ad08a0979dae51508163eaf3a543682b3c834b",
+      "bytes": 9552
+    },
+    {
+      "path": "source/raw/examples/parts/stack-light/rig.json",
+      "source": "examples/parts/stack-light/rig.json",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "fb13c2399872c55f079d69c169c31d40c5872b67a87a95cfd52b6bb0fcf0a571",
+      "bytes": 12090
+    },
+    {
+      "path": "source/raw/examples/parts/stairs/behavior.ts",
+      "source": "examples/parts/stairs/behavior.ts",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "064eb2911360db057583e1ab9f51f26c0edf044ad54ecc4f24d052530a8ccf6c",
+      "bytes": 16294
+    },
+    {
+      "path": "source/raw/examples/parts/stairs/part.js",
+      "source": "examples/parts/stairs/part.js",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "8a02722c46b5f329061bc61390261ba3270c11134ac9bc40a2336baaf285624f",
+      "bytes": 30474
+    },
+    {
+      "path": "source/raw/examples/parts/stairs/rig.json",
+      "source": "examples/parts/stairs/rig.json",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "a6d411e8bec6d6314c1886e52cf8ad2fa50e5dfa84ae7001e66400461b0a012e",
+      "bytes": 27734
+    },
+    {
+      "path": "source/raw/examples/parts/stretch-wrapper/behavior.ts",
+      "source": "examples/parts/stretch-wrapper/behavior.ts",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "4156e78e3947420f34877a837a182a030770286aaa5ffd36eae99adc6286dab3",
+      "bytes": 21803
+    },
+    {
+      "path": "source/raw/examples/parts/stretch-wrapper/rig.json",
+      "source": "examples/parts/stretch-wrapper/rig.json",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "bf31c4c88c338ece3e3265a94c6506c1294d5d10c92f00bbf038a9e23b64f530",
+      "bytes": 2673
+    },
+    {
+      "path": "source/raw/examples/parts/turntable-conveyor/behavior.ts",
+      "source": "examples/parts/turntable-conveyor/behavior.ts",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "deffd7e37a38b440a6d664c2105e52a39d9a2957951460e562e36fc89e74537a",
+      "bytes": 25552
+    },
+    {
+      "path": "source/raw/examples/parts/turntable-conveyor/part.js",
+      "source": "examples/parts/turntable-conveyor/part.js",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "ea74d3a5942ca4fa12192afcc5844076240c94e7e394305a6ae6816b24e77c75",
+      "bytes": 41316
+    },
+    {
+      "path": "source/raw/examples/parts/turntable-conveyor/rig.json",
+      "source": "examples/parts/turntable-conveyor/rig.json",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "10f83d3dfbab3bd68968c3f6d7e5b972ffcb57a7ec4e82851ee81a71a775091e",
+      "bytes": 75840
+    },
+    {
+      "path": "source/raw/examples/parts/unit-load/behavior.ts",
+      "source": "examples/parts/unit-load/behavior.ts",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "d1e51b0ed3097ae1ccdf8c051e270ee181a226cdaac4b69e11b8498218e72103",
+      "bytes": 3604
+    },
+    {
+      "path": "source/raw/examples/parts/unit-load/rig.json",
+      "source": "examples/parts/unit-load/rig.json",
+      "sourceRoot": "examples/parts",
+      "category": "package-definition",
+      "hash": "6096dc48096960d2f33e7afd1e60e7436ca72dac9f9450a3e9b47ae7dc27c980",
+      "bytes": 404
+    },
+    {
+      "path": "source/raw/libraries/containers/drum/behavior.js",
+      "source": "libraries/containers/drum/behavior.js",
+      "sourceRoot": "libraries/containers",
+      "category": "package-definition",
+      "hash": "c69b2bb4603c433b2c7efce0da61eab16678a482b0fcf967159e796ea7d985ae",
+      "bytes": 1396
+    },
+    {
+      "path": "source/raw/libraries/containers/drum/description.txt",
+      "source": "libraries/containers/drum/description.txt",
+      "sourceRoot": "libraries/containers",
+      "category": "other",
+      "hash": "20a26bc36aec3e0413084eaa77337f7cd94386c1566a23e676746ece4fa198f4",
+      "bytes": 247
+    },
+    {
+      "path": "source/raw/libraries/containers/drum/manifest.json",
+      "source": "libraries/containers/drum/manifest.json",
+      "sourceRoot": "libraries/containers",
+      "category": "package-definition",
+      "hash": "91eb11344ce5e156f95dee1071e0643fad2ecea4e9349d9914f637cd848f6980",
+      "bytes": 5580
+    },
+    {
+      "path": "source/raw/libraries/containers/drum/thumbnail.webp",
+      "source": "libraries/containers/drum/thumbnail.webp",
+      "sourceRoot": "libraries/containers",
+      "category": "texture",
+      "hash": "3f11292dbb2fe8433893c63986ac2f83f4bb5456f6a1e20821ff4000b3bf7edf",
+      "bytes": 1728
+    },
+    {
+      "path": "source/raw/libraries/containers/ibc-tote/behavior.js",
+      "source": "libraries/containers/ibc-tote/behavior.js",
+      "sourceRoot": "libraries/containers",
+      "category": "package-definition",
+      "hash": "60a9465e14fe67fb759f44c176f3d9c4584777b29f6ddf801eaf7f04e85f2f3c",
+      "bytes": 958
+    },
+    {
+      "path": "source/raw/libraries/containers/ibc-tote/description.txt",
+      "source": "libraries/containers/ibc-tote/description.txt",
+      "sourceRoot": "libraries/containers",
+      "category": "other",
+      "hash": "882f37525bd44e13cd151a323b5277920f54cfa57ed8b03ee9f0ea47bd9c385f",
+      "bytes": 284
+    },
+    {
+      "path": "source/raw/libraries/containers/ibc-tote/manifest.json",
+      "source": "libraries/containers/ibc-tote/manifest.json",
+      "sourceRoot": "libraries/containers",
+      "category": "package-definition",
+      "hash": "b1973183c55558fb5798f0a5fa6ba2d0d21106fbb986b67798e30e93f1944175",
+      "bytes": 13259
+    },
+    {
+      "path": "source/raw/libraries/containers/ibc-tote/thumbnail.webp",
+      "source": "libraries/containers/ibc-tote/thumbnail.webp",
+      "sourceRoot": "libraries/containers",
+      "category": "texture",
+      "hash": "b05b5c5342af57ebb11c9b70ed68f00fcd40cc2c923c3710269d0f0c5dff42c2",
+      "bytes": 2242
+    },
+    {
+      "path": "source/raw/libraries/containers/tote/behavior.js",
+      "source": "libraries/containers/tote/behavior.js",
+      "sourceRoot": "libraries/containers",
+      "category": "package-definition",
+      "hash": "a48d00dfc037d59e59b628f8a007d9bc68e8a7147ebb5f2297e5d09295a8db08",
+      "bytes": 1646
+    },
+    {
+      "path": "source/raw/libraries/containers/tote/description.txt",
+      "source": "libraries/containers/tote/description.txt",
+      "sourceRoot": "libraries/containers",
+      "category": "other",
+      "hash": "133de7237ce84d011b195e6c480beec7ebfcb51cec2ac9e3c17c9b9e724e7a61",
+      "bytes": 285
+    },
+    {
+      "path": "source/raw/libraries/containers/tote/manifest.json",
+      "source": "libraries/containers/tote/manifest.json",
+      "sourceRoot": "libraries/containers",
+      "category": "package-definition",
+      "hash": "6255cc3f6adb4fee66f3579496fae56ee2cadfca213d94b8d4b00e3906225aa9",
+      "bytes": 235
+    },
+    {
+      "path": "source/raw/libraries/containers/tote/thumbnail.webp",
+      "source": "libraries/containers/tote/thumbnail.webp",
+      "sourceRoot": "libraries/containers",
+      "category": "texture",
+      "hash": "462c4d945f8829a668b370174b0cae4eec88ea83ab974f8e78640455cdc44fc2",
+      "bytes": 2176
+    },
+    {
+      "path": "source/raw/public/models/AGV.glb",
+      "source": "public/models/AGV.glb",
+      "sourceRoot": "public/models",
+      "category": "GLB",
+      "hash": "64f5668cdfe95d686906377cfbf039815d593f3e98fc64b9340234eb76030572",
+      "bytes": 9252848
+    },
+    {
+      "path": "source/raw/public/models/Gantry.glb",
+      "source": "public/models/Gantry.glb",
+      "sourceRoot": "public/models",
+      "category": "GLB",
+      "hash": "2190483dc69fddc346c4b53045613ff6c0b3651fa7ee628c82b3708cc6f933e1",
+      "bytes": 845052
+    },
+    {
+      "path": "source/raw/public/models/SixAxisRobot.glb",
+      "source": "public/models/SixAxisRobot.glb",
+      "sourceRoot": "public/models",
+      "category": "GLB",
+      "hash": "b1a85c6420a428d8adceb4274ac8ead33aafed95f7ba854edb723104a7305fca",
+      "bytes": 3869732
+    },
+    {
+      "path": "source/raw/public/models/building/Dock_Wall_A.glb",
+      "source": "public/models/building/Dock_Wall_A.glb",
+      "sourceRoot": "public/models",
+      "category": "GLB",
+      "hash": "f5b198c734be0c052b0c29f10ffbe79c1f829496a7f0dc1ebe9761aa77b18148",
+      "bytes": 486428
+    },
+    {
+      "path": "source/raw/public/models/building/Dock_Wall_B.glb",
+      "source": "public/models/building/Dock_Wall_B.glb",
+      "sourceRoot": "public/models",
+      "category": "GLB",
+      "hash": "7293f96964e611da3882886177a121416ec78de4d71ec4da01f6eb300d0a5fee",
+      "bytes": 820484
+    },
+    {
+      "path": "source/raw/public/models/building/Personnel_Door.glb",
+      "source": "public/models/building/Personnel_Door.glb",
+      "sourceRoot": "public/models",
+      "category": "GLB",
+      "hash": "1c3366ae9ac2e661b6b03b3d11dec5692787a4f91eb8266ac72b4d9b5236f6e3",
+      "bytes": 319776
+    },
+    {
+      "path": "source/raw/public/models/building/Roof_A.glb",
+      "source": "public/models/building/Roof_A.glb",
+      "sourceRoot": "public/models",
+      "category": "GLB",
+      "hash": "8bf24a4b44b3d85114cbdb5e3eb5af078e861f9a83c008ae950f9676b810ab08",
+      "bytes": 2928512
+    },
+    {
+      "path": "source/raw/public/models/building/Roof_A_Wall.glb",
+      "source": "public/models/building/Roof_A_Wall.glb",
+      "sourceRoot": "public/models",
+      "category": "GLB",
+      "hash": "fff2e1eb60c61c30e1ceb932f73db66b46346b39256b9702b87adaa6ca64543d",
+      "bytes": 81660
+    },
+    {
+      "path": "source/raw/public/models/building/Roof_B.glb",
+      "source": "public/models/building/Roof_B.glb",
+      "sourceRoot": "public/models",
+      "category": "GLB",
+      "hash": "3f7fe6a8b94c896a32794159bf201bee89f06fc750bce937e71704df5d91cd7e",
+      "bytes": 2820504
+    },
+    {
+      "path": "source/raw/public/models/building/Wall_A.glb",
+      "source": "public/models/building/Wall_A.glb",
+      "sourceRoot": "public/models",
+      "category": "GLB",
+      "hash": "35f2c5efc37189a94072640bf24ff7b049b62ba8c90872c587ed51eecaa3d138",
+      "bytes": 944684
+    },
+    {
+      "path": "source/raw/public/models/building/Wall_B.glb",
+      "source": "public/models/building/Wall_B.glb",
+      "sourceRoot": "public/models",
+      "category": "GLB",
+      "hash": "12145bfe04b831e681e24c1862e70aa67cb4698ad5ff71851052b3adb84e0189",
+      "bytes": 979984
+    },
+    {
+      "path": "source/raw/public/models/building/Wall_C.glb",
+      "source": "public/models/building/Wall_C.glb",
+      "sourceRoot": "public/models",
+      "category": "GLB",
+      "hash": "09ff3a053f50b3e6e119352fd23588b4226f66e23c78bca66bd3f25732ea0cac",
+      "bytes": 81652
+    },
+    {
+      "path": "source/raw/public/models/building/Wall_D.glb",
+      "source": "public/models/building/Wall_D.glb",
+      "sourceRoot": "public/models",
+      "category": "GLB",
+      "hash": "a0ee6aebc6891017cf9582cc6abdd5766bed1daf3240eca2470875ee252ad7fb",
+      "bytes": 153512
+    },
+    {
+      "path": "source/raw/public/models/building/lightmaps/walls-nx.webp",
+      "source": "public/models/building/lightmaps/walls-nx.webp",
+      "sourceRoot": "public/models",
+      "category": "texture",
+      "hash": "2bce084d997deab6b452bbf031a63fce1840d89c6f37a1a1d7a1576a62a32515",
+      "bytes": 126994
+    },
+    {
+      "path": "source/raw/public/models/building/lightmaps/walls-nz.webp",
+      "source": "public/models/building/lightmaps/walls-nz.webp",
+      "sourceRoot": "public/models",
+      "category": "texture",
+      "hash": "401437a88adcf6ecf806d976b33a1616f30afb935140a207006eba7d0cc61b98",
+      "bytes": 125938
+    },
+    {
+      "path": "source/raw/public/models/building/lightmaps/walls-px.webp",
+      "source": "public/models/building/lightmaps/walls-px.webp",
+      "sourceRoot": "public/models",
+      "category": "texture",
+      "hash": "2b0aaca46a16c48e9c486b63f9e9764f9874bd4318e49cbf1d5730f9ff8dcd4f",
+      "bytes": 125702
+    },
+    {
+      "path": "source/raw/public/models/building/lightmaps/walls-pz.webp",
+      "source": "public/models/building/lightmaps/walls-pz.webp",
+      "sourceRoot": "public/models",
+      "category": "texture",
+      "hash": "86f5a6622b7ac70ff86d2adbf36e60b2915f589c0b6638facf6a531ef7c5e885",
+      "bytes": 126116
+    },
+    {
+      "path": "source/raw/public/models/building/textures/BuildingPart_Fan_A_BaseColor.webp",
+      "source": "public/models/building/textures/BuildingPart_Fan_A_BaseColor.webp",
+      "sourceRoot": "public/models",
+      "category": "texture",
+      "hash": "7fa58278bac8baf09fb5185770979afa96da9426f261749945ce4f0ec4394344",
+      "bytes": 114058
+    },
+    {
+      "path": "source/raw/public/models/building/textures/BuildingPart_FloorMacro_BaseColor.webp",
+      "source": "public/models/building/textures/BuildingPart_FloorMacro_BaseColor.webp",
+      "sourceRoot": "public/models",
+      "category": "texture",
+      "hash": "b4466caeca495492f9a4a4ac1be45f6a1dd46fe144fae16fab991b075c52c572",
+      "bytes": 888
+    },
+    {
+      "path": "source/raw/public/models/building/textures/BuildingPart_Floor_A_BaseColor.webp",
+      "source": "public/models/building/textures/BuildingPart_Floor_A_BaseColor.webp",
+      "sourceRoot": "public/models",
+      "category": "texture",
+      "hash": "8b75ed15e5c5004812e524fba7acd1244112a916b309496c9c853899231be3b8",
+      "bytes": 54692
+    },
+    {
+      "path": "source/raw/public/models/building/textures/BuildingPart_Framing_01_BaseColor.webp",
+      "source": "public/models/building/textures/BuildingPart_Framing_01_BaseColor.webp",
+      "sourceRoot": "public/models",
+      "category": "texture",
+      "hash": "2d67e841f927149e94f843eac751a0ff99fded18a1ce77aede2f48359f4a65ad",
+      "bytes": 78474
+    },
+    {
+      "path": "source/raw/public/models/building/textures/BuildingPart_Framing_02_BaseColor.webp",
+      "source": "public/models/building/textures/BuildingPart_Framing_02_BaseColor.webp",
+      "sourceRoot": "public/models",
+      "category": "texture",
+      "hash": "7591b4c28a776b53e22d5289085ff85c49c3d8fb96866da59678507a98bb96c4",
+      "bytes": 51210
+    },
+    {
+      "path": "source/raw/public/models/building/textures/BuildingPart_Light_A_BaseColor.webp",
+      "source": "public/models/building/textures/BuildingPart_Light_A_BaseColor.webp",
+      "sourceRoot": "public/models",
+      "category": "texture",
+      "hash": "d062ab0badf5dcc5be1e8df472640a1d908d65e7360dca410f7f8f988d651a79",
+      "bytes": 67232
+    },
+    {
+      "path": "source/raw/public/models/building/textures/BuildingPart_Light_A_Emissive.webp",
+      "source": "public/models/building/textures/BuildingPart_Light_A_Emissive.webp",
+      "sourceRoot": "public/models",
+      "category": "texture",
+      "hash": "5b349e4f8b7c751ae1b931da915c0e7f8b57fb44827f81bf200a40bdf456ee4f",
+      "bytes": 22546
+    },
+    {
+      "path": "source/raw/public/models/building/textures/BuildingPart_Roof_01_BaseColor.webp",
+      "source": "public/models/building/textures/BuildingPart_Roof_01_BaseColor.webp",
+      "sourceRoot": "public/models",
+      "category": "texture",
+      "hash": "d52a767e94a638245565ac548f15f9056dcf09db758aa1e74a121fe444ca43a6",
+      "bytes": 54634
+    },
+    {
+      "path": "source/raw/public/models/building/textures/BuildingPart_Wall_01_BaseColor.webp",
+      "source": "public/models/building/textures/BuildingPart_Wall_01_BaseColor.webp",
+      "sourceRoot": "public/models",
+      "category": "texture",
+      "hash": "10e2cceaa9c959fa8e880d7d3f0aca0372fe9f0935158be03b3caf87c5b60afb",
+      "bytes": 41910
+    },
+    {
+      "path": "source/raw/public/models/building/textures/BuildingPart_Wall_02_BaseColor.webp",
+      "source": "public/models/building/textures/BuildingPart_Wall_02_BaseColor.webp",
+      "sourceRoot": "public/models",
+      "category": "texture",
+      "hash": "3450fb2c35cbff8c5975703ad78461b636c4ae562aa77ba15649217ddf57c7b7",
+      "bytes": 8954
+    },
+    {
+      "path": "source/raw/public/models/dockDoor/AutoLeveler.glb",
+      "source": "public/models/dockDoor/AutoLeveler.glb",
+      "sourceRoot": "public/models",
+      "category": "GLB",
+      "hash": "09329fe9e1bff3ebbb69e111e24a814d7e15eb355baeeec97976277edbcba4a4",
+      "bytes": 399132
+    },
+    {
+      "path": "source/raw/public/models/dockDoor/ContainerTrailer.glb",
+      "source": "public/models/dockDoor/ContainerTrailer.glb",
+      "sourceRoot": "public/models",
+      "category": "GLB",
+      "hash": "c014fe5e327d9cbe058bfb7cf59ce708465379170cb91d74757d1d686f2ce0e8",
+      "bytes": 1672512
+    },
+    {
+      "path": "source/raw/public/models/dockDoor/DockDoor.glb",
+      "source": "public/models/dockDoor/DockDoor.glb",
+      "sourceRoot": "public/models",
+      "category": "GLB",
+      "hash": "60ea1d8b5c6a6a0c2b7d186c9d71cea6966e28d8d74b6fd65016834c123455d0",
+      "bytes": 3118396
+    },
+    {
+      "path": "source/raw/public/models/dockDoor/textures/AutoLeveler_BaseColor.webp",
+      "source": "public/models/dockDoor/textures/AutoLeveler_BaseColor.webp",
+      "sourceRoot": "public/models",
+      "category": "texture",
+      "hash": "b811342b5b2e6e2e17a0e46a53ba043fa5ed6e87570334c25735f0ea01b241b5",
+      "bytes": 265762
+    },
+    {
+      "path": "source/raw/public/models/dockDoor/textures/Chassis_BaseColor.webp",
+      "source": "public/models/dockDoor/textures/Chassis_BaseColor.webp",
+      "sourceRoot": "public/models",
+      "category": "texture",
+      "hash": "32bc7bb945396093f5ccd8afbe0d9b47cc0edf5560f6a471e71ffd3778e2461f",
+      "bytes": 681078
+    },
+    {
+      "path": "source/raw/public/models/dockDoor/textures/Container_BaseColor.webp",
+      "source": "public/models/dockDoor/textures/Container_BaseColor.webp",
+      "sourceRoot": "public/models",
+      "category": "texture",
+      "hash": "c47a16cf50d223f46a5a56648132c7c02e0733c9b60e8c2674bd117bd8f1fd18",
+      "bytes": 406452
+    },
+    {
+      "path": "source/raw/public/models/dockDoor/textures/DockDoor_Door_BaseColor.webp",
+      "source": "public/models/dockDoor/textures/DockDoor_Door_BaseColor.webp",
+      "sourceRoot": "public/models",
+      "category": "texture",
+      "hash": "05fb1afe02908b985e81934a9028e88ab1a5b8887355e603236151f9654cd989",
+      "bytes": 28942
+    },
+    {
+      "path": "source/raw/public/models/dockDoor/textures/Interior_BaseColor.webp",
+      "source": "public/models/dockDoor/textures/Interior_BaseColor.webp",
+      "sourceRoot": "public/models",
+      "category": "texture",
+      "hash": "478b92907760bc4550f512419984d364cb0d2fcb834d405ed074142c84195a4e",
+      "bytes": 448588
+    },
+    {
+      "path": "source/raw/public/models/gantry/Standard_BaseColor.webp",
+      "source": "public/models/gantry/Standard_BaseColor.webp",
+      "sourceRoot": "public/models",
+      "category": "texture",
+      "hash": "6468141469b2c175eb2c7fe462bb38441437818420160f914131a411c6030b64",
+      "bytes": 54406
+    },
+    {
+      "path": "source/raw/public/models/gantry/Standard_ORM.webp",
+      "source": "public/models/gantry/Standard_ORM.webp",
+      "sourceRoot": "public/models",
+      "category": "texture",
+      "hash": "fd46763f6101a6b40a99998c563ec6698aa9cdfa33ddbb740115ea9cfb500c17",
+      "bytes": 1916622
+    },
+    {
+      "path": "source/raw/public/models/gantry/Trim_BaseColor.webp",
+      "source": "public/models/gantry/Trim_BaseColor.webp",
+      "sourceRoot": "public/models",
+      "category": "texture",
+      "hash": "b370493c6620392167f23a82cd79b8fc6ba266f87c164a396159a519e2b80fbf",
+      "bytes": 36098
+    },
+    {
+      "path": "source/raw/public/models/gantry/Trim_ORM.webp",
+      "source": "public/models/gantry/Trim_ORM.webp",
+      "sourceRoot": "public/models",
+      "category": "texture",
+      "hash": "93a366b09895ff3da43e72b2b345d796a2521e2158b422c523d798594224e65b",
+      "bytes": 1359396
+    },
+    {
+      "path": "source/raw/public/models/sixaxis/BaseColor.webp",
+      "source": "public/models/sixaxis/BaseColor.webp",
+      "sourceRoot": "public/models",
+      "category": "texture",
+      "hash": "8f2a6fcd746437eb44b66b25f91075c5e16b111ebecceac9f574cf6187d466d2",
+      "bytes": 146932
+    },
+    {
+      "path": "source/raw/public/models/sixaxis/ORM.webp",
+      "source": "public/models/sixaxis/ORM.webp",
+      "sourceRoot": "public/models",
+      "category": "texture",
+      "hash": "9ab235a9767705f57bb16e335219be715879f2550315fed17ecf8e5ad9c6d0ed",
+      "bytes": 2223082
+    },
+    {
+      "path": "source/raw/public/part-assets/0228a1ae05c6ef72d62a03e0c86bb449af7e398bca0e7d4cb4c8799abb402f1a.webp",
+      "source": "public/part-assets/0228a1ae05c6ef72d62a03e0c86bb449af7e398bca0e7d4cb4c8799abb402f1a.webp",
+      "sourceRoot": "public/part-assets",
+      "category": "texture",
+      "hash": "0228a1ae05c6ef72d62a03e0c86bb449af7e398bca0e7d4cb4c8799abb402f1a",
+      "bytes": 7946
+    },
+    {
+      "path": "source/raw/public/part-assets/10b4732c9adfea5297b4cde3bdde1da64e1aa46460bae0f82e6c9472c58218f7.webp",
+      "source": "public/part-assets/10b4732c9adfea5297b4cde3bdde1da64e1aa46460bae0f82e6c9472c58218f7.webp",
+      "sourceRoot": "public/part-assets",
+      "category": "texture",
+      "hash": "10b4732c9adfea5297b4cde3bdde1da64e1aa46460bae0f82e6c9472c58218f7",
+      "bytes": 6224
+    },
+    {
+      "path": "source/raw/public/part-assets/111a72da810eb5dc8d4d5e925e680832903347bfe6af6d77614111f625a42eb1.webp",
+      "source": "public/part-assets/111a72da810eb5dc8d4d5e925e680832903347bfe6af6d77614111f625a42eb1.webp",
+      "sourceRoot": "public/part-assets",
+      "category": "texture",
+      "hash": "111a72da810eb5dc8d4d5e925e680832903347bfe6af6d77614111f625a42eb1",
+      "bytes": 43792
+    },
+    {
+      "path": "source/raw/public/part-assets/2a2b615aa3eac06c3e695a7e56a407adbef01a35ff679ea17f434f31ba893f20.webp",
+      "source": "public/part-assets/2a2b615aa3eac06c3e695a7e56a407adbef01a35ff679ea17f434f31ba893f20.webp",
+      "sourceRoot": "public/part-assets",
+      "category": "texture",
+      "hash": "2a2b615aa3eac06c3e695a7e56a407adbef01a35ff679ea17f434f31ba893f20",
+      "bytes": 28226
+    },
+    {
+      "path": "source/raw/public/part-assets/40ded7b58cd237e7380b378acda20215ba9538fa3dde4bdec7e2b3bfbc3b16cf.webp",
+      "source": "public/part-assets/40ded7b58cd237e7380b378acda20215ba9538fa3dde4bdec7e2b3bfbc3b16cf.webp",
+      "sourceRoot": "public/part-assets",
+      "category": "texture",
+      "hash": "40ded7b58cd237e7380b378acda20215ba9538fa3dde4bdec7e2b3bfbc3b16cf",
+      "bytes": 172314
+    },
+    {
+      "path": "source/raw/public/part-assets/4ff77a29d38486a765fbbc993e8f959063db6b32d985650f5e423d68be343ab1.webp",
+      "source": "public/part-assets/4ff77a29d38486a765fbbc993e8f959063db6b32d985650f5e423d68be343ab1.webp",
+      "sourceRoot": "public/part-assets",
+      "category": "texture",
+      "hash": "4ff77a29d38486a765fbbc993e8f959063db6b32d985650f5e423d68be343ab1",
+      "bytes": 147088
+    },
+    {
+      "path": "source/raw/public/part-assets/5231ae69ccfc5170b86255012514e71a762ae29fd022a029383e2de32e8e71af.webp",
+      "source": "public/part-assets/5231ae69ccfc5170b86255012514e71a762ae29fd022a029383e2de32e8e71af.webp",
+      "sourceRoot": "public/part-assets",
+      "category": "texture",
+      "hash": "5231ae69ccfc5170b86255012514e71a762ae29fd022a029383e2de32e8e71af",
+      "bytes": 24622
+    },
+    {
+      "path": "source/raw/public/part-assets/5dbaea4e60cb4eeea25616a4607c422d5cc8d639ffcefa36807909ae20045090.glb",
+      "source": "public/part-assets/5dbaea4e60cb4eeea25616a4607c422d5cc8d639ffcefa36807909ae20045090.glb",
+      "sourceRoot": "public/part-assets",
+      "category": "GLB",
+      "hash": "5dbaea4e60cb4eeea25616a4607c422d5cc8d639ffcefa36807909ae20045090",
+      "bytes": 683612
+    },
+    {
+      "path": "source/raw/public/part-assets/7251b2728c0393b9aa2eb22d235270cfc47837b9ad9a157a0c1ae6816758964f.webp",
+      "source": "public/part-assets/7251b2728c0393b9aa2eb22d235270cfc47837b9ad9a157a0c1ae6816758964f.webp",
+      "sourceRoot": "public/part-assets",
+      "category": "texture",
+      "hash": "7251b2728c0393b9aa2eb22d235270cfc47837b9ad9a157a0c1ae6816758964f",
+      "bytes": 18104
+    },
+    {
+      "path": "source/raw/public/part-assets/8f2a6fcd746437eb44b66b25f91075c5e16b111ebecceac9f574cf6187d466d2.webp",
+      "source": "public/part-assets/8f2a6fcd746437eb44b66b25f91075c5e16b111ebecceac9f574cf6187d466d2.webp",
+      "sourceRoot": "public/part-assets",
+      "category": "texture",
+      "hash": "8f2a6fcd746437eb44b66b25f91075c5e16b111ebecceac9f574cf6187d466d2",
+      "bytes": 146932
+    },
+    {
+      "path": "source/raw/public/part-assets/929d5eae36c065f460ac5bb80c287977bcf7c7d5596680a56ab2946d483cdb32.glb",
+      "source": "public/part-assets/929d5eae36c065f460ac5bb80c287977bcf7c7d5596680a56ab2946d483cdb32.glb",
+      "sourceRoot": "public/part-assets",
+      "category": "GLB",
+      "hash": "929d5eae36c065f460ac5bb80c287977bcf7c7d5596680a56ab2946d483cdb32",
+      "bytes": 21968
+    },
+    {
+      "path": "source/raw/public/part-assets/a5fb909e5c91b798360658d44728265d0c61777f86874e5720a8a0d4e2846e2c.glb",
+      "source": "public/part-assets/a5fb909e5c91b798360658d44728265d0c61777f86874e5720a8a0d4e2846e2c.glb",
+      "sourceRoot": "public/part-assets",
+      "category": "GLB",
+      "hash": "a5fb909e5c91b798360658d44728265d0c61777f86874e5720a8a0d4e2846e2c",
+      "bytes": 679584
+    },
+    {
+      "path": "source/raw/public/part-assets/a9cfd11d25d1713e26a46b4fb979565f15f10f7b3e7da44cee0aaa2921d4e700.webp",
+      "source": "public/part-assets/a9cfd11d25d1713e26a46b4fb979565f15f10f7b3e7da44cee0aaa2921d4e700.webp",
+      "sourceRoot": "public/part-assets",
+      "category": "texture",
+      "hash": "a9cfd11d25d1713e26a46b4fb979565f15f10f7b3e7da44cee0aaa2921d4e700",
+      "bytes": 55804
+    },
+    {
+      "path": "source/raw/public/part-assets/c0618f61b37f961edba637bb5aa782c140b79d4bfa6c4ffce364ddfad01b4f93.webp",
+      "source": "public/part-assets/c0618f61b37f961edba637bb5aa782c140b79d4bfa6c4ffce364ddfad01b4f93.webp",
+      "sourceRoot": "public/part-assets",
+      "category": "texture",
+      "hash": "c0618f61b37f961edba637bb5aa782c140b79d4bfa6c4ffce364ddfad01b4f93",
+      "bytes": 95088
+    },
+    {
+      "path": "source/raw/public/part-assets/c1dd4a9377760e0545b0418b8f4c3c0f15777884a74df0c71b25bcddfe16db2a.webp",
+      "source": "public/part-assets/c1dd4a9377760e0545b0418b8f4c3c0f15777884a74df0c71b25bcddfe16db2a.webp",
+      "sourceRoot": "public/part-assets",
+      "category": "texture",
+      "hash": "c1dd4a9377760e0545b0418b8f4c3c0f15777884a74df0c71b25bcddfe16db2a",
+      "bytes": 11068
+    },
+    {
+      "path": "source/raw/public/part-assets/ca36b60657527d256db48ca31c4bb362fe84fcb4c574c557abd436b6de627a09.webp",
+      "source": "public/part-assets/ca36b60657527d256db48ca31c4bb362fe84fcb4c574c557abd436b6de627a09.webp",
+      "sourceRoot": "public/part-assets",
+      "category": "texture",
+      "hash": "ca36b60657527d256db48ca31c4bb362fe84fcb4c574c557abd436b6de627a09",
+      "bytes": 49886
+    },
+    {
+      "path": "source/raw/public/part-assets/d1eb5b7c6754e83605a291f1e1befca99e51cef5fa5fcdf4f05aa420be6a086a.glb",
+      "source": "public/part-assets/d1eb5b7c6754e83605a291f1e1befca99e51cef5fa5fcdf4f05aa420be6a086a.glb",
+      "sourceRoot": "public/part-assets",
+      "category": "GLB",
+      "hash": "d1eb5b7c6754e83605a291f1e1befca99e51cef5fa5fcdf4f05aa420be6a086a",
+      "bytes": 184656
+    },
+    {
+      "path": "source/raw/public/part-assets/d5e1503a2008c0a0424d7c3e3fb240cdd9b8459f9ce036c2b10060dd9c8a78c0.webp",
+      "source": "public/part-assets/d5e1503a2008c0a0424d7c3e3fb240cdd9b8459f9ce036c2b10060dd9c8a78c0.webp",
+      "sourceRoot": "public/part-assets",
+      "category": "texture",
+      "hash": "d5e1503a2008c0a0424d7c3e3fb240cdd9b8459f9ce036c2b10060dd9c8a78c0",
+      "bytes": 34138
+    },
+    {
+      "path": "source/raw/public/part-assets/ebcc74ab8fd52311bcf4f499f081c9d7b9d9479599a0ab424aac0e38e0664c29.glb",
+      "source": "public/part-assets/ebcc74ab8fd52311bcf4f499f081c9d7b9d9479599a0ab424aac0e38e0664c29.glb",
+      "sourceRoot": "public/part-assets",
+      "category": "GLB",
+      "hash": "ebcc74ab8fd52311bcf4f499f081c9d7b9d9479599a0ab424aac0e38e0664c29",
+      "bytes": 67000
+    },
+    {
+      "path": "source/raw/public/part-assets/fb0fbb34f108535b05ae4d288bf01486a8ab2dfb213545f7573b3506d6b7f8ac.webp",
+      "source": "public/part-assets/fb0fbb34f108535b05ae4d288bf01486a8ab2dfb213545f7573b3506d6b7f8ac.webp",
+      "sourceRoot": "public/part-assets",
+      "category": "texture",
+      "hash": "fb0fbb34f108535b05ae4d288bf01486a8ab2dfb213545f7573b3506d6b7f8ac",
+      "bytes": 50062
+    },
+    {
+      "path": "source/raw/public/part-assets/fff423a52e7f0509025d41e5a6925392bf9c0f79e7a6f57f8b6177495eb26911.glb",
+      "source": "public/part-assets/fff423a52e7f0509025d41e5a6925392bf9c0f79e7a6f57f8b6177495eb26911.glb",
+      "sourceRoot": "public/part-assets",
+      "category": "GLB",
+      "hash": "fff423a52e7f0509025d41e5a6925392bf9c0f79e7a6f57f8b6177495eb26911",
+      "bytes": 234980
+    },
+    {
+      "path": "source/raw/public/textures/BeltFabric.jpg",
+      "source": "public/textures/BeltFabric.jpg",
+      "sourceRoot": "public/textures",
+      "category": "texture",
+      "hash": "b62ac054747d40b7a899d9bbef79c6a31c894d275dd12bab4973ae0ab2e5ba7b",
+      "bytes": 329460
+    },
+    {
+      "path": "source/raw/public/textures/BeltFabricArrows.jpg",
+      "source": "public/textures/BeltFabricArrows.jpg",
+      "sourceRoot": "public/textures",
+      "category": "texture",
+      "hash": "6f6c5d2830b2849ad045c0ca3ed86554bb6169735918ec4dd92ffe608a694cff",
+      "bytes": 82908
+    },
+    {
+      "path": "source/raw/public/textures/BoxCardboard.webp",
+      "source": "public/textures/BoxCardboard.webp",
+      "sourceRoot": "public/textures",
+      "category": "texture",
+      "hash": "cdd35e19561119374ca0ea61c96ba6b09f1e49a695c5cb22dfe73836a1eb2e97",
+      "bytes": 255486
+    },
+    {
+      "path": "source/raw/public/textures/BoxCardboardNormal.webp",
+      "source": "public/textures/BoxCardboardNormal.webp",
+      "sourceRoot": "public/textures",
+      "category": "texture",
+      "hash": "b61b2bf046e3d45f21ce17dd62cb6b943842ac51f23cda3a037392f726ffe2e8",
+      "bytes": 184836
+    },
+    {
+      "path": "source/raw/public/textures/BoxCardboardRoughness.webp",
+      "source": "public/textures/BoxCardboardRoughness.webp",
+      "sourceRoot": "public/textures",
+      "category": "texture",
+      "hash": "9f5e60c1a9fec7564d3548c7cb7eb9afe8f8c91d4a89b4afb7b2394406178668",
+      "bytes": 55762
+    },
+    {
+      "path": "source/raw/public/textures/BuildingFloor.webp",
+      "source": "public/textures/BuildingFloor.webp",
+      "sourceRoot": "public/textures",
+      "category": "texture",
+      "hash": "f0f0f5a1766d168a77b11ddd3c3540cc0d45ddb4d1fc4f8f4a6d3909eebde4ef",
+      "bytes": 40934
+    },
+    {
+      "path": "source/raw/public/textures/ChainLink.webp",
+      "source": "public/textures/ChainLink.webp",
+      "sourceRoot": "public/textures",
+      "category": "texture",
+      "hash": "58ff35f08cbcc1de62dafc97671355c9ed1a714d0da11108429405d5ade4c82d",
+      "bytes": 11254
+    },
+    {
+      "path": "source/raw/public/textures/DeckSolidNormal.webp",
+      "source": "public/textures/DeckSolidNormal.webp",
+      "sourceRoot": "public/textures",
+      "category": "texture",
+      "hash": "a68905f809f52deb7d4dc11fbb84dff99377d43457280f086505b9fca60a7006",
+      "bytes": 108964
+    },
+    {
+      "path": "source/raw/public/textures/DiverterLabel.webp",
+      "source": "public/textures/DiverterLabel.webp",
+      "sourceRoot": "public/textures",
+      "category": "texture",
+      "hash": "02ec4b410abd5c266d40c11a34e54a29a374bc7eb65ad5be3021d47e7112fad0",
+      "bytes": 24690
+    },
+    {
+      "path": "source/raw/public/textures/DiverterMetal.webp",
+      "source": "public/textures/DiverterMetal.webp",
+      "sourceRoot": "public/textures",
+      "category": "texture",
+      "hash": "82927ad30e7161133db6b54d3bca0e7fc26332cb49fd3425660a236d9db95aee",
+      "bytes": 50768
+    },
+    {
+      "path": "source/raw/public/textures/Metal.webp",
+      "source": "public/textures/Metal.webp",
+      "sourceRoot": "public/textures",
+      "category": "texture",
+      "hash": "5c1e21a81e9ed204c7aa7d81f960b9227052ebc2603c1c8cdadfd34aaaab7c28",
+      "bytes": 57396
+    },
+    {
+      "path": "source/raw/public/textures/PalletWood.webp",
+      "source": "public/textures/PalletWood.webp",
+      "sourceRoot": "public/textures",
+      "category": "texture",
+      "hash": "d07f5a859c336a6d65d6c8371cff74ecb8f9eaf48c8feeac9ae19707bf196f68",
+      "bytes": 271444
+    },
+    {
+      "path": "source/raw/public/textures/PalletWoodNormal.webp",
+      "source": "public/textures/PalletWoodNormal.webp",
+      "sourceRoot": "public/textures",
+      "category": "texture",
+      "hash": "d8a0baed13118e4b1227cebefc59df969dfc6e17177c405f41cb164e51652a80",
+      "bytes": 191240
+    },
+    {
+      "path": "source/raw/public/textures/PalletWoodRoughness.webp",
+      "source": "public/textures/PalletWoodRoughness.webp",
+      "sourceRoot": "public/textures",
+      "category": "texture",
+      "hash": "cd37ba8da8c68c7766ed8baca44cb4af3cde9d89154c87f2345085fec3565370",
+      "bytes": 75422
+    },
+    {
+      "path": "source/raw/public/textures/RollerMetal.webp",
+      "source": "public/textures/RollerMetal.webp",
+      "sourceRoot": "public/textures",
+      "category": "texture",
+      "hash": "82927ad30e7161133db6b54d3bca0e7fc26332cb49fd3425660a236d9db95aee",
+      "bytes": 50768
+    },
+    {
+      "path": "source/raw/public/textures/TreadPlate.webp",
+      "source": "public/textures/TreadPlate.webp",
+      "sourceRoot": "public/textures",
+      "category": "texture",
+      "hash": "e12d13c52dd93d55b335726563527657e28b4349069cb63ef2eb7d28c4f550f1",
+      "bytes": 15674
+    },
+    {
+      "path": "source/raw/public/textures/TreadPlateNormal.webp",
+      "source": "public/textures/TreadPlateNormal.webp",
+      "sourceRoot": "public/textures",
+      "category": "texture",
+      "hash": "0706c9b1a50dfb3f1a1b64e34e9d3c5006dacbacd6d7767a364089dea1a6c84c",
+      "bytes": 13626
+    }
+  ]
+}
